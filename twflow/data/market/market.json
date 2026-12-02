@@ -979,6 +979,20 @@
    "advancers": 788.0,
    "decliners": 235.0,
    "date": "2026-11-30"
+  },
+  {
+   "twse_index": 41540.04,
+   "twse_chg_pct": 1.02,
+   "advancers": 676.0,
+   "decliners": 323.0,
+   "date": "2026-12-01"
+  },
+  {
+   "twse_index": 41252.01,
+   "twse_chg_pct": -0.69,
+   "advancers": 207.0,
+   "decliners": 819.0,
+   "date": "2026-12-02"
   }
  ]
 }
