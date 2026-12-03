@@ -3327,7 +3327,12 @@ ul.s-list > li::before{
       </div>
 
       <div class="tb-controls">
-        <label>章節：</label>
+        <label>年度：</label>
+        <select id="tb-year" onchange="setTbYear(this.value)">
+          <option value="115">115 年度</option>
+          <option value="114">114 年度</option>
+        </select>
+        <label style="margin-left:8px">章節：</label>
         <select id="tb-chapter-filter" onchange="initTextbook()">
           <option value="all">全部章節</option>
           <option value="官方第一章">第一章 永續基本概念</option>
@@ -4647,6 +4652,10 @@ ul.s-list > li::before{
 <script src="textbookq/ch2.js"></script>
 <script src="textbookq/ch3.js"></script>
 <script src="textbookq/ch4.js"></script>
+<script src="textbookq115/ch1.js"></script>
+<script src="textbookq115/ch2.js"></script>
+<script src="textbookq115/ch3.js"></script>
+<script src="textbookq115/ch4.js"></script>
 <script src="pastexam-questions.js"></script>
 <script src="practice-questions.js"></script>
 <script src="notes-data.js"></script>
@@ -4689,6 +4698,29 @@ const KEYPOINTS_VIEWED_KEY = 'susdev_concepts_viewed';
 const WRONG_ANS_KEY = 'susdev_wrong_answers';
 const BOOKMARKS_KEY = 'susdev_bookmarks';
 const RESUME_PREFIX = 'susdev_resume_';
+const TB_YEAR_KEY = 'susdev_tb_year';
+
+// ── 永續題庫年度（114 / 115）────────────────────
+const TEXTBOOKQ_BY_YEAR = { '114': TEXTBOOKQ_DATA, '115': TEXTBOOKQ_DATA_115 };
+const TB_DEFAULT_YEAR = '115';
+function _tbYear(){
+  try{ const y = localStorage.getItem(TB_YEAR_KEY); return TEXTBOOKQ_BY_YEAR[y] ? y : TB_DEFAULT_YEAR; }
+  catch{ return TB_DEFAULT_YEAR; }
+}
+function _tbData(){ return TEXTBOOKQ_BY_YEAR[_tbYear()]; }
+// 兩個年度都納入，供錯題/收藏等以題幹查找；目前年度放最後，同題幹時以目前年度為準
+function _tbLookupPool(){
+  const y = _tbYear();
+  const others = Object.keys(TEXTBOOKQ_BY_YEAR).filter(k => k !== y).flatMap(k => TEXTBOOKQ_BY_YEAR[k]);
+  return [...others, ...TEXTBOOKQ_BY_YEAR[y]];
+}
+function setTbYear(y){
+  if(!TEXTBOOKQ_BY_YEAR[y]) return;
+  try{ localStorage.setItem(TB_YEAR_KEY, y); }catch{}
+  document.getElementById('tb-quiz-area').style.display = 'none';
+  document.getElementById('tb-result').style.display    = 'none';
+  initTextbook();
+}
 
 function loadProgress(){
   try{ return JSON.parse(localStorage.getItem(STORE_KEY)) || {history:[], quizStats:{}}; }
@@ -6304,7 +6336,7 @@ function startExam(forceNew){
   if(!forceNew){
     const rs = loadResumeState('exam');
     if(rs && rs.cur >= 0 && Object.keys(rs.ans||{}).length > 0){
-      const allPool = [...PASTEXAM_Q, ...TEXTBOOKQ_DATA, ...PRACTICE_Q];
+      const allPool = [...PASTEXAM_Q, ..._tbLookupPool(), ...PRACTICE_Q];
       const keyMap = {};
       allPool.forEach(q => { keyMap[_qKey(q)] = q; });
       const matched = (rs.questions||[]).map(k => keyMap[k]).filter(Boolean);
@@ -6328,12 +6360,12 @@ function startExam(forceNew){
 
   /* ── 合併三個題庫並去重 ──────────────────────────────────────────
        1. PASTEXAM_Q           歷屆題庫  1040題  (e='113-1'等年次，有 ch 欄位)
-       2. TEXTBOOKQ_DATA  永續題庫  1336題  (e='官方第X章')
+       2. _tbData()      永續題庫  目前選擇的年度(114/115)  (e='官方第X章')
        3. PRACTICE_Q    隨堂練習   621題  (chapter='第X章...')
-       去重 key = 完整題幹 q.s；優先順序 PASTEXAM_Q > TEXTBOOKQ_DATA > PRACTICE_Q   ── */
+       去重 key = 完整題幹 q.s；優先順序 PASTEXAM_Q > 永續題庫 > PRACTICE_Q   ── */
   const _seen = new Set();
   const fullPool = [];
-  [...PASTEXAM_Q, ...TEXTBOOKQ_DATA, ...PRACTICE_Q].forEach(q => {
+  [...PASTEXAM_Q, ..._tbData(), ...PRACTICE_Q].forEach(q => {
     if(q.d) return; // skip disabled questions
     const key = (q.s || '').trim();
     if(key && !_seen.has(key)){
@@ -7392,12 +7424,15 @@ let tbQuestions=[], tbIdx=0, tbCorrect=0, tbAnswered=[];
 function _getTbPool(){
   const filter = document.getElementById('tb-chapter-filter').value;
   const inclDisabled = document.getElementById('tb-include-disabled')?.checked;
-  let pool = filter === FILTER_ALL ? [...TEXTBOOKQ_DATA] : TEXTBOOKQ_DATA.filter(q => q.e === filter);
+  const data = _tbData();
+  let pool = filter === FILTER_ALL ? [...data] : data.filter(q => q.e === filter);
   if(!inclDisabled) pool = pool.filter(q => !q.d);
   return pool;
 }
 
 function initTextbook(){
+  const yearSel = document.getElementById('tb-year');
+  if(yearSel) yearSel.value = _tbYear();
   const wrongOnly = document.getElementById('tb-wrong-filter')?.classList.contains('active');
   let pool = _getTbPool();
   if(wrongOnly){
@@ -7416,9 +7451,10 @@ function startTextbook(forceNew){
   // check resume state
   if(!forceNew){
     const rs = loadResumeState('textbookq');
-    if(rs && rs.idx > 0 && rs.filter === filter){
+    if(rs && rs.idx > 0 && rs.filter === filter && (rs.year || '114') === _tbYear()){
       // find matching questions
-      const pool = filter === FILTER_ALL ? [...TEXTBOOKQ_DATA] : TEXTBOOKQ_DATA.filter(q => q.e === filter);
+      const data = _tbData();
+      const pool = filter === FILTER_ALL ? [...data] : data.filter(q => q.e === filter);
       const keySet = new Set(rs.questions||[]);
       const matched = pool.filter(q => keySet.has(_qKey(q)));
       if(matched.length > 0 && rs.idx < matched.length){
@@ -7562,7 +7598,7 @@ function tbConfirm(){
   }
   tbPending = null;
   // save resume state
-  saveResumeState('textbookq', { idx: tbIdx, answered: tbAnswered, correct: tbCorrect, filter: document.getElementById('tb-chapter-filter').value, order: document.getElementById('tb-order').value, questions: tbQuestions.map(_qKey) });
+  saveResumeState('textbookq', { idx: tbIdx, answered: tbAnswered, correct: tbCorrect, year: _tbYear(), filter: document.getElementById('tb-chapter-filter').value, order: document.getElementById('tb-order').value, questions: tbQuestions.map(_qKey) });
   renderTbQ();
 }
 function tbClearPending(){
@@ -7638,7 +7674,7 @@ function renderBookmarksPage(){
   const sourceFilter = document.getElementById('bm-source-filter')?.value || 'all';
   // build all question pools keyed by stem
   const allQ = {};
-  TEXTBOOKQ_DATA.forEach(q => { allQ[_qKey(q)] = Object.assign({_src:'textbookq'}, q); });
+  _tbLookupPool().forEach(q => { allQ[_qKey(q)] = Object.assign({_src:'textbookq'}, q); });
   PASTEXAM_Q.forEach(q => { allQ[_qKey(q)] = Object.assign({_src:'pastexam'}, q); });
   PRACTICE_Q.forEach(q => { allQ[_qKey(q)] = Object.assign({_src:'practice'}, q); });
 
@@ -7688,7 +7724,7 @@ window._bmItems = [];
 function _removeBm(idx){
   const bm = loadBookmarks();
   const allQ = {};
-  TEXTBOOKQ_DATA.forEach(q => { allQ[_qKey(q)] = q; });
+  _tbLookupPool().forEach(q => { allQ[_qKey(q)] = q; });
   PASTEXAM_Q.forEach(q => { allQ[_qKey(q)] = q; });
   PRACTICE_Q.forEach(q => { allQ[_qKey(q)] = q; });
   const keys = Object.keys(bm);
@@ -7718,11 +7754,15 @@ function _toggleBmDetail(idx){
 function _getOriginalQLabel(q){
   const chNames = {'官方第一章':'第一章','官方第二章':'第二章','官方第三章':'第三章','官方第四章':'第四章'};
   const key = _qKey(q);
-  // 1. 優先搜尋 TEXTBOOKQ_DATA（不靠 q.e，直接比對 key）
-  for(const ch of Object.keys(chNames)){
-    const chQ = TEXTBOOKQ_DATA.filter(t => t.e === ch);
-    const idx = chQ.findIndex(t => _qKey(t) === key);
-    if(idx >= 0) return chNames[ch] + ' 第 ' + (idx+1) + ' 題';
+  // 1. 優先搜尋永續題庫（目前年度優先，再找其他年度；不靠 q.e，直接比對 key）
+  const cur = _tbYear();
+  const years = [cur, ...Object.keys(TEXTBOOKQ_BY_YEAR).filter(y => y !== cur)];
+  for(const y of years){
+    for(const ch of Object.keys(chNames)){
+      const chQ = TEXTBOOKQ_BY_YEAR[y].filter(t => t.e === ch);
+      const idx = chQ.findIndex(t => _qKey(t) === key);
+      if(idx >= 0) return y + '年 ' + chNames[ch] + ' 第 ' + (idx+1) + ' 題';
+    }
   }
   // 2. PASTEXAM_Q
   if(typeof PASTEXAM_Q !== 'undefined'){
@@ -7750,7 +7790,7 @@ function renderWrongListPage(){
   const allQ = {};
   if(typeof PRACTICE_Q !== 'undefined') PRACTICE_Q.forEach(q => { allQ[_qKey(q)] = Object.assign({_src:'practice'}, q); });
   if(typeof PASTEXAM_Q !== 'undefined') PASTEXAM_Q.forEach(q => { allQ[_qKey(q)] = Object.assign({_src:'pastexam'}, q); });
-  TEXTBOOKQ_DATA.forEach(q => { allQ[_qKey(q)] = Object.assign({_src:'textbookq'}, q); });
+  _tbLookupPool().forEach(q => { allQ[_qKey(q)] = Object.assign({_src:'textbookq'}, q); });
 
   let items = Object.keys(wa).map(key => {
     const q = allQ[key];
@@ -7916,9 +7956,7 @@ let _srIdx = 0, _srAnswers = {}, _srCorrect = 0, _srWrong = 0, _srPending = null
 function _getAllQuestionBanks(){
   const banks = [];
   // 永續題庫
-  if(typeof TEXTBOOKQ_DATA !== 'undefined'){
-    TEXTBOOKQ_DATA.forEach(q => { if(!q.d) banks.push({q, source:'永續題庫', sourceKey:'textbookq'}); });
-  }
+  _tbData().forEach(q => { if(!q.d) banks.push({q, source:'永續題庫', sourceKey:'textbookq'}); });
   // 歷屆題庫
   if(typeof PASTEXAM_Q !== 'undefined'){
     PASTEXAM_Q.forEach(q => { if(!q.d) banks.push({q, source:'歷屆題庫', sourceKey:'pastexam'}); });
