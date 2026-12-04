@@ -71,7 +71,7 @@ body{font-family:var(--font);background:var(--bg);color:#2a221a;overflow-x:hidde
 #sidebar-footer{padding:10px 18px;border-top:1px solid #ede8e0;font-size:.72rem;color:#b0a898;display:flex;align-items:center;gap:8px;}
 
 /* Main area */
-#main{margin-left:var(--sidebar-w);flex:1;display:flex;flex-direction:column;min-height:100vh;}
+#main{margin-left:var(--sidebar-w);flex:1;min-width:0;display:flex;flex-direction:column;min-height:100vh;}
 
 /* Top header */
 #topbar{
@@ -144,9 +144,8 @@ body{font-family:var(--font);background:var(--bg);color:#2a221a;overflow-x:hidde
    RESPONSIVE
 ═══════════════════════════════════════════ */
 
-/* ── iPad Pro 13" 橫向(≥1300px)：sidebar 可見 ── */
-/* ── iPad Pro 13" 橫向(≥1300px)：sidebar 可見 ── */
-@media(min-width:1300px){
+/* ── 桌機 / 筆電(≥1200px)：sidebar 可見（所有 iPad 橫向皆 ≤1194px，維持平板版）── */
+@media(min-width:1200px){
   #sidebar{transform:none;}
   #main{margin-left:var(--sidebar-w);}
   #menu-btn{display:none;}
@@ -162,16 +161,16 @@ body{font-family:var(--font);background:var(--bg);color:#2a221a;overflow-x:hidde
   #topbar{padding:0 40px;}
 }
 
-/* ── iPad Pro 13" 直向 / iPad Air 橫向 (1025~1299px) ── */
-@media(max-width:1299px){
+/* ── iPad 橫向 (1025~1199px) ── */
+@media(max-width:1199px){
   #sidebar-reading-ctx{display:none!important;}
 }
-@media(max-width:1299px) and (min-width:1025px){
+@media(max-width:1199px) and (min-width:1025px){
   #sidebar{transform:translateX(-100%);box-shadow:var(--shadow-lg);}
   #sidebar.open{transform:translateX(0);}
   #main{margin-left:0;padding-bottom:calc(var(--bottom-nav-h) + env(safe-area-inset-bottom,0px));}
   #sidebar{padding-bottom:calc(var(--bottom-nav-h) + env(safe-area-inset-bottom,0px));}
-  #menu-btn{display:block;}
+  #menu-btn{display:flex;}
   #bottom-nav{display:flex;}
   .reader-body{padding:22px 24px;max-width:100%;}
   .stats-grid{grid-template-columns:repeat(4,1fr);}
@@ -183,7 +182,7 @@ body{font-family:var(--font);background:var(--bg);color:#2a221a;overflow-x:hidde
   #sidebar.open{transform:translateX(0);}
   #main{margin-left:0;padding-bottom:calc(var(--bottom-nav-h) + env(safe-area-inset-bottom,0px));}
   #sidebar{padding-bottom:calc(var(--bottom-nav-h) + env(safe-area-inset-bottom,0px));}
-  #menu-btn{display:block;}
+  #menu-btn{display:flex;}
   #bottom-nav{display:flex;}
   .stats-grid{grid-template-columns:repeat(4,1fr);}
   .kc-table table{font-size:.82rem;}
@@ -195,7 +194,7 @@ body{font-family:var(--font);background:var(--bg);color:#2a221a;overflow-x:hidde
   #sidebar.open{transform:translateX(0);}
   #main{margin-left:0;padding-bottom:calc(var(--bottom-nav-h) + env(safe-area-inset-bottom,0px));}
   #sidebar{padding-bottom:calc(var(--bottom-nav-h) + env(safe-area-inset-bottom,0px));}
-  #menu-btn{display:block;}
+  #menu-btn{display:flex;}
   #bottom-nav{display:flex;}
   #content{padding:16px 14px;}
   .reader-body{padding:18px 16px;max-width:100%;}
@@ -218,7 +217,7 @@ body{font-family:var(--font);background:var(--bg);color:#2a221a;overflow-x:hidde
   #topbar{padding:0 12px;}
   #topbar h1{font-size:.9rem;}
   /* 手機也要顯示漢堡按鈕（sidebar 可滑入） */
-  #menu-btn{display:block;}
+  #menu-btn{display:flex;}
   .kc-table{overflow-x:auto;-webkit-overflow-scrolling:touch;display:block;}
   .kc-table table{font-size:.78rem;}
   .rich-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
@@ -465,7 +464,7 @@ body.tx2-mode #content {padding:0!important;max-width:unset!important;display:fl
   max-width:unset;
 }
 /* 有 bottom-nav 的情境（平板/手機）需要扣掉 bottom-nav 高度 */
-@media(max-width:1299px){
+@media(max-width:1199px){
   #page-textbook.active{
     height:calc(100vh - var(--header-h) - var(--bottom-nav-h) - env(safe-area-inset-bottom,0px));
   }
@@ -1813,7 +1812,7 @@ ul.s-list > li::before{
 .chart-filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:4px;}
 .cf-btn{padding:5px 12px;border-radius:20px;border:1.5px solid var(--border);background:#fff;font-size:.8rem;font-weight:600;color:var(--gray);cursor:pointer;transition:all .2s;}
 .cf-btn.active{background:var(--green);color:#fff;border-color:var(--green);}
-.charts-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+.charts-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
 .chart-card{background:#fff;border-radius:14px;border:1.5px solid var(--border);padding:16px;box-shadow:0 2px 8px rgba(0,0,0,.06);display:flex;flex-direction:column;gap:10px;}
 .chart-card.hidden{display:none;}
 .chart-card-wide{grid-column:span 2;}
@@ -1947,7 +1946,7 @@ ul.s-list > li::before{
 .sfdr-fill{height:7px;border-radius:20px;flex:0 0 auto;}
 .sfdr-meter>span{font-size:.68rem;color:var(--gray);}
 @media(max-width:768px){
-  .charts-grid{grid-template-columns:1fr;}
+  .charts-grid{grid-template-columns:minmax(0,1fr);}
   .chart-card-wide{grid-column:span 1;}
   .fw-compare{flex-direction:column;}
   .risk-split{flex-direction:column;}
@@ -2296,7 +2295,7 @@ ul.s-list > li::before{
   height:calc(100vh - var(--header-h));
   background:var(--bg);
 }
-@media(max-width:1299px){
+@media(max-width:1199px){
   #page-podcast.active{
     height:calc(100vh - var(--header-h) - var(--bottom-nav-h));
   }
@@ -2594,7 +2593,7 @@ ul.s-list > li::before{
 /* menu-btn */
 #menu-btn{ background:none; border:none; cursor:pointer;
   width:36px; height:36px; padding:6px;
-  display:flex; align-items:center; justify-content:center;
+  align-items:center; justify-content:center;
   border-radius:8px; color:var(--neutral-text); transition:background .15s; }
 #menu-btn:hover{ background:var(--lgray); }
 #menu-btn svg{ width:22px; height:22px; }
@@ -3008,7 +3007,7 @@ ul.s-list > li::before{
         </div>
         <div class="wb-right">
           <div class="wb-stat">
-            <div class="wb-num">2,376 題</div>
+            <div class="wb-num" id="home-total-q">2,852 題</div>
             <div class="wb-label">道道都有解析</div>
           </div>
           <div class="wb-stat">
@@ -3130,7 +3129,7 @@ ul.s-list > li::before{
           <button class="btn-go" onclick="startExam()"><span class='btn-icon'><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3" fill="currentColor" stroke="none" opacity=".9"/></svg> 開始計時考試</span></button>
         </div>
         <div style="background:var(--op);border-radius:var(--radius);padding:16px 20px;margin-top:12px;font-size:.88rem;line-height:1.8;color:#5d4037;">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 考試時間：<strong>90 分鐘</strong> · 每題 1.25 分 · 滿分 100 分 · <strong>70 分</strong>合格<br>出題來源：歷屆1040 + 永續題庫1336 + 隨堂練習621，去重後約 2200 題 · 依官方比例 第一章27% · 第二章33% · 第三章14% · 第四章26%<br>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 考試時間：<strong>90 分鐘</strong> · 每題 1.25 分 · 滿分 100 分 · <strong>70 分</strong>合格<br>出題來源：歷屆題庫 + 永續題庫（依永續題庫頁所選年度）+ 隨堂練習，去重後出題 · 依官方比例 第一章27% · 第二章33% · 第三章14% · 第四章26%<br>
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> 考試期間不顯示答案，交卷後才顯示完整成績單與解析
         </div>
         <div id="exam-history-summary" style="margin-top:12px;"></div>
@@ -4644,7 +4643,7 @@ ul.s-list > li::before{
   <div class="bnav-item" data-page="progress" onclick="goPage('progress')"><span class="b-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></span><span>學習進度</span></div>
   <div class="bnav-item" data-page="pastexam" onclick="goPage('pastexam')"><span class="b-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></span><span>歷屆題庫</span></div>
   <div class="bnav-item" data-page="exam" onclick="goPage('exam')"><span class="b-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="4" rx="1"/><path d="M5 4h-1a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V6a2 2 0 00-2-2h-1"/><polyline points="9 12 11 14 15 10"/></svg></span><span>模擬考試</span></div>
-  <div class="bnav-item bnav-more-btn" onclick="toggleBnavDrawer()"><span class="b-icon"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></span><span>更多</span></div>
+  <div class="bnav-item bnav-more-btn" data-page="more" onclick="toggleBnavDrawer()"><span class="b-icon"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></span><span>更多</span></div>
 </div>
 
 <div class="toast" id="toast"></div>
@@ -5624,6 +5623,8 @@ function _podFmt(sec){
 
 // ════════════════════════════════════════════════
 function renderHome(){
+  const totalQEl = document.getElementById('home-total-q');
+  if(totalQEl) totalQEl.textContent = (PASTEXAM_Q.length + new Set(_tbLookupPool().map(_qKey)).size).toLocaleString() + ' 題';
   const p       = loadProgress();
   const total   = p.history.reduce((s, h) => s + h.total,   0);
   const correct = p.history.reduce((s, h) => s + h.correct, 0);
@@ -8255,7 +8256,7 @@ function _textbookBtn(q){
 
 // P2: resize 自動關閉 sidebar
 window.addEventListener('resize', function(){
-  if(window.innerWidth > 1024 && document.getElementById('sidebar').classList.contains('open')){
+  if(window.innerWidth >= 1200 && document.getElementById('sidebar').classList.contains('open')){
     document.getElementById('sidebar').classList.remove('open');
     document.getElementById('overlay').classList.remove('show');
   }
