@@ -2681,6 +2681,22 @@ ul.s-list > li::before{
 #tb-name{font-size:.78rem;font-weight:600;color:#2a221a;max-width:90px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
 #tb-chevron{font-size:.6rem;color:var(--gray);transition:transform .15s;flex-shrink:0;}
 #tb-user-wrap.open #tb-chevron{transform:rotate(180deg);}
+/* 同步狀態：頭像右上角小圓點 + 選單內文字 */
+#tb-user{position:relative;}
+#tb-sync-dot{position:absolute;left:26px;top:2px;width:9px;height:9px;border-radius:50%;border:1.5px solid #fff;background:#a0aec0;z-index:1;display:none;}
+#tb-sync-dot[data-state="ok"]{display:block;background:#38a169;}
+#tb-sync-dot[data-state="pending"],#tb-sync-dot[data-state="syncing"]{display:block;background:#d69e2e;}
+#tb-sync-dot[data-state="offline"]{display:block;background:#a0aec0;}
+#tb-sync-dot[data-state="error"]{display:block;background:#e53e3e;}
+.tb-drop-sync{font-size:.72rem;color:var(--gray);margin-top:6px;}
+.tb-drop-sync:empty{display:none;}
+/* 未登入提醒（只出現一次） */
+#login-nudge{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:9000;background:#fff;border:1px solid var(--border);border-radius:14px;box-shadow:0 6px 24px rgba(0,0,0,.16);padding:14px 16px;display:flex;align-items:center;gap:12px;max-width:min(520px,calc(100vw - 24px));width:max-content;font-size:.84rem;color:#2a221a;line-height:1.5;animation:dropFadeIn .2s ease;}
+#login-nudge .ln-btns{display:flex;gap:8px;flex-shrink:0;}
+#login-nudge button{border-radius:8px;padding:7px 12px;font-size:.8rem;font-weight:600;cursor:pointer;font-family:var(--font);white-space:nowrap;}
+#login-nudge .ln-yes{background:#1E3554;color:#fff;border:none;}
+#login-nudge .ln-no{background:transparent;color:var(--gray);border:1.5px solid var(--border);}
+@media(max-width:640px){#login-nudge{flex-direction:column;align-items:stretch;text-align:left;bottom:12px;}#login-nudge .ln-btns{justify-content:flex-end;}}
 /* Dropdown 選單 */
 #tb-dropdown{
   display:none;position:absolute;top:calc(100% + 8px);right:0;
@@ -2720,7 +2736,7 @@ ul.s-list > li::before{
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
     import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged }
       from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
-    import { getDatabase, ref, set, get, push, onValue }
+    import { getDatabase, ref, set, get, push, onValue, runTransaction }
       from "https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js";
 
     const firebaseConfig = {
@@ -2826,8 +2842,24 @@ ul.s-list > li::before{
       showToast('已登出');
     };
 
+    // ── 學習紀錄同步：雲端文件 users/{uid}/progress（合併規則見 sync-core.js，流程見主程式 SYNC 區段）──
+    // 以交易寫入：伺服器上若已被其他裝置更新，會用最新內容重新合併後再寫，不會互相覆蓋
+    window._fbTxn = async function(uid, fn) {
+      const r = await runTransaction(ref(db, 'users/' + uid + '/progress'), fn, { applyLocally: false });
+      return r.snapshot.val();
+    };
+    // 即時監聽：其他裝置更新時立即收到；回傳取消監聽函式
+    window._fbListen = function(uid, cb, onErr) {
+      return onValue(ref(db, 'users/' + uid + '/progress'), snap => cb(snap.val()), err => onErr && onErr(err));
+    };
+    onValue(ref(db, '.info/connected'), snap => {
+      window._fbOnline = !!snap.val();
+      if(typeof window._syncConn === 'function') window._syncConn(window._fbOnline);
+    });
+
     onAuthStateChanged(auth, async user => {
       window._fbUser = user;
+      window._fbAuthReady = true;
       _updateAuthUI(user);
       if(user) {
         window._logEvent('login', { email: user.email || '', displayName: user.displayName || '' });
@@ -2836,30 +2868,15 @@ ul.s-list > li::before{
           email:       user.email       || '',
           displayName: user.displayName || ''
         }).catch(()=>{});
-        await _syncFromFirebase(user.uid);
-        if(typeof renderProgress === 'function' && document.getElementById('page-progress')?.classList.contains('active')) {
-          renderProgress();
-        }
+        if(typeof window._syncStart === 'function') window._syncStart(user);
         if(typeof renderHome === 'function') renderHome();
+      } else {
+        if(typeof window._syncStop === 'function') window._syncStop();
       }
     });
 
-    window._syncFromFirebase = async function(uid) {
-      try {
-        const snap = await get(ref(db, 'users/' + uid + '/progress'));
-        if(snap.exists()) {
-          const data = snap.val();
-          localStorage.setItem(STORE_KEY, typeof data === 'string' ? data : JSON.stringify(data));
-        }
-      } catch(e) { console.warn('Firebase 讀取失敗，使用本地資料', e); }
-    };
-
-    window._saveToFirebase = async function(data) {
-      if(!window._fbUser) return;
-      try {
-        await set(ref(db, 'users/' + window._fbUser.uid + '/progress'), JSON.stringify(data));
-      } catch(e) { console.warn('Firebase 寫入失敗', e); }
-    };
+    // 舊介面相容：改為觸發同步
+    window._saveToFirebase = function() { if(typeof window._syncTouch === 'function') window._syncTouch(1500); };
   </script>
 
 <link rel="stylesheet" href="../../brand.css">
@@ -2960,6 +2977,7 @@ ul.s-list > li::before{
         <!-- Logged in：點頭像展開 dropdown -->
         <div id="tb-user-wrap">
           <div id="tb-user" onclick="toggleUserDropdown()">
+            <span id="tb-sync-dot" data-state="off" title=""></span>
             <img id="tb-avatar" src="" alt="" onerror="this.style.display='none';document.getElementById('tb-avatar-fallback').style.display='flex'">
             <div id="tb-avatar-fallback" style="display:none;"></div>
             <div id="tb-name"></div>
@@ -2969,6 +2987,7 @@ ul.s-list > li::before{
             <div class="tb-drop-info">
               <div class="tb-drop-name" id="tb-drop-name">—</div>
               <div class="tb-drop-email" id="tb-drop-email">—</div>
+              <div class="tb-drop-sync" id="tb-drop-sync"></div>
             </div>
             <button class="tb-drop-btn" onclick="goPage('progress');closeUserDropdown()">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
@@ -4659,6 +4678,7 @@ ul.s-list > li::before{
 <script src="practice-questions.js"></script>
 <script src="notes-data.js"></script>
 <script src="keypoints-data.js"></script>
+<script src="sync-core.js"></script>
 
 <script>
 // ════════════════════════════════════════════════
@@ -4716,27 +4736,296 @@ function _tbLookupPool(){
 function setTbYear(y){
   if(!TEXTBOOKQ_BY_YEAR[y]) return;
   try{ localStorage.setItem(TB_YEAR_KEY, y); }catch{}
+  _syncStamp('yearTs'); _syncTouch(1500);
   document.getElementById('tb-quiz-area').style.display = 'none';
   document.getElementById('tb-result').style.display    = 'none';
   initTextbook();
 }
 
+// ════════════════════════════════════════════════
+//  SYNC：學習紀錄跨裝置同步
+//  - 本機 localStorage 仍是主要存放處（離線、未登入都能用）
+//  - 登入後與雲端文件 users/{uid}/progress 雙向合併（合併規則：sync-core.js）
+//  - 寫入用交易，其他裝置的更新即時收到；任何一方都不會整包覆蓋另一方
+// ════════════════════════════════════════════════
+const SYNC_META_KEY  = 'susdev_sync_meta';   // 本機同步資訊：裝置 ID、資料所屬帳號、刪除紀錄、各項更新時間
+const SYNC_NUDGE_KEY = 'susdev_login_nudge'; // 未登入提醒已顯示過
+const SYNC_SLOW_MS   = 20000;                // 錯題、續做進度等頻繁變動的資料：最多 20 秒同步一次（離開頁面時立即同步）
+const RESUME_TYPES   = ['pastexam', 'exam', 'textbookq'];
+const _sync = { user:null, ready:false, timer:null, due:0, inflight:false, again:false, unsub:null, state:'off', lastOk:0 };
+
+function _lsJSON(key){ try{ return JSON.parse(localStorage.getItem(key)); }catch{ return null; } }
+function _syncMeta(){
+  let m = _lsJSON(SYNC_META_KEY);
+  if(!m || typeof m !== 'object') m = {};
+  if(!m.devId){
+    m.devId = 'd' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+    try{ localStorage.setItem(SYNC_META_KEY, JSON.stringify(m)); }catch{}
+  }
+  m.wrongDel = m.wrongDel || {}; m.bmDel = m.bmDel || {}; m.resumeTs = m.resumeTs || {};
+  return m;
+}
+function _syncSaveMeta(m){ try{ localStorage.setItem(SYNC_META_KEY, JSON.stringify(m)); }catch{} }
+/** 記下被刪除的錯題／收藏（同步時，其他裝置上較舊的同一題也會一起刪除） */
+function _syncMarkDeleted(field, prev, next){
+  const gone = Object.keys(prev || {}).filter(k => !(next && k in next));
+  if(!gone.length) return;
+  const m = _syncMeta(), now = Date.now();
+  gone.forEach(k => { m[field][k] = now; });
+  _syncSaveMeta(m);
+}
+function _syncStamp(field, sub){
+  const m = _syncMeta();
+  if(sub) m[field][sub] = Date.now(); else m[field] = Date.now();
+  _syncSaveMeta(m);
+}
+
+/** 本機所有可同步資料 → 一份文件 */
+function _syncBuildLocal(){
+  const m = _syncMeta();
+  const d = SusSync.normalizeProgress(_lsJSON(STORE_KEY));
+  d.wrong = { items: _lsJSON(WRONG_ANS_KEY) || {}, del: m.wrongDel };
+  d.bm    = { items: _lsJSON(BOOKMARKS_KEY) || {}, del: m.bmDel };
+  d.resume = {};
+  new Set([...RESUME_TYPES, ...Object.keys(m.resumeTs)]).forEach(t => {
+    const st = _lsJSON(RESUME_PREFIX + t), ts = +m.resumeTs[t] || 0;
+    if(st != null || ts) d.resume[t] = { ts, s: st != null ? _resumePack(st) : null };
+  });
+  const y = localStorage.getItem(TB_YEAR_KEY);
+  d.prefs = y ? { tbYear: { v: y, ts: +m.yearTs || 0 } } : {};
+  const v = _lsJSON(KEYPOINTS_VIEWED_KEY);
+  d.viewed = Array.isArray(v) ? v : [];
+  return SusSync.normalizeDoc(d);
+}
+/** 一份文件 → 寫回本機各項資料 */
+function _syncApplyLocal(d){
+  d = SusSync.normalizeDoc(d);
+  const m = _syncMeta();
+  const prog = {};
+  Object.keys(d).forEach(k => { if(!['wrong','bm','resume','prefs','viewed'].includes(k)) prog[k] = d[k]; });
+  try{
+    localStorage.setItem(STORE_KEY, JSON.stringify(prog));
+    localStorage.setItem(WRONG_ANS_KEY, JSON.stringify(d.wrong.items));
+    localStorage.setItem(BOOKMARKS_KEY, JSON.stringify(d.bm.items));
+    m.wrongDel = d.wrong.del; m.bmDel = d.bm.del;
+    Object.keys(d.resume).forEach(t => {
+      const r = d.resume[t];
+      if(r.s != null) localStorage.setItem(RESUME_PREFIX + t, JSON.stringify(_resumeUnpack(r.s)));
+      else localStorage.removeItem(RESUME_PREFIX + t);
+      m.resumeTs[t] = +r.ts || 0;
+    });
+    if(d.prefs.tbYear && d.prefs.tbYear.v){ localStorage.setItem(TB_YEAR_KEY, d.prefs.tbYear.v); m.yearTs = +d.prefs.tbYear.ts || 0; }
+    localStorage.setItem(KEYPOINTS_VIEWED_KEY, JSON.stringify(d.viewed));
+  }catch(e){ console.warn('同步寫入本機失敗', e); }
+  _syncSaveMeta(m);
+}
+
+/** 續做進度裡的題目清單（整串題幹，永續題庫可達 6 萬字）上傳時改存成題庫索引，下載時還原 */
+function _resumePool(year){
+  const data = year && TEXTBOOKQ_BY_YEAR[year];
+  if(!data) return null;
+  const idx = {};
+  data.forEach((q, i) => { const k = _qKey(q); if(!(k in idx)) idx[k] = i; });
+  return { data, idx };
+}
+function _resumePack(st){
+  if(!st || !Array.isArray(st.questions) || !st.year) return st;
+  const pool = _resumePool(st.year); if(!pool) return st;
+  const qi = st.questions.map(k => pool.idx[k]);
+  if(qi.some(i => i === undefined)) return st;   // 有對不到的題目就保留原文
+  const out = Object.assign({}, st); delete out.questions; out.qi = qi;
+  return out;
+}
+function _resumeUnpack(st){
+  if(!st || !Array.isArray(st.qi) || !st.year) return st;
+  const pool = _resumePool(st.year); if(!pool) return st;
+  const out = Object.assign({}, st); delete out.qi;
+  out.questions = st.qi.map(i => pool.data[i] ? _qKey(pool.data[i]) : '');
+  return out;
+}
+
+/** 雲端文件 → 正規化，續做進度一律轉成索引格式，和本機用同一種表示法比較 */
+function _syncRemoteDoc(x){
+  if(x == null) return null;
+  const d = SusSync.normalizeDoc(x);
+  Object.keys(d.resume).forEach(t => { const r = d.resume[t]; if(r && r.s != null) r.s = _resumePack(r.s); });
+  return d;
+}
+
+/** 安排同步（delay 毫秒內）；已有更早的排程就沿用 */
+function _syncTouch(delay){
+  if(!_sync.user || !_sync.ready) return;
+  delay = delay == null ? 1500 : delay;
+  const due = Date.now() + delay;
+  if(_sync.timer && _sync.due <= due) return;
+  clearTimeout(_sync.timer);
+  _sync.due = due;
+  _sync.timer = setTimeout(() => { _sync.timer = null; _syncFlush(); }, delay);
+  _syncSetState('pending');
+}
+window._syncTouch = _syncTouch;
+
+async function _syncFlush(){
+  if(!_sync.user || !_sync.ready || typeof window._fbTxn !== 'function') return;
+  if(_sync.inflight){ _sync.again = true; return; }
+  clearTimeout(_sync.timer); _sync.timer = null;
+  _sync.inflight = true;
+  _syncSetState('syncing');
+  const uid = _sync.user.uid;
+  try{
+    const remote = await window._fbTxn(uid, cur => {
+      const L = _syncBuildLocal();
+      const out = SusSync.canon(cur ? SusSync.mergeDocs(_syncRemoteDoc(cur), L) : L);
+      return out === cur ? undefined : out;   // 沒有變動就不寫
+    });
+    if(!_sync.user || _sync.user.uid !== uid) return;
+    _syncAbsorb(remote);
+    _sync.lastOk = Date.now();
+    if(!_sync.timer) _syncSetState('ok');
+  }catch(e){
+    console.warn('雲端同步失敗，稍後重試', e);
+    _syncSetState('error');
+    setTimeout(() => _syncTouch(0), 15000);
+  }finally{
+    _sync.inflight = false;
+    if(_sync.again){ _sync.again = false; _syncTouch(300); }
+  }
+}
+
+/** 把雲端內容合併進本機；回傳雲端是否缺少本機的資料（需要上傳） */
+function _syncAbsorb(remote){
+  remote = _syncRemoteDoc(remote);
+  const L = _syncBuildLocal();
+  const M = remote ? SusSync.mergeDocs(remote, L) : L;
+  const mc = SusSync.canon(M);
+  if(mc !== SusSync.canon(L)){ _syncApplyLocal(M); _syncRefreshUI(); }
+  return !remote || mc !== SusSync.canon(SusSync.mergeDocs(remote, null));
+}
+
+function _syncOnRemote(val){
+  if(!_sync.user) return;
+  if(!_sync.ready){
+    // 登入後第一次收到雲端資料
+    const m = _syncMeta(), uid = _sync.user.uid;
+    val = _syncRemoteDoc(val);
+    let merged = 0;
+    if(m.owner && m.owner !== uid){
+      // 這台裝置上的資料屬於另一個帳號（已存在那個帳號的雲端）→ 改用本帳號的雲端資料，不混在一起
+      new Set([...RESUME_TYPES, ...Object.keys(m.resumeTs)]).forEach(t => { try{ localStorage.removeItem(RESUME_PREFIX + t); }catch{} });
+      m.resumeTs = {}; m.wrongDel = {}; m.bmDel = {}; _syncSaveMeta(m);
+      _syncApplyLocal(val || {});
+    }else{
+      const L = SusSync.prepareFirstMerge(_syncBuildLocal(), val, m.devId);
+      merged = val ? SusSync.countLocalOnly(L, val) : SusSync.countLocalOnly(L, null);
+      _syncApplyLocal(val ? SusSync.mergeDocs(val, L) : L);
+    }
+    const m2 = _syncMeta(); m2.owner = uid; _syncSaveMeta(m2);
+    _sync.ready = true;
+    _syncRefreshUI();
+    if(merged > 0) showToast(`已把這台裝置上的 ${merged} 筆紀錄合併到你的帳號`);
+    const L2 = _syncBuildLocal();
+    if(!val || SusSync.canon(L2) !== SusSync.canon(SusSync.mergeDocs(val, null))) _syncFlush();
+    else { _sync.lastOk = Date.now(); _syncSetState('ok'); }
+    return;
+  }
+  // 其他裝置（或本裝置的交易）更新了雲端
+  if(_syncAbsorb(val)) _syncTouch(1500);
+  else if(!_sync.timer && !_sync.inflight){ _sync.lastOk = Date.now(); _syncSetState('ok'); }
+}
+
+window._syncStart = function(user){
+  if(_sync.user && _sync.user.uid === user.uid && _sync.unsub) return;
+  window._syncStop();
+  _sync.user = user; _sync.ready = false;
+  _syncSetState('syncing');
+  if(typeof window._fbListen !== 'function') return;
+  _sync.unsub = window._fbListen(user.uid, _syncOnRemote, err => {
+    console.warn('雲端紀錄讀取失敗', err);
+    _syncSetState('error');
+  });
+};
+window._syncStop = function(){
+  // 登出前把尚未上傳的變更送出
+  if(_sync.timer && _sync.ready && _sync.user) _syncFlush();
+  if(typeof _sync.unsub === 'function'){ try{ _sync.unsub(); }catch{} }
+  clearTimeout(_sync.timer);
+  Object.assign(_sync, { user:null, ready:false, timer:null, due:0, unsub:null });
+  _syncSetState('off');
+};
+window._syncConn = function(online){
+  if(!_sync.user) return;
+  if(!online) _syncSetState('offline');
+  else if(_sync.ready) _syncTouch(0);
+};
+// 切到背景、關閉分頁前立即同步，換裝置時不必等
+document.addEventListener('visibilitychange', () => { if(document.visibilityState === 'hidden' && _sync.timer) _syncFlush(); });
+window.addEventListener('pagehide', () => { if(_sync.timer) _syncFlush(); });
+
+function _syncSetState(state){
+  _sync.state = state;
+  const offline = _sync.user && window._fbOnline === false;
+  const shown = offline && state !== 'off' ? 'offline' : state;
+  const dot = document.getElementById('tb-sync-dot');
+  const txt = document.getElementById('tb-drop-sync');
+  const label = {
+    ok:      '☁ 紀錄已同步',
+    pending: '☁ 有新紀錄，準備同步…',
+    syncing: '☁ 同步中…',
+    offline: '☁ 目前離線，連線後會自動同步',
+    error:   '☁ 同步暫時失敗，稍後自動重試',
+    off:     ''
+  }[shown] || '';
+  if(dot){ dot.dataset.state = shown; dot.title = label.replace('☁ ', ''); }
+  if(txt) txt.textContent = label;
+}
+
+/** 合併後刷新目前畫面上的統計、收藏、錯題 */
+function _syncRefreshUI(){
+  const act = id => document.getElementById('page-' + id)?.classList.contains('active');
+  try{ if(typeof renderHome === 'function') renderHome(); }catch(e){}
+  try{ if(act('progress') && typeof renderProgress === 'function') renderProgress(); }catch(e){}
+  try{ if(act('bookmarks') && typeof renderBookmarksPage === 'function') renderBookmarksPage(); }catch(e){}
+  try{ if(act('wronglist') && typeof renderWrongListPage === 'function') renderWrongListPage(); }catch(e){}
+}
+
+/** 未登入完成第一回練習時，提醒一次可以登入保存（之後不再出現） */
+function _maybeLoginNudge(){
+  if(_sync.user || window._fbUser || !window._fbAuthReady) return;
+  try{ if(localStorage.getItem(SYNC_NUDGE_KEY)) return; localStorage.setItem(SYNC_NUDGE_KEY, '1'); }catch{ return; }
+  if(document.getElementById('login-nudge')) return;
+  const box = document.createElement('div');
+  box.id = 'login-nudge';
+  box.setAttribute('role', 'dialog');
+  box.innerHTML = `<div>💡 想在手機、電腦間接著做？<b>登入 Google</b> 就會自動保存做題紀錄、錯題本和收藏，剛剛做的也會一起保存。</div>
+    <div class="ln-btns"><button type="button" class="ln-no">之後再說</button><button type="button" class="ln-yes">登入</button></div>`;
+  const nav = document.getElementById('bottom-nav');
+  if(nav && getComputedStyle(nav).display !== 'none' && nav.offsetHeight) box.style.bottom = (nav.offsetHeight + 12) + 'px';  // 手機版：避開底部導覽列
+  document.body.appendChild(box);
+  box.querySelector('.ln-no').onclick = () => box.remove();
+  box.querySelector('.ln-yes').onclick = () => { box.remove(); if(typeof fbSignIn === 'function') fbSignIn(); };
+  setTimeout(() => box.remove(), 20000);
+}
+
+
 function loadProgress(){
-  try{ return JSON.parse(localStorage.getItem(STORE_KEY)) || {history:[], quizStats:{}}; }
-  catch{ return {history:[], quizStats:{}}; }
+  try{ return SusSync.normalizeProgress(JSON.parse(localStorage.getItem(STORE_KEY))); }
+  catch{ return SusSync.normalizeProgress({}); }
 }
 
 function saveProgress(p){
+  // 新增的作答紀錄（尚無 id）記到本裝置的計數器；章節統計由各裝置計數器加總，跨裝置合併不會重複計算
+  const added = SusSync.recordNewEntries(p, _syncMeta().devId);
+  p = SusSync.normalizeProgress(p);
   if(p.history.length > MAX_HISTORY) p.history = p.history.slice(0, MAX_HISTORY);
   try{
     localStorage.setItem(STORE_KEY, JSON.stringify(p));
-    // 雲端同步（有登入時）
-    if(typeof window._saveToFirebase === 'function') window._saveToFirebase(p);
   } catch(e){
     p.history = p.history.slice(0, 50);
     try{ localStorage.setItem(STORE_KEY, JSON.stringify(p)); }
     catch{ showToast('進度儲存失敗，請至「學習進度」頁面清除舊紀錄'); }
   }
+  _syncTouch(1500);
+  if(added > 0) setTimeout(_maybeLoginNudge, 1800);
 }
 
 // ════════════════════════════════════════════════
@@ -4749,7 +5038,9 @@ function loadWrongAnswers(){
   catch{ return {}; }
 }
 function saveWrongAnswers(data){
+  _syncMarkDeleted('wrongDel', loadWrongAnswers(), data);
   try{ localStorage.setItem(WRONG_ANS_KEY, JSON.stringify(data)); }catch{}
+  _syncTouch(SYNC_SLOW_MS);
 }
 function recordWrongAnswer(q, source){
   const key = _qKey(q);
@@ -4759,7 +5050,7 @@ function recordWrongAnswer(q, source){
     wa[key].count++;
     wa[key].lastDate = new Date().toISOString();
   } else {
-    wa[key] = { count:1, source: source||'', e: q.e||q.chapter||'', section: q.section||'', lastDate: new Date().toISOString() };
+    wa[key] = { count:1, source: source||'', e: q.e||q.chapter||'', section: q.section||'', lastDate: new Date().toISOString(), since: Date.now() };
   }
   saveWrongAnswers(wa);
 }
@@ -4785,7 +5076,9 @@ function loadBookmarks(){
   catch{ return {}; }
 }
 function saveBookmarks(data){
+  _syncMarkDeleted('bmDel', loadBookmarks(), data);
   try{ localStorage.setItem(BOOKMARKS_KEY, JSON.stringify(data)); }catch{}
+  _syncTouch(1500);
 }
 function toggleBookmark(q, source){
   const key = _qKey(q);
@@ -4812,12 +5105,16 @@ function isBookmarked(q){
 // ════════════════════════════════════════════════
 function saveResumeState(type, state){
   try{ localStorage.setItem(RESUME_PREFIX+type, JSON.stringify(state)); }catch{}
+  _syncStamp('resumeTs', type);
+  _syncTouch(SYNC_SLOW_MS);
 }
 function loadResumeState(type){
   try{ return JSON.parse(localStorage.getItem(RESUME_PREFIX+type)); }catch{ return null; }
 }
 function clearResumeState(type){
+  const had = localStorage.getItem(RESUME_PREFIX+type) !== null;
   try{ localStorage.removeItem(RESUME_PREFIX+type); }catch{}
+  if(had){ _syncStamp('resumeTs', type); _syncTouch(SYNC_SLOW_MS); }
 }
 
 // ════════════════════════════════════════════════
@@ -6142,7 +6439,7 @@ function toggleCard(el){
     if(topic){
       try{
         const viewed = JSON.parse(localStorage.getItem(KEYPOINTS_VIEWED_KEY) || '[]');
-        if(!viewed.includes(topic)){ viewed.push(topic); localStorage.setItem(KEYPOINTS_VIEWED_KEY, JSON.stringify(viewed)); }
+        if(!viewed.includes(topic)){ viewed.push(topic); localStorage.setItem(KEYPOINTS_VIEWED_KEY, JSON.stringify(viewed)); _syncTouch(SYNC_SLOW_MS); }
         // 更新勾勾顯示
         const ckEl = el.querySelector('.cc-viewed-check');
         if(ckEl) ckEl.style.display = 'inline-flex';
@@ -7410,8 +7707,10 @@ function renderProgress(){
 }
 
 function clearProgress(){
-  if(confirm('確定要清除所有練習紀錄嗎？')){
-    try{ localStorage.removeItem(STORE_KEY); }catch(e){}
+  if(confirm(_sync.user ? '確定要清除所有練習紀錄嗎？\n（已登入：所有裝置上的練習紀錄都會一起清除）' : '確定要清除所有練習紀錄嗎？')){
+    // 記下清除時間：同步時，這個時間點以前的紀錄（包含其他裝置上的）都不會再回來
+    try{ localStorage.setItem(STORE_KEY, JSON.stringify(SusSync.normalizeProgress({ v:2, history:[], dev:{}, resetAt: Date.now() }))); }catch(e){}
+    _syncTouch(0);
     renderProgress();
     showToast('進度已清除');
   }
