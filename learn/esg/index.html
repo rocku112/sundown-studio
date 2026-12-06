@@ -335,7 +335,21 @@ body{font-family:var(--font);background:var(--bg);color:#2a221a;overflow-x:hidde
   background:radial-gradient(circle,rgba(232,184,75,.28),rgba(232,184,75,0) 65%);z-index:-1;}
 .hm-hero::after{content:'';position:absolute;width:360px;height:360px;left:-140px;bottom:-200px;border-radius:50%;
   background:radial-gradient(circle,rgba(255,255,255,.12),rgba(255,255,255,0) 65%);z-index:-1;}
-.hm-hero-main{padding:34px 34px 30px;display:flex;flex-direction:column;gap:14px;}
+.hm-hero{grid-template-rows:auto 1fr;grid-template-areas:"main art" "main facts";}
+.hm-hero-main{grid-area:main;padding:34px 34px 30px;display:flex;flex-direction:column;gap:14px;}
+.hm-hero-art{grid-area:art;display:flex;justify-content:center;padding:22px 30px 0;background:rgba(255,255,255,.07);border-left:1px solid rgba(255,255,255,.14);}
+.hm-hero-art svg{width:100%;max-width:190px;height:auto;display:block;overflow:visible;}
+.hm-art-blades{transform-origin:31px 70px;animation:hmSpin 7s linear infinite;}
+.hm-art-globe{animation:hmFloat 5s ease-in-out infinite;}
+.hm-art-sun{transform-origin:166px 34px;animation:hmPulse 4s ease-in-out infinite;}
+.hm-art-spark{animation:hmTwinkle 3s ease-in-out infinite;}
+.hm-art-badge{transform-origin:150px 132px;animation:hmPop 5s ease-in-out infinite;}
+@keyframes hmSpin{to{transform:rotate(360deg);}}
+@keyframes hmFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-4px);}}
+@keyframes hmPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.08);}}
+@keyframes hmTwinkle{0%,100%{opacity:1;}50%{opacity:.55;}}
+@keyframes hmPop{0%,80%,100%{transform:scale(1);}88%{transform:scale(1.12);}}
+@media (prefers-reduced-motion:reduce){.hm-hero-art *{animation:none!important;}}
 .hm-eyebrow{display:inline-flex;align-items:center;gap:8px;width:fit-content;font-size:.74rem;font-weight:600;letter-spacing:.03em;
   color:#eef7e4;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);padding:5px 12px;border-radius:999px;}
 .hm-dot{width:7px;height:7px;border-radius:50%;background:#E8B84B;box-shadow:0 0 0 3px rgba(232,184,75,.28);flex-shrink:0;}
@@ -350,7 +364,7 @@ body{font-family:var(--font);background:var(--bg);color:#2a221a;overflow-x:hidde
 .hm-btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.32);}
 .hm-btn-ghost:hover{background:rgba(255,255,255,.18);}
 .hm-btn:focus-visible,.hm-step:focus-visible{outline:3px solid #E8B84B;outline-offset:2px;}
-.hm-hero-facts{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:28px 30px;
+.hm-hero-facts{grid-area:facts;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:20px 30px 28px;
   background:rgba(255,255,255,.07);border-left:1px solid rgba(255,255,255,.14);}
 .hm-fact+.hm-fact{padding-top:16px;border-top:1px solid rgba(255,255,255,.14);}
 .hm-fact-num{font-size:1.75rem;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums;}
@@ -372,6 +386,11 @@ body{font-family:var(--font);background:var(--bg);color:#2a221a;overflow-x:hidde
 .hm-prog-msg{font-size:1rem;font-weight:600;color:#2a221a;line-height:1.55;margin:4px 0 12px;}
 .hm-pills{display:flex;flex-wrap:wrap;gap:8px;}
 .hm-pills span{background:var(--lgray);border-radius:999px;padding:5px 12px;font-size:.8rem;color:#5a4e42;}
+.hm-pills span:nth-child(1){background:#e6f2fc;color:#2d5f8a;}
+.hm-pills span:nth-child(2){background:#f0eafd;color:#5b3fa0;}
+.hm-pills span:nth-child(3){background:#e7f6e4;color:#2f6b2a;}
+.hm-pills span:nth-child(4){background:#fff3dc;color:#8a5a0c;}
+.hm-pills span b{color:inherit;}
 .hm-pills b{color:#2a221a;font-variant-numeric:tabular-nums;margin-right:3px;}
 .hm-weak{font-size:.82rem;color:#7a5a1a;margin-top:10px;}
 .hm-weak b{color:#5c4210;}
@@ -398,9 +417,10 @@ body{font-family:var(--font);background:var(--bg);color:#2a221a;overflow-x:hidde
   border-radius:12px;padding:11px 12px;cursor:pointer;font-family:var(--font);transition:transform .15s,box-shadow .15s;}
 .hm-step+.hm-step{margin-top:8px;}
 .hm-step:hover{transform:translateY(-1px);box-shadow:0 8px 18px -12px rgba(0,0,0,.35);}
-.hm-step-icon{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;
+.hm-step-icon{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0;
   background:var(--ph-bg);color:var(--ph-ink);}
-.hm-step-icon svg{width:18px;height:18px;}
+.hm-step-icon svg{width:26px;height:26px;}
+.hm-phase-grow{margin-left:auto;width:30px;height:30px;flex-shrink:0;}
 .hm-step-text{min-width:0;flex:1;}
 .hm-step-label{font-size:.88rem;font-weight:700;color:#2a221a;}
 .hm-step-desc{font-size:.76rem;color:var(--gray);line-height:1.45;margin-top:2px;}
@@ -408,7 +428,9 @@ body{font-family:var(--font);background:var(--bg);color:#2a221a;overflow-x:hidde
 .hm-step:hover .hm-step-arrow{color:var(--ph-ink);transform:translateX(2px);}
 @media(max-width:1000px){.hm-phases{grid-template-columns:1fr;}}
 @media(max-width:640px){
-  .hm-hero{grid-template-columns:1fr;border-radius:18px;}
+  .hm-hero{grid-template-columns:1fr;grid-template-rows:auto auto;grid-template-areas:"main" "facts";border-radius:18px;}
+  .hm-hero-art{position:absolute;top:8px;right:6px;width:min(124px,31vw);padding:0;background:none;border:none;z-index:0;}
+  .hm-hero-main{position:relative;z-index:1;}
   .hm-hero-main{padding:24px 20px 20px;gap:12px;}
   .hm-sub{font-size:.88rem;}
   .hm-btn{padding:10px 14px;font-size:.86rem;flex:1 1 0;justify-content:center;min-width:0;}
@@ -3121,10 +3143,56 @@ ul.s-list > li::before{
     <div id="page-home" class="page active">
       <section class="hm-hero">
         <div class="hm-hero-main">
-          <span class="hm-eyebrow"><span class="hm-dot"></span>永續發展基礎能力測驗・115 年度題庫</span>
+          <span class="hm-eyebrow"><span class="hm-dot"></span><span class="hm-l-full">永續發展基礎能力測驗・</span>115 年度題庫</span>
           <h2 class="hm-title">考永續，<br>其實沒那麼難。</h2>
           <p class="hm-sub">重點筆記、課本題庫、歷屆考古題和模擬考都整理好了，每一題都附解析。照著下面的順序，一天做一點就夠。</p>
           <div class="hm-cta" id="home-cta"></div>
+        </div>
+        <div class="hm-hero-art" aria-hidden="true">
+          <svg viewBox="0 0 200 170" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <clipPath id="hmGlobeClip"><circle cx="96" cy="102" r="50"/></clipPath>
+              <radialGradient id="hmSea" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#8fd3ff"/><stop offset="1" stop-color="#2f80c9"/></radialGradient>
+            </defs>
+            <g class="hm-art-sun">
+              <circle cx="166" cy="34" r="15" fill="#FFC93C"/>
+              <g stroke="#FFC93C" stroke-width="4" stroke-linecap="round">
+                <path d="M166 9v-4M166 63v-4M141 34h-4M195 34h-4M148 16l-3-3M187 55l-3-3M184 16l3-3M145 55l3-3"/>
+              </g>
+            </g>
+            <g>
+              <path d="M28 158 L31 72 L34 158Z" fill="#fff"/>
+              <g class="hm-art-blades">
+                <path d="M31 70 L28.5 40 Q31 36 33.5 40Z" fill="#fff"/>
+                <path d="M31 70 L28.5 40 Q31 36 33.5 40Z" fill="#fff" transform="rotate(120 31 70)"/>
+                <path d="M31 70 L28.5 40 Q31 36 33.5 40Z" fill="#fff" transform="rotate(240 31 70)"/>
+              </g>
+              <circle cx="31" cy="70" r="4" fill="#FF8A5B"/>
+            </g>
+            <g class="hm-art-globe">
+              <circle cx="96" cy="102" r="50" fill="url(#hmSea)"/>
+              <g clip-path="url(#hmGlobeClip)" fill="#6CC24A">
+                <path d="M58 72c10-8 26-10 34-2 6 6-2 14 6 20 8 6 4 16-6 18-12 2-14 12-24 12-10 0-18-10-20-22-2-10 2-20 10-26z"/>
+                <path d="M112 60c10-2 24 4 30 14 4 8-4 12-12 10-8-2-12 6-20 2-8-4-6-24 2-26z"/>
+                <path d="M120 114c8-4 20 0 22 10 2 10-6 22-16 24-8 2-14-6-14-14 0-8 2-16 8-20z"/>
+              </g>
+              <ellipse cx="78" cy="80" rx="14" ry="7" fill="#fff" opacity=".28" transform="rotate(-32 78 80)"/>
+              <path d="M96 53 V30" stroke="#3E9B3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+              <path d="M96 40 C84 40 75 32 75 21 C88 21 96 29 96 40Z" fill="#7BD15B"/>
+              <path d="M96 34 C108 34 118 26 118 13 C104 13 96 21 96 34Z" fill="#B5E86E"/>
+            </g>
+            <g class="hm-art-badge">
+              <circle cx="150" cy="132" r="17" fill="#FF8A5B" stroke="#fff" stroke-width="3"/>
+              <path d="M142 132l6 6 10-11" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <g class="hm-art-spark">
+              <path d="M58 18 Q60 27 68 29 Q60 31 58 40 Q56 31 48 29 Q56 27 58 18Z" fill="#FF7AA2"/>
+              <path d="M182 104 Q183 109 188 110 Q183 111 182 116 Q181 111 176 110 Q181 109 182 104Z" fill="#fff"/>
+              <circle cx="186" cy="80" r="5" fill="#C4A8FF"/>
+              <circle cx="62" cy="160" r="4" fill="#FFD166"/>
+              <circle cx="128" cy="40" r="3.5" fill="#FF7AA2"/>
+            </g>
+          </svg>
         </div>
         <div class="hm-hero-facts">
           <div class="hm-fact"><div class="hm-fact-num" id="home-total-q">2,850</div><div class="hm-fact-label"><span class="hm-l-full">題練習題，每一題都有解析</span><span class="hm-l-short">題練習題</span></div></div>
@@ -6137,18 +6205,19 @@ function renderHome(){
   // ── 建議順序 ──
   const PHASES = [
     { title: '先搞懂觀念', c: '#6f9cc0', ink: '#3d6788', bg: '#edf4fa', steps: [
-      { pg: PAGES.NOTES,     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>',     label: '精華筆記', desc: '四章重點都整理好了，先看這個最快抓到方向' },
-      { pg: PAGES.TEXTBOOK,  icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>',  label: '永續課文', desc: '筆記看不懂的地方，回原文查清楚' },
+      { pg: PAGES.NOTES,     icon: '<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="4" width="17" height="24" rx="3" fill="#FFD166"/><rect x="5" y="4" width="4.5" height="24" rx="2" fill="#F4A340"/><path d="M12.5 11h6.5M12.5 15h6.5M12.5 19h4" stroke="#fff" stroke-width="2" stroke-linecap="round"/><g transform="rotate(32 24 17)"><rect x="21.5" y="6" width="5" height="15" rx="1" fill="#5BB7F0"/><path d="M21.5 21h5l-2.5 5z" fill="#FFE3B3"/><rect x="21.5" y="4" width="5" height="3" rx="1" fill="#FF7AA2"/></g></svg>',     label: '精華筆記', desc: '四章重點都整理好了，先看這個最快抓到方向' },
+      { pg: PAGES.TEXTBOOK,  icon: '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 9c4.5-2.5 9.5-2.5 14 1v18c-4.5-3.5-9.5-3.5-14-1z" fill="#5BB7F0"/><path d="M30 9c-4.5-2.5-9.5-2.5-14 1v18c4.5-3.5 9.5-3.5 14-1z" fill="#9AD7FB"/><path d="M16 10v18" stroke="#2F80C9" stroke-width="1.6"/><path d="M21 3c5 0 7 3 7 7-5 0-7-3-7-7z" fill="#6CC24A"/><path d="M21 3l5 5" stroke="#3E9B3A" stroke-width="1.2" stroke-linecap="round"/></svg>',  label: '永續課文', desc: '筆記看不懂的地方，回原文查清楚' },
     ]},
     { title: '把重點記牢', c: '#8872b8', ink: '#5f4b93', bg: '#f2eff9', steps: [
-      { pg: PAGES.KEYPOINTS, icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><line x1="9" y1="18" x2="15" y2="18"/><line x1="10" y1="22" x2="14" y2="22"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg>', label: '考點卡片', desc: '常考的地方，還有最容易搞混的觀念' },
-      { pg: PAGES.TEXTBOOKQ, icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>', label: '永續題庫', desc: '課本每章的練習題，做完馬上看解析' },
+      { pg: PAGES.KEYPOINTS, icon: '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 1v2.5M3 14H5.5M29 14h-2.5M6.5 4.5l1.8 1.8M25.5 4.5l-1.8 1.8" stroke="#FF8A5B" stroke-width="2.2" stroke-linecap="round"/><circle cx="16" cy="14" r="8.5" fill="#FFD166"/><path d="M12.5 14l3.5 3.5 3.5-3.5" stroke="#F08A24" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 21h8v3a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2z" fill="#9AA5B1"/><rect x="13" y="27" width="6" height="2.6" rx="1.3" fill="#6B7785"/></svg>', label: '考點卡片', desc: '常考的地方，還有最容易搞混的觀念' },
+      { pg: PAGES.TEXTBOOKQ, icon: '<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="10" y="3" width="18" height="22" rx="3" fill="#C4B5FD" transform="rotate(9 19 14)"/><rect x="4" y="6" width="18" height="23" rx="3" fill="#8B5CF6"/><circle cx="13" cy="15" r="6" fill="#fff"/><path d="M10 15l2.2 2.2L16.5 13" stroke="#22C55E" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 25h10" stroke="#E2D6FF" stroke-width="2" stroke-linecap="round"/></svg>', label: '永續題庫', desc: '課本每章的練習題，做完馬上看解析' },
     ]},
     { title: '上場前練手感', c: '#6f9452', ink: '#46672f', bg: '#eef4e8', steps: [
-      { pg: PAGES.PASTEXAM,  icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>',  label: '歷屆題庫', desc: `${PASTEXAM_Q.length.toLocaleString()} 題考古題，看看實際會怎麼考` },
-      { pg: PAGES.EXAM,      icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>',      label: '模擬考試', desc: '80 題、90 分鐘，跟正式考試一樣計時' },
+      { pg: PAGES.PASTEXAM,  icon: '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="14" cy="18" r="12" fill="#FF6B6B"/><circle cx="14" cy="18" r="8" fill="#fff"/><circle cx="14" cy="18" r="4" fill="#FF6B6B"/><path d="M14 18L26 6" stroke="#3E9B3A" stroke-width="2.6" stroke-linecap="round"/><path d="M24 3.5l1.2 3.3 3.3 1.2-2.8 2.4-3.4-1.1-1.1-3.4z" fill="#FFD166"/></svg>',  label: '歷屆題庫', desc: `${PASTEXAM_Q.length.toLocaleString()} 題考古題，看看實際會怎麼考` },
+      { pg: PAGES.EXAM,      icon: '<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="12.5" y="2" width="7" height="4" rx="1.5" fill="#FF8A5B"/><path d="M24.5 9.5l2.2-2.2" stroke="#FF8A5B" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="18" r="11.5" fill="#2EC4B6"/><circle cx="16" cy="18" r="8.3" fill="#fff"/><path d="M16 18v-5.5M16 18l3.5 2.2" stroke="#E0527F" stroke-width="2.3" stroke-linecap="round"/><circle cx="16" cy="18" r="1.6" fill="#E0527F"/></svg>',      label: '模擬考試', desc: '80 題、90 分鐘，跟正式考試一樣計時' },
     ]},
   ];
+  const GROW = ['<svg class="hm-phase-grow" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="26" rx="11" ry="3.5" fill="#C8A27A"/><ellipse cx="16" cy="23.5" rx="4" ry="3" fill="#9C6B3F"/><path d="M16 21v-6" stroke="#3E9B3A" stroke-width="2.4" stroke-linecap="round"/><path d="M16 16c-4.5 0-7-2.5-7-6 4.5 0 7 2.5 7 6z" fill="#7BD15B"/></svg>', '<svg class="hm-phase-grow" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="27" rx="11" ry="3.5" fill="#C8A27A"/><path d="M16 26V11" stroke="#3E9B3A" stroke-width="2.6" stroke-linecap="round"/><path d="M16 18c-6 0-10-3-10-8 6 0 10 3 10 8z" fill="#7BD15B"/><path d="M16 14c6 0 10-3.5 10-9-6 0-10 3.5-10 9z" fill="#B5E86E"/></svg>', '<svg class="hm-phase-grow" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="28.5" rx="11" ry="2.8" fill="#C8A27A"/><rect x="14.4" y="18" width="3.2" height="10" rx="1" fill="#9C6B3F"/><circle cx="16" cy="12.5" r="10" fill="#6CC24A"/><circle cx="10.5" cy="10" r="2.3" fill="#FF7AA2"/><circle cx="20.5" cy="8" r="2.3" fill="#FFD166"/><circle cx="19" cy="16" r="2.3" fill="#FF8A5B"/><circle cx="12" cy="16.5" r="1.8" fill="#fff"/></svg>'];
   const guideEl = document.getElementById('home-guide');
   if(guideEl) guideEl.innerHTML = `
     <section class="hm-card hm-guide">
@@ -6157,7 +6226,7 @@ function renderHome(){
       <div class="hm-phases">
         ${PHASES.map((ph, i) => `
           <div class="hm-phase" style="--ph-c:${ph.c};--ph-ink:${ph.ink};--ph-bg:${ph.bg};">
-            <div class="hm-phase-head"><span class="hm-phase-num">${i + 1}</span><span class="hm-phase-title">${ph.title}</span></div>
+            <div class="hm-phase-head"><span class="hm-phase-num">${i + 1}</span><span class="hm-phase-title">${ph.title}</span>${GROW[i]}</div>
             ${ph.steps.map(st => `
               <button type="button" class="hm-step" onclick="goPage('${st.pg}')">
                 <span class="hm-step-icon">${st.icon}</span>
