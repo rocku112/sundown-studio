@@ -327,6 +327,114 @@ body{font-family:var(--font);background:var(--bg);color:#2a221a;overflow-x:hidde
 .tl-step-arrow{margin-left:auto;color:#ccc;font-size:1rem;flex-shrink:0;transition:color .2s;}
 .tl-step:hover .tl-step-arrow{color:#8a7e72;}
 
+/* ── 首頁（2026 改版）── */
+.hm-hero{position:relative;display:grid;grid-template-columns:1.4fr 1fr;border-radius:22px;overflow:hidden;margin-bottom:16px;
+  background:linear-gradient(135deg,#3a5a2e 0%,#557a3f 55%,#6f9452 100%);color:#fff;
+  box-shadow:0 14px 34px -18px rgba(52,82,40,.55);isolation:isolate;}
+.hm-hero::before{content:'';position:absolute;width:420px;height:420px;right:-120px;top:-160px;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,184,75,.28),rgba(232,184,75,0) 65%);z-index:-1;}
+.hm-hero::after{content:'';position:absolute;width:360px;height:360px;left:-140px;bottom:-200px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.12),rgba(255,255,255,0) 65%);z-index:-1;}
+.hm-hero-main{padding:34px 34px 30px;display:flex;flex-direction:column;gap:14px;}
+.hm-eyebrow{display:inline-flex;align-items:center;gap:8px;width:fit-content;font-size:.74rem;font-weight:600;letter-spacing:.03em;
+  color:#eef7e4;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);padding:5px 12px;border-radius:999px;}
+.hm-dot{width:7px;height:7px;border-radius:50%;background:#E8B84B;box-shadow:0 0 0 3px rgba(232,184,75,.28);flex-shrink:0;}
+.hm-title{font-size:clamp(1.65rem,3.1vw,2.35rem);font-weight:800;line-height:1.25;letter-spacing:.01em;margin:4px 0 0;}
+.hm-sub{font-size:.95rem;line-height:1.8;color:rgba(255,255,255,.86);margin:0;max-width:30em;}
+.hm-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px;}
+.hm-btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:11px 20px;font-family:var(--font);font-size:.9rem;font-weight:700;
+  cursor:pointer;border:1px solid transparent;transition:transform .15s,box-shadow .15s,background .15s;line-height:1.2;}
+.hm-btn svg{width:16px;height:16px;flex-shrink:0;}
+.hm-btn-primary{background:#fff;color:#2f4a24;box-shadow:0 6px 16px -6px rgba(0,0,0,.35);}
+.hm-btn-primary:hover{transform:translateY(-1px);box-shadow:0 10px 20px -8px rgba(0,0,0,.4);}
+.hm-btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.32);}
+.hm-btn-ghost:hover{background:rgba(255,255,255,.18);}
+.hm-btn:focus-visible,.hm-step:focus-visible{outline:3px solid #E8B84B;outline-offset:2px;}
+.hm-hero-facts{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:28px 30px;
+  background:rgba(255,255,255,.07);border-left:1px solid rgba(255,255,255,.14);}
+.hm-fact+.hm-fact{padding-top:16px;border-top:1px solid rgba(255,255,255,.14);}
+.hm-fact-num{font-size:1.75rem;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums;}
+.hm-fact-num small{font-size:.85rem;font-weight:600;opacity:.78;margin-right:4px;}
+.hm-fact-label{font-size:.8rem;color:rgba(255,255,255,.78);margin-top:5px;}
+
+.hm-card{background:var(--card);border:1px solid var(--border);border-radius:18px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 10px 26px -18px rgba(0,0,0,.22);}
+.hm-prog{display:flex;align-items:center;gap:22px;padding:20px 24px;margin-bottom:16px;}
+.hm-ring{position:relative;width:96px;height:96px;flex-shrink:0;}
+.hm-ring svg{width:100%;height:100%;transform:rotate(-90deg);}
+.hm-ring circle{fill:none;stroke-width:9;}
+.hm-ring .hm-ring-bg{stroke:#eee8de;}
+.hm-ring .hm-ring-fg{stroke-linecap:round;transition:stroke-dashoffset .6s ease;}
+.hm-ring-val{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  font-size:1.4rem;font-weight:800;color:#2a221a;font-variant-numeric:tabular-nums;line-height:1.05;}
+.hm-ring-val small{font-size:.66rem;font-weight:600;color:var(--gray);margin-top:2px;}
+.hm-prog-body{min-width:0;flex:1;}
+.hm-prog-title{font-size:.76rem;font-weight:700;color:var(--gray);letter-spacing:.06em;}
+.hm-prog-msg{font-size:1rem;font-weight:600;color:#2a221a;line-height:1.55;margin:4px 0 12px;}
+.hm-pills{display:flex;flex-wrap:wrap;gap:8px;}
+.hm-pills span{background:var(--lgray);border-radius:999px;padding:5px 12px;font-size:.8rem;color:#5a4e42;}
+.hm-pills b{color:#2a221a;font-variant-numeric:tabular-nums;margin-right:3px;}
+.hm-weak{font-size:.82rem;color:#7a5a1a;margin-top:10px;}
+.hm-weak b{color:#5c4210;}
+.hm-prog-actions{display:flex;flex-direction:column;gap:8px;flex-shrink:0;min-width:190px;}
+.hm-mini{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--lgray);border:1px solid transparent;border-radius:12px;
+  padding:10px 12px;font-family:var(--font);font-size:.84rem;font-weight:600;color:#3d3028;cursor:pointer;transition:background .15s,border-color .15s;}
+.hm-mini:hover{background:#fff;border-color:var(--border);}
+.hm-mini:focus-visible{outline:3px solid #E8B84B;outline-offset:2px;}
+.hm-mini svg{width:16px;height:16px;flex-shrink:0;}
+.hm-mini .hm-mini-n{margin-left:auto;font-variant-numeric:tabular-nums;color:var(--gray);font-weight:700;}
+.hm-mini .hm-mini-arrow{color:#c9c0b4;}
+.hm-l-short{display:none;}
+
+.hm-guide{padding:22px 24px;margin-bottom:16px;}
+.hm-guide h3{font-size:1.05rem;font-weight:800;color:#2a221a;margin:0;}
+.hm-guide-sub{font-size:.84rem;color:var(--gray);margin:4px 0 0;}
+.hm-phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px;}
+.hm-phase{border-radius:16px;padding:14px;background:var(--ph-bg);}
+.hm-phase-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+.hm-phase-num{width:26px;height:26px;border-radius:50%;background:var(--ph-c);color:#fff;font-size:.8rem;font-weight:800;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.hm-phase-title{font-size:.93rem;font-weight:800;color:var(--ph-ink);}
+.hm-step{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:#fff;border:1px solid rgba(0,0,0,.05);
+  border-radius:12px;padding:11px 12px;cursor:pointer;font-family:var(--font);transition:transform .15s,box-shadow .15s;}
+.hm-step+.hm-step{margin-top:8px;}
+.hm-step:hover{transform:translateY(-1px);box-shadow:0 8px 18px -12px rgba(0,0,0,.35);}
+.hm-step-icon{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  background:var(--ph-bg);color:var(--ph-ink);}
+.hm-step-icon svg{width:18px;height:18px;}
+.hm-step-text{min-width:0;flex:1;}
+.hm-step-label{font-size:.88rem;font-weight:700;color:#2a221a;}
+.hm-step-desc{font-size:.76rem;color:var(--gray);line-height:1.45;margin-top:2px;}
+.hm-step-arrow{color:#c9c0b4;font-size:1.1rem;flex-shrink:0;transition:color .15s,transform .15s;}
+.hm-step:hover .hm-step-arrow{color:var(--ph-ink);transform:translateX(2px);}
+@media(max-width:1000px){.hm-phases{grid-template-columns:1fr;}}
+@media(max-width:640px){
+  .hm-hero{grid-template-columns:1fr;border-radius:18px;}
+  .hm-hero-main{padding:24px 20px 20px;gap:12px;}
+  .hm-sub{font-size:.88rem;}
+  .hm-btn{padding:10px 14px;font-size:.86rem;flex:1 1 0;justify-content:center;min-width:0;}
+  .hm-l-full{display:none;}
+  .hm-l-short{display:inline;}
+  .hm-eyebrow{font-size:.7rem;}
+  .hm-prog{flex-wrap:wrap;}
+  .hm-prog-actions{flex-direction:row;width:100%;min-width:0;}
+  .hm-mini{flex:1 1 0;min-width:0;padding:9px 10px;font-size:.8rem;}
+  .hm-hero-facts{flex-direction:row;gap:0;padding:14px 8px;border-left:none;border-top:1px solid rgba(255,255,255,.14);}
+  .hm-fact{flex:1;text-align:center;padding:0 6px;}
+  .hm-fact+.hm-fact{padding-top:0;border-top:none;border-left:1px solid rgba(255,255,255,.14);}
+  .hm-fact-num{font-size:1.2rem;}
+  .hm-fact-num small{font-size:.7rem;margin-right:2px;}
+  .hm-fact-label{font-size:.7rem;line-height:1.35;}
+  .hm-prog{gap:16px;padding:16px;}
+  .hm-ring{width:80px;height:80px;}
+  .hm-ring-val{font-size:1.2rem;}
+  .hm-prog-msg{font-size:.92rem;margin-bottom:10px;}
+  .hm-guide{padding:18px 16px;}
+}
+@media (max-width:360px){
+  .hm-btn{padding:10px 8px;font-size:.82rem;white-space:nowrap;}
+  .hm-btn svg{display:none;}
+}
+
 /* ═══════════════════════════════════════════
    READER PAGE
 ═══════════════════════════════════════════ */
@@ -3011,39 +3119,20 @@ ul.s-list > li::before{
 
     <!-- ══ HOME PAGE ══════════════════════════ -->
     <div id="page-home" class="page active">
-      <div class="welcome-banner">
-        <div class="wb-left">
-          <span class="wb-badge">永續發展基礎能力測驗</span>
-          <div class="wb-icon-row">
-            <div class="wb-icon">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
-            </div>
-            <div class="wb-icon">
-              <svg viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/><path d="M2 16s3-1 6-3c3.5-2.3 4.5-5 4.5-5S10 13 8 15c-2.1 2.1-6 3-6 3z"/></svg>
-            </div>
-            <div class="wb-icon">
-              <svg viewBox="0 0 24 24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><path d="M17 6h6v6"/></svg>
-            </div>
-          </div>
-          <h2>永續不永遠・<br>考試有終點</h2>
-          <p>讓你一次過，永續的事你懂的比老闆多</p>
+      <section class="hm-hero">
+        <div class="hm-hero-main">
+          <span class="hm-eyebrow"><span class="hm-dot"></span>永續發展基礎能力測驗・115 年度題庫</span>
+          <h2 class="hm-title">考永續，<br>其實沒那麼難。</h2>
+          <p class="hm-sub">重點筆記、課本題庫、歷屆考古題和模擬考都整理好了，每一題都附解析。照著下面的順序，一天做一點就夠。</p>
+          <div class="hm-cta" id="home-cta"></div>
         </div>
-        <div class="wb-right">
-          <div class="wb-stat">
-            <div class="wb-num" id="home-total-q">2,852 題</div>
-            <div class="wb-label">道道都有解析</div>
-          </div>
-          <div class="wb-stat">
-            <div class="wb-num">4 章</div>
-            <div class="wb-label">濃縮到不能再縮</div>
-          </div>
-          <div class="wb-stat">
-            <div class="wb-num">多模式</div>
-            <div class="wb-label">反正就是要你過</div>
-          </div>
+        <div class="hm-hero-facts">
+          <div class="hm-fact"><div class="hm-fact-num" id="home-total-q">2,850</div><div class="hm-fact-label"><span class="hm-l-full">題練習題，每一題都有解析</span><span class="hm-l-short">題練習題</span></div></div>
+          <div class="hm-fact"><div class="hm-fact-num" id="home-past-q">1,040</div><div class="hm-fact-label"><span class="hm-l-full">題歷屆考古題</span><span class="hm-l-short">題考古題</span></div></div>
+          <div class="hm-fact" role="group" aria-label="模擬考 80 題、90 分鐘，跟正式考試一樣計時"><div class="hm-fact-num" aria-hidden="true">80<small> 題</small> 90<small> 分</small></div><div class="hm-fact-label" aria-hidden="true"><span class="hm-l-full">模擬考，跟正式考試一樣計時</span><span class="hm-l-short">模擬考計時</span></div></div>
         </div>
-      </div>
-      <div class="stats-grid" id="home-stats"></div>
+      </section>
+      <section id="home-stats"></section>
       <div id="home-guide"></div>
     </div>
 
@@ -5923,94 +6012,161 @@ function _podFmt(sec){
 
 
 // ════════════════════════════════════════════════
+/** 首頁「接著做」：找出最近一次沒做完的練習 */
+function _homeResumeInfo(){
+  const NAMES = { textbookq: '永續題庫', pastexam: '歷屆題庫', exam: '模擬考' };
+  const ts = (typeof _syncMeta === 'function' ? _syncMeta().resumeTs : {}) || {};
+  let best = null;
+  Object.keys(NAMES).forEach(type => {
+    const rs = loadResumeState(type);
+    if(!rs) return;
+    let n = 0;
+    if(type === 'exam'){ if(!Object.keys(rs.ans||{}).length) return; n = (rs.cur||0) + 1; }
+    else { if(!(rs.idx > 0)) return; n = rs.idx + 1; }
+    if(type === 'textbookq' && (rs.year || '114') !== _tbYear()) return;
+    const t = +ts[type] || 0;
+    if(!best || t > best.t) best = { type, name: NAMES[type], n, t, rs };
+  });
+  return best;
+}
+function _homeResume(type){
+  const rs = loadResumeState(type);
+  if(!rs) return goPage(type === 'exam' ? PAGES.EXAM : type === 'pastexam' ? PAGES.PASTEXAM : PAGES.TEXTBOOKQ);
+  const setSel = (id, v) => { const el = document.getElementById(id); if(el && v != null && [...el.options].some(o => o.value === v)) el.value = v; };
+  window._homeAutoResume = type;
+  try{
+    if(type === 'textbookq'){ goPage(PAGES.TEXTBOOKQ); setSel('tb-chapter-filter', rs.filter); setSel('tb-order', rs.order); startTextbook(); }
+    else if(type === 'pastexam'){ goPage(PAGES.PASTEXAM); setSel('quiz-exam-filter', rs.filter); startQuiz(); }
+    else { goPage(PAGES.EXAM); startExam(); }
+  } finally { window._homeAutoResume = null; }
+}
+
 function renderHome(){
   const totalQEl = document.getElementById('home-total-q');
-  if(totalQEl) totalQEl.textContent = (PASTEXAM_Q.length + new Set(_tbLookupPool().map(_qKey)).size).toLocaleString() + ' 題';
+  if(totalQEl) totalQEl.textContent = (PASTEXAM_Q.length + new Set(_tbLookupPool().map(_qKey)).size).toLocaleString();
+  const pastQEl = document.getElementById('home-past-q');
+  if(pastQEl) pastQEl.textContent = PASTEXAM_Q.length.toLocaleString();
   const p       = loadProgress();
-  const total   = p.history.reduce((s, h) => s + h.total,   0);
-  const correct = p.history.reduce((s, h) => s + h.correct, 0);
+  const total   = p.history.reduce((s, h) => s + (h.total||0),   0);
+  const correct = p.history.reduce((s, h) => s + (h.correct||0), 0);
   const sessions = p.history.length;
   const pct = total ? Math.round(correct / total * 100) : 0;
 
-  document.getElementById('home-stats').innerHTML = `
-    <div class="stat-card"><div class="stat-num">${sessions}</div><div class="stat-label">練習次數</div></div>
-    <div class="stat-card"><div class="stat-num">${total}</div><div class="stat-label">作答題數</div></div>
-    <div class="stat-card"><div class="stat-num" style="color:var(--color-success)">${correct}</div><div class="stat-label">答對題數</div></div>
-    <div class="stat-card"><div class="stat-num" style="color:${pct>=PASS_PCT?'var(--color-success)':'var(--color-danger)'}">${pct}%</div><div class="stat-label">整體正確率</div></div>`;
+  // ── 距離上次練習幾天 ──
+  const last = p.history[0];
+  let daysAgo = null;
+  if(last){
+    const m = String(last.date||'').match(/(\d{4})\D+(\d{1,2})\D+(\d{1,2})/);
+    const d = last.ts ? new Date(last.ts) : (m ? new Date(+m[1], +m[2]-1, +m[3]) : null);
+    if(d && !isNaN(d)){
+      const t0 = new Date(); t0.setHours(0,0,0,0);
+      const d0 = new Date(d); d0.setHours(0,0,0,0);
+      daysAgo = Math.max(0, Math.round((t0 - d0) / 86400000));
+    }
+  }
 
-  // ── 學習建議順序（永遠顯示）──
+  // ── 主要按鈕：依進度決定 ──
+  const IC_PLAY = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>';
+  const IC_BOOK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>';
+  const IC_CLOCK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>';
+  const TYPE_PAGE = { '永續題庫': PAGES.TEXTBOOKQ, '練習': PAGES.PASTEXAM, '模擬考試': PAGES.EXAM, '隨堂': PAGES.NOTES };
+  const resume = _homeResumeInfo();
+  const ctaEl = document.getElementById('home-cta');
+  if(ctaEl){
+    const primary = resume
+      ? `<button type="button" class="hm-btn hm-btn-primary" onclick="_homeResume('${resume.type}')">${IC_PLAY}<span>接著做<span class="hm-l-full">${resume.name}・</span>第 ${resume.n} 題</span></button>`
+      : sessions === 0
+        ? `<button type="button" class="hm-btn hm-btn-primary" onclick="goPage('${PAGES.NOTES}')">${IC_BOOK}從精華筆記開始</button>`
+        : `<button type="button" class="hm-btn hm-btn-primary" onclick="goPage('${TYPE_PAGE[last.type] || PAGES.TEXTBOOKQ}')">${IC_PLAY}再練一回</button>`;
+    const secondary = sessions === 0 && !resume
+      ? `<button type="button" class="hm-btn hm-btn-ghost" onclick="goPage('${PAGES.TEXTBOOKQ}')">直接做題</button>`
+      : `<button type="button" class="hm-btn hm-btn-ghost" onclick="goPage('${PAGES.EXAM}')">${IC_CLOCK}來一回模擬考</button>`;
+    ctaEl.innerHTML = primary + secondary;
+  }
+
+  // ── 進度卡 ──
+  let msg;
+  if(sessions === 0)      msg = '還沒有練習紀錄。做完第一回，這裡就會顯示你的正確率。';
+  else if(daysAgo === 0)  msg = pct >= PASS_PCT ? `今天練過了，正確率 ${pct}%，已經在及格線上，保持下去。` : `今天練過了。及格線是 ${PASS_PCT}%，目前 ${pct}%，錯的題目記得回錯題本再看一次。`;
+  else if(daysAgo === 1)  msg = '昨天有練習，今天也來幾題，手感才不會跑掉。';
+  else if(daysAgo != null && daysAgo <= 7) msg = `${daysAgo} 天沒練習了，今天做個 10 題找回手感就好。`;
+  else                    msg = `上次練習是 ${_safeText(last.date || '')}，隔了一陣子，先翻一下精華筆記再做題會比較順。`;
+  const R = 40, C = 2 * Math.PI * R;
+  const ringColor = pct >= PASS_PCT ? '#5f8a45' : '#d69e2e';
+  const ringOff = sessions ? C * (1 - pct / 100) : C;
+  // 最需要加強的章節（作答 20 題以上才判斷）
+  const CH_NAME = { ch1: '第一章 永續基本概念', ch2: '第二章 永續資訊揭露', ch3: '第三章 永續風險管理與治理', ch4: '第四章 永續金融' };
+  let weak = null;
+  Object.entries(p.chStats || {}).forEach(([k, v]) => {
+    if(!CH_NAME[k] || !v || (v.total||0) < 20) return;
+    const r = Math.round((v.correct||0) / v.total * 100);
+    if(!weak || r < weak.r) weak = { k, r };
+  });
+  const weakHtml = weak && weak.r < 85 ? `<div class="hm-weak">最需要加強：<b>${CH_NAME[weak.k]}</b>（正確率 ${weak.r}%）</div>` : '';
+  const wrongN = Object.keys(loadWrongAnswers()).length;
+  const bmN    = Object.keys(loadBookmarks()).length;
+  const IC_X  = '<svg viewBox="0 0 24 24" fill="none" stroke="#c0563b" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg>';
+  const IC_BM = '<svg viewBox="0 0 24 24" fill="none" stroke="#b8862a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>';
+  const actionsHtml = `
+      <div class="hm-prog-actions">
+        <button type="button" class="hm-mini" onclick="goPage('${PAGES.WRONGLIST}')">${IC_X}錯題本<span class="hm-mini-n">${wrongN}</span><span class="hm-mini-arrow" aria-hidden="true">›</span></button>
+        <button type="button" class="hm-mini" onclick="goPage('${PAGES.BOOKMARKS}')">${IC_BM}收藏<span class="hm-mini-n">${bmN}</span><span class="hm-mini-arrow" aria-hidden="true">›</span></button>
+      </div>`;
+  const statsEl = document.getElementById('home-stats');
+  if(statsEl) statsEl.innerHTML = `
+    <div class="hm-card hm-prog">
+      <div class="hm-ring" role="img" aria-label="${sessions ? '整體正確率 ' + pct + '%' : '尚無紀錄'}">
+        <svg viewBox="0 0 100 100"><circle class="hm-ring-bg" cx="50" cy="50" r="${R}"/>
+          <circle class="hm-ring-fg" cx="50" cy="50" r="${R}" stroke="${ringColor}" stroke-dasharray="${C.toFixed(2)}" stroke-dashoffset="${ringOff.toFixed(2)}"/></svg>
+        <div class="hm-ring-val">${sessions ? pct + '%' : '—'}<small>正確率</small></div>
+      </div>
+      <div class="hm-prog-body">
+        <div class="hm-prog-title">你的進度</div>
+        <div class="hm-prog-msg">${msg}</div>
+        <div class="hm-pills">
+          <span><b>${sessions}</b>回練習</span>
+          <span><b>${total.toLocaleString()}</b>題作答</span>
+          <span><b>${correct.toLocaleString()}</b>題答對</span>
+          <span>及格線 <b>${PASS_PCT}%</b></span>
+        </div>
+        ${weakHtml}
+      </div>
+      ${actionsHtml}
+    </div>`;
+
+  // ── 建議順序 ──
   const PHASES = [
-    {
-      phase: '第一階段', sub: '建立基礎概念', color: '#89b4d4', bg: '#e8f2f9', border: '#89b4d4',
-      icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>',
-      steps: [
-        { pg: PAGES.NOTES,   icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>', label: '精華筆記',   desc: '4章重點，快速掌握考試核心' },
-        { pg: PAGES.TEXTBOOK,'icon': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>', label: '永續課文',   desc: '深入閱讀原文，鞏固理解' },
-      ]
-    },
-    {
-      phase: '第二階段', sub: '強化記憶', color: '#8872b8', bg: '#ede8f7', border: '#7a64a8',
-      icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><line x1="9" y1="18" x2="15" y2="18"/><line x1="10" y1="22" x2="14" y2="22"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg>',
-      steps: [
-        { pg: PAGES.KEYPOINTS,    icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><line x1="9" y1="18" x2="15" y2="18"/><line x1="10" y1="22" x2="14" y2="22"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg>', label: '考點卡片',   desc: '高頻考點整理，含常見錯誤' },
-        { pg: PAGES.TEXTBOOKQ, icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>', label: '永續題庫',   desc: '課本練習題，搭配解析' },
-      ]
-    },
-    {
-      phase: '第三階段', sub: '實戰練習', color: '#4a6b3a', bg: '#EEF4E8', border: '#7A9A5A',
-      icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>',
-      steps: [
-        { pg: PAGES.PASTEXAM,     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>', label: '歷屆題庫',   desc: '1,040題真實考古題，即時解析' },
-        { pg: PAGES.EXAM,     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>', label: '模擬考試',   desc: '90分鐘限時，80題模擬正式考試' },
-      ]
-    },
+    { title: '先搞懂觀念', c: '#6f9cc0', ink: '#3d6788', bg: '#edf4fa', steps: [
+      { pg: PAGES.NOTES,     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>',     label: '精華筆記', desc: '四章重點都整理好了，先看這個最快抓到方向' },
+      { pg: PAGES.TEXTBOOK,  icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>',  label: '永續課文', desc: '筆記看不懂的地方，回原文查清楚' },
+    ]},
+    { title: '把重點記牢', c: '#8872b8', ink: '#5f4b93', bg: '#f2eff9', steps: [
+      { pg: PAGES.KEYPOINTS, icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><line x1="9" y1="18" x2="15" y2="18"/><line x1="10" y1="22" x2="14" y2="22"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg>', label: '考點卡片', desc: '常考的地方，還有最容易搞混的觀念' },
+      { pg: PAGES.TEXTBOOKQ, icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>', label: '永續題庫', desc: '課本每章的練習題，做完馬上看解析' },
+    ]},
+    { title: '上場前練手感', c: '#6f9452', ink: '#46672f', bg: '#eef4e8', steps: [
+      { pg: PAGES.PASTEXAM,  icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>',  label: '歷屆題庫', desc: `${PASTEXAM_Q.length.toLocaleString()} 題考古題，看看實際會怎麼考` },
+      { pg: PAGES.EXAM,      icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>',      label: '模擬考試', desc: '80 題、90 分鐘，跟正式考試一樣計時' },
+    ]},
   ];
-
-  const phasesHtml = PHASES.map((ph, pi) => `
-    <div class="tl-phase">
-      <div class="tl-dot" style="background:${ph.color};">${pi + 1}</div>
-      <div class="tl-phase-head">
-        <span class="tl-phase-title" style="color:${ph.color};">${ph.phase}：${ph.sub}</span>
-      </div>
-      <div class="tl-steps">
-        ${ph.steps.map(st => `
-          <div class="tl-step" onclick="goPage('${st.pg}')">
-            <div class="tl-step-icon" style="background:${ph.bg};color:${ph.color};">${st.icon}</div>
-            <div>
-              <div class="tl-step-label" style="color:${ph.color};">${st.label}</div>
-              <div class="tl-step-desc">${st.desc}</div>
-            </div>
-            <span class="tl-step-arrow">›</span>
-          </div>`).join('')}
-      </div>
-    </div>`).join('');
-
-  const lastDate  = p.history[0]?.date || '';
-  const isToday   = lastDate === new Date().toLocaleDateString('zh-TW');
-  const statusHtml = sessions === 0
-    ? `<div style="background:#fdf4e3;border:1.5px solid #ffc107;border-radius:10px;padding:10px 16px;
-        font-size:.85rem;color:#7d600a;display:flex;align-items:center;gap:8px;margin-bottom:14px;">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#d4a56a" stroke="none" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> 歡迎！按照以下順序學習，效果最好。</div>`
-    : isToday
-      ? `<div style="background:#EEF4E8;border:1.5px solid #93B574;border-radius:10px;padding:10px 16px;
-          font-size:.85rem;color:#4a6b3a;display:flex;align-items:center;gap:8px;margin-bottom:14px;">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#7A9A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> 今天已練習過，繼續保持！整體正確率 <strong>${pct}%</strong></div>`
-      : `<div style="background:#e8f2f9;border:1.5px solid #2196f3;border-radius:10px;padding:10px 16px;
-          font-size:.85rem;color:#5a8ab8;display:flex;align-items:center;gap:8px;margin-bottom:14px;">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> 上次練習：${_safeText(lastDate)}，今天繼續加油！</div>`;
-
   const guideEl = document.getElementById('home-guide');
   if(guideEl) guideEl.innerHTML = `
-    <div style="background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
-      padding:18px 20px;margin-bottom:16px;">
-      <div style="font-weight:800;font-size:.95rem;color:var(--green);margin-bottom:12px;">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#7A9A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>️ 建議學習順序
+    <section class="hm-card hm-guide">
+      <h3>照這個順序準備</h3>
+      <p class="hm-guide-sub">${sessions === 0 ? '第一次來的話，從第 1 步開始，一步一步往下走。' : '哪一步還不熟，就回去那一步多練幾次。'}</p>
+      <div class="hm-phases">
+        ${PHASES.map((ph, i) => `
+          <div class="hm-phase" style="--ph-c:${ph.c};--ph-ink:${ph.ink};--ph-bg:${ph.bg};">
+            <div class="hm-phase-head"><span class="hm-phase-num">${i + 1}</span><span class="hm-phase-title">${ph.title}</span></div>
+            ${ph.steps.map(st => `
+              <button type="button" class="hm-step" onclick="goPage('${st.pg}')">
+                <span class="hm-step-icon">${st.icon}</span>
+                <span class="hm-step-text"><span class="hm-step-label" style="display:block">${st.label}</span><span class="hm-step-desc" style="display:block">${st.desc}</span></span>
+                <span class="hm-step-arrow" aria-hidden="true">›</span>
+              </button>`).join('')}
+          </div>`).join('')}
       </div>
-      ${statusHtml}
-      <div class="learn-timeline">
-        ${phasesHtml}
-      </div>
-    </div>`;
+    </section>`;
 }
 
 // ════════════════════════════════════════════════
@@ -7794,6 +7950,8 @@ function startTextbook(forceNew){
 }
 
 function _showResumePrompt(type, current, total, onResume, onNew){
+  // 從首頁「接著做」進來：使用者已經表明要繼續，不再跳確認視窗
+  if(window._homeAutoResume === type){ window._homeAutoResume = null; onResume(); return; }
   const overlay = document.createElement('div');
   overlay.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:9999;display:flex;align-items:center;justify-content:center;';
   overlay.innerHTML = `<div style="background:#fff;border-radius:16px;padding:28px 32px;max-width:340px;width:90%;box-shadow:0 8px 32px rgba(0,0,0,.2);text-align:center;">
