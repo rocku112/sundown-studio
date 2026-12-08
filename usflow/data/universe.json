@@ -911,13 +911,6 @@
    "auto": true
   },
   {
-   "sym": "AES",
-   "name": "AES Corporation",
-   "type": "stock",
-   "sector": "公用事業",
-   "auto": true
-  },
-  {
    "sym": "AFL",
    "name": "Aflac",
    "type": "stock",
@@ -1209,13 +1202,6 @@
    "name": "Best Buy",
    "type": "stock",
    "sector": "非必需消費",
-   "auto": true
-  },
-  {
-   "sym": "TECH",
-   "name": "Bio-Techne",
-   "type": "stock",
-   "sector": "醫療保健",
    "auto": true
   },
   {
@@ -3081,6 +3067,13 @@
    "auto": true
   },
   {
+   "sym": "RKT",
+   "name": "Rocket Companies",
+   "type": "stock",
+   "sector": "金融",
+   "auto": true
+  },
+  {
    "sym": "ROK",
    "name": "Rockwell Automation",
    "type": "stock",
@@ -3155,6 +3148,13 @@
    "name": "Sempra",
    "type": "stock",
    "sector": "公用事業",
+   "auto": true
+  },
+  {
+   "sym": "SN",
+   "name": "SharkNinja",
+   "type": "stock",
+   "sector": "非必需消費",
    "auto": true
   },
   {
