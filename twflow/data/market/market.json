@@ -1035,6 +1035,13 @@
    "advancers": 853.0,
    "decliners": 145.0,
    "date": "2026-12-10"
+  },
+  {
+   "twse_index": 36814.39,
+   "twse_chg_pct": -5.31,
+   "advancers": 45.0,
+   "decliners": 1009.0,
+   "date": "2026-12-11"
   }
  ]
 }
