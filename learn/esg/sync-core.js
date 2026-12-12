@@ -8,6 +8,7 @@
  *    chStats / secStats : 由 dev 加總而得（舊版程式與管理後台讀這兩個欄位）
  *    resetAt  : 使用者「清除練習紀錄」的時間；早於此時間的紀錄與統計一律捨棄
  *    wrong    : { items:{題幹:{count,since,lastDate,...}}, del:{題幹:刪除時間} }   錯題本（since=建立時間）
+ *               間隔複習欄位：st=第幾輪(0..2)、due=下次複習日（本地當天 0 點，毫秒）、rvAt=最後答錯／複習時間
  *    bm       : { items:{題幹:{date,...}},          del:{題幹:刪除時間} }   收藏
  *    resume   : { 類型:{ts, s:作答中狀態|null} }    續做進度（以最後更新者為準）
  *    prefs    : { tbYear:{v, ts} }                  題庫年度
@@ -187,7 +188,9 @@
       if (!c.length) return;
       const top = Math.max(...c.map(sinceOf));
       const same = c.filter(it => sinceOf(it) === top);
-      same.sort((x, y) => (tsOf(y[lastField]) - tsOf(x[lastField])) || (canon(y) > canon(x) ? 1 : canon(y) < canon(x) ? -1 : 0));
+      // 錯題的間隔複習（rvAt＝最後一次答錯或複習的時間）也算「較新」：以最後動過的那份為準
+      const lastOf = it => Math.max(tsOf(it[lastField]), isWrong ? num(it.rvAt) : 0);
+      same.sort((x, y) => (lastOf(y) - lastOf(x)) || (canon(y) > canon(x) ? 1 : canon(y) < canon(x) ? -1 : 0));
       const pick = clone(same[0]);
       if (isWrong) pick.count = Math.max(...same.map(it => num(it.count) || 1));
       items[k] = pick;
