@@ -321,8 +321,9 @@ export function compute(state, nowYear = new Date().getFullYear()) {
   const eventsPool = eventsPoolAt(state, n, 0, me.age);
   const investPool = Math.max(0, holdingsPool + portfolioPool + eventsPool); // 事件支出大於資產時以 0 計
   const holdingsMonthly = Math.round(me.payout.toMonthly(holdingsPool));
-  const portfolioMonthly = Math.round(me.payout.toMonthly(portfolioPool));
   const investMonthly = Math.round(me.payout.toMonthly(investPool));
+  // 沒有退休前的人生事件時，四捨五入的 1 元尾差併入定期投資，不能變成一筆「人生事件」
+  const portfolioMonthly = eventsPool ? Math.round(me.payout.toMonthly(portfolioPool)) : investMonthly - holdingsMonthly;
   const eventsMonthly = investMonthly - holdingsMonthly - portfolioMonthly; // 人生事件對月領的影響（通常為負）
 
   // 配偶（各自以本人年齡、生命表計算）

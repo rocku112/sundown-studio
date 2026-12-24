@@ -201,7 +201,7 @@ export function applySeed(state, nowYear = new Date().getFullYear()) {
   return true;
 }
 
-/* ── 簡單版：6 個問題對應到完整設定（兩邊共用同一份資料） ── */
+/* ── 簡單版：7 個問題對應到完整設定（兩邊共用同一份資料） ── */
 const amountOf = (h, fx) => (h.kind === 'cash' || h.kind === 'fund' ? Math.max(0, +h.amount || 0)
   : h.kind === 'us' ? Math.max(0, (+h.shares || 0) * (+h.price || 0) * (+fx || 32)) : Math.max(0, (+h.shares || 0) * 1000 * (+h.price || 0)));
 export function easyAnswers(s) {

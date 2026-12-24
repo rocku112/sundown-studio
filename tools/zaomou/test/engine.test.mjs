@@ -1,6 +1,7 @@
 // node --test tools/zaomou/test/
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import {
   growLump, growMonthly, monthlyForTarget, makePayout, laborInsurance, insuranceGrade,
   oldSystemUnits, laborPensionAccount, holdingValue, compute,
@@ -969,4 +970,27 @@ test('舊設定的勞保級距（115 年第幾級）換成 116 年的級距', ()
   assert.equal(INSURANCE_GRADES[g(11) - 1], 45800);
   const once = normalize({ self: { insMode: 'manual', insGrade: 8 } });
   assert.equal(normalize(once).self.insGrade, once.self.insGrade, '換過一次就不再換');
+});
+
+test('沒有人生事件時不會冒出 1 元的事件金額，各項加總仍等於總額', () => {
+  const seen = new Set();
+  for (let v = 100000; v < 100000 + 400 * 777; v += 777) {
+    const s = defaults(2026);
+    s.events = [];
+    s.holdings = [{ id: 'h', kind: 'fund', amount: v, rate: 5 }];
+    const R = compute(s, 2026);
+    assert.equal(R.eventsMonthly, 0);
+    assert.equal(R.holdingsMonthly + R.portfolioMonthly, R.investMonthly);
+    seen.add(R.portfolioMonthly);
+  }
+  assert.ok(seen.size > 1, '測試要涵蓋有尾差的情況');
+});
+
+test('頁面上寫的題數和簡單版實際題數一致', () => {
+  const read = (f) => readFileSync(new URL(`../${f}`, import.meta.url), 'utf8');
+  const steps = read('js/easy.js').match(/const STEPS = \[([\s\S]*?)\n\];/)[1].match(/^  \{/gm).length;
+  assert.match(read('index.html'), new RegExp(`回答 ${steps} 題，`));
+  assert.match(read('app.html'), new RegExp(`回到 ${steps} 題的簡單版`));
+  assert.match(read('easy.html'), new RegExp(`回答 ${steps} 個問題`));
+  assert.match(read('zitui.html'), new RegExp(`<span>${steps} 題就算完</span>`));
 });
