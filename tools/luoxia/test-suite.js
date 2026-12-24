@@ -15,8 +15,8 @@ async function buildPdf(specs,texts){
 function imgCount(ab){return (new TextDecoder('latin1').decode(new Uint8Array(ab)).match(/\/Subtype\s*\/Image/g)||[]).length;}
 async function capture(clickTargetId,fn){let cap=null;const od=dlBlob;window.dlBlob=(b,n)=>cap={b,n};try{await fn();}finally{window.dlBlob=od;}return cap;}
 
-test('core: switchTab activates all 11 tabs',()=>{
-  ['pdf','heic','compress','resize','pdfops','pdfcmp','pdfmix','pageman','pdfwm','pdfann','officeimg'].forEach(t=>{
+test('core: switchTab activates all 12 tabs',()=>{
+  ['pdf','heic','compress','resize','pdfops','pdfcmp','pdfmix','pageman','pdfwm','pdfann','officeimg','redact'].forEach(t=>{
     switchTab(t);assert(document.getElementById('panel-'+t).classList.contains('active'),t+' not active');});
 });
 test('core: parsePageRange',()=>{eq(JSON.stringify(parsePageRange('1-3,5',10)),JSON.stringify([1,2,3,5]));});

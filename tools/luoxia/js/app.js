@@ -6,6 +6,12 @@ function launchTool(tid) {
   window.scrollTo({top:0,behavior:'smooth'});
   if(typeof lucide!=='undefined') try{lucide.createIcons();}catch(e){}
 }
+// Below 1100px the tool list is a menu under the header; it closes on choosing a tool, tapping elsewhere or Esc
+function toggleToolMenu(open) {
+  const on = document.getElementById('app-header').classList.toggle('menu-open', open);
+  document.getElementById('toolMenuBtn').setAttribute('aria-expanded', on);
+}
+document.addEventListener('click', e => { if (!e.target.closest('#app-header')) toggleToolMenu(false); });
 function goHome() {
   document.getElementById('app-wrap').classList.add('hidden');
   document.getElementById('lp-wrap').classList.remove('hidden');
@@ -42,7 +48,7 @@ document.querySelectorAll('.radio-g').forEach(g => {
 // ═══════════════════════════════════════════════════════════════════════════
 (function() {
   const hash = location.hash.replace('#','');
-  const valid = ['pdf','heic','compress','resize','pdfops','pdfcmp','pdfmix','pageman','pdfwm','pdfann','officeimg'];
+  const valid = ['pdf','heic','compress','resize','pdfops','pdfcmp','pdfmix','pageman','pdfwm','pdfann','officeimg','redact'];
   // A link like …/luoxia/#officeimg must open that tool, not the home page
   if (valid.includes(hash)) setTimeout(() => launchTool(hash), 0);
   window.addEventListener('hashchange', () => {
@@ -146,6 +152,7 @@ const TAB_KEYS = {'1':'pdf','2':'heic','3':'compress','4':'resize','5':'pdfops',
 
 document.addEventListener('keydown', function(e) {
   if (document.getElementById('app-wrap').classList.contains('hidden')) return;
+  if (e.key === 'Escape' && document.getElementById('app-header').classList.contains('menu-open')) { toggleToolMenu(false); return; }
   const tag = document.activeElement?.tagName;
   if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
   if (e.ctrlKey || e.metaKey || e.altKey) return;               // leave browser shortcuts alone
@@ -159,7 +166,7 @@ document.addEventListener('keydown', function(e) {
   // Enter: start conversion on current tool
   if (e.key === 'Enter') {
     e.preventDefault();
-    const btnMap = {pdf:'pdfCvt',heic:'hCvt',compress:'cpCvt',resize:'rzCvt',pdfcmp:'pcCvt',pdfmix:'mxCvt',pageman:'pmExport',pdfwm:'wmExport',pdfann:'annExport',officeimg:'ofZip'};
+    const btnMap = {pdf:'pdfCvt',heic:'hCvt',compress:'cpCvt',resize:'rzCvt',pdfcmp:'pcCvt',pdfmix:'mxCvt',pageman:'pmExport',pdfwm:'wmExport',pdfann:'annExport',officeimg:'ofZip',redact:'rdExport'};
     if (tab === 'pdfops') {
       const btn = document.getElementById(poMode === 'split' ? 'poSCvt' : 'poMCvt');
       const active = btn && !btn.disabled ? btn : null;
@@ -172,7 +179,7 @@ document.addEventListener('keydown', function(e) {
 
   // Escape: clear current tool
   if (e.key === 'Escape') {
-    const clrMap = {pdf:'pdfClr',heic:'hClr',compress:'cpClr',resize:'rzClr',pdfcmp:'pcClr',pdfmix:'mxClr',pageman:'pmClr',pdfwm:'wmClr',pdfann:'annClr',officeimg:'ofClr',pdfops:poMode==='split'?'poSClr':'poMClr'};
+    const clrMap = {pdf:'pdfClr',heic:'hClr',compress:'cpClr',resize:'rzClr',pdfcmp:'pcClr',pdfmix:'mxClr',pageman:'pmClr',pdfwm:'wmClr',pdfann:'annClr',officeimg:'ofClr',redact:'rdClr',pdfops:poMode==='split'?'poSClr':'poMClr'};
     const btn = document.getElementById(clrMap[tab]);
     if (btn && !btn.disabled && (tab === 'pdfann' || confirm('清除目前加入的檔案？'))) btn.click();
   }
@@ -193,21 +200,22 @@ const CHAIN_MAP = {
   pdfwm:  [['pdfcmp','PDF 壓縮'],['pageman','頁面管理']],
   pdfann: [['pdfwm','浮水印'],['pdfcmp','PDF 壓縮']],
   officeimg:[['compress','圖片壓縮'],['resize','尺寸調整']],
+  redact: [['pdfcmp','PDF 壓縮'],['pdfops','PDF 合併／拆分']],
 };
 
 function showChain(tab) {
   const bannerId = {pdf:'chain-pdf',heic:'chain-heic',compress:'chain-compress',
-                    resize:'chain-resize',pdfcmp:'chain-pdfcmp',pageman:'chain-pageman',pdfwm:'chain-pdfwm',pdfann:'chain-pdfann',officeimg:'chain-officeimg'}[tab];
+                    resize:'chain-resize',pdfcmp:'chain-pdfcmp',pageman:'chain-pageman',pdfwm:'chain-pdfwm',pdfann:'chain-pdfann',officeimg:'chain-officeimg',redact:'chain-redact'}[tab];
   if (!bannerId) return;
   const banner = document.getElementById(bannerId);
   if (!banner) return;
   const targets = CHAIN_MAP[tab] || [];
   banner.innerHTML =
-    '<span class="chain-banner-label">完成！繼續用：</span>' +
+    '<span class="chain-banner-label">完成，接著可以：</span>' +
     targets.map(([t,label]) =>
-      `<button class="chain-btn" onclick="switchTab('${t}');this.closest('.chain-banner').classList.remove('show')">${label} →</button>`
+      `<button class="chain-btn" onclick="switchTab('${t}');this.closest('.chain-banner').classList.remove('show')">${label}</button>`
     ).join('') +
-    '<button class="chain-btn" style="background:transparent;color:var(--text3);border:1px solid var(--border);margin-left:auto;" onclick="this.closest(\'.chain-banner\').classList.remove(\'show\')">關閉</button>';
+    '<button class="chain-btn x" onclick="this.closest(\'.chain-banner\').classList.remove(\'show\')">關閉</button>';
   banner.classList.add('show');
 }
 
@@ -257,7 +265,7 @@ if (window.SD_TOOL) { try { launchTool(window.SD_TOOL); } catch(e){} }
     compress: f => cpHF(pickFiles(f, isImgFile, '圖片')), resize: f => rzHF(pickFiles(f, isImgFile, '圖片')),
     pdfops: f => poMode === 'split' ? one('poSDZ', poSLoad)(f) : poMAddF(pickFiles(f, isPdfFile, ' PDF ')),
     pdfcmp: f => pcHF(pickFiles(f, isPdfFile, ' PDF ')), pdfmix: f => mxDropFiles(f),
-    pageman: one('pmDZ', pmLoad), pdfwm: one('wmDZ', wmLoad), pdfann: one('annDZ', anLoad), officeimg: f => ofHandle([...f]),
+    pageman: one('pmDZ', pmLoad), pdfwm: one('wmDZ', wmLoad), pdfann: one('annDZ', anLoad), redact: one('rdDZ', rdLoad), officeimg: f => ofHandle([...f]),
   };
   const hasFiles = e => [...(e.dataTransfer?.types || [])].includes('Files');
   document.addEventListener('dragover', e => { if (hasFiles(e)) e.preventDefault(); });

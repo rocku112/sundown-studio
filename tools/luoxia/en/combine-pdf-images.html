@@ -20,7 +20,8 @@
 <meta name="twitter:title" content="落霞千頁 · 免費文件工具套件">
 <meta name="twitter:description" content="PDF 轉 JPG、HEIC 轉換、圖片壓縮、PDF 合併拆分壓縮。本機處理，不上傳伺服器。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,200;0,300;0,400;0,600;0,700;0,800;0,900;1,300;1,400&family=Noto+Sans+TC:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <script>
 // Global error boundary — catches cross-origin worker/script errors before they go unhandled
 window.addEventListener('unhandledrejection', function(e) {
@@ -39,1163 +40,518 @@ window.addEventListener('error', function(e) {
 <script src="../vendor/jszip.min.js"></script>
 <script src="../vendor/FileSaver.min.js"></script>
 <script src="../vendor/lucide.min.js"></script>
-<link rel="stylesheet" href="../css/app.css?v=20261224b">
+<link rel="stylesheet" href="../css/app.css?v=20261225a">
+<link rel="stylesheet" href="../css/landing.css?v=20261225a">
 </head>
 <body>
 
-<link rel="stylesheet" href="../css/landing.css?v=20261224b">
-
 <div id="lp-wrap" class="hidden">
-
-<!-- ── Nav ── -->
-<nav class="lp-nav" id="lp-main-nav">
-  <a class="lp-brand" href="#">
-    <svg width="36" height="36" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <clipPath id="lxc-lp"><circle cx="32" cy="32" r="26"/></clipPath>
-        <clipPath id="mtn-lp"><path d="M4 58 L20 30 L30 44 L42 18 L60 58Z"/></clipPath>
-      </defs>
-      <circle cx="32" cy="32" r="32" fill="#F5F0E8"/>
-      <circle cx="32" cy="32" r="28" fill="none" stroke="#1E3554" stroke-width="2.5"/>
-      <g clip-path="url(#lxc-lp)">
-        <path d="M10 36 A22 22 0 0 1 54 36Z" fill="#E8B84B"/>
-        <path d="M4 58 L20 30 L30 44 L42 18 L60 58Z" fill="#1E3554"/>
-        <g clip-path="url(#mtn-lp)">
-          <line x1="4" y1="46" x2="62" y2="46" stroke="#F5F0E8" stroke-width="1.5" stroke-linecap="round" opacity="0.32"/>
-          <line x1="4" y1="51" x2="62" y2="51" stroke="#F5F0E8" stroke-width="1.3" stroke-linecap="round" opacity="0.24"/>
-          <line x1="4" y1="56" x2="62" y2="56" stroke="#F5F0E8" stroke-width="1.1" stroke-linecap="round" opacity="0.16"/>
-        </g>
-      </g>
-    </svg>
-    <div>
-      <div class="lp-brand-name">SunDown<b> Studio</b></div>
-      <span class="lp-brand-sub">Local file tools · SunDown Studio</span>
-    </div>
-  </a>
-  <div class="lp-nav-links">
-    <a class="lp-nav-link" href="#lp-tools">Tools</a>
-    <a class="lp-nav-link" href="#lp-preview">Preview</a>
-    <a class="lp-nav-link" href="#lp-trust">About</a>
-    <a class="lp-nav-link lp-lang" href="../" hreflang="zh-Hant">中文</a>
+<header class="lp-hero">
+  <svg class="lp-scene" viewBox="0 0 1440 420" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="lps-sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6CF6E"/><stop offset="1" stop-color="#DC7A34"/></linearGradient>
+      <linearGradient id="lps-far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D88B55"/><stop offset="1" stop-color="#E9B07A"/></linearGradient>
+      <linearGradient id="lps-mid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A6488"/><stop offset="1" stop-color="#6A7C97"/></linearGradient>
+      <g id="lps-pg"><path d="M0 13Q15-5 32 7L29 19Q15 8 3 24Z" fill="#FFFDF8"/><path d="M32 7Q50-7 68 4L62 15Q47 6 29 19Z" fill="#EBD9B8"/></g>
+    </defs>
+    <circle cx="1190" cy="318" r="146" fill="url(#lps-sun)"/>
+    <g fill="#FBE7BF"><rect x="1010" y="250" width="250" height="7" rx="3.5"/><rect x="1130" y="276" width="270" height="6" rx="3"/><rect x="960" y="302" width="210" height="5" rx="2.5"/></g>
+    <path d="M620 420L760 344L842 372L930 312L1010 352L1085 326L1180 366L1290 300L1372 338L1440 306V420Z" fill="url(#lps-far)"/>
+    <path d="M300 420L470 372L590 396L742 350L862 388L985 338L1092 384L1216 344L1330 380L1440 334V420Z" fill="url(#lps-mid)"/>
+    <path d="M0 420V404L190 380L360 402L560 378L760 404L930 372L1060 400L1180 366L1300 398L1440 362V420Z" fill="#1E3554"/>
+    <use class="wide" href="#lps-pg" transform="translate(800 96) rotate(-8) scale(1.5)"/>
+    <use href="#lps-pg" transform="translate(948 164) rotate(4) scale(1.12)"/>
+    <use href="#lps-pg" transform="translate(716 196) rotate(-4) scale(.95)"/>
+    <use class="wide" href="#lps-pg" transform="translate(1046 112) rotate(-12) scale(.8)"/>
+    <use class="wide" href="#lps-pg" transform="translate(868 246) rotate(6) scale(.68)"/>
+    <use href="#lps-pg" transform="translate(1356 150) rotate(-6) scale(.6)"/>
+  </svg>
+  <nav class="lp-nav">
+    <a class="lp-brand" href="#"><svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="lxc-lp"><circle cx="32" cy="32" r="26"/></clipPath></defs><circle cx="32" cy="32" r="32" fill="#F5F0E8"/><circle cx="32" cy="32" r="28" fill="none" stroke="#1E3554" stroke-width="2.5"/><g clip-path="url(#lxc-lp)"><path d="M10 36A22 22 0 0 1 54 36Z" fill="#E8B84B"/><path d="M4 58L20 30L30 44L42 18L60 58Z" fill="#1E3554"/><g stroke="#F5F0E8" stroke-linecap="round"><path d="M12 46H52" stroke-width="1.5" opacity=".32"/><path d="M12 51H52" stroke-width="1.3" opacity=".24"/></g></g></svg><span class="lp-brand-name">SunDown Studio</span></a>
+    <a class="lp-lang" href="../" hreflang="zh-Hant">中文</a>
+  </nav>
+  <div class="lp-hero-text">
+    <h1 class="lp-h1">Your files, done<br>in the browser</h1>
+    <p class="lp-sub">Free, no account. Files never leave your device.</p>
   </div>
-  <button class="lp-nav-btn" onclick="launchTool('pdf')">
-    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12 19 12"/><polyline points="12 5 19 12 12 19"/></svg>
-    Get started
-  </button>
-</nav>
+</header>
 
-<!-- ── Hero ── -->
-<section class="lp-hero">
-  <!-- Glows -->
-  <div class="lp-glow" style="top:-60px;left:50%;transform:translateX(-50%);width:800px;height:500px;background:radial-gradient(ellipse,rgba(232,184,75,.16) 0%,transparent 60%);"></div>
-  <div class="lp-glow" style="top:80px;left:-5%;width:500px;height:500px;background:radial-gradient(ellipse,rgba(45,74,110,.09) 0%,transparent 60%);"></div>
-  <div class="lp-glow" style="top:60px;right:-5%;width:450px;height:450px;background:radial-gradient(ellipse,rgba(91,173,133,.09) 0%,transparent 60%);"></div>
-
-  <div class="lp-hero-inner">
-    <div class="lp-pill lp-fu1">
-      <div class="lp-pill-dot">
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-      </div>
-      All files processed locally — never uploaded
-    </div>
-
-    <h1 class="lp-h1 lp-fu2">
-      Your files,<br><span class="hl-gold">done in the browser</span>
-    </h1>
-
-    <p class="lp-sub lp-fu3">
-      PDF to image, photo conversion, image compression, merge & compress PDF.<br>
-      Eleven tools, all running on your own device.<br>
-      Free, no account, no install.
-    </p>
-
-    <div class="lp-actions lp-fu4">
-      <button class="lp-btn-p" onclick="launchTool('pdf')">
-        Start free now
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12 19 12"/><polyline points="12 5 19 12 12 19"/></svg>
-      </button>
-      <button class="lp-btn-s" onclick="document.getElementById('lp-tools').scrollIntoView({behavior:'smooth'})">
-        See all tools
-      </button>
-    </div>
-
-    <div class="lp-stats lp-fu5">
-      <div class="lp-stat"><div class="lp-stat-n">11</div><div class="lp-stat-l">Tools</div></div>
-      <div class="lp-stat"><div class="lp-stat-n">100%</div><div class="lp-stat-l">Local</div></div>
-      <div class="lp-stat"><div class="lp-stat-n">0</div><div class="lp-stat-l">Accounts</div></div>
-      <div class="lp-stat"><div class="lp-stat-n">$0</div><div class="lp-stat-l">Free</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ── Tool Preview ── -->
-<section class="lp-preview" id="lp-preview">
-  <div class="lp-preview-inner">
-    <div style="text-align:center;margin-bottom:32px">
-      <div class="lp-section-eyebrow">Tool preview</div>
-      <h2 class="lp-section-title" style="max-width:400px;margin:0 auto 12px">Intuitive —<br>drag &amp; drop to start</h2>
-    </div>
-    <div class="lp-frame">
-      <div class="lp-frame-bar">
-        <div class="lp-dot" style="background:#FF5F57"></div>
-        <div class="lp-dot" style="background:#FEBC2E"></div>
-        <div class="lp-dot" style="background:#28C840"></div>
-        <div style="flex:1;background:#E8E4DC;height:22px;border-radius:6px;margin-left:8px;display:flex;align-items:center;padding:0 10px">
-          <span style="font-size:10px;color:#8A8E96;font-family:'Jost',sans-serif;">SunDown Studio</span>
-        </div>
-      </div>
-      <div class="lp-frame-body" style="min-height:220px;">
-        <div class="lp-frame-sidebar">
-          <div style="font-size:9px;color:rgba(255,255,255,.4);font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:4px;">Compress settings</div>
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px;">
-            <span style="font-size:11px;color:rgba(255,255,255,.65)">JPEG quality</span>
-            <span style="font-size:13px;font-weight:800;color:#fff;font-family:monospace">82</span>
-          </div>
-          <div style="height:4px;background:rgba(255,255,255,.15);border-radius:2px;margin-bottom:10px;"><div style="width:78%;height:100%;background:#E8B84B;border-radius:2px;"></div></div>
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px;">
-            <span style="font-size:11px;color:rgba(255,255,255,.65)">Color mode</span>
-            <span style="font-size:11px;font-weight:700;color:#E8B84B">Auto-detect</span>
-          </div>
-          <div style="height:1px;background:rgba(255,255,255,.1);margin:10px 0;"></div>
-          <div style="font-size:9px;color:rgba(255,255,255,.4);font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:4px;">Stats</div>
-          <div style="display:flex;justify-content:space-between;">
-            <span style="font-size:11px;color:rgba(255,255,255,.65)">PDFs</span>
-            <span style="font-size:13px;font-weight:800;color:#fff;font-family:monospace">3</span>
-          </div>
-          <div style="display:flex;justify-content:space-between;">
-            <span style="font-size:11px;color:rgba(255,255,255,.65)">Ratio</span>
-            <span style="font-size:13px;font-weight:800;color:#5BAD85;font-family:monospace">-68%</span>
-          </div>
-        </div>
-        <div class="lp-frame-main">
-          <div class="lp-frame-tab-row">
-            <div class="lp-frame-tab" style="background:#E8B84B;color:#2D4A6E">PDF → JPG</div>
-            <div class="lp-frame-tab" style="background:#E8E4DC;color:#8A8E96">HEIC → JPG</div>
-            <div class="lp-frame-tab" style="background:#E8E4DC;color:#8A8E96">Compress</div>
-            <div class="lp-frame-tab" style="background:#E8E4DC;color:#8A8E96">Compress PDF</div>
-          </div>
-          <div class="lp-frame-card">
-            <div style="font-size:10px;font-weight:700;color:#8A8E96;margin-bottom:10px;letter-spacing:.5px;">Drag or click to select PDF files</div>
-            <div style="display:flex;gap:8px;">
-              <div style="flex:1;background:#F4F2EC;border-radius:8px;padding:10px;border:1px dashed #DDD9CE;text-align:center;">
-                <div style="margin-bottom:4px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A8E96" stroke-width="1.6" stroke-linejoin="round" style="display:block;margin:0 auto;"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg></div>
-                <div style="font-size:9px;color:#8A8E96">report_2024.pdf</div>
-                <div style="font-size:9px;color:#5BAD85;font-weight:700;margin-top:2px;">Done</div>
-              </div>
-              <div style="flex:1;background:#F4F2EC;border-radius:8px;padding:10px;border:1px dashed #DDD9CE;text-align:center;">
-                <div style="margin-bottom:4px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A8E96" stroke-width="1.6" stroke-linejoin="round" style="display:block;margin:0 auto;"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg></div>
-                <div style="font-size:9px;color:#8A8E96">scan_01.pdf</div>
-                <div style="font-size:9px;color:#E8B84B;font-weight:700;margin-top:2px;">Processing...</div>
-              </div>
-              <div style="flex:1;background:rgba(232,184,75,.08);border-radius:8px;padding:10px;border:2px dashed #E8B84B;text-align:center;display:flex;align-items:center;justify-content:center;">
-                <div style="font-size:10px;color:#C9960A;font-weight:700;">+ Add</div>
-              </div>
-            </div>
-          </div>
-          <div style="display:flex;gap:8px;">
-            <div style="flex:1;background:#FEFEFE;border-radius:10px;padding:10px 12px;border:1px solid #DDD9CE;">
-              <div style="font-size:9px;color:#8A8E96;font-weight:700;margin-bottom:4px;">Output quality</div>
-              <div style="height:4px;background:#DDD9CE;border-radius:2px;"><div style="width:82%;height:100%;background:#E8B84B;border-radius:2px;"></div></div>
-            </div>
-            <div style="flex:1;background:#FEFEFE;border-radius:10px;padding:10px 12px;border:1px solid #DDD9CE;">
-              <div style="font-size:9px;color:#8A8E96;font-weight:700;margin-bottom:2px;">Progress</div>
-              <div style="font-size:18px;font-weight:900;color:#2D4A6E;font-family:monospace">2/3</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── Tools Grid ── -->
-<section class="lp-tools-sect" id="lp-tools">
-  <div class="lp-tools-inner">
-    <div style="text-align:center;margin-bottom:0;">
-      <div class="lp-section-eyebrow">Choose a tool</div>
-      <h2 class="lp-section-title">Eleven tools, one place</h2>
-      <p style="font-size:15px;color:var(--lp-muted);max-width:420px;margin:0 auto;font-family:'Noto Sans TC',sans-serif;line-height:1.7;">
-        PDF, images, photos — every file-format problem, solved.
-      </p>
-    </div>
+<main class="lp-tools" id="lp-tools">
+  <section>
+    <h2>PDF</h2>
     <div class="lp-tc-grid">
-      <a class="tc" style="--tca:#2D4A6E;--tcbg:rgba(45,74,110,.07)" href="pdf-to-jpg.html">
-          <div class="tc-num">01</div>
-          <div class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#2D4A6E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><rect x="8" y="12" width="8" height="6" rx="1"/></svg></div>
-          <div class="tc-tag">PDF convert</div>
-          <div class="tc-name">PDF → JPG</div>
-          <p class="tc-desc">Export every PDF page as JPG with custom DPI and quality.</p>
-          <div class="tc-enter">Open tool <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12 19 12"/><polyline points="12 5 19 12 12 19"/></svg></div>
-        </a>
-        <a class="tc" style="--tca:#1D7A6A;--tcbg:rgba(29,122,106,.07)" href="heic-to-jpg.html">
-          <div class="tc-num">02</div>
-          <div class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#1D7A6A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="13" r="3"/></svg></div>
-          <div class="tc-tag">Photo convert</div>
-          <div class="tc-name">HEIC → JPG</div>
-          <p class="tc-desc">Batch-convert iPhone HEIC photos, or losslessly rename JFIF back to JPG. ZIP or one by one.</p>
-          <div class="tc-enter">Open tool <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12 19 12"/><polyline points="12 5 19 12 12 19"/></svg></div>
-        </a>
-        <a class="tc" style="--tca:#2D7D3A;--tcbg:rgba(45,125,58,.07)" href="compress-image.html">
-          <div class="tc-num">03</div>
-          <div class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#2D7D3A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" y1="10" x2="21" y2="3"/><line x1="3" y1="21" x2="10" y2="14"/></svg></div>
-          <div class="tc-tag">Image compress</div>
-          <div class="tc-name">Compress Image</div>
-          <p class="tc-desc">Batch-compress JPG, PNG, WebP by quality or target size.</p>
-          <div class="tc-enter">Open tool <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12 19 12"/><polyline points="12 5 19 12 12 19"/></svg></div>
-        </a>
-        <a class="tc" style="--tca:#7B4E9E;--tcbg:rgba(123,78,158,.07)" href="resize-image.html">
-          <div class="tc-num">04</div>
-          <div class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#7B4E9E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></div>
-          <div class="tc-tag">Image resize</div>
-          <div class="tc-name">Resize Image</div>
-          <p class="tc-desc">Batch-resize by fixed size, percentage or custom.</p>
-          <div class="tc-enter">Open tool <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12 19 12"/><polyline points="12 5 19 12 12 19"/></svg></div>
-        </a>
-        <a class="tc" style="--tca:#C07830;--tcbg:rgba(192,120,48,.07)" href="merge-split-pdf.html">
-          <div class="tc-num">05</div>
-          <div class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#C07830" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v6"/><path d="M16 19l2 2 4-4"/></svg></div>
-          <div class="tc-tag">PDF ops <span style="display:inline-block;font-size:9px;font-weight:700;padding:2px 6px;border-radius:3px;background:#C07830;color:#fff;margin-left:6px;vertical-align:middle;opacity:.85">NEW</span></div>
-          <div class="tc-name">Merge & Split PDF</div>
-          <p class="tc-desc">Combine PDFs into one or split by pages, freely reorder.</p>
-          <div class="tc-enter">Open tool <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12 19 12"/><polyline points="12 5 19 12 12 19"/></svg></div>
-        </a>
-        <a class="tc" style="--tca:#B03020;--tcbg:rgba(176,48,32,.07)" href="compress-pdf.html">
-          <div class="tc-num">06</div>
-          <div class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#B03020" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8V5H3v3"/><path d="M21 16v3H3v-3"/><line x1="12" y1="8" x2="12" y2="16"/><polyline points="8 12 12 16 16 12"/></svg></div>
-          <div class="tc-tag">PDF compress <span style="display:inline-block;font-size:9px;font-weight:700;padding:2px 6px;border-radius:3px;background:#B03020;color:#fff;margin-left:6px;vertical-align:middle;opacity:.85">NEW</span></div>
-          <div class="tc-name">Compress PDF</div>
-          <p class="tc-desc">Auto grayscale detection and resolution caps shrink scanned PDFs.</p>
-          <div class="tc-enter">Open tool <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12 19 12"/><polyline points="12 5 19 12 12 19"/></svg></div>
-        </a>
-        <a class="tc" style="--tca:#C9960A;--tcbg:rgba(201,150,10,.07)" href="combine-pdf-images.html">
-          <div class="tc-num">07</div>
-          <div class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#C9960A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg></div>
-          <div class="tc-tag">PDF combine <span style="display:inline-block;font-size:9px;font-weight:700;padding:2px 6px;border-radius:3px;background:#C9960A;color:#fff;margin-left:6px;vertical-align:middle;opacity:.85">NEW</span></div>
-          <div class="tc-name">Combine PDF & Images</div>
-          <p class="tc-desc">Mix PDFs and images into one PDF, drag to reorder.</p>
-          <div class="tc-enter">Open tool <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12 19 12"/><polyline points="12 5 19 12 12 19"/></svg></div>
-        </a>
-        <a class="tc" style="--tca:#2D4A6E;--tcbg:rgba(45,74,110,.07)" href="organize-pdf-pages.html">
-          <div class="tc-num">08</div>
-          <div class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#2D4A6E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 15l1.5-1.5"/><path d="M14.5 13.5a2.1 2.1 0 0 0-3 0L9 16v-3"/></svg></div>
-          <div class="tc-tag">PDF edit <span style="display:inline-block;font-size:9px;font-weight:700;padding:2px 6px;border-radius:3px;background:#2D4A6E;color:#fff;margin-left:6px;vertical-align:middle;opacity:.85">NEW</span></div>
-          <div class="tc-name">Organize Pages</div>
-          <p class="tc-desc">Rotate, delete, reorder pages or insert blank pages.</p>
-          <div class="tc-enter">Open tool <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12 19 12"/><polyline points="12 5 19 12 12 19"/></svg></div>
-        </a>
-        <a class="tc" style="--tca:#B03020;--tcbg:rgba(176,48,32,.07)" href="watermark-pdf.html">
-          <div class="tc-num">09</div>
-          <div class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#B03020" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 22h14"/><path d="M5 2h14"/><path d="M17 2v4.343a2 2 0 0 1-.586 1.414L12 12l-4.414-4.243A2 2 0 0 1 7 6.343V2"/><path d="M7 22v-4.343a2 2 0 0 1 .586-1.414L12 12l4.414 4.243a2 2 0 0 1 .586 1.414V22"/></svg></div>
-          <div class="tc-tag">PDF watermark <span style="display:inline-block;font-size:9px;font-weight:700;padding:2px 6px;border-radius:3px;background:#B03020;color:#fff;margin-left:6px;vertical-align:middle;opacity:.85">NEW</span></div>
-          <div class="tc-name">Watermark PDF</div>
-          <p class="tc-desc">Add text or image watermarks — tiling, opacity, rotation.</p>
-          <div class="tc-enter">Open tool <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12 19 12"/><polyline points="12 5 19 12 12 19"/></svg></div>
-        </a>
-        <a class="tc" style="--tca:#1D7A6A;--tcbg:rgba(29,122,106,.07)" href="annotate-pdf.html">
-          <div class="tc-num">10</div>
-          <div class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#1D7A6A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 3.5a2.12 2.12 0 0 1 3 3L8 17l-4 1 1-4Z"/><path d="M13 5.5l3 3"/></svg></div>
-          <div class="tc-tag">PDF edit <span style="display:inline-block;font-size:9px;font-weight:700;padding:2px 6px;border-radius:3px;background:#1D7A6A;color:#fff;margin-left:6px;vertical-align:middle;opacity:.85">NEW</span></div>
-          <div class="tc-name">Annotate & Sign</div>
-          <p class="tc-desc">Type to fill, hand-sign, stamp and box-annotate PDFs.</p>
-          <div class="tc-enter">Open tool <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12 19 12"/><polyline points="12 5 19 12 12 19"/></svg></div>
-        </a>
-        <a class="tc" style="--tca:#C07830;--tcbg:rgba(192,120,48,.07)" href="#officeimg" onclick="launchTool('officeimg');return false;">
-          <div class="tc-num">11</div>
-          <div class="tc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#C07830" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><circle cx="10" cy="13" r="1.5"/><path d="M8 18l2.5-2.5L13 18l1.5-1.5L17 19"/></svg></div>
-          <div class="tc-tag">Office images <span style="display:inline-block;font-size:9px;font-weight:700;padding:2px 6px;border-radius:3px;background:#C07830;color:#fff;margin-left:6px;vertical-align:middle;opacity:.85">NEW</span></div>
-          <div class="tc-name">Office Images</div>
-          <p class="tc-desc">Extract embedded images from Word, PowerPoint and Excel as JPG.</p>
-          <div class="tc-enter">Open tool <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12 19 12"/><polyline points="12 5 19 12 12 19"/></svg></div>
-        </a>
+      <a class="tc" href="pdf-to-jpg.html"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><circle cx="10" cy="12" r="2"/><path d="m20 17-1.296-1.296a2.41 2.41 0 0 0-3.408 0L9 22"/></svg><span class="tc-name">PDF to JPG</span><span class="tc-desc">One image per page</span></a>
+      <a class="tc" href="merge-split-pdf.html"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7h-3a2 2 0 0 1-2-2V2"/><path d="M9 18a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h7l4 4v10a2 2 0 0 1-2 2Z"/><path d="M3 7.6v12.8A1.6 1.6 0 0 0 4.6 22h9.8"/></svg><span class="tc-name">Merge & split PDF</span><span class="tc-desc">Join files, or take one apart</span></a>
+      <a class="tc" href="combine-pdf-images.html"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M3 15h6"/><path d="M6 12v6"/></svg><span class="tc-name">Combine PDF & images</span><span class="tc-desc">Arrange both into one PDF</span></a>
+      <a class="tc" href="organize-pdf-pages.html"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg><span class="tc-name">Organize pages</span><span class="tc-desc">Rotate, delete, reorder</span></a>
+      <a class="tc" href="compress-pdf.html"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 15 6 6m-6-6v4.8m0-4.8h4.8"/><path d="M9 19.8V15m0 0H4.2M9 15l-6 6"/><path d="M15 4.2V9m0 0h4.8M15 9l6-6"/><path d="M9 4.2V9m0 0H4.2M9 9 3 3"/></svg><span class="tc-name">Compress PDF</span><span class="tc-desc">Works best on scans</span></a>
+      <a class="tc" href="watermark-pdf.html"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></svg><span class="tc-name">Watermark PDF</span><span class="tc-desc">Add text or an image</span></a>
+      <a class="tc" href="annotate-pdf.html"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span class="tc-name">Annotate & sign</span><span class="tc-desc">Type, sign, stamp, edit text</span></a>
+      <a class="tc" href="redact-pdf.html"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" x2="22" y1="2" y2="22"/></svg><span class="tc-name">Redact PDF</span><span class="tc-desc">Black out only what you tick</span></a>
     </div>
-  </div>
-</section>
-
-<!-- ── Trust CTA ── -->
-<section class="lp-trust" id="lp-trust">
-  <div class="lp-trust-glow"></div>
-  <div class="lp-trust-inner">
-    <div class="lp-section-eyebrow" style="margin-bottom:10px;">Private · Free · Local</div>
-    <h2>Your files stay on your device</h2>
-    <p>All processing happens locally in your browser.<br>No server receives your files. No account, no subscription.</p>
-    <button class="lp-btn-p" onclick="launchTool('pdf')">
-      Start now — completely free
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12 19 12"/><polyline points="12 5 19 12 12 19"/></svg>
-    </button>
-    <div class="lp-trust-badges">
-      <div class="lp-trust-badge"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> No server upload</div>
-      <div class="lp-trust-badge"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> No account</div>
-      <div class="lp-trust-badge"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Free</div>
-      <div class="lp-trust-badge"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> No ads</div>
+  </section>
+  <section>
+    <h2>Images</h2>
+    <div class="lp-tc-grid">
+      <a class="tc" href="heic-to-jpg.html"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg><span class="tc-name">HEIC to JPG</span><span class="tc-desc">Open iPhone photos anywhere</span></a>
+      <a class="tc" href="compress-image.html"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" x2="21" y1="10" y2="3"/><line x1="3" x2="10" y1="21" y2="14"/></svg><span class="tc-name">Compress image</span><span class="tc-desc">By quality or file size</span></a>
+      <a class="tc" href="resize-image.html"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M14 15H9v-5"/><path d="M16 3h5v5"/><path d="M21 3 9 15"/></svg><span class="tc-name">Resize image</span><span class="tc-desc">By pixels or percentage</span></a>
+      <a class="tc" href="#officeimg" onclick="launchTool('officeimg');return false;"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 22H4a2 2 0 0 1-2-2V6"/><path d="m22 13-1.296-1.296a2.41 2.41 0 0 0-3.408 0L11 18"/><circle cx="12" cy="8" r="2"/><rect width="16" height="16" x="6" y="2" rx="2"/></svg><span class="tc-name">Office images</span><span class="tc-desc">Pull images out of Word, PowerPoint and Excel</span></a>
     </div>
-  </div>
-</section>
+  </section>
+</main>
 
-<!-- ── Footer ── -->
-<footer class="lp-footer">
-  <strong>SunDown Studio</strong> &nbsp;·&nbsp;
-  All files processed locally, never uploaded to any server
-</footer>
-
-<script>
-window.addEventListener('scroll', function() {
-  var nav = document.getElementById('lp-main-nav');
-  if (nav) nav.classList.toggle('scrolled', window.scrollY > 20);
-});
-</script>
-
+<footer class="lp-footer">SunDown Studio</footer>
 </div>
 
 <div id="app-wrap">
-<header class="sd-seo"><a class="sd-lang" href="../combine-pdf-images.html" hreflang="zh-Hant">中文</a><h1>Combine PDF &amp; Images into One PDF</h1><p>Mix PDF files and images (JPG/PNG/WebP), reorder them by dragging, and merge into a single PDF. All local in your browser — no upload.</p></header>
 
+<div id="toast" role="status"></div>
 
-<div id="toast"></div>
-
-<!-- ═══════════ HEADER ═══════════ -->
 <header id="app-header">
-  <!-- Row 1: brand + controls -->
   <div class="header-top">
-    <button class="header-back" onclick="goHome()">
-      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M10 4l-5 4 5 4"/></svg>
-      返回
-    </button>
-    <div class="brand">
-      <div class="brand-ic">
-        <svg width="22" height="22" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <clipPath id="lxc-h"><circle cx="32" cy="32" r="26"/></clipPath>
-            <clipPath id="mtn-h"><path d="M4 58 L20 30 L30 44 L42 18 L60 58Z"/></clipPath>
-          </defs>
-          <circle cx="32" cy="32" r="32" fill="#F5F0E8"/>
-          <circle cx="32" cy="32" r="28" fill="none" stroke="#1E3554" stroke-width="2.5"/>
-          <g clip-path="url(#lxc-h)">
-            <path d="M10 36 A22 22 0 0 1 54 36Z" fill="#E8B84B"/>
-            <path d="M4 58 L20 30 L30 44 L42 18 L60 58Z" fill="#1E3554"/>
-            <g clip-path="url(#mtn-h)">
-              <line x1="4" y1="46" x2="62" y2="46" stroke="#F5F0E8" stroke-width="1.5" stroke-linecap="round" opacity="0.32"/>
-              <line x1="4" y1="51" x2="62" y2="51" stroke="#F5F0E8" stroke-width="1.3" stroke-linecap="round" opacity="0.24"/>
-              <line x1="4" y1="56" x2="62" y2="56" stroke="#F5F0E8" stroke-width="1.1" stroke-linecap="round" opacity="0.16"/>
-            </g>
-          </g>
-        </svg>
-      </div>
-      <div>
-        <div class="brand-nm">落霞<span>千頁</span></div>
-        <div class="brand-sub">文件工具套件 · SunDown Studio</div>
-      </div>
-    </div>
+    <button class="header-back" onclick="goHome()" title="回首頁"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg><svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="lxc-h"><circle cx="32" cy="32" r="26"/></clipPath></defs><circle cx="32" cy="32" r="32" fill="#F5F0E8"/><circle cx="32" cy="32" r="28" fill="none" stroke="#1E3554" stroke-width="2.5"/><g clip-path="url(#lxc-h)"><path d="M10 36A22 22 0 0 1 54 36Z" fill="#E8B84B"/><path d="M4 58L20 30L30 44L42 18L60 58Z" fill="#1E3554"/><g stroke="#F5F0E8" stroke-linecap="round"><path d="M12 46H52" stroke-width="1.5" opacity=".32"/><path d="M12 51H52" stroke-width="1.3" opacity=".24"/></g></g></svg><span class="brand-nm">落霞千頁</span></button>
     <div class="header-end">
-      <div class="secure-dot"></div>
-      <span class="secure-label">本機處理</span>
-      <button class="sb-toggle-btn" id="sbToggleBtn" onclick="toggleSidebar()" title="收合／展開設定">
-        <i data-lucide="panel-right-close" style="width:15px;height:15px;"></i>
-      </button>
+      <a class="sd-lang" href="../combine-pdf-images.html" hreflang="zh-Hant">中文</a>
+      <button class="menu-btn" id="toolMenuBtn" aria-expanded="false" aria-controls="toolNav" onclick="toggleToolMenu()">換工具<svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      <button class="sb-toggle-btn" id="sbToggleBtn" onclick="toggleSidebar()" title="收合／展開設定" aria-label="收合或展開設定"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M15 3v18"/><path d="m8 9 3 3-3 3"/></svg></button>
     </div>
   </div>
-  <!-- Row 2: tool tabs — flex-wrap, never hidden -->
-  <nav class="tool-nav">
-    <button class="tab-btn" data-tab="pdf"      onclick="switchTab('pdf')">
-      <i data-lucide="file-image" style="width:12px;height:12px;"></i> PDF → JPG
-      <span class="tab-pill">合併</span>
-    </button>
-    <button class="tab-btn" data-tab="heic"     onclick="switchTab('heic')">
-      <i data-lucide="smartphone" style="width:12px;height:12px;"></i> HEIC → JPG
-      <span class="tab-pill">批量</span>
-    </button>
-    <button class="tab-btn" data-tab="compress" onclick="switchTab('compress')">
-      <i data-lucide="minimize-2" style="width:12px;height:12px;"></i> 圖片壓縮
-      <span class="tab-pill">JPG/PNG</span>
-    </button>
-    <button class="tab-btn" data-tab="resize"   onclick="switchTab('resize')">
-      <i data-lucide="expand" style="width:12px;height:12px;"></i> 尺寸調整
-      <span class="tab-pill">批量</span>
-    </button>
-    <button class="tab-btn" data-tab="pdfops"   onclick="switchTab('pdfops')">
-      <i data-lucide="layers" style="width:12px;height:12px;"></i> PDF 合併/拆分
-      <span class="tab-pill">NEW</span>
-    </button>
-    <button class="tab-btn" data-tab="pdfcmp"   onclick="switchTab('pdfcmp')">
-      <i data-lucide="archive" style="width:12px;height:12px;"></i> PDF 壓縮
-      <span class="tab-pill">NEW</span>
-    </button>
-    <button class="tab-btn active" data-tab="pdfmix"   onclick="switchTab('pdfmix')">
-      <i data-lucide="file-plus-2" style="width:12px;height:12px;"></i> 混合合併
-      <span class="tab-pill">NEW</span>
-    </button>
-    <button class="tab-btn" data-tab="pageman"  onclick="switchTab('pageman')">
-      <i data-lucide="file-cog" style="width:12px;height:12px;"></i> 頁面管理
-      <span class="tab-pill">NEW</span>
-    </button>
-    <button class="tab-btn" data-tab="pdfwm"    onclick="switchTab('pdfwm')">
-      <i data-lucide="stamp" style="width:12px;height:12px;"></i> 浮水印
-      <span class="tab-pill">NEW</span>
-    </button>
-    <button class="tab-btn" data-tab="pdfann"   onclick="switchTab('pdfann')">
-      <i data-lucide="pen-tool" style="width:12px;height:12px;"></i> 標註簽名
-      <span class="tab-pill">NEW</span>
-    </button>
-    <button class="tab-btn" data-tab="officeimg" onclick="switchTab('officeimg')">
-      <i data-lucide="file-image" style="width:12px;height:12px;"></i> Office 取圖
-      <span class="tab-pill">NEW</span>
-    </button>
+  <nav class="tool-nav" id="toolNav">
+    <div class="nav-g"><div class="nav-t">PDF</div>
+      <button class="tab-btn" data-tab="pdf" onclick="switchTab('pdf')"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><circle cx="10" cy="12" r="2"/><path d="m20 17-1.296-1.296a2.41 2.41 0 0 0-3.408 0L9 22"/></svg><span>PDF → JPG</span></button>
+      <button class="tab-btn" data-tab="pdfops" onclick="switchTab('pdfops')"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7h-3a2 2 0 0 1-2-2V2"/><path d="M9 18a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h7l4 4v10a2 2 0 0 1-2 2Z"/><path d="M3 7.6v12.8A1.6 1.6 0 0 0 4.6 22h9.8"/></svg><span>合併／拆分</span></button>
+      <button class="tab-btn active" data-tab="pdfmix" onclick="switchTab('pdfmix')"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M3 15h6"/><path d="M6 12v6"/></svg><span>混合合併</span></button>
+      <button class="tab-btn" data-tab="pageman" onclick="switchTab('pageman')"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg><span>頁面管理</span></button>
+      <button class="tab-btn" data-tab="pdfcmp" onclick="switchTab('pdfcmp')"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 15 6 6m-6-6v4.8m0-4.8h4.8"/><path d="M9 19.8V15m0 0H4.2M9 15l-6 6"/><path d="M15 4.2V9m0 0h4.8M15 9l6-6"/><path d="M9 4.2V9m0 0H4.2M9 9 3 3"/></svg><span>PDF 壓縮</span></button>
+      <button class="tab-btn" data-tab="pdfwm" onclick="switchTab('pdfwm')"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></svg><span>浮水印</span></button>
+      <button class="tab-btn" data-tab="pdfann" onclick="switchTab('pdfann')"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>標註／簽名</span></button>
+      <button class="tab-btn" data-tab="redact" onclick="switchTab('redact')"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" x2="22" y1="2" y2="22"/></svg><span>個資遮蔽</span></button>
+    </div>
+    <div class="nav-g"><div class="nav-t">圖片</div>
+      <button class="tab-btn" data-tab="heic" onclick="switchTab('heic')"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg><span>HEIC → JPG</span></button>
+      <button class="tab-btn" data-tab="compress" onclick="switchTab('compress')"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" x2="21" y1="10" y2="3"/><line x1="3" x2="10" y1="21" y2="14"/></svg><span>圖片壓縮</span></button>
+      <button class="tab-btn" data-tab="resize" onclick="switchTab('resize')"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M14 15H9v-5"/><path d="M16 3h5v5"/><path d="M21 3 9 15"/></svg><span>尺寸調整</span></button>
+      <button class="tab-btn" data-tab="officeimg" onclick="switchTab('officeimg')"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 22H4a2 2 0 0 1-2-2V6"/><path d="m22 13-1.296-1.296a2.41 2.41 0 0 0-3.408 0L11 18"/><circle cx="12" cy="8" r="2"/><rect width="16" height="16" x="6" y="2" rx="2"/></svg><span>Office 取圖</span></button>
+    </div>
   </nav>
 </header>
 
-<!-- ═══════════ PANEL: PDF→JPG ═══════════ -->
+<!-- ═══════════ PDF → JPG ═══════════ -->
 <div class="tab-panel" id="panel-pdf"><div class="tool-layout">
   <div class="drop-area">
-    <div class="drop-zone" id="pdfDZ">
-      <span class="drop-icon"><i data-lucide="file-stack" style="width:48px;height:48px;stroke-width:1.3;"></i></span>
-      <h2>拖曳 PDF 至此</h2>
-      <p>支援批量匯入，或點擊選取 <strong>PDF 檔案</strong></p>
-      <button class="drop-btn" onclick="document.getElementById('pdfFI').click();event.stopPropagation()">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg> 選擇檔案
-      </button>
-      <input type="file" id="pdfFI" accept=".pdf" multiple>
-    </div>
-    <div id="pdfGrid" class="fgrid" style="display:none;"></div>
-    <div class="chain-banner" id="chain-pdf"></div>
+      <h2 class="tool-h">PDF → JPG</h2>
+      <div class="drop-zone" id="pdfDZ">
+        <span class="drop-icon"><svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><circle cx="10" cy="12" r="2"/><path d="m20 17-1.296-1.296a2.41 2.41 0 0 0-3.408 0L9 22"/></svg></span>
+        <h2>把 PDF 拖到這裡</h2>
+        <button class="drop-btn" onclick="document.getElementById('pdfFI').click();event.stopPropagation()">選擇檔案</button>
+        <p>可以一次放多個，檔案不會上傳</p>
+        <input type="file" id="pdfFI" accept=".pdf" multiple>
+      </div>
+      <div id="pdfGrid" class="fgrid" style="display:none;"></div>
+      <div class="chain-banner" id="chain-pdf"></div>
   </div>
   <aside class="sidebar">
-    <div class="ss"><h3>基本設定</h3>
-      <div class="sr"><div><div class="sl">解析度 DPI</div><div class="sb">越高越清晰</div></div><div class="sw"><input type="range" class="cr" id="pdfDpi" min="72" max="300" step="6" value="150"><span class="rv" id="pdfDpiV">150</span></div></div>
-      <div class="sr"><div><div class="sl">JPG 品質</div></div><div class="sw"><input type="range" class="cr" id="pdfQual" min="50" max="100" step="5" value="90"><span class="rv" id="pdfQualV">90</span></div></div>
-      <div class="sr"><div><div class="sl">轉換頁面</div></div><select class="cs" id="pdfPM"><option value="all">全部</option><option value="first">僅第一頁</option><option value="range">自訂範圍</option></select></div>
-      <div class="sr" id="pdfRR" style="display:none;"><div><div class="sl">範圍</div><div class="sb">例：1-3,5</div></div><input class="ti" id="pdfRI" placeholder="1-3" style="width:80px;"></div>
-      <div class="sr"><div><div class="sl">打包 ZIP</div></div><label class="tg"><input type="checkbox" id="pdfZip" checked><div class="tg-t"></div></label></div>
-    </div>
-    <div class="ss"><h3>多頁合併</h3>
-      <div class="sr"><div><div class="sl">啟用合併</div><div class="sb">多頁拼成一張</div></div><label class="tg"><input type="checkbox" id="pdfMT"><div class="tg-t"></div></label></div>
-      <div id="pdfMO" style="opacity:.35;pointer-events:none;">
-        <div class="sr"><div><div class="sl">每張頁數</div></div><select class="cs" id="pdfMC"><option value="2">2頁</option><option value="3">3頁</option><option value="4">4頁</option><option value="6">6頁</option></select></div>
+      <div class="ss"><h3>輸出</h3>
+        <div class="sr"><div><div class="sl">解析度</div><div class="sb">DPI，越高越清楚</div></div><div class="sw"><input type="range" class="cr" id="pdfDpi" min="72" max="300" step="6" value="150"><span class="rv" id="pdfDpiV">150</span></div></div>
+        <div class="sr"><div><div class="sl">畫質</div></div><div class="sw"><input type="range" class="cr" id="pdfQual" min="50" max="100" step="5" value="90"><span class="rv" id="pdfQualV">90</span></div></div>
+        <div class="sr"><div><div class="sl">頁面</div></div><select class="cs" id="pdfPM"><option value="all">全部</option><option value="first">只要第一頁</option><option value="range">指定範圍</option></select></div>
+        <div class="sr" id="pdfRR" style="display:none;"><div><div class="sl">範圍</div></div><input class="ti" id="pdfRI" placeholder="1-3,5"></div>
+        <div class="sr"><div><div class="sl">打包成 ZIP</div></div><label class="tg"><input type="checkbox" id="pdfZip" checked><span class="tg-t"></span></label></div>
+      </div>
+      <div class="ss">
+        <div class="sr"><div><div class="sl">多頁拼成一張</div></div><label class="tg"><input type="checkbox" id="pdfMT"><span class="tg-t"></span></label></div>
+        <div id="pdfMO" style="opacity:.35;pointer-events:none;">
+        <div class="sr"><div><div class="sl">每張放</div></div><select class="cs" id="pdfMC"><option value="2">2 頁</option><option value="3">3 頁</option><option value="4">4 頁</option><option value="6">6 頁</option></select></div>
         <div class="sr"><div><div class="sl">排列</div></div><select class="cs" id="pdfML"><option value="horizontal">橫排</option><option value="vertical">直排</option><option value="grid">格狀</option></select></div>
         <div class="sr"><div><div class="sl">間距</div></div><div class="sw"><input type="range" class="cr" id="pdfGap" min="0" max="40" step="4" value="8"><span class="rv" id="pdfGapV">8px</span></div></div>
-        <div class="sr"><div><div class="sl">背景色</div></div><input type="color" id="pdfBG" value="#ffffff" style="width:34px;height:26px;border:1px solid var(--border);border-radius:3px;cursor:pointer;padding:2px;background:var(--cream);"></div>
+        <div class="sr"><div><div class="sl">背景色</div></div><input type="color" class="co" id="pdfBG" value="#ffffff"></div>
         <div class="merge-preview" id="pdfMP"></div>
+        </div>
       </div>
-    </div>
-    <div class="ss"><h3>統計</h3>
-      <div class="sg">
-        <div class="sb2"><div class="v" id="ps1">0</div><div class="l">PDF</div></div>
-        <div class="sb2"><div class="v" id="ps2">0</div><div class="l">頁數</div></div>
-        <div class="sb2"><div class="v" id="ps3">0</div><div class="l">完成</div></div>
-        <div class="sb2"><div class="v" id="ps4">0</div><div class="l">輸出</div></div>
-      </div>
-      <div class="pw" id="pdfPW" style="display:none;"><div class="pl"><span id="pdfPT">轉換中...</span><span id="pdfPP">0%</span></div><div class="pt"><div class="pf" id="pdfPF"></div></div></div>
-    </div>
-    <div class="bgc">
-      <button class="btn btn-p" id="pdfCvt" disabled><i data-lucide="play" style="width:13px;height:13px;"></i> 開始轉換</button>
-      <button class="btn btn-s" id="pdfBatch" style="display:none;" onclick="pdfBatchFolder()"><i data-lucide="folder-input" style="width:12px;height:12px;"></i> 選資料夾批次（就地存回）</button>
-      <button class="btn btn-s" id="pdfClr" disabled><i data-lucide="trash-2" style="width:12px;height:12px;"></i> 清除全部</button>
-    </div>
+      <div class="ss st"><div class="sg"><div class="sb2"><span class="v" id="ps1">0</span><span class="l">份</span></div><div class="sb2"><span class="v" id="ps2">0</span><span class="l">頁</span></div><div class="sb2"><span class="l">完成</span><span class="v" id="ps3">0</span></div><div class="sb2"><span class="l">輸出</span><span class="v" id="ps4">0</span></div></div><div class="pw" id="pdfPW" style="display:none;"><div class="pl"><span id="pdfPT">處理中…</span><span id="pdfPP">0%</span></div><div class="pt"><div class="pf" id="pdfPF"></div></div></div></div>
+      <div class="bgc"><button class="btn btn-p" id="pdfCvt" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>開始轉換</button><button class="btn btn-s" id="pdfBatch" style="display:none;" onclick="pdfBatchFolder()"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-1"/><path d="M2 13h10"/><path d="m9 16 3-3-3-3"/></svg>整個資料夾，存回原處</button><button class="btn btn-s" id="pdfClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
   </aside>
 </div></div>
 
-<!-- ═══════════ PANEL: HEIC→JPG ═══════════ -->
+<!-- ═══════════ HEIC → JPG ═══════════ -->
 <div class="tab-panel" id="panel-heic"><div class="tool-layout">
-  <div class="drop-area" style="gap:12px;">
-    <div style="display:flex;gap:8px;flex-wrap:wrap;">
-      <div style="display:flex;align-items:center;gap:9px;background:var(--warm-white);border:1px solid var(--border);padding:9px 13px;border-radius:var(--rs);flex:1;min-width:180px;">
-        <span style="font-size:9px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--text3);white-space:nowrap;">JPEG 品質</span>
-        <input type="range" class="cr" id="hQual" min="50" max="100" value="90" step="5" style="flex:1;width:auto;">
-        <span class="rv" id="hQualV">90%</span>
+  <div class="drop-area">
+      <h2 class="tool-h">HEIC → JPG</h2>
+      <div class="drop-zone" id="hDZ">
+        <span class="drop-icon"><svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg></span>
+        <h2>把 HEIC 照片拖到這裡</h2>
+        <button class="drop-btn" onclick="document.getElementById('hFI').click();event.stopPropagation()">選擇檔案</button>
+        <p>也收 HEIF、JFIF。可以一次放多個，檔案不會上傳</p>
+        <input type="file" id="hFI" accept=".heic,.HEIC,.heif,.HEIF,.jfif,.JFIF,.jpe,.JPE,.jif,.JIF" multiple>
       </div>
-      <div style="display:flex;align-items:center;gap:10px;background:var(--warm-white);border:1px solid var(--border);padding:9px 13px;border-radius:var(--rs);">
-        <span style="font-size:9px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--text3);white-space:nowrap;">下載</span>
-        <div class="radio-g"><label><input type="radio" name="hDL" value="zip" checked> ZIP</label><label><input type="radio" name="hDL" value="ind"> 逐一</label></div>
-      </div>
-    </div>
-    <div class="drop-zone" id="hDZ">
-      <span class="drop-icon"><i data-lucide="image" style="width:48px;height:48px;stroke-width:1.3;"></i></span>
-      <h2>拖放 HEIC / JFIF 至此</h2>
-      <p>支援批量選取，或點擊選取 <strong>HEIC / HEIF / JFIF 檔案</strong></p>
-      <button class="drop-btn" onclick="document.getElementById('hFI').click();event.stopPropagation()">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg> 選擇檔案
-      </button>
-      <input type="file" id="hFI" multiple accept=".heic,.HEIC,.heif,.HEIF,.jfif,.JFIF,.jpe,.JPE,.jif,.JIF">
-    </div>
-    <div id="hRows" class="frows"><div style="font-size:13px;color:var(--text3);font-weight:600;text-align:center;padding:10px;">尚未選取任何檔案</div></div>
-    <div class="action-row">
-      <button class="btn btn-p" id="hCvt" disabled><i data-lucide="wand-2" style="width:13px;height:13px;"></i> 開始轉換</button>
-      <button class="btn btn-s" id="hAdd"><i data-lucide="plus" style="width:12px;height:12px;"></i> 新增</button>
-      <button class="btn btn-d" id="hClr" disabled><i data-lucide="trash-2" style="width:12px;height:12px;"></i> 清除</button>
-    </div>
-    <div class="hpw" id="hPW"><div class="hph"><span class="hpl">轉換進度</span><span class="hpc" id="hPC">0/0</span></div><div class="pt"><div class="pf" id="hPF"></div></div></div>
-    <div class="log-box" id="hLog"></div>
-    <div class="hstats" id="hSt">
-      <div class="hs"><span class="hs-n" id="hs1">0</span><span class="hs-l">已轉換</span></div>
-      <div class="hsdiv"></div>
-      <div class="hs"><span class="hs-n" id="hs2">0</span><span class="hs-l">失敗</span></div>
-      <div class="hsdiv"></div>
-      <div class="hs"><span class="hs-n" id="hs3">—</span><span class="hs-l">耗時(秒)</span></div>
-      <div class="hsdiv"></div>
-      <div class="hs"><span class="hs-n" id="hs4">—</span><span class="hs-l">輸出大小</span></div>
-    </div>
-    <div class="chain-banner" id="chain-heic"></div>
+      <div id="hRows" class="frows"></div>
+      <div class="log-box" id="hLog"></div>
+      <div class="chain-banner" id="chain-heic"></div>
   </div>
-  <aside class="sidebar" style="justify-content:flex-start;">
-    <div class="ss" style="flex:1;">
-      <h3>關於 HEIC / JFIF</h3>
-      <p style="font-size:12px;color:var(--text3);line-height:1.85;font-family:'Noto Sans TC',sans-serif;">HEIC 是 Apple 裝置預設的照片格式，畫質優但 Windows 不易開啟，轉換後可得到通用 JPG。JFIF 其實就是 JPEG，只是副檔名不同——這裡直接無損改回 .jpg，不重新壓縮、不掉畫質。</p>
-      <div style="background:var(--gold-tint);border:1px solid rgba(232,184,75,.25);border-radius:var(--rs);padding:11px 13px;margin-top:12px;">
-        <div style="font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.2em;color:var(--gold);margin-bottom:7px;">使用提示</div>
-        <div style="font-size:11px;line-height:1.85;color:var(--text2);font-family:'Noto Sans TC',sans-serif;">• 從 iPhone 直接拖入<br>• 多張可一次全選<br>• 建議品質 85% 以上</div>
+  <aside class="sidebar">
+      <div class="ss"><h3>輸出</h3>
+        <div class="sr"><div><div class="sl">畫質</div><div class="sb">JFIF 直接改檔名，不重新壓縮</div></div><div class="sw"><input type="range" class="cr" id="hQual" min="50" max="100" step="5" value="90"><span class="rv" id="hQualV">90%</span></div></div>
+        <div class="sr"><div><div class="sl">下載</div></div><div class="radio-g"><label><input type="radio" name="hDL" value="zip" checked> ZIP</label><label><input type="radio" name="hDL" value="ind"> 逐張</label></div></div>
       </div>
-    </div>
-    <div class="ss">
-      <h3>格式</h3>
-      <div style="display:flex;gap:6px;flex-wrap:wrap;">
-        <span style="background:var(--navy-bg);color:var(--navy-mid);font-family:var(--mono);font-size:10px;font-weight:700;padding:3px 8px;border-radius:2px;">.heic</span>
-        <span style="background:var(--navy-bg);color:var(--navy-mid);font-family:var(--mono);font-size:10px;font-weight:700;padding:3px 8px;border-radius:2px;">.heif</span>
-        <span style="background:var(--navy-bg);color:var(--navy-mid);font-family:var(--mono);font-size:10px;font-weight:700;padding:3px 8px;border-radius:2px;">.jfif</span>
-        <span style="background:rgba(58,138,98,.1);color:var(--success);font-family:var(--mono);font-size:10px;font-weight:700;padding:3px 8px;border-radius:2px;">→ .jpg</span>
-      </div>
-    </div>
+      <div class="ss st"><div class="hstats sg" id="hSt"><div class="sb2"><span class="l">完成</span><span class="v" id="hs1">0</span></div><div class="sb2"><span class="l">失敗</span><span class="v" id="hs2">0</span></div><span id="hs3" hidden></span><div class="sb2"><span class="l">共</span><span class="v" id="hs4">—</span></div></div>
+        <div class="pw hpw" id="hPW" style="display:none;"><div class="pl"><span>轉換中…</span><span id="hPC">0/0</span></div><div class="pt"><div class="pf" id="hPF"></div></div></div></div>
+      <div class="bgc"><button class="btn btn-p" id="hCvt" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>開始轉換</button><button class="btn btn-s" id="hAdd"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>加檔案</button><button class="btn btn-s" id="hClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
   </aside>
 </div></div>
 
-<!-- ═══════════ PANEL: 圖片壓縮 ═══════════ -->
+<!-- ═══════════ 圖片壓縮 ═══════════ -->
 <div class="tab-panel" id="panel-compress"><div class="tool-layout">
   <div class="drop-area">
-    <div class="drop-zone" id="cpDZ">
-      <span class="drop-icon"><i data-lucide="minimize-2" style="width:48px;height:48px;stroke-width:1.3;"></i></span>
-      <h2>拖曳圖片至此</h2>
-      <p>支援 JPG、PNG、WebP、GIF，或點擊選取<br><strong>可同時匯入多張圖片</strong></p>
-      <button class="drop-btn" onclick="document.getElementById('cpFI').click();event.stopPropagation()">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg> 選擇檔案
-      </button>
-      <button class="sample-btn" onclick="loadSampleImg('compress');event.stopPropagation()">載入範例圖片</button>
-      <input type="file" id="cpFI" accept="image/*" multiple>
-    </div>
-    <div id="cpGrid" class="fgrid" style="display:none;"></div>
-    <div class="chain-banner" id="chain-compress"></div>
+      <h2 class="tool-h">圖片壓縮</h2>
+      <div class="drop-zone" id="cpDZ">
+        <span class="drop-icon"><svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" x2="21" y1="10" y2="3"/><line x1="3" x2="10" y1="21" y2="14"/></svg></span>
+        <h2>把圖片拖到這裡</h2>
+        <button class="drop-btn" onclick="document.getElementById('cpFI').click();event.stopPropagation()">選擇檔案</button>
+        <p>可以一次放多個，檔案不會上傳</p>
+        <button class="sample-btn" onclick="loadSampleImg('compress');event.stopPropagation()">先用範例圖片試試</button>
+        <input type="file" id="cpFI" accept="image/*" multiple>
+      </div>
+      <div id="cpGrid" class="fgrid" style="display:none;"></div>
+      <div class="chain-banner" id="chain-compress"></div>
   </div>
   <aside class="sidebar">
-    <div class="ss"><h3>壓縮設定</h3>
-      <div class="sr"><div><div class="sl">壓縮模式</div></div><select class="cs" id="cpMode"><option value="quality">品質模式</option><option value="target">目標大小</option></select></div>
-      <div class="sr" id="cpQR"><div><div class="sl">壓縮品質</div><div class="sb">越低檔案越小</div></div><div class="sw"><input type="range" class="cr" id="cpQual" min="10" max="95" step="5" value="75"><span class="rv" id="cpQualV">75</span></div></div>
-      <div class="sr" id="cpTR" style="display:none;"><div><div class="sl">目標大小</div><div class="sb">每張最大值</div></div><div style="display:flex;align-items:center;gap:5px;"><input class="ti" type="number" id="cpTKB" value="500" min="10" style="width:64px;"><span style="font-size:11px;color:var(--text3);font-weight:600;">KB</span></div></div>
-      <div class="sr"><div><div class="sl">輸出格式</div></div><select class="cs" id="cpFmt"><option value="image/jpeg">JPG（最佳壓縮）</option><option value="image/webp">WebP（推薦）</option><option value="keep">保持原格式</option></select></div>
-      <div class="sr"><div><div class="sl">打包 ZIP</div></div><label class="tg"><input type="checkbox" id="cpZip" checked><div class="tg-t"></div></label></div>
-    </div>
-    <div class="ss"><h3>統計</h3>
-      <div class="sg">
-        <div class="sb2"><div class="v" id="cps1">0</div><div class="l">圖片數</div></div>
-        <div class="sb2"><div class="v" id="cps2">0</div><div class="l">已完成</div></div>
+      <div class="ss"><h3>輸出</h3>
+        <div class="sr"><div><div class="sl">壓縮方式</div></div><select class="cs" id="cpMode"><option value="quality">照畫質</option><option value="target">照檔案大小</option></select></div>
+        <div class="sr" id="cpQR"><div><div class="sl">畫質</div><div class="sb">越低檔案越小</div></div><div class="sw"><input type="range" class="cr" id="cpQual" min="10" max="95" step="5" value="75"><span class="rv" id="cpQualV">75</span></div></div>
+        <div class="sr" id="cpTR" style="display:none;"><div><div class="sl">每張最多</div></div><div class="nu"><input class="ti" type="number" id="cpTKB" value="500" min="10"><span>KB</span></div></div>
+        <div class="sr"><div><div class="sl">格式</div></div><select class="cs" id="cpFmt"><option value="image/jpeg">JPG</option><option value="image/webp">WebP</option><option value="keep">跟原本一樣</option></select></div>
+        <div class="sr"><div><div class="sl">打包成 ZIP</div></div><label class="tg"><input type="checkbox" id="cpZip" checked><span class="tg-t"></span></label></div>
       </div>
-      <div style="margin-top:8px;background:var(--cream);border:1px solid var(--border2);border-radius:var(--rs);padding:9px 11px;">
-        <div style="font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.18em;color:var(--text3);margin-bottom:4px;">節省空間</div>
-        <div style="font-family:var(--mono);font-size:19px;font-weight:500;color:var(--gold);" id="cpSaved">—</div>
-      </div>
-      <div class="pw" id="cpPW" style="display:none;"><div class="pl"><span id="cpPT">壓縮中...</span><span id="cpPP">0%</span></div><div class="pt"><div class="pf" id="cpPF"></div></div></div>
-    </div>
-    <div class="bgc">
-      <button class="btn btn-p" id="cpCvt" disabled><i data-lucide="zap" style="width:13px;height:13px;"></i> 開始壓縮</button>
-      <button class="btn btn-s" id="cpClr" disabled><i data-lucide="trash-2" style="width:12px;height:12px;"></i> 清除全部</button>
-    </div>
+      <div class="ss st"><div class="sg"><div class="sb2"><span class="v" id="cps1">0</span><span class="l">張</span></div><div class="sb2"><span class="l">完成</span><span class="v" id="cps2">0</span></div><div class="sb2 save"><span class="l">省下</span><span class="v" id="cpSaved">—</span></div></div><div class="pw" id="cpPW" style="display:none;"><div class="pl"><span id="cpPT">處理中…</span><span id="cpPP">0%</span></div><div class="pt"><div class="pf" id="cpPF"></div></div></div></div>
+      <div class="bgc"><button class="btn btn-p" id="cpCvt" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>開始壓縮</button><button class="btn btn-s" id="cpClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
   </aside>
 </div></div>
 
-<!-- ═══════════ PANEL: 尺寸調整 ═══════════ -->
+<!-- ═══════════ 尺寸調整 ═══════════ -->
 <div class="tab-panel" id="panel-resize"><div class="tool-layout">
   <div class="drop-area">
-    <div class="drop-zone" id="rzDZ">
-      <span class="drop-icon"><i data-lucide="scaling" style="width:48px;height:48px;stroke-width:1.3;"></i></span>
-      <h2>拖曳圖片至此</h2>
-      <p>支援 JPG、PNG、WebP 等，或點擊選取<br><strong>可同時匯入多張圖片</strong></p>
-      <button class="drop-btn" onclick="document.getElementById('rzFI').click();event.stopPropagation()">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg> 選擇檔案
-      </button>
-      <button class="sample-btn" onclick="loadSampleImg('resize');event.stopPropagation()">載入範例圖片</button>
-      <input type="file" id="rzFI" accept="image/*" multiple>
-    </div>
-    <div id="rzGrid" class="fgrid" style="display:none;"></div>
-    <div class="chain-banner" id="chain-resize"></div>
+      <h2 class="tool-h">尺寸調整</h2>
+      <div class="drop-zone" id="rzDZ">
+        <span class="drop-icon"><svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M14 15H9v-5"/><path d="M16 3h5v5"/><path d="M21 3 9 15"/></svg></span>
+        <h2>把圖片拖到這裡</h2>
+        <button class="drop-btn" onclick="document.getElementById('rzFI').click();event.stopPropagation()">選擇檔案</button>
+        <p>可以一次放多個，檔案不會上傳</p>
+        <button class="sample-btn" onclick="loadSampleImg('resize');event.stopPropagation()">先用範例圖片試試</button>
+        <input type="file" id="rzFI" accept="image/*" multiple>
+      </div>
+      <div id="rzGrid" class="fgrid" style="display:none;"></div>
+      <div class="chain-banner" id="chain-resize"></div>
   </div>
   <aside class="sidebar">
-    <div class="ss"><h3>縮放設定</h3>
-      <div class="sr"><div><div class="sl">縮放模式</div></div><select class="cs" id="rzMode"><option value="width">固定寬度</option><option value="height">固定高度</option><option value="percent">百分比</option><option value="custom">自訂尺寸</option></select></div>
-      <div id="rzWR" class="sr"><div><div class="sl">寬度</div><div class="sb">高度自動等比</div></div><div style="display:flex;align-items:center;gap:5px;"><input class="ti" type="number" id="rzW" value="1920" min="1" style="width:64px;"><span style="font-size:11px;color:var(--text3);font-weight:600;">px</span></div></div>
-      <div id="rzHR" class="sr" style="display:none;"><div><div class="sl">高度</div><div class="sb">寬度自動等比</div></div><div style="display:flex;align-items:center;gap:5px;"><input class="ti" type="number" id="rzH" value="1080" min="1" style="width:64px;"><span style="font-size:11px;color:var(--text3);font-weight:600;">px</span></div></div>
-      <div id="rzPR" class="sr" style="display:none;"><div><div class="sl">縮放比例</div></div><div class="sw"><input type="range" class="cr" id="rzPct" min="5" max="200" step="5" value="50"><span class="rv" id="rzPctV">50%</span></div></div>
-      <div id="rzCR" style="display:none;">
-        <div class="sr"><div><div class="sl">寬 × 高</div></div><div style="display:flex;align-items:center;gap:4px;"><input class="ti" type="number" id="rzCW" value="800" min="1" style="width:56px;"><span style="font-size:11px;color:var(--text3);">×</span><input class="ti" type="number" id="rzCH" value="600" min="1" style="width:56px;"></div></div>
-        <div class="sr"><div><div class="sl">鎖定比例</div></div><label class="tg"><input type="checkbox" id="rzLock" checked><div class="tg-t"></div></label></div>
+      <div class="ss"><h3>輸出</h3>
+        <div class="sr"><div><div class="sl">調整方式</div></div><select class="cs" id="rzMode"><option value="width">固定寬度</option><option value="height">固定高度</option><option value="percent">百分比</option><option value="custom">自訂寬高</option></select></div>
+        <div class="sr" id="rzWR"><div><div class="sl">寬度</div><div class="sb">高度等比例</div></div><div class="nu"><input class="ti" type="number" id="rzW" value="1920" min="1"><span>px</span></div></div>
+        <div class="sr" id="rzHR" style="display:none;"><div><div class="sl">高度</div><div class="sb">寬度等比例</div></div><div class="nu"><input class="ti" type="number" id="rzH" value="1080" min="1"><span>px</span></div></div>
+        <div class="sr" id="rzPR" style="display:none;"><div><div class="sl">比例</div></div><div class="sw"><input type="range" class="cr" id="rzPct" min="5" max="200" step="5" value="50"><span class="rv" id="rzPctV">50%</span></div></div>
+        <div id="rzCR" style="display:none;">
+        <div class="sr"><div><div class="sl">寬 × 高</div></div><div class="nu wh"><input class="ti" type="number" id="rzCW" value="800" min="1"><span>×</span><input class="ti" type="number" id="rzCH" value="600" min="1"></div></div>
+        <div class="sr"><div><div class="sl">鎖定比例</div></div><label class="tg"><input type="checkbox" id="rzLock" checked><span class="tg-t"></span></label></div>
+        </div>
+        <div class="sr"><div><div class="sl">格式</div></div><select class="cs" id="rzFmt"><option value="keep">跟原本一樣</option><option value="image/jpeg">JPG</option><option value="image/png">PNG</option><option value="image/webp">WebP</option></select></div>
+        <div class="sr"><div><div class="sl">畫質</div><div class="sb">JPG、WebP 才有差</div></div><div class="sw"><input type="range" class="cr" id="rzQual" min="50" max="100" step="5" value="90"><span class="rv" id="rzQualV">90</span></div></div>
+        <div class="sr"><div><div class="sl">打包成 ZIP</div></div><label class="tg"><input type="checkbox" id="rzZip" checked><span class="tg-t"></span></label></div>
       </div>
-      <div class="sr"><div><div class="sl">輸出格式</div></div><select class="cs" id="rzFmt"><option value="keep">保持原格式</option><option value="image/jpeg">JPG</option><option value="image/png">PNG</option><option value="image/webp">WebP</option></select></div>
-      <div class="sr"><div><div class="sl">輸出品質</div><div class="sb">JPG/WebP 有效</div></div><div class="sw"><input type="range" class="cr" id="rzQual" min="50" max="100" step="5" value="90"><span class="rv" id="rzQualV">90</span></div></div>
-      <div class="sr"><div><div class="sl">打包 ZIP</div></div><label class="tg"><input type="checkbox" id="rzZip" checked><div class="tg-t"></div></label></div>
-    </div>
-    <div class="ss"><h3>統計</h3>
-      <div class="sg">
-        <div class="sb2"><div class="v" id="rzs1">0</div><div class="l">圖片數</div></div>
-        <div class="sb2"><div class="v" id="rzs2">0</div><div class="l">已完成</div></div>
-      </div>
-      <div class="pw" id="rzPW" style="display:none;"><div class="pl"><span id="rzPT">縮放中...</span><span id="rzPP">0%</span></div><div class="pt"><div class="pf" id="rzPF"></div></div></div>
-    </div>
-    <div class="bgc">
-      <button class="btn btn-p" id="rzCvt" disabled><i data-lucide="scaling" style="width:13px;height:13px;"></i> 開始縮放</button>
-      <button class="btn btn-s" id="rzClr" disabled><i data-lucide="trash-2" style="width:12px;height:12px;"></i> 清除全部</button>
-    </div>
+      <div class="ss st"><div class="sg"><div class="sb2"><span class="v" id="rzs1">0</span><span class="l">張</span></div><div class="sb2"><span class="l">完成</span><span class="v" id="rzs2">0</span></div></div><div class="pw" id="rzPW" style="display:none;"><div class="pl"><span id="rzPT">處理中…</span><span id="rzPP">0%</span></div><div class="pt"><div class="pf" id="rzPF"></div></div></div></div>
+      <div class="bgc"><button class="btn btn-p" id="rzCvt" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>開始調整</button><button class="btn btn-s" id="rzClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
   </aside>
 </div></div>
 
-<!-- ═══════════ PANEL: PDF 合併/拆分 ═══════════ -->
+<!-- ═══════════ PDF 合併／拆分 ═══════════ -->
 <div class="tab-panel" id="panel-pdfops"><div class="tool-layout">
   <div class="drop-area">
-    <div class="subbar">
-      <button class="subbtn active" id="poMBtn" onclick="poSetMode('merge')"><i data-lucide="layers" style="width:13px;height:13px;"></i> 合併 PDF</button>
-      <button class="subbtn" id="poSBtn" onclick="poSetMode('split')"><i data-lucide="scissors" style="width:13px;height:13px;"></i> 拆分 PDF</button>
-    </div>
-    <!-- Merge -->
-    <div id="poMC" style="display:flex;flex-direction:column;gap:12px;">
-      <div class="drop-zone" id="poMDZ" style="padding:32px;">
-        <span class="drop-icon"><i data-lucide="layers" style="width:40px;height:40px;stroke-width:1.3;"></i></span>
-        <h2>拖曳多個 PDF 至此</h2>
-        <p>拖曳或點擊選取 <strong>PDF 檔案</strong>（支援批量）</p>
-        <button class="drop-btn" onclick="document.getElementById('poMFI').click();event.stopPropagation()">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg> 選擇檔案
-      </button>
-      <input type="file" id="poMFI" accept=".pdf" multiple>
+      <h2 class="tool-h">PDF 合併／拆分</h2>
+      <div class="subbar">
+        <button class="subbtn active" id="poMBtn" onclick="poSetMode('merge')"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>合併</button>
+        <button class="subbtn" id="poSBtn" onclick="poSetMode('split')"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></svg>拆分</button>
+      </div>
+      <div id="poMC" class="po-pane" style="display:flex;">
+      <div class="drop-zone" id="poMDZ">
+        <span class="drop-icon"><svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7h-3a2 2 0 0 1-2-2V2"/><path d="M9 18a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h7l4 4v10a2 2 0 0 1-2 2Z"/><path d="M3 7.6v12.8A1.6 1.6 0 0 0 4.6 22h9.8"/></svg></span>
+        <h2>把要合併的 PDF 拖到這裡</h2>
+        <button class="drop-btn" onclick="document.getElementById('poMFI').click();event.stopPropagation()">選擇檔案</button>
+        <p>可以一次放多個，檔案不會上傳</p>
+        <input type="file" id="poMFI" accept=".pdf" multiple>
       </div>
       <div id="poMList" class="pdfo-list"></div>
-    </div>
-    <!-- Split -->
-    <div id="poSC" style="display:none;flex-direction:column;gap:12px;">
-      <div class="drop-zone" id="poSDZ" style="padding:32px;">
-        <span class="drop-icon"><i data-lucide="scissors" style="width:40px;height:40px;stroke-width:1.3;"></i></span>
-        <h2>拖曳一個 PDF 至此</h2>
-        <p>點擊選取 <strong>單一 PDF 檔案</strong> 進行拆分</p>
-        <button class="drop-btn" onclick="document.getElementById('poSFI').click();event.stopPropagation()">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg> 選擇檔案
-      </button>
-      <input type="file" id="poSFI" accept=".pdf">
       </div>
-      <div id="poSInfo" style="display:none;background:var(--warm-white);border:1px solid var(--border);border-radius:var(--rs);padding:12px 16px;">
-        <div style="display:flex;align-items:center;justify-content:space-between;">
-          <div><div style="font-size:13px;font-weight:700;" id="poSFName">—</div><div style="font-size:11px;font-family:var(--mono);color:var(--text3);margin-top:2px;" id="poSFMeta">—</div></div>
-          <button class="btn btn-s" style="width:auto;padding:6px 12px;font-size:10px;" onclick="poSClear()">換檔</button>
-        </div>
+      <div id="poSC" class="po-pane" style="display:none;">
+      <div class="drop-zone" id="poSDZ">
+        <span class="drop-icon"><svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></svg></span>
+        <h2>把要拆的 PDF 拖到這裡</h2>
+        <button class="drop-btn" onclick="document.getElementById('poSFI').click();event.stopPropagation()">選擇檔案</button>
+        <p>一次一份，檔案不會上傳</p>
+        <input type="file" id="poSFI" accept=".pdf">
       </div>
+      <div class="finfo" id="poSInfo" style="display:none;"><div><div class="finfo-n" id="poSFName">—</div><div class="finfo-m" id="poSFMeta">—</div></div><button class="mini" onclick="poSClear()">換檔</button></div>
       <div id="poSThumbGrid" class="pgtgrid"></div>
-    </div>
+      </div>
   </div>
   <aside class="sidebar">
-    <div id="poMSB">
-      <div class="ss"><h3>合併設定</h3>
-        <div class="sr"><div><div class="sl">輸出檔名</div></div><input class="ti" id="poMName" value="merged" style="width:114px;"></div>
+      <div id="poMSB">
+      <div class="ss"><h3>輸出</h3>
+        <div class="sr"><div><div class="sl">檔名</div></div><input class="ti nm" id="poMName" value="merged"></div>
       </div>
-      <div class="ss"><h3>統計</h3>
-        <div class="sg">
-          <div class="sb2"><div class="v" id="poms1">0</div><div class="l">PDF 數</div></div>
-          <div class="sb2"><div class="v" id="poms2">0</div><div class="l">總頁數</div></div>
-        </div>
+      <div class="ss st"><div class="sg"><div class="sb2"><span class="v" id="poms1">0</span><span class="l">份</span></div><div class="sb2"><span class="v" id="poms2">0</span><span class="l">頁</span></div></div></div>
+      <div class="bgc"><button class="btn btn-p" id="poMCvt" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>合併</button><button class="btn btn-s" id="poMClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
       </div>
-      <div class="bgc">
-        <button class="btn btn-p" id="poMCvt" disabled><i data-lucide="layers" style="width:13px;height:13px;"></i> 合併輸出</button>
-        <button class="btn btn-s" id="poMClr" disabled><i data-lucide="trash-2" style="width:12px;height:12px;"></i> 清除全部</button>
+      <div id="poSSB" style="display:none;">
+      <div class="ss"><h3>拆法</h3>
+        <div class="sr"><div><div class="sl">方式</div></div><select class="cs" id="poSMode"><option value="all">每頁一份</option><option value="n">每幾頁一份</option><option value="range">指定範圍</option></select></div>
+        <div class="sr" id="poSNR" style="display:none;"><div><div class="sl">每份頁數</div></div><div class="nu"><input class="ti" type="number" id="poSN" value="2" min="1"><span>頁</span></div></div>
+        <div id="poSRR" style="display:none;"><label class="sl" for="poSRange">範圍</label><textarea class="rtarea" id="poSRange" placeholder="1-3, 4-6, 7"></textarea></div>
+        <div class="sr"><div><div class="sl">打包成 ZIP</div></div><label class="tg"><input type="checkbox" id="poSZip" checked><span class="tg-t"></span></label></div>
       </div>
-    </div>
-    <div id="poSSB" style="display:none;">
-      <div class="ss"><h3>拆分設定</h3>
-        <div class="sr"><div><div class="sl">拆分方式</div></div><select class="cs" id="poSMode"><option value="all">每頁獨立</option><option value="n">每 N 頁</option><option value="range">自訂範圍</option></select></div>
-        <div class="sr" id="poSNR" style="display:none;"><div><div class="sl">每組頁數</div></div><input class="ti" type="number" id="poSN" value="2" min="1" style="width:56px;"></div>
-        <div id="poSRR" style="display:none;"><div style="font-size:12px;font-weight:700;margin-bottom:6px;">頁面範圍 <span style="font-size:10px;color:var(--text3);font-weight:500;">例：1-3, 4-6, 7</span></div><textarea class="rtarea" id="poSRange" placeholder="1-3, 4-6, 7"></textarea></div>
-        <div class="sr" style="margin-top:10px;"><div><div class="sl">打包 ZIP</div></div><label class="tg"><input type="checkbox" id="poSZip" checked><div class="tg-t"></div></label></div>
+      <div class="ss st"><div class="sg"><div class="sb2"><span class="v" id="poss1">0</span><span class="l">頁</span></div><div class="sb2"><span class="l">輸出</span><span class="v" id="poss2">0</span></div></div></div>
+      <div class="bgc"><button class="btn btn-p" id="poSCvt" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></svg>拆分</button><button class="btn btn-s" id="poSClr" onclick="poSClear()"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
       </div>
-      <div class="ss"><h3>統計</h3>
-        <div class="sg">
-          <div class="sb2"><div class="v" id="poss1">0</div><div class="l">總頁數</div></div>
-          <div class="sb2"><div class="v" id="poss2">0</div><div class="l">預計輸出</div></div>
-        </div>
-      </div>
-      <div class="bgc">
-        <button class="btn btn-p" id="poSCvt" disabled><i data-lucide="scissors" style="width:13px;height:13px;"></i> 開始拆分</button>
-        <button class="btn btn-s" id="poSClr" onclick="poSClear()"><i data-lucide="trash-2" style="width:12px;height:12px;"></i> 清除</button>
-      </div>
-    </div>
   </aside>
 </div></div>
 
-<!-- ═══════════ PANEL: PDF 壓縮 ═══════════ -->
+<!-- ═══════════ PDF 壓縮 ═══════════ -->
 <div class="tab-panel" id="panel-pdfcmp"><div class="tool-layout">
   <div class="drop-area">
-    <div class="drop-zone" id="pcDZ">
-      <span class="drop-icon"><i data-lucide="minimize-2" style="width:48px;height:48px;stroke-width:1.3;"></i></span>
-      <h2>拖曳 PDF 至此</h2>
-      <p>支援批量匯入掃描型 PDF，或點擊選取 <strong>PDF 檔案</strong></p>
-      <button class="drop-btn" onclick="document.getElementById('pcFI').click();event.stopPropagation()">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg> 選擇檔案
-      </button>
-      <input type="file" id="pcFI" accept=".pdf" multiple>
-    </div>
-    <div id="pcGrid" class="fgrid" style="display:none;"></div>
-    <div class="chain-banner" id="chain-pdfcmp"></div>
+      <h2 class="tool-h">PDF 壓縮</h2>
+      <div class="drop-zone" id="pcDZ">
+        <span class="drop-icon"><svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 15 6 6m-6-6v4.8m0-4.8h4.8"/><path d="M9 19.8V15m0 0H4.2M9 15l-6 6"/><path d="M15 4.2V9m0 0h4.8M15 9l6-6"/><path d="M9 4.2V9m0 0H4.2M9 9 3 3"/></svg></span>
+        <h2>把 PDF 拖到這裡</h2>
+        <button class="drop-btn" onclick="document.getElementById('pcFI').click();event.stopPropagation()">選擇檔案</button>
+        <p>可以一次放多個，檔案不會上傳</p>
+        <input type="file" id="pcFI" accept=".pdf" multiple>
+      </div>
+      <div id="pcGrid" class="fgrid" style="display:none;"></div>
+      <div class="chain-banner" id="chain-pdfcmp"></div>
   </div>
   <aside class="sidebar">
-    <div class="ss"><h3>壓縮設定</h3>
-      <div class="sr"><div><div class="sl">JPEG 品質</div><div class="sb">建議 80–90</div></div><div class="sw"><input type="range" class="cr" id="pcQual" min="50" max="98" step="2" value="82"><span class="rv" id="pcQualV">82</span></div></div>
-      <div class="sr"><div><div class="sl">色彩模式</div></div>
-        <select class="cs" id="pcColor">
-          <option value="auto" selected>自動偵測（推薦）</option>
-          <option value="color">全彩</option>
-          <option value="gray">強制灰階</option>
-        </select>
+      <div class="ss"><h3>輸出</h3>
+        <div class="sr"><div><div class="sl">畫質</div></div><div class="sw"><input type="range" class="cr" id="pcQual" min="50" max="98" step="2" value="82"><span class="rv" id="pcQualV">82</span></div></div>
+        <div class="sr"><div><div class="sl">顏色</div></div><select class="cs" id="pcColor"><option value="auto" selected>自動判斷</option><option value="color">彩色</option><option value="gray">灰階</option></select></div>
+        <div class="sr"><div><div class="sl">最長邊</div><div class="sb">越大越清楚</div></div><select class="cs" id="pcMaxPx"><option value="2000">2000 px</option><option value="1500">1500 px</option><option value="1200" selected>1200 px</option><option value="900">900 px</option><option value="0">不限（300 DPI）</option></select></div>
+        <div class="sr"><div><div class="sl">補白底</div><div class="sb">避免透明底變黑</div></div><label class="tg"><input type="checkbox" id="pcWhite" checked><span class="tg-t"></span></label></div>
+        <p class="note">每頁會變成圖片，之後不能選取或搜尋文字。</p>
       </div>
-      <div class="sr"><div><div class="sl">最大解析度</div><div class="sb">限制最長邊像素數</div></div>
-        <select class="cs" id="pcMaxPx">
-          <option value="2000">2000px（高清）</option>
-          <option value="1500">1500px</option>
-          <option value="1200" selected>1200px（推薦）</option>
-          <option value="900">900px（輕量）</option>
-          <option value="0">不限制（最高 300 DPI）</option>
-        </select>
-      </div>
-      <div class="sr"><div><div class="sl">白色背景</div><div class="sb">防止透明底變黑</div></div><label class="tg"><input type="checkbox" id="pcWhite" checked><div class="tg-t"></div></label></div>
-    </div>
-    <div class="ss">
-      <h3>統計</h3>
-      <div class="sg">
-        <div class="sb2"><div class="v" id="pcs1">0</div><div class="l">PDF 數</div></div>
-        <div class="sb2"><div class="v" id="pcs2">0</div><div class="l">總頁數</div></div>
-        <div class="sb2"><div class="v" id="pcs3">—</div><div class="l">原始大小</div></div>
-        <div class="sb2"><div class="v" id="pcs4" style="color:var(--success);font-size:13px;">壓完後顯示</div><div class="l">壓縮率</div></div>
-      </div>
-      <div class="pw" id="pcPW" style="display:none;margin-top:10px;"><div class="pl"><span id="pcPT">壓縮中...</span><span id="pcPP">0%</span></div><div class="pt"><div class="pf" id="pcPF"></div></div></div>
-    </div>
-    <div class="ss" style="flex:1;">
-      <h3>使用說明</h3>
-      <div style="background:var(--cream);border:1px solid var(--border2);border-radius:var(--rs);padding:11px 13px;">
-        <div style="font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.18em;color:var(--gold);margin-bottom:7px;">適用情境</div>
-        <div style="font-size:11px;line-height:1.9;color:var(--text2);font-family:'Noto Sans TC',sans-serif;">• 掃描儀輸出的全彩 PDF<br>• 含大量圖片的文件<br>• 需 email 或上傳但太大</div>
-        <div style="font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.18em;color:var(--gold);margin-top:10px;margin-bottom:7px;">原理說明</div>
-        <div style="font-size:11px;line-height:1.9;color:var(--text3);font-family:'Noto Sans TC',sans-serif;">把每頁重新存成 JPEG 圖片，掃描 PDF 通常可縮小 <strong style="color:var(--navy);">50–80%</strong>。文字會變成圖片，之後不能選取或搜尋；小字看不清楚時，把最大解析度調高。</div>
-      </div>
-    </div>
-    <div class="bgc">
-      <button class="btn btn-p" id="pcCvt" disabled><i data-lucide="archive" style="width:13px;height:13px;"></i> 開始壓縮</button>
-      <button class="btn btn-s" id="pcClr" disabled><i data-lucide="trash-2" style="width:12px;height:12px;"></i> 清除全部</button>
-    </div>
+      <div class="ss st"><div class="sg"><div class="sb2"><span class="v" id="pcs1">0</span><span class="l">份</span></div><div class="sb2"><span class="v" id="pcs2">0</span><span class="l">頁</span></div><div class="sb2"><span class="l">原本</span><span class="v" id="pcs3">—</span></div><div class="sb2 save"><span class="l">縮小</span><span class="v" id="pcs4">—</span></div></div><div class="pw" id="pcPW" style="display:none;"><div class="pl"><span id="pcPT">處理中…</span><span id="pcPP">0%</span></div><div class="pt"><div class="pf" id="pcPF"></div></div></div></div>
+      <div class="bgc"><button class="btn btn-p" id="pcCvt" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>開始壓縮</button><button class="btn btn-s" id="pcClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
   </aside>
 </div></div>
-<script src="../js/core.js?v=20261224b"></script>
+<script src="../js/core.js?v=20261225a"></script>
 
-<!-- ═══════════ PANEL: 混合合併 PDF ═══════════ -->
+<!-- ═══════════ 混合合併 ═══════════ -->
 <div class="tab-panel active" id="panel-pdfmix"><div class="tool-layout">
   <div class="drop-area">
-    <div class="drop-zone" id="mxDZ" style="padding:30px;">
-      <span class="drop-icon"><i data-lucide="file-plus-2" style="width:44px;height:44px;stroke-width:1.3;"></i></span>
-      <h2>拖曳 PDF 或圖片至此</h2>
-      <p>支援 <strong>PDF、JPG、PNG、WebP</strong> 混合匯入，可自由排序後合併成一份 PDF</p>
-      <button class="drop-btn" onclick="document.getElementById('mxFI').click();event.stopPropagation()">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg> 選擇檔案
-      </button>
-      <input type="file" id="mxFI" accept=".pdf,image/jpeg,image/png,image/webp,image/gif" multiple>
-    </div>
-    <div id="mxAddBar" style="display:none;align-items:center;gap:10px;background:var(--warm-white);border:1px dashed var(--border);border-radius:var(--rs);padding:10px 16px;cursor:pointer;transition:all .2s;" onclick="mxFI.click()" ondragover="event.preventDefault();this.style.borderColor='var(--gold-mid)'" ondragleave="this.style.borderColor='var(--border)'" ondrop="this.style.borderColor='var(--border)';event.preventDefault();mxHF([...event.dataTransfer.files].filter(f=>f.type.startsWith('image/')||f.name.toLowerCase().endsWith('.pdf')))">
-      <span><i data-lucide="plus-circle" style="width:22px;height:22px;color:var(--navy-mid);"></i></span>
-      <div>
-        <div style="font-size:12px;font-weight:700;color:var(--navy);">繼續新增檔案</div>
-        <div style="font-size:11px;color:var(--text3);font-family:'Noto Sans TC',sans-serif;">拖曳或點擊，可從不同資料夾多次匯入</div>
+      <h1 class="tool-h">Combine PDF &amp; Images into One PDF</h1>
+      <div class="drop-zone" id="mxDZ">
+        <span class="drop-icon"><svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M3 15h6"/><path d="M6 12v6"/></svg></span>
+        <h2>把 PDF 和圖片拖到這裡</h2>
+        <button class="drop-btn" onclick="document.getElementById('mxFI').click();event.stopPropagation()">選擇檔案</button>
+        <p>可以一次放多個，檔案不會上傳</p>
+        <input type="file" id="mxFI" accept=".pdf,image/jpeg,image/png,image/webp,image/gif" multiple>
       </div>
-    </div>
-    <div id="mxList" style="display:none;flex-direction:column;gap:5px;"></div>
+      <button type="button" id="mxAddBar" class="add-bar" style="display:none;" onclick="mxFI.click()" ondragover="event.preventDefault()" ondrop="event.preventDefault();mxHF([...event.dataTransfer.files].filter(f=>f.type.startsWith('image/')||f.name.toLowerCase().endsWith('.pdf')))"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>繼續加檔案</button>
+      <div id="mxList" class="mx-list" style="display:none;"></div>
   </div>
-
   <aside class="sidebar">
-    <div class="ss"><h3>合併設定</h3>
-      <div class="sr"><div><div class="sl">輸出檔名</div></div><input class="ti" id="mxName" value="merged" style="width:112px;"></div>
-      <div class="sr"><div><div class="sl">圖片頁面尺寸</div><div class="sb">圖片轉為 PDF 頁時</div></div>
-        <select class="cs" id="mxPgSz">
-          <option value="a4">A4（210×297mm）</option>
-          <option value="letter">Letter（8.5×11吋）</option>
-          <option value="fit">符合圖片原始尺寸</option>
-        </select>
+      <div class="ss"><h3>輸出</h3>
+        <div class="sr"><div><div class="sl">檔名</div></div><input class="ti nm" id="mxName" value="merged"></div>
       </div>
-      <div class="sr"><div><div class="sl">圖片對齊</div></div>
-        <select class="cs" id="mxAlign">
-          <option value="center">置中</option>
-          <option value="fill">填滿（裁切）</option>
-          <option value="contain">等比縮放</option>
-        </select>
+      <div class="ss"><h3>圖片頁</h3>
+        <div class="sr"><div><div class="sl">紙張</div></div><select class="cs" id="mxPgSz"><option value="a4">A4</option><option value="letter">Letter</option><option value="fit">跟圖片一樣大</option></select></div>
+        <div class="sr"><div><div class="sl">擺放</div></div><select class="cs" id="mxAlign"><option value="center">置中</option><option value="fill">填滿（會裁切）</option><option value="contain">等比例縮放</option></select></div>
+        <div class="sr"><div><div class="sl">背景色</div></div><input type="color" class="co" id="mxBg" value="#ffffff"></div>
       </div>
-      <div class="sr"><div><div class="sl">圖片背景色</div></div><input type="color" id="mxBg" value="#ffffff" style="width:34px;height:26px;border:1px solid var(--border);border-radius:3px;cursor:pointer;padding:2px;background:var(--cream);"></div>
-    </div>
-    <div class="ss"><h3>統計</h3>
-      <div class="sg">
-        <div class="sb2"><div class="v" id="mxs1">0</div><div class="l">項目數</div></div>
-        <div class="sb2"><div class="v" id="mxs2">0</div><div class="l">預估頁數</div></div>
-      </div>
-      <div class="pw" id="mxPW" style="display:none;margin-top:10px;">
-        <div class="pl"><span id="mxPT">處理中...</span><span id="mxPP">0%</span></div>
-        <div class="pt"><div class="pf" id="mxPF"></div></div>
-      </div>
-    </div>
-    <div class="ss" style="flex:1;">
-      <h3>排序說明</h3>
-      <div style="background:var(--cream);border:1px solid var(--border2);border-radius:var(--rs);padding:11px 13px;">
-        <div style="font-size:11px;line-height:1.9;color:var(--text3);font-family:'Noto Sans TC',sans-serif;">
-          • 拖曳 <strong style="color:var(--text);">⠿</strong> 圖示可重新排序<br>
-          • ▲▼ 按鈕微調位置<br>
-          • PDF 檔案會帶入全部頁面<br>
-          • 圖片各自成為一頁
-        </div>
-      </div>
-    </div>
-    <div class="bgc">
-      <button class="btn btn-p" id="mxCvt" disabled><i data-lucide="file-plus-2" style="width:13px;height:13px;"></i> 合併輸出 PDF</button>
-      <button class="btn btn-s" id="mxClr" disabled><i data-lucide="trash-2" style="width:12px;height:12px;"></i> 清除全部</button>
-    </div>
+      <div class="ss st"><div class="sg"><div class="sb2"><span class="v" id="mxs1">0</span><span class="l">個檔案</span></div><div class="sb2"><span class="v" id="mxs2">0</span><span class="l">頁</span></div></div><div class="pw" id="mxPW" style="display:none;"><div class="pl"><span id="mxPT">處理中…</span><span id="mxPP">0%</span></div><div class="pt"><div class="pf" id="mxPF"></div></div></div></div>
+      <div class="bgc"><button class="btn btn-p" id="mxCvt" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M3 15h6"/><path d="M6 12v6"/></svg>合併成 PDF</button><button class="btn btn-s" id="mxClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
   </aside>
 </div></div>
 
-<style>
-/* Mixed merge list items */
-.mx-item{display:grid;grid-template-columns:22px 52px 1fr auto auto auto;align-items:center;gap:9px;background:var(--warm-white);border:1px solid var(--border);padding:9px 12px;border-radius:var(--rs);animation:slideIn .2s;transition:border-color .2s;cursor:default;user-select:none;}
-.mx-item.dragging{opacity:.4;border-color:var(--gold-mid);background:var(--gold-tint);}
-.mx-item.drag-over{border-top:2px solid var(--gold-mid);}
-.mx-drag{cursor:grab;font-size:15px;color:var(--text3);line-height:1;display:flex;align-items:center;justify-content:center;width:22px;}
-.mx-drag:active{cursor:grabbing;}
-.mx-thumb{width:52px;height:68px;border-radius:2px;overflow:hidden;background:var(--cream);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-.mx-thumb img,.mx-thumb canvas{width:100%;height:100%;object-fit:cover;}
-.mx-info{min-width:0;}
-.mx-name{font-size:12px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:2px;}
-.mx-meta{font-size:10px;font-family:var(--mono);color:var(--text3);}
-.mx-type{font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;padding:2px 6px;border-radius:2px;white-space:nowrap;}
-.mx-type.pdf{background:var(--navy-bg);color:var(--navy-mid);}
-.mx-type.img{background:rgba(58,138,98,.1);color:var(--success);}
-
-/* ── PDF page manager ── */
-.pm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:12px;}
-.pm-tile{position:relative;border:1.5px solid var(--border);border-radius:8px;background:var(--warm-white);overflow:hidden;user-select:none;transition:border-color .15s,box-shadow .15s,opacity .15s;cursor:grab;}
-.pm-tile:active{cursor:grabbing;}
-.pm-tile.dragging{opacity:.4;border-color:var(--gold-mid);}
-.pm-tile.drag-over{border-color:var(--gold-mid);box-shadow:0 0 0 2px var(--gold-tint);}
-.pm-tile.del{opacity:.45;filter:grayscale(.6);}
-.pm-canvas{height:132px;display:flex;align-items:center;justify-content:center;background:var(--cream);padding:8px;}
-.pm-canvas canvas,.pm-canvas img{max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 1px 5px rgba(30,53,84,.16);background:#fff;}
-.pm-canvas.blank{background:repeating-conic-gradient(var(--cream2) 0% 25%,var(--cream) 0% 50%) 50% / 16px 16px;}
-.pm-canvas.blank .pm-blanksheet{width:64%;height:88%;background:#fff;border:1px dashed var(--border);border-radius:2px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 5px rgba(30,53,84,.12);}
-.pm-canvas.blank .pm-blanksheet span{font-size:10px;font-weight:700;color:var(--text3);font-family:var(--sans);}
-.pm-badge{position:absolute;top:6px;left:6px;background:rgba(30,53,84,.92);color:#fff;font-family:var(--mono);font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;line-height:1.4;pointer-events:none;}
-.pm-badge.del{background:rgba(176,48,32,.9);}
-.pm-badge.blank{background:rgba(201,150,10,.95);}
-.pm-rot{position:absolute;top:6px;right:6px;background:var(--gold-mid);color:var(--navy);font-family:var(--mono);font-size:9px;font-weight:800;padding:2px 6px;border-radius:10px;pointer-events:none;}
-.pm-bar{display:flex;align-items:center;justify-content:space-between;gap:1px;padding:5px 4px;border-top:1px solid var(--border2);background:var(--cream2);}
-.pm-bar button{flex:1;display:flex;align-items:center;justify-content:center;background:transparent;border:none;border-radius:4px;padding:4px 0;cursor:pointer;color:var(--text2);transition:background .15s,color .15s;}
-.pm-bar button:hover{background:var(--navy-bg);color:var(--navy);}
-.pm-bar button.rm:hover{background:var(--danger-bg);color:var(--danger);}
-.pm-bar button.rst:hover{background:var(--success-bg);color:var(--success);}
-.pm-bar button:disabled{opacity:.25;cursor:not-allowed;background:transparent;color:var(--text2);}
-.pm-bar button svg{width:13px;height:13px;}
-.pm-loading{grid-column:1/-1;text-align:center;font-size:12px;color:var(--text3);font-weight:600;padding:14px;font-family:var(--sans);}
-</style>
-
-<!-- ═══════════ PANEL: PDF 頁面管理 ═══════════ -->
+<!-- ═══════════ 頁面管理 ═══════════ -->
 <div class="tab-panel" id="panel-pageman"><div class="tool-layout">
   <div class="drop-area">
-    <div class="drop-zone" id="pmDZ">
-      <span class="drop-icon"><i data-lucide="file-cog" style="width:44px;height:44px;stroke-width:1.3;"></i></span>
-      <h2>拖曳一個 PDF 至此</h2>
-      <p>載入後可 <strong>旋轉、刪除、重新排序、插入空白頁</strong>，再輸出新的 PDF</p>
-      <button class="drop-btn" onclick="document.getElementById('pmFI').click();event.stopPropagation()">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg> 選擇檔案
-      </button>
-      <input type="file" id="pmFI" accept=".pdf">
-    </div>
-    <div id="pmInfo" style="display:none;align-items:center;justify-content:space-between;background:var(--warm-white);border:1px solid var(--border);border-radius:var(--rs);padding:11px 16px;">
-      <div style="min-width:0;"><div style="font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" id="pmFName">—</div><div style="font-size:11px;font-family:var(--mono);color:var(--text3);margin-top:2px;" id="pmFMeta">—</div></div>
-      <button class="btn btn-s" style="width:auto;padding:6px 12px;font-size:10px;flex-shrink:0;margin-left:10px;" onclick="pmClearAll()">換檔</button>
-    </div>
-    <div id="pmGrid" class="pm-grid" style="margin-top:12px;"></div>
-    <div class="chain-banner" id="chain-pageman"></div>
+      <h2 class="tool-h">頁面管理</h2>
+      <div class="drop-zone" id="pmDZ">
+        <span class="drop-icon"><svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg></span>
+        <h2>把 PDF 拖到這裡</h2>
+        <button class="drop-btn" onclick="document.getElementById('pmFI').click();event.stopPropagation()">選擇檔案</button>
+        <p>一次一份，檔案不會上傳</p>
+        <input type="file" id="pmFI" accept=".pdf">
+      </div>
+      <div class="finfo" id="pmInfo" style="display:none;"><div><div class="finfo-n" id="pmFName">—</div><div class="finfo-m" id="pmFMeta">—</div></div><button class="mini" onclick="pmClearAll()">換檔</button></div>
+      <div id="pmGrid" class="pm-grid"></div>
+      <div class="chain-banner" id="chain-pageman"></div>
   </div>
   <aside class="sidebar">
-    <div class="ss"><h3>輸出設定</h3>
-      <div class="sr"><div><div class="sl">輸出檔名</div></div><input class="ti" id="pmName" value="edited" style="width:114px;"></div>
-    </div>
-    <div class="ss"><h3>批次操作</h3>
-      <div style="display:flex;gap:6px;flex-wrap:wrap;">
-        <button class="btn btn-s" style="flex:1;min-width:64px;padding:8px 6px;font-size:11px;" id="pmRotAllL" disabled><i data-lucide="rotate-ccw" style="width:12px;height:12px;"></i> 全部左轉</button>
-        <button class="btn btn-s" style="flex:1;min-width:64px;padding:8px 6px;font-size:11px;" id="pmRotAllR" disabled><i data-lucide="rotate-cw" style="width:12px;height:12px;"></i> 全部右轉</button>
+      <div class="ss"><h3>輸出</h3>
+        <div class="sr"><div><div class="sl">檔名</div></div><input class="ti nm" id="pmName" value="edited"></div>
       </div>
-      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:6px;">
-        <button class="btn btn-s" style="flex:1;min-width:64px;padding:8px 6px;font-size:11px;" id="pmAppendBlank" disabled><i data-lucide="plus-square" style="width:12px;height:12px;"></i> 加空白頁</button>
-        <button class="btn btn-s" style="flex:1;min-width:64px;padding:8px 6px;font-size:11px;" id="pmReset" disabled><i data-lucide="undo-2" style="width:12px;height:12px;"></i> 還原變更</button>
+      <div class="ss"><h3>全部頁面</h3>
+        <div class="quad"><button class="btn btn-s" id="pmRotAllL" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>左轉</button><button class="btn btn-s" id="pmRotAllR" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>右轉</button><button class="btn btn-s" id="pmAppendBlank" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M8 12h8"/><path d="M12 8v8"/></svg>加空白頁</button><button class="btn btn-s" id="pmReset" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5v0a5.5 5.5 0 0 1-5.5 5.5H11"/></svg>還原</button></div>
+        <p class="note">拖曳縮圖可以換順序。</p>
       </div>
-    </div>
-    <div class="ss"><h3>統計</h3>
-      <div class="sg">
-        <div class="sb2"><div class="v" id="pms1">0</div><div class="l">原始頁</div></div>
-        <div class="sb2"><div class="v" id="pms2">0</div><div class="l">輸出頁</div></div>
-        <div class="sb2"><div class="v" id="pms3">0</div><div class="l">已旋轉</div></div>
-        <div class="sb2"><div class="v" id="pms4">0</div><div class="l">已刪除</div></div>
-      </div>
-      <div class="pw" id="pmPW" style="display:none;margin-top:10px;"><div class="pl"><span id="pmPT">輸出中...</span><span id="pmPP">0%</span></div><div class="pt"><div class="pf" id="pmPF"></div></div></div>
-    </div>
-    <div class="ss" style="flex:1;">
-      <h3>操作說明</h3>
-      <div style="background:var(--cream);border:1px solid var(--border2);border-radius:var(--rs);padding:11px 13px;">
-        <div style="font-size:11px;line-height:1.95;color:var(--text3);font-family:'Noto Sans TC',sans-serif;">
-          • 拖曳縮圖可重新排序<br>
-          • <strong style="color:var(--text);">⟲ ⟳</strong> 旋轉單頁<br>
-          • <strong style="color:var(--text);">＋</strong> 在該頁後插入空白頁<br>
-          • <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1px;"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></svg> 刪除／還原該頁<br>
-          • 全部在本機處理，不上傳
-        </div>
-      </div>
-    </div>
-    <div class="bgc">
-      <button class="btn btn-p" id="pmExport" disabled><i data-lucide="download" style="width:13px;height:13px;"></i> 輸出 PDF</button>
-      <button class="btn btn-s" id="pmClr" disabled><i data-lucide="trash-2" style="width:12px;height:12px;"></i> 清除全部</button>
-    </div>
+      <div class="ss st"><div class="sg"><div class="sb2"><span class="l">原本</span><span class="v" id="pms1">0</span></div><div class="sb2"><span class="l">輸出</span><span class="v" id="pms2">0</span></div><div class="sb2"><span class="l">旋轉</span><span class="v" id="pms3">0</span></div><div class="sb2"><span class="l">刪除</span><span class="v" id="pms4">0</span></div></div><div class="pw" id="pmPW" style="display:none;"><div class="pl"><span id="pmPT">處理中…</span><span id="pmPP">0%</span></div><div class="pt"><div class="pf" id="pmPF"></div></div></div></div>
+      <div class="bgc"><button class="btn btn-p" id="pmExport" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>輸出 PDF</button><button class="btn btn-s" id="pmClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
   </aside>
 </div></div>
+<script src="../js/tool-pageman.js?v=20261225a"></script>
 
-<script src="../js/tool-pageman.js?v=20261224b"></script>
-
-<style>
-/* ── PDF watermark ── */
-.wm-prevwrap{display:flex;align-items:center;justify-content:center;background:var(--cream);border:1px solid var(--border);border-radius:var(--rs);padding:16px;min-height:220px;}
-.wm-prevwrap canvas{max-width:100%;max-height:440px;box-shadow:0 3px 14px rgba(30,53,84,.16);background:#fff;}
-.wm-prev-empty{font-size:12px;color:var(--text3);font-weight:600;font-family:var(--sans);}
-.wm-seg{display:flex;gap:0;background:var(--cream);border:1px solid var(--border);border-radius:var(--rs);padding:3px;}
-.wm-seg button{flex:1;border:none;background:transparent;padding:6px 8px;border-radius:5px;font-family:var(--sans);font-size:11.5px;font-weight:700;color:var(--text3);cursor:pointer;transition:all .15s;display:flex;align-items:center;justify-content:center;gap:5px;}
-.wm-seg button.active{background:#fff;color:var(--navy);box-shadow:0 1px 4px rgba(30,53,84,.12);}
-.wm-seg button svg{width:13px;height:13px;}
-.wm-posgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;width:84px;}
-.wm-posgrid button{aspect-ratio:1;border:1px solid var(--border);background:var(--cream);border-radius:4px;cursor:pointer;padding:0;transition:all .15s;position:relative;}
-.wm-posgrid button::after{content:'';position:absolute;inset:34%;border-radius:50%;background:var(--text3);opacity:.35;}
-.wm-posgrid button:hover{border-color:var(--gold-mid);}
-.wm-posgrid button.active{border-color:var(--gold-mid);background:var(--gold-tint);}
-.wm-posgrid button.active::after{background:var(--gold);opacity:1;}
-</style>
-
-<!-- ═══════════ PANEL: PDF 浮水印 ═══════════ -->
+<!-- ═══════════ PDF 浮水印 ═══════════ -->
 <div class="tab-panel" id="panel-pdfwm"><div class="tool-layout">
   <div class="drop-area">
-    <div class="drop-zone" id="wmDZ">
-      <span class="drop-icon"><i data-lucide="stamp" style="width:44px;height:44px;stroke-width:1.3;"></i></span>
-      <h2>拖曳一個 PDF 至此</h2>
-      <p>加上 <strong>文字或圖片浮水印</strong>，支援中文、平鋪、透明度與旋轉</p>
-      <button class="drop-btn" onclick="document.getElementById('wmFI').click();event.stopPropagation()">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg> 選擇檔案
-      </button>
-      <input type="file" id="wmFI" accept=".pdf">
-    </div>
-    <div id="wmInfo" style="display:none;align-items:center;justify-content:space-between;background:var(--warm-white);border:1px solid var(--border);border-radius:var(--rs);padding:11px 16px;">
-      <div style="min-width:0;"><div style="font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" id="wmFName">—</div><div style="font-size:11px;font-family:var(--mono);color:var(--text3);margin-top:2px;" id="wmFMeta">—</div></div>
-      <button class="btn btn-s" style="width:auto;padding:6px 12px;font-size:10px;flex-shrink:0;margin-left:10px;" onclick="wmClearAll()">換檔</button>
-    </div>
-    <div class="wm-prevwrap" id="wmPrevWrap" style="display:none;margin-top:12px;"><div class="wm-prev-empty" id="wmPrevEmpty">預覽載入中…</div></div>
-    <div class="chain-banner" id="chain-pdfwm"></div>
+      <h2 class="tool-h">PDF 浮水印</h2>
+      <div class="drop-zone" id="wmDZ">
+        <span class="drop-icon"><svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></svg></span>
+        <h2>把 PDF 拖到這裡</h2>
+        <button class="drop-btn" onclick="document.getElementById('wmFI').click();event.stopPropagation()">選擇檔案</button>
+        <p>一次一份，檔案不會上傳</p>
+        <input type="file" id="wmFI" accept=".pdf">
+      </div>
+      <div class="finfo" id="wmInfo" style="display:none;"><div><div class="finfo-n" id="wmFName">—</div><div class="finfo-m" id="wmFMeta">—</div></div><button class="mini" onclick="wmClearAll()">換檔</button></div>
+      <div class="wm-prevwrap" id="wmPrevWrap" style="display:none;"><div class="wm-prev-empty" id="wmPrevEmpty">預覽載入中…</div></div>
+      <div class="chain-banner" id="chain-pdfwm"></div>
   </div>
   <aside class="sidebar">
-    <div class="ss"><h3>浮水印類型</h3>
-      <div class="wm-seg" id="wmSeg">
-        <button class="active" data-t="text" onclick="wmSetType('text')"><i data-lucide="type" style="width:13px;height:13px;"></i> 文字</button>
-        <button data-t="image" onclick="wmSetType('image')"><i data-lucide="image" style="width:13px;height:13px;"></i> 圖片</button>
-      </div>
-    </div>
-    <div class="ss" id="wmTextBox"><h3>文字設定</h3>
-      <div class="sr"><div><div class="sl">浮水印文字</div></div><input class="ti" id="wmText" value="機密" style="width:120px;"></div>
-      <div class="sr"><div><div class="sl">字級</div></div><div class="sw"><input type="range" class="cr" id="wmSize" min="12" max="160" step="2" value="52"><span class="rv" id="wmSizeV">52</span></div></div>
-      <div class="sr"><div><div class="sl">顏色</div></div><input type="color" id="wmColor" value="#B03020" style="width:34px;height:26px;border:1px solid var(--border);border-radius:3px;cursor:pointer;padding:2px;background:var(--cream);"></div>
-    </div>
-    <div class="ss" id="wmImgBox" style="display:none;"><h3>圖片設定</h3>
-      <button class="btn btn-s" id="wmImgPick" style="width:100%;"><i data-lucide="upload" style="width:12px;height:12px;"></i> 選擇圖片</button>
-      <input type="file" id="wmImgFI" accept="image/*" style="display:none;">
-      <div class="sr" style="margin-top:8px;"><div><div class="sl">縮放</div></div><div class="sw"><input type="range" class="cr" id="wmImgScale" min="10" max="150" step="5" value="50"><span class="rv" id="wmImgScaleV">50%</span></div></div>
-      <div style="font-size:11px;color:var(--text3);margin-top:6px;font-family:'Noto Sans TC',sans-serif;" id="wmImgName">尚未選擇圖片</div>
-    </div>
-    <div class="ss"><h3>外觀</h3>
-      <div class="sr"><div><div class="sl">透明度</div></div><div class="sw"><input type="range" class="cr" id="wmOpacity" min="5" max="100" step="5" value="30"><span class="rv" id="wmOpacityV">30%</span></div></div>
-      <div class="sr"><div><div class="sl">旋轉</div></div><div class="sw"><input type="range" class="cr" id="wmRot" min="-90" max="90" step="5" value="-30"><span class="rv" id="wmRotV">-30°</span></div></div>
-      <div class="sr"><div><div class="sl">版面</div></div>
-        <div class="wm-seg" style="width:150px;" id="wmLayoutSeg">
-          <button class="active" data-l="tile" onclick="wmSetLayout('tile')">平鋪</button>
-          <button data-l="single" onclick="wmSetLayout('single')">單一</button>
+      <div class="ss"><h3>浮水印</h3>
+        <div class="wm-seg" id="wmSeg"><button class="active" data-t="text" onclick="wmSetType('text')"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" x2="15" y1="20" y2="20"/><line x1="12" x2="12" y1="4" y2="20"/></svg>文字</button><button data-t="image" onclick="wmSetType('image')"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>圖片</button></div>
+        <div id="wmTextBox">
+        <div class="sr"><div><div class="sl">文字</div></div><input class="ti nm" id="wmText" value="機密"></div>
+        <div class="sr"><div><div class="sl">字級</div></div><div class="sw"><input type="range" class="cr" id="wmSize" min="12" max="160" step="2" value="52"><span class="rv" id="wmSizeV">52</span></div></div>
+        <div class="sr"><div><div class="sl">顏色</div></div><input type="color" class="co" id="wmColor" value="#B03020"></div>
+        </div>
+        <div id="wmImgBox" style="display:none;">
+        <button class="btn btn-s" id="wmImgPick"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></svg>選擇圖片</button>
+        <input type="file" id="wmImgFI" accept="image/*" hidden><div class="sb" id="wmImgName"></div>
+        <div class="sr"><div><div class="sl">大小</div></div><div class="sw"><input type="range" class="cr" id="wmImgScale" min="10" max="150" step="5" value="50"><span class="rv" id="wmImgScaleV">50%</span></div></div>
         </div>
       </div>
-      <div class="sr" id="wmPosRow" style="display:none;"><div><div class="sl">位置</div></div>
-        <div class="wm-posgrid" id="wmPosGrid">
-          <button data-p="tl" onclick="wmSetPos('tl')"></button><button data-p="tc" onclick="wmSetPos('tc')"></button><button data-p="tr" onclick="wmSetPos('tr')"></button>
-          <button data-p="ml" onclick="wmSetPos('ml')"></button><button class="active" data-p="mc" onclick="wmSetPos('mc')"></button><button data-p="mr" onclick="wmSetPos('mr')"></button>
-          <button data-p="bl" onclick="wmSetPos('bl')"></button><button data-p="bc" onclick="wmSetPos('bc')"></button><button data-p="br" onclick="wmSetPos('br')"></button>
-        </div>
+      <div class="ss"><h3>樣子</h3>
+        <div class="sr"><div><div class="sl">透明度</div></div><div class="sw"><input type="range" class="cr" id="wmOpacity" min="5" max="100" step="5" value="30"><span class="rv" id="wmOpacityV">30%</span></div></div>
+        <div class="sr"><div><div class="sl">旋轉</div></div><div class="sw"><input type="range" class="cr" id="wmRot" min="-90" max="90" step="5" value="-30"><span class="rv" id="wmRotV">-30°</span></div></div>
+        <div class="sr"><div><div class="sl">排法</div></div><div class="wm-seg" id="wmLayoutSeg"><button class="active" data-l="tile" onclick="wmSetLayout('tile')">鋪滿</button><button data-l="single" onclick="wmSetLayout('single')">一個</button></div></div>
+        <div class="sr" id="wmPosRow" style="display:none;"><div><div class="sl">位置</div></div><div class="wm-posgrid" id="wmPosGrid"><button data-p="tl" aria-label="左上" onclick="wmSetPos('tl')"></button><button data-p="tc" aria-label="上" onclick="wmSetPos('tc')"></button><button data-p="tr" aria-label="右上" onclick="wmSetPos('tr')"></button><button data-p="ml" aria-label="左" onclick="wmSetPos('ml')"></button><button class="active" data-p="mc" aria-label="中" onclick="wmSetPos('mc')"></button><button data-p="mr" aria-label="右" onclick="wmSetPos('mr')"></button><button data-p="bl" aria-label="左下" onclick="wmSetPos('bl')"></button><button data-p="bc" aria-label="下" onclick="wmSetPos('bc')"></button><button data-p="br" aria-label="右下" onclick="wmSetPos('br')"></button></div></div>
+        <div class="sr"><div><div class="sl">頁面</div></div><select class="cs" id="wmPageMode"><option value="all">全部</option><option value="range">指定範圍</option></select></div>
+        <div class="sr" id="wmRangeRow" style="display:none;"><div><div class="sl">範圍</div></div><input class="ti" id="wmRange" placeholder="1-3,5"></div>
       </div>
-    </div>
-    <div class="ss"><h3>套用範圍</h3>
-      <div class="sr"><div><div class="sl">頁面</div></div><select class="cs" id="wmPageMode"><option value="all">全部頁面</option><option value="range">自訂範圍</option></select></div>
-      <div class="sr" id="wmRangeRow" style="display:none;"><div><div class="sl">範圍</div><div class="sb">例：1-3,5</div></div><input class="ti" id="wmRange" placeholder="1-3" style="width:80px;"></div>
-    </div>
-    <div class="bgc">
-      <button class="btn btn-p" id="wmExport" disabled><i data-lucide="stamp" style="width:13px;height:13px;"></i> 套用並輸出</button>
-      <button class="btn btn-s" id="wmClr" disabled><i data-lucide="trash-2" style="width:12px;height:12px;"></i> 清除全部</button>
-    </div>
+      <div class="bgc"><button class="btn btn-p" id="wmExport" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>輸出 PDF</button><button class="btn btn-s" id="wmClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
   </aside>
 </div></div>
+<script src="../js/tool-watermark.js?v=20261225a"></script>
 
-<script src="../js/tool-watermark.js?v=20261224b"></script>
-
-<style>
-/* ── PDF annotate / sign / stamp editor ── */
-.ann-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:var(--warm-white);border:1px solid var(--border);border-radius:var(--rs);padding:8px;margin-bottom:10px;}
-.ann-tool{display:flex;align-items:center;gap:5px;padding:6px 10px;border:1px solid var(--border);background:var(--cream);border-radius:6px;font-family:var(--sans);font-size:11.5px;font-weight:700;color:var(--text2);cursor:pointer;transition:all .15s;}
-.ann-tool:hover{border-color:var(--gold-mid);}
-.ann-tool.active{background:var(--navy);color:#fff;border-color:var(--navy);}
-.ann-tool svg{width:14px;height:14px;}
-.ann-sep{width:1px;height:22px;background:var(--border);margin:0 3px;}
-.ann-nav{display:flex;align-items:center;gap:6px;margin-left:auto;}
-.ann-nav .ann-navbtn{width:28px;height:28px;display:flex;align-items:center;justify-content:center;border:1px solid var(--border);background:var(--cream);border-radius:6px;cursor:pointer;color:var(--text2);}
-.ann-nav .ann-navbtn:hover{border-color:var(--gold-mid);color:var(--navy);}
-.ann-nav .ann-navbtn:disabled{opacity:.35;cursor:not-allowed;}
-.ann-nav .ann-navbtn svg{width:14px;height:14px;}
-.ann-pglabel{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--text2);min-width:56px;text-align:center;}
-.ann-stage-wrap{overflow:auto;background:var(--cream2);border:1px solid var(--border);border-radius:var(--rs);padding:16px;display:flex;justify-content:center;align-items:flex-start;min-height:320px;max-height:72vh;}
-.ann-canvas-host{position:relative;box-shadow:0 4px 20px rgba(30,53,84,.22);background:#fff;flex-shrink:0;}
-.ann-canvas-host>canvas{display:block;}
-#annOverlay{position:absolute;top:0;left:0;touch-action:none;cursor:crosshair;}
-#annOverlay.tool-select{cursor:default;}
-.ann-textedit{position:absolute;z-index:20;border:1.5px solid var(--gold-mid);border-radius:2px;font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;line-height:1.25;padding:1px 3px;margin:0;background:rgba(255,255,255,.96);resize:none;outline:none;overflow:hidden;white-space:pre;color:#1a2535;}
-</style>
-
-<!-- ═══════════ PANEL: PDF 標註/簽名/圖章 ═══════════ -->
+<!-- ═══════════ 標註／簽名 ═══════════ -->
 <div class="tab-panel" id="panel-pdfann"><div class="tool-layout">
   <div class="drop-area">
-    <div class="drop-zone" id="annDZ">
-      <span class="drop-icon"><i data-lucide="pen-tool" style="width:44px;height:44px;stroke-width:1.3;"></i></span>
-      <h2>拖曳一個 PDF 至此</h2>
-      <p>在頁面上 <strong>打字填寫、手寫簽名、蓋圖章、畫框標註</strong>，再輸出</p>
-      <button class="drop-btn" onclick="document.getElementById('annFI').click();event.stopPropagation()">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg> 選擇檔案
-      </button>
-      <input type="file" id="annFI" accept=".pdf">
-    </div>
-    <div id="annStage" style="display:none;">
-      <div class="ann-toolbar">
-        <button class="ann-tool active" data-tool="select" onclick="anSetTool('select')"><i data-lucide="mouse-pointer-2"></i> 選取</button>
-        <button class="ann-tool" data-tool="text" onclick="anSetTool('text')"><i data-lucide="type"></i> 文字</button>
-        <button class="ann-tool" data-tool="draw" onclick="anSetTool('draw')"><i data-lucide="pen-line"></i> 簽名</button>
-        <button class="ann-tool" data-tool="image" onclick="document.getElementById('annImgFI').click()"><i data-lucide="image"></i> 圖章</button>
-        <button class="ann-tool" data-tool="rect" onclick="anSetTool('rect')"><i data-lucide="square"></i> 矩形</button>
-        <button class="ann-tool" data-tool="edittext" onclick="anSetTool('edittext')"><i data-lucide="replace"></i> 改字</button>
-        <input type="file" id="annImgFI" accept="image/*" style="display:none;">
-        <div class="ann-sep"></div>
-        <button class="ann-tool" onclick="anUndo()"><i data-lucide="undo-2"></i> 復原</button>
-        <button class="ann-tool" onclick="anDeleteSel()"><i data-lucide="trash"></i> 刪除選取</button>
-        <div class="ann-nav">
-          <button class="ann-navbtn" id="annPrev" onclick="anGoPage(anS.cur-1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>
-          <span class="ann-pglabel" id="annPgLabel">1 / 1</span>
-          <button class="ann-navbtn" id="annNext" onclick="anGoPage(anS.cur+1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>
-        </div>
+      <h2 class="tool-h">標註／簽名</h2>
+      <div class="drop-zone" id="annDZ">
+        <span class="drop-icon"><svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+        <h2>把 PDF 拖到這裡</h2>
+        <button class="drop-btn" onclick="document.getElementById('annFI').click();event.stopPropagation()">選擇檔案</button>
+        <p>一次一份，檔案不會上傳</p>
+        <input type="file" id="annFI" accept=".pdf">
       </div>
-      <div class="ann-stage-wrap">
-        <div class="ann-canvas-host" id="annHost">
-          <canvas id="annPageCanvas"></canvas>
-          <canvas id="annOverlay" class="tool-select"></canvas>
+      <div id="annStage" style="display:none;">
+        <div class="ann-toolbar">
+          <button class="ann-tool active" data-tool="select" onclick="anSetTool('select')"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 4 7.07 17 2.51-7.39L21 11.07z"/></svg>選取</button><button class="ann-tool" data-tool="text" onclick="anSetTool('text')"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" x2="15" y1="20" y2="20"/><line x1="12" x2="12" y1="4" y2="20"/></svg>文字</button><button class="ann-tool" data-tool="draw" onclick="anSetTool('draw')"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>簽名</button><button class="ann-tool" data-tool="image" onclick="document.getElementById('annImgFI').click()"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>圖章</button><button class="ann-tool" data-tool="rect" onclick="anSetTool('rect')"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/></svg>畫框</button><button class="ann-tool" data-tool="edittext" onclick="anSetTool('edittext')"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4c0-1.1.9-2 2-2"/><path d="M20 2c1.1 0 2 .9 2 2"/><path d="M22 8c0 1.1-.9 2-2 2"/><path d="M16 10c-1.1 0-2-.9-2-2"/><path d="m3 7 3 3 3-3"/><path d="M6 10V5c0-1.7 1.3-3 3-3h1"/><rect width="8" height="8" x="2" y="14" rx="2"/></svg>改字</button>
+          <input type="file" id="annImgFI" accept="image/*" hidden>
+          <span class="ann-sep"></span>
+          <button class="ann-tool" onclick="anUndo()"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5v0a5.5 5.5 0 0 1-5.5 5.5H11"/></svg>復原</button><button class="ann-tool" onclick="anDeleteSel()"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>刪除</button>
+          <div class="ann-nav"><button class="ann-navbtn" id="annPrev" aria-label="上一頁" onclick="anGoPage(anS.cur-1)"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><span class="ann-pglabel" id="annPgLabel">1 / 1</span><button class="ann-navbtn" id="annNext" aria-label="下一頁" onclick="anGoPage(anS.cur+1)"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></div>
         </div>
+        <div class="ann-hint">
+          <span data-for="select">拖曳可以移動，拉四個角可以縮放。</span>
+          <span data-for="text">點一下就能打字，按 Esc 完成。</span>
+          <span data-for="draw">按住拖曳，手寫簽名。</span>
+          <span data-for="rect">拖曳畫出框框。</span>
+          <span data-for="edittext">點原本的字就能改。底色不是白色時會看到補丁。</span>
+        </div>
+        <div class="ann-stage-wrap"><div class="ann-canvas-host" id="annHost"><canvas id="annPageCanvas"></canvas><canvas id="annOverlay" class="tool-select"></canvas></div></div>
       </div>
-    </div>
-    <div class="chain-banner" id="chain-pdfann"></div>
+      <div class="chain-banner" id="chain-pdfann"></div>
   </div>
   <aside class="sidebar">
-    <div id="annInfo" style="display:none;background:var(--warm-white);border:1px solid var(--border);border-radius:var(--rs);padding:11px 14px;margin-bottom:2px;">
-      <div style="font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" id="annFName">—</div>
-      <div style="font-size:11px;font-family:var(--mono);color:var(--text3);margin-top:2px;" id="annFMeta">—</div>
-    </div>
-    <div class="ss"><h3>樣式 <span style="font-size:9px;font-weight:600;color:var(--text3);">選中文字可即時調整</span></h3>
-      <div class="sr"><div><div class="sl">顏色</div></div><input type="color" id="annColor" value="#1E3554" style="width:34px;height:26px;border:1px solid var(--border);border-radius:3px;cursor:pointer;padding:2px;background:var(--cream);"></div>
-      <div class="sr"><div><div class="sl">字體</div></div>
-        <select class="cs" id="annFont" style="max-width:132px;"></select>
+      <div id="annInfo" class="finfo" style="display:none;"><div><div class="finfo-n" id="annFName">—</div><div class="finfo-m" id="annFMeta">—</div></div></div>
+      <div class="ss"><h3>樣式</h3>
+        <div class="sr"><div><div class="sl">顏色</div></div><input type="color" class="co" id="annColor" value="#1E3554"></div>
+        <div class="sr"><div><div class="sl">字體</div></div><select class="cs" id="annFont"></select></div>
+        <div class="sr"><div><div class="sl">字級</div></div><div class="sw"><input type="range" class="cr" id="annTextSize" min="8" max="120" step="1" value="18"><span class="rv" id="annTextSizeV">18</span></div></div>
+        <div class="sr"><div><div class="sl">線條粗細</div></div><div class="sw"><input type="range" class="cr" id="annStroke" min="1" max="16" step="1" value="3"><span class="rv" id="annStrokeV">3</span></div></div>
+        <p class="note"><b>改字、蓋掉文字都只是遮住</b>，原本的字還在檔案裡，複製得出來。要真的拿掉，請用<button class="lnk" onclick="switchTab('redact')">個資遮蔽</button>。</p>
       </div>
-      <div class="sr"><div><div class="sl">文字大小</div></div><div class="sw"><input type="range" class="cr" id="annTextSize" min="8" max="120" step="1" value="18"><span class="rv" id="annTextSizeV">18</span></div></div>
-      <div class="sr"><div><div class="sl">筆畫粗細</div><div class="sb">簽名／矩形</div></div><div class="sw"><input type="range" class="cr" id="annStroke" min="1" max="16" step="1" value="3"><span class="rv" id="annStrokeV">3</span></div></div>
-    </div>
-    <div class="ss"><div style="font-size:11px;line-height:1.8;color:var(--text2);background:var(--gold-tint);border:1px solid rgba(232,184,75,.3);border-radius:var(--rs);padding:9px 11px;font-family:'Noto Sans TC',sans-serif;">「改字」和蓋掉文字只是遮住，原本的字還留在檔案裡、複製得出來。要給別人前想真的拿掉（例如身分證字號），輸出後再跑一次「PDF 壓縮」，整頁會變成圖片。</div></div>
-    <div class="ss"><h3>統計</h3>
-      <div class="sg">
-        <div class="sb2"><div class="v" id="anns1">0</div><div class="l">總頁數</div></div>
-        <div class="sb2"><div class="v" id="anns2">0</div><div class="l">本頁標註</div></div>
-        <div class="sb2"><div class="v" id="anns3">0</div><div class="l">全部標註</div></div>
-      </div>
-      <div class="pw" id="annPW" style="display:none;margin-top:10px;"><div class="pl"><span id="annPT">輸出中...</span><span id="annPP">0%</span></div><div class="pt"><div class="pf" id="annPF"></div></div></div>
-    </div>
-    <div class="ss" style="flex:1;">
-      <h3>操作說明</h3>
-      <div style="background:var(--cream);border:1px solid var(--border2);border-radius:var(--rs);padding:11px 13px;">
-        <div style="font-size:11px;line-height:1.95;color:var(--text3);font-family:'Noto Sans TC',sans-serif;">
-          • <strong style="color:var(--text);">文字</strong>：點一下放置，直接打字（可多行）；<strong style="color:var(--text);">Esc / Ctrl+Enter</strong> 完成並自動選取<br>
-          • <strong style="color:var(--text);">簽名</strong>：按住拖曳手寫<br>
-          • <strong style="color:var(--text);">圖章</strong>：選圖片後自動放中央<br>
-          • <strong style="color:var(--text);">矩形</strong>：拖曳畫框<br>
-          • <strong style="color:var(--text);">改字</strong>：點原文字→自動蓋白底、帶出原文、<strong style="color:var(--text);">自動比對原字體</strong>（黑/明/楷/等寬＋粗斜體）供修改（彩色/圖片底會有補丁、不自動重排，可再微調）<br>
-          • <strong style="color:var(--text);">選取</strong>：點選後拖曳移動；拖<strong style="color:var(--text);">四角控點</strong>可縮放（文字改字級、圖片鎖比例）；Delete 刪除<br>
-          • 全程本機處理，不上傳
-        </div>
-      </div>
-    </div>
-    <div class="bgc">
-      <button class="btn btn-p" id="annExport" disabled><i data-lucide="download" style="width:13px;height:13px;"></i> 輸出 PDF</button>
-      <button class="btn btn-s" id="annClr" disabled><i data-lucide="trash-2" style="width:12px;height:12px;"></i> 清除全部</button>
-    </div>
+      <div class="ss st"><div class="sg"><div class="sb2"><span class="v" id="anns1">0</span><span class="l">頁</span></div><div class="sb2"><span class="l">本頁標註</span><span class="v" id="anns2">0</span></div><div class="sb2"><span class="l">全部</span><span class="v" id="anns3">0</span></div></div><div class="pw" id="annPW" style="display:none;"><div class="pl"><span id="annPT">處理中…</span><span id="annPP">0%</span></div><div class="pt"><div class="pf" id="annPF"></div></div></div></div>
+      <div class="bgc"><button class="btn btn-p" id="annExport" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>輸出 PDF</button><button class="btn btn-s" id="annClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
   </aside>
 </div></div>
+<script src="../js/tool-annotate.js?v=20261225a"></script>
+<script src="../js/tool-mix.js?v=20261225a"></script>
 
-<script src="../js/tool-annotate.js?v=20261224b"></script>
+<!-- ═══════════ 個資遮蔽 ═══════════ -->
+<div class="tab-panel" id="panel-redact"><div class="tool-layout">
+  <div class="drop-area">
+      <h2 class="tool-h">個資遮蔽</h2>
+      <div class="drop-zone" id="rdDZ">
+        <span class="drop-icon"><svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" x2="22" y1="2" y2="22"/></svg></span>
+        <h2>把 PDF 拖到這裡</h2>
+        <button class="drop-btn" onclick="document.getElementById('rdFI').click();event.stopPropagation()">選擇檔案</button>
+        <p>找出身分證、電話、車牌，勾了才遮。檔案不會上傳</p>
+        <input type="file" id="rdFI" accept=".pdf">
+      </div>
+      <div id="rdDone" class="rd-done"></div>
+      <div id="rdStage" style="display:none;">
+        <div class="rd-note" id="rdNote"></div>
+        <div class="ann-toolbar">
+          <button class="ann-tool active" data-rd="pick" onclick="rdTool('pick')"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 4 7.07 17 2.51-7.39L21 11.07z"/></svg>點選</button><button class="ann-tool" data-rd="draw" onclick="rdTool('draw')"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/></svg>自己框</button>
+          <div class="ann-nav"><button class="ann-navbtn" id="rdPrev" aria-label="上一頁" onclick="rdGo(rdS.cur-1)"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><span class="ann-pglabel" id="rdPg"></span><button class="ann-navbtn" id="rdNext" aria-label="下一頁" onclick="rdGo(rdS.cur+1)"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></div>
+        </div>
+        <div class="ann-stage-wrap"><div class="ann-canvas-host" id="rdHost"><canvas id="rdCv"></canvas><canvas id="rdOv"></canvas></div></div>
+      </div>
+      <div class="chain-banner" id="chain-redact"></div>
+  </div>
+  <aside class="sidebar">
+      <div class="ss"><h3>要遮哪些</h3>
+        <div id="rdList"></div>
+      </div>
+      <div class="ss"><h3>找其他字</h3>
+        <!-- no id on purpose: app.js saves every sidebar input that has one to localStorage --><div class="rd-find"><input class="ti" data-rd-find placeholder="姓名、地址…" aria-label="找其他字" autocomplete="off"><button type="button" class="mini" id="rdQB">找</button></div>
+      </div>
+      <div class="ss"><h3>輸出</h3>
+        <div class="sr"><div><div class="sl">清晰度</div></div><select class="cs" id="rdDpi"><option value="150">一般</option><option value="200" selected>清楚</option><option value="300">最清楚</option></select></div>
+        <div class="sr"><div><div class="sl">整份變成圖片</div><div class="sb">不勾的話，只有遮過的頁變圖片</div></div><label class="tg"><input type="checkbox" id="rdAll"><span class="tg-t"></span></label></div>
+        <div class="pw" id="rdPW" style="display:none;"><div class="pl"><span id="rdPT"></span><span id="rdPP">0%</span></div><div class="pt"><div class="pf" id="rdPF"></div></div></div>
+      </div>
+      <div class="bgc"><button class="btn btn-p" id="rdExport" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><span id="rdBtnT">遮蔽並輸出</span></button><button class="btn btn-s" id="rdClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
+  </aside>
+</div></div>
+<script src="../js/tool-redact.js?v=20261225a"></script>
 
-<script src="../js/tool-mix.js?v=20261224b"></script>
-
-<!-- ═══════════ PANEL: Office 取圖 ═══════════ -->
+<!-- ═══════════ Office 取圖 ═══════════ -->
 <div class="tab-panel" id="panel-officeimg"><div class="tool-layout">
   <div class="drop-area">
-    <div class="drop-zone" id="ofDZ">
-      <span class="drop-icon"><i data-lucide="file-image" style="width:44px;height:44px;stroke-width:1.3;"></i></span>
-      <h2>拖曳一個或多個 Office 檔至此</h2>
-      <p>從 <strong>Word / PowerPoint / Excel</strong> 撈出內嵌圖片，輸出 JPG。可以一次丟好幾份（本機處理，不上傳）</p>
-      <button class="drop-btn" onclick="document.getElementById('ofFI').click();event.stopPropagation()">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg> 選擇檔案
-      </button>
-      <input type="file" id="ofFI" accept=".docx,.pptx,.xlsx,.docm,.pptm,.xlsm,.ppsx,.doc,.ppt,.xls" multiple>
-    </div>
-    <div id="ofGrid" class="of-grid"></div>
-    <div class="chain-banner" id="chain-officeimg"></div>
+      <h2 class="tool-h">Office 取圖</h2>
+      <div class="drop-zone" id="ofDZ">
+        <span class="drop-icon"><svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 22H4a2 2 0 0 1-2-2V6"/><path d="m22 13-1.296-1.296a2.41 2.41 0 0 0-3.408 0L11 18"/><circle cx="12" cy="8" r="2"/><rect width="16" height="16" x="6" y="2" rx="2"/></svg></span>
+        <h2>把 Word、PPT、Excel 拖到這裡</h2>
+        <button class="drop-btn" onclick="document.getElementById('ofFI').click();event.stopPropagation()">選擇檔案</button>
+        <p>可以一次放多個，檔案不會上傳</p>
+        <input type="file" id="ofFI" accept=".docx,.pptx,.xlsx,.docm,.pptm,.xlsm,.ppsx,.doc,.ppt,.xls" multiple>
+      </div>
+      <div id="ofGrid" class="of-grid"></div>
+      <div class="chain-banner" id="chain-officeimg"></div>
   </div>
   <aside class="sidebar">
-    <div class="ss" style="flex:1;"><h3>關於</h3>
-      <p style="font-size:12px;color:var(--text3);line-height:1.85;font-family:'Noto Sans TC',sans-serif;">丟入 Word / PowerPoint / Excel，自動把裡面的內嵌圖片全部撈出來給你 JPG。</p>
-      <div style="background:var(--gold-tint);border:1px solid rgba(232,184,75,.25);border-radius:var(--rs);padding:11px 13px;margin-top:12px;">
-        <div style="font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.2em;color:var(--gold);margin-bottom:7px;">使用提示</div>
-        <div style="font-size:11px;line-height:1.9;color:var(--text2);font-family:'Noto Sans TC',sans-serif;">• 可以一次丟好幾份檔案<br>• 結果照檔案分組，ZIP 裡一份一個資料夾<br>• 一份多張圖會全部撈出<br>• 原本是 JPG 直接給、不重壓<br>• 新版 .docx/.pptx/.xlsx 最可靠<br>• 舊版 .doc/.ppt/.xls 為盡力擷取<br>• 向量圖 (emf/wmf) 無法轉</div>
+      <div class="ss"><h3>下載</h3>
+        <p class="note plain">多份檔案時，ZIP 裡一份一個資料夾。</p>
+        <p class="note">舊版 .doc、.ppt、.xls 的圖可能抓不齊。EMF、WMF 不能轉成 JPG，只能下載原檔。</p>
       </div>
-    </div>
-    <div class="bgc">
-      <button class="btn btn-p" id="ofAll" disabled><i data-lucide="images" style="width:13px;height:13px;"></i> 全部逐張下載</button>
-      <button class="btn btn-s" id="ofZip" disabled><i data-lucide="download" style="width:12px;height:12px;"></i> 下載全部 (ZIP)</button>
-      <button class="btn btn-s" id="ofClr" disabled><i data-lucide="trash-2" style="width:12px;height:12px;"></i> 清除</button>
-    </div>
+      <div class="bgc"><button class="btn btn-p" id="ofZip" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>下載 ZIP</button><button class="btn btn-s" id="ofAll" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 22H4a2 2 0 0 1-2-2V6"/><path d="m22 13-1.296-1.296a2.41 2.41 0 0 0-3.408 0L11 18"/><circle cx="12" cy="8" r="2"/><rect width="16" height="16" x="6" y="2" rx="2"/></svg>逐張下載</button><button class="btn btn-s" id="ofClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
   </aside>
 </div></div>
-
-<script src="../js/tool-officeimg.js?v=20261224b"></script>
-
-<footer style="flex-shrink:0;border-top:1px solid var(--border);background:var(--cream2);padding:12px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;font-family:var(--sans);">
-  <div style="display:flex;align-items:center;gap:8px;">
-    <svg width="18" height="18" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" fill="#1E3554"/><path d="M2 14 A12 12 0 0 1 26 14" fill="#E8B84B"/><line x1="4" y1="16" x2="24" y2="16" stroke="#fff" stroke-width="1.4" opacity=".85"/><line x1="5" y1="18.5" x2="23" y2="18.5" stroke="#fff" stroke-width="1.4" opacity=".65"/><line x1="7" y1="21" x2="21" y2="21" stroke="#fff" stroke-width="1.4" opacity=".45"/></svg>
-    <span style="font-size:12px;font-weight:800;color:var(--navy);letter-spacing:.02em;">Sun<span style="color:var(--gold-mid);">Down</span> Studio</span>
-    <span style="color:var(--border);font-size:14px;">·</span>
-    <span style="font-size:12px;font-weight:700;color:var(--text2);">落霞千頁</span>
-  </div>
-  <div style="display:flex;align-items:center;gap:6px;">
-    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#3A8A62" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
-    <span style="font-size:11px;color:var(--text3);font-family:'Noto Sans TC',sans-serif;">所有檔案均在本機處理，不上傳至任何伺服器</span>
-  </div>
-</footer>
+<script src="../js/tool-officeimg.js?v=20261225a"></script>
+<section class="sd-seo"><h2>Combine PDF &amp; Images into One PDF</h2><p>Mix PDF files and images (JPG/PNG/WebP), reorder them by dragging, and merge into a single PDF. All local in your browser — no upload.</p></section>
 </div>
 
-<script src="../js/app.js?v=20261224b"></script>
-
+<script src="../js/app.js?v=20261225a"></script>
 
 <script>
 window.SD_CONFIG = {

@@ -240,7 +240,7 @@ mxCvt.onclick=async()=>{
 
     document.getElementById('mxPF').style.width='100%';
     document.getElementById('mxPP').textContent='100%';
-    document.getElementById('mxPT').textContent='完成 ✓';
+    document.getElementById('mxPT').textContent='完成';
     const totalPg=outPdf.getPageCount();
     toast(`合併完成：${totalPg} 頁 · ${fmtSz(outBytes.byteLength)}`);
 

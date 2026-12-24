@@ -39,6 +39,9 @@ const TOOLS=[
  {t:'pdfann',slug:'annotate-pdf',
   zh:{title:'PDF 標註簽名 · 打字/手寫簽名/圖章/改字｜落霞千頁',desc:'免費在 PDF 上打字填寫、手寫簽名、蓋圖章、畫框標註，還能偵測原字體改字。本機處理不上傳。',h1:'PDF 標註與簽名 — 填寫/簽名/改字',intro:'在 PDF 上打字填寫、手寫簽名、蓋圖章、畫框標註，甚至偵測原字體「改字」。全部在瀏覽器本機處理，不上傳。'},
   en:{title:'Annotate & Sign PDF · Fill, Sign, Stamp, Edit Text · Free | SunDown Studio',desc:'Fill, hand-sign, stamp and box-annotate PDFs for free — even edit existing text with font detection. Processed locally — no upload.',h1:'Annotate & Sign PDF — Fill, Sign, Edit',intro:'Type to fill, hand-sign, add stamps and box annotations on PDFs — even replace existing text with font detection. All local — no upload.'}},
+ {t:'redact',slug:'redact-pdf',
+  zh:{title:'PDF 個資遮蔽 · 塗黑身分證/電話/車牌｜落霞千頁',desc:'免費找出 PDF 裡的身分證字號、電話、車牌，勾選才遮，遮掉的內容會從檔案刪除。本機處理不上傳。',h1:'PDF 個資遮蔽 — 勾了才遮',intro:'找出 PDF 裡的身分證字號、電話、車牌，你勾選的才塗黑，也可以自己框。遮掉的內容會從檔案刪除，全程不上傳。'},
+  en:{title:'Redact PDF · Taiwan ID, Phone & Plate Numbers · Free | SunDown Studio',desc:'Find Taiwan ID, phone and licence plate numbers in a PDF and black out only what you tick. Covered content is removed from the file. Processed locally — no upload.',h1:'Redact PDF — Only What You Tick',intro:'Finds Taiwan ID, phone and licence plate numbers in a PDF. Only what you tick, or draw yourself, is blacked out and removed from the file. All local — no upload.'}},
 ];
 const LANGS={zh:{code:'zh-TW',sub:''},en:{code:'en',sub:'en/'}};
 
@@ -70,11 +73,14 @@ function gen(tool,lang){
     h=h.replace('class="tab-btn active" data-tab="pdf"','class="tab-btn" data-tab="pdf"');
     h=h.replace(`class="tab-btn" data-tab="${tool.t}"`,`class="tab-btn active" data-tab="${tool.t}"`);
   }
-  // 5. inject SEO header (+ language switch) at top of app-wrap
+  // 5. the panel title becomes the page's h1 (short form); full heading + intro go below the tool; language switch goes in the header
   const langLink = lang==='en'
     ? `<a class="sd-lang" href="../${tool.slug}.html" hreflang="zh-Hant">中文</a>`
     : `<a class="sd-lang" href="en/${tool.slug}.html" hreflang="en">EN</a>`;
-  h=h.replace('<div id="app-wrap">',`<div id="app-wrap">\n<header class="sd-seo">${langLink}<h1>${esc(c.h1)}</h1><p>${esc(c.intro)}</p></header>`);
+  const at=h.indexOf(`id="panel-${tool.t}"`);
+  h=h.slice(0,at)+h.slice(at).replace(/<h2 class="tool-h">[^<]*<\/h2>/,()=>`<h1 class="tool-h">${esc(c.h1.split(' — ')[0])}</h1>`);
+  h=h.replace('<!--lang-->',langLink);
+  h=h.replace('<!--seo-->',()=>`<section class="sd-seo"><h2>${esc(c.h1)}</h2><p>${esc(c.intro)}</p></section>`);
   // 6. en path rewrites (one level deeper)
   if(lang==='en'){
     h=h.replace(/href="favicon\.svg"/g,'href="../favicon.svg"');

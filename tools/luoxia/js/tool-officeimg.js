@@ -155,13 +155,13 @@ async function ofAddImage(raw,src,best){
 
 const ofCard=it=>`<div class="of-card">
     <div class="of-thumb">${it.thumbUrl?`<img src="${it.thumbUrl}" alt="">`:`<div class="of-noimg"><span>無法轉換</span><small>${escHtml((it.ext||'').toUpperCase())}${/^(emf|wmf)$/.test(it.ext||'')?' 向量圖':' 格式'}</small></div>`}</div>
-    <div class="of-meta">${it.ok?`${it.w}×${it.h} · ${it.converted?'轉 JPG':'原 JPG'}`:'瀏覽器無法轉'}${it.best?' · 盡力擷取':''}</div>
-    <button class="btn btn-s of-dl" onclick="ofDownload('${it.id}')"><i data-lucide="download" style="width:12px;height:12px;"></i> ${it.ok?'下載 JPG':'下載原檔'}</button>
+    <div class="of-meta">${it.ok?`${it.w}×${it.h} · ${it.converted?'已轉 JPG':'原檔'}`:'瀏覽器無法轉'}</div>
+    <button class="btn btn-s of-dl" onclick="ofDownload('${it.id}')">${it.ok?'下載 JPG':'下載原檔'}</button>
   </div>`;
 function ofRender(){
   if(!ofItems.length&&!ofSrcs.length){ofGrid.innerHTML='';return;}
   if(!ofItems.length)ofDZ.style.display='flex';
-  const note=ofItems.some(x=>x.best)?'<div class="of-note">舊格式（.doc/.ppt/.xls）是盡力擷取，張數可能不完整。請核對一下，有缺的話在 Office 另存為 .docx/.pptx/.xlsx 再試。</div>':'';
+  const note=ofItems.some(x=>x.best)?'<div class="of-note">舊版 .doc、.ppt、.xls 的圖可能抓不齊，請核對張數。有缺的話，在 Office 另存成新版格式再試一次。</div>':'';
   ofGrid.innerHTML=note+ofSrcs.map(s=>{
     const its=ofItems.filter(x=>x.src===s.id),ok=its.filter(x=>x.ok).length;
     return `<div class="of-src${its.length?'':' none'}"><span class="of-src-nm" title="${escHtml(s.name)}">${escHtml(s.name)}</span><span class="of-src-n">${its.length?`${its.length} 張`:escHtml(s.note||'沒有圖片')}</span>${ok&&ofSrcs.length>1?`<button onclick="ofZipOne('${s.id}')">下載這份</button>`:''}<button onclick="ofRm('${s.id}')">移除</button></div>`+its.map(ofCard).join('');

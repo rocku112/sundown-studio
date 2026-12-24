@@ -5,7 +5,7 @@ pdfjsLib.GlobalWorkerOptions.workerSrc = SD_VENDOR + 'pdf.worker.min.js';
 
 // ─── Helper: set lucide icon on a button (works after lucide replaces <i> with <svg>) ──
 function setSbIcon(btn, iconName) {
-  btn.innerHTML = `<i data-lucide="${iconName}" style="width:15px;height:15px;"></i>`;
+  btn.innerHTML = `<i data-lucide="${iconName}" style="width:18px;height:18px;"></i>`;
   if (typeof lucide !== 'undefined') lucide.createIcons();
 }
 
@@ -33,12 +33,14 @@ function toggleSidebar() {
 
 // ─── Shared ────────────────────────────────────────────────────────────────────
 function switchTab(name) {
-  const valid = ['pdf','heic','compress','resize','pdfops','pdfcmp','pdfmix','pageman','pdfwm','pdfann','officeimg'];
+  const valid = ['pdf','heic','compress','resize','pdfops','pdfcmp','pdfmix','pageman','pdfwm','pdfann','officeimg','redact'];
   if (!valid.includes(name)) return;
   document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
   document.getElementById('panel-' + name).classList.add('active');
   document.querySelector(`.tab-btn[data-tab="${name}"]`).classList.add('active');
+  document.getElementById('app-header')?.classList.remove('menu-open');
+  document.getElementById('toolMenuBtn')?.setAttribute('aria-expanded','false');
   history.replaceState(null, '', '#' + name);
   // the per-tool SEO heading only fits the tool it was written for
   const seo = document.querySelector('.sd-seo');
@@ -119,7 +121,7 @@ function addBar(gridId,show,pick){
   if(!bar){
     if(!show)return;
     bar=document.createElement('button');bar.type='button';bar.id=gridId+'Add';bar.className='add-bar';
-    bar.innerHTML='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg> 繼續加檔案<span>也可以直接拖進來</span>';
+    bar.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg> 繼續加檔案';
     bar.onclick=pick;grid.parentNode.insertBefore(bar,grid);
   }
   bar.style.display=show?'flex':'none';
@@ -256,7 +258,7 @@ pdfCvt.onclick=async()=>{
     pS.done++;pdfSt();const b=card?.querySelector('.sbadge');if(b){b.className='sbadge done';b.textContent='完成';}}
 
   if(doZip&&zip){document.getElementById('pdfPT').textContent='打包 ZIP…';const zb=await zip.generateAsync({type:'blob'},m=>pdfProg(Math.round(m.percent),100,true));dlBlob(zb,`converted_${Date.now()}.zip`);}
-  document.getElementById('pdfPT').textContent='完成 ✓';toast(`已輸出 ${pS.imgs} 張`+(shrunk?'（拼圖太大，已自動縮小到瀏覽器能輸出的上限）':''));showChain('pdf');
+  document.getElementById('pdfPT').textContent='完成';toast(`已輸出 ${pS.imgs} 張`+(shrunk?'（拼圖太大，已自動縮小到瀏覽器能輸出的上限）':''));showChain('pdf');
   }catch(e){toast('轉換失敗：'+(e.message||e),true);}
   finally{pS.conv=false;pdfUI();}
 };
@@ -356,7 +358,7 @@ hDZ.ondragover=e=>{e.preventDefault();hDZ.classList.add('dragover');};hDZ.ondrag
 hDZ.ondrop=e=>{e.preventDefault();hDZ.classList.remove('dragover');hAddF([...e.dataTransfer.files]);};
 hFI.onchange=()=>{hAddF([...hFI.files]);hFI.value='';};
 function hAddF(fs){const v=fs.filter(f=>H_EXT.test(f.name));const sk=fs.length-v.length;if(sk){hLog(`跳過 ${sk} 個非 HEIC / JFIF 檔案`,'info');toast(`略過 ${sk} 個不是 HEIC / JFIF 的檔案`,true);}if(v.some(isHeicFile))ensureHeic();v.forEach(f=>{if(!hFiles.find(x=>x.file.name===f.name&&x.file.size===f.size))hFiles.push({file:f,name:f.name,status:'pending',blob:null});});hRL();hUB();if(v.length)hLog(`已加入 ${v.length} 個`,'info');}
-function hRL(){const el=document.getElementById('hRows');if(!hFiles.length){el.innerHTML='<div style="font-size:13px;color:var(--muted);font-weight:600;text-align:center;padding:10px;">尚未選取任何檔案</div>';return;}el.innerHTML=hFiles.map((f,i)=>`<div class="frow ${f.status}" id="hr${i}"><span class="fidx">${String(i+1).padStart(2,'0')}</span><span class="fname" title="${escHtml(f.name)}">${escHtml(f.name)}</span><span class="fsize">${fmtSz(f.file.size)}</span><span class="fst ${f.status}" id="hs${i}">${hSL(f.status)}</span></div>`).join('');}
+function hRL(){const el=document.getElementById('hRows');if(!hFiles.length){el.innerHTML='';return;}el.innerHTML=hFiles.map((f,i)=>`<div class="frow ${f.status}" id="hr${i}"><span class="fidx">${String(i+1).padStart(2,'0')}</span><span class="fname" title="${escHtml(f.name)}">${escHtml(f.name)}</span><span class="fsize">${fmtSz(f.file.size)}</span><span class="fst ${f.status}" id="hs${i}">${hSL(f.status)}</span></div>`).join('');}
 function hSL(s){return{pending:'等待中',converting:'⟳ 轉換中',done:'完成',error:'失敗'}[s]||s;}
 function hUR(i){const f=hFiles[i],r=document.getElementById('hr'+i),s=document.getElementById('hs'+i);if(!r||!s)return;r.className='frow '+f.status;s.className='fst '+f.status;if(f.status==='converting')s.innerHTML='<span class="spinning">⟳</span> 轉換中';else s.textContent=hSL(f.status);}
 hCvt.onclick=async()=>{
@@ -443,7 +445,7 @@ cpCvt.onclick=async()=>{
     document.getElementById('cps2').textContent=cpS.done;document.getElementById('cpSaved').textContent=fmtSz(cpS.savedBytes);
     const pct=Math.round((i+1)/cpS.files.length*100);document.getElementById('cpPF').style.width=pct+'%';document.getElementById('cpPP').textContent=pct+'%';await tick();}
   if(doZip&&zip&&cpS.done){const zb=await zip.generateAsync({type:'blob'});dlBlob(zb,`compressed_${Date.now()}.zip`);}
-  document.getElementById('cpPT').textContent='完成 ✓';toast(`已壓縮 ${cpS.done} 張，節省 ${fmtSz(cpS.savedBytes)}`+(kept?`（${kept} 張本來就夠小，保留原檔）`:'')+(failed.length?`\n${failed.length} 張失敗：${nameList(failed)}`:''),failed.length>0);if(cpS.done)showChain('compress');
+  document.getElementById('cpPT').textContent='完成';toast(`已壓縮 ${cpS.done} 張，節省 ${fmtSz(cpS.savedBytes)}`+(kept?`（${kept} 張本來就夠小，保留原檔）`:'')+(failed.length?`\n${failed.length} 張失敗：${nameList(failed)}`:''),failed.length>0);if(cpS.done)showChain('compress');
   }catch(e){toast('壓縮失敗：'+(e.message||e),true);}
   finally{cpS.conv=false;cpUI();}
 };
@@ -498,7 +500,7 @@ rzCvt.onclick=async()=>{
     document.getElementById('rzs2').textContent=rzS.done;
     const pct=Math.round((i+1)/rzS.files.length*100);document.getElementById('rzPF').style.width=pct+'%';document.getElementById('rzPP').textContent=pct+'%';await tick();}
   if(doZip&&zip&&rzS.done){const zb=await zip.generateAsync({type:'blob'});dlBlob(zb,`resized_${Date.now()}.zip`);}
-  document.getElementById('rzPT').textContent='完成 ✓';toast(`已縮放 ${rzS.done} 張`+(failed.length?`\n${failed.length} 張失敗：${nameList(failed)}`:''),failed.length>0);if(rzS.done)showChain('resize');
+  document.getElementById('rzPT').textContent='完成';toast(`已縮放 ${rzS.done} 張`+(failed.length?`\n${failed.length} 張失敗：${nameList(failed)}`:''),failed.length>0);if(rzS.done)showChain('resize');
   }catch(e){toast('縮放失敗：'+(e.message||e),true);}
   finally{rzS.conv=false;rzUI();}
 };
@@ -773,7 +775,7 @@ pcCvt.onclick=async()=>{
 
     }catch(e){
       failed.push(en.name);toast(`壓縮失敗：${en.name}（${e.message||e}）`,true);
-      if(badge){badge.className='sbadge';badge.textContent='失敗';badge.style.background='var(--danger-bg)';badge.style.color='var(--danger)';}
+      if(badge){badge.className='sbadge err';badge.textContent='失敗';}
     }
 
     doneFiles++;
@@ -788,7 +790,7 @@ pcCvt.onclick=async()=>{
     document.getElementById('pcs4').textContent=`-${overallPct}%`;
   }
 
-  document.getElementById('pcPT').textContent='完成 ✓';
+  document.getElementById('pcPT').textContent='完成';
   const saved=totalOrigSize-totalOutSize;
   const pctSaved=totalOrigSize>0?Math.round(saved/totalOrigSize*100):0;
   if(made)toast(`壓縮完成！節省 ${fmtSz(Math.max(0,saved))}（${pctSaved}%）`+(kept.length?`\n${kept.length} 個本來就夠小，沒有輸出：${nameList(kept)}`:'')+(failed.length?`\n${failed.length} 個失敗：${nameList(failed)}`:''),failed.length>0);
@@ -807,6 +809,6 @@ pcClr.onclick=()=>{
   document.getElementById('pcPW').style.display='none';
   document.getElementById('pcPF').style.width='0%';
   document.getElementById('pcs1').textContent='0';document.getElementById('pcs2').textContent='0';
-  document.getElementById('pcs3').textContent='—';document.getElementById('pcs4').textContent='壓完後顯示';document.getElementById('pcs4').style.fontSize='13px';
+  document.getElementById('pcs3').textContent='—';document.getElementById('pcs4').textContent='—';document.getElementById('pcs4').style.fontSize='13px';
   pcUI();
 };

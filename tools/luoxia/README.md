@@ -1,6 +1,6 @@
 # 落霞千頁 · SunDown Studio 文件工具
 
-純本機（不上傳伺服器）的 PDF／圖片工具套件，11 個工具，部署於 GitHub Pages。
+純本機（不上傳伺服器）的 PDF／圖片工具套件，12 個工具，部署於 GitHub Pages。
 
 ## 結構
 
@@ -19,6 +19,7 @@ js/
   tool-watermark.js   工具 9：PDF 浮水印（prefix wm）
   tool-annotate.js    工具 10：標註/簽名/圖章/改字（prefix an）
   tool-officeimg.js   工具 11：Office 取圖（prefix of）
+  tool-redact.js      工具 12：個資遮蔽（prefix rd）
   app.js              launchTool、hash routing、鍵盤快捷鍵、CHAIN_MAP/showChain、範例載入
 test.html             自動化測試頁（見下）
 test-suite.js         測試案例
@@ -40,14 +41,18 @@ test-suite.js         測試案例
 - 中文：`pdf-to-jpg.html`、`heic-to-jpg.html`…（同層）
 - 英文：`en/pdf-to-jpg.html`…（`en/` 子資料夾，相對路徑用 `../`，`window.SD_VENDOR='../vendor/'` 讓 core.js 的 vendor 路徑正確）
 
-每頁有專屬 `<title>`／meta description／`<h1>`＋介紹（`.sd-seo` 區塊，SEO 內容）／canonical／hreflang(zh-Hant↔en↔x-default)，並用 `window.SD_TOOL='<tab>'` 於載入時直接開啟該工具（app.js 末尾的 hook）。`sitemap.xml` 列出全部頁面。
+每頁有專屬 `<title>`／meta description／`<h1>`（面板標題）＋頁尾介紹（`.sd-seo` 區塊，SEO 內容，放在 `<!--seo-->`；語言切換放在 `<!--lang-->`）／canonical／hreflang(zh-Hant↔en↔x-default)，並用 `window.SD_TOOL='<tab>'` 於載入時直接開啟該工具（app.js 末尾的 hook）。`sitemap.xml` 列出全部頁面。
 
 **這些頁由 `gen-pages.js` 從 `index.html` 產生**（工具中英文文案在腳本內的 `TOOLS` 設定）。改了 index.html 結構或文案後，重跑：
 ```
 cd tools/luoxia && node gen-en-index.js && node gen-pages.js
 ```
-會覆寫 20 個工具頁（英文工具頁會沿用 `en/index.html` 的英文首頁，所以要先跑 gen-en-index.js）。**英文首頁** `en/index.html` 另由 `gen-en-index.js` 產生（landing 文案的中→英對照表在腳本內；只翻 landing，App UI 仍為中文＝已知限制）。改 index.html landing 後重跑 `node gen-en-index.js`。改 slug/新增工具時，記得同步更新 `sitemap.xml`。
+會覆寫 22 個工具頁（英文工具頁會沿用 `en/index.html` 的英文首頁，所以要先跑 gen-en-index.js）。**英文首頁** `en/index.html` 另由 `gen-en-index.js` 產生（landing 文案的中→英對照表在腳本內；只翻 landing，App UI 仍為中文＝已知限制）。改 index.html landing 後重跑 `node gen-en-index.js`。改 slug/新增工具時，記得同步更新 `sitemap.xml`。
 
 ## 新增工具時要同步的地方
 
-`switchTab` valid 陣列、hash 路由 valid、`TAB_KEYS`、Enter `btnMap`、Escape `clrMap`、`CHAIN_MAP`、`showChain` bannerId、首頁 `.tc` 卡片、以及「N 種工具」計數（含 og:description）。
+`switchTab` valid 陣列、hash 路由 valid、`TAB_KEYS`、Enter `btnMap`、Escape `clrMap`、`CHAIN_MAP`、`showChain` bannerId、首頁 `.tc` 卡片（英文對照在 gen-en-index.js）、og:description 的「十二種」。
+
+## 版面
+
+1100px 以上左側工具列＋右側設定欄；901–1099px 頂列＋「換工具」選單；900px 以下設定欄收到底部，按「設定」展開。所有樣式都在 `css/app.css`、`css/landing.css`，HTML 不放內嵌樣式（JS 會切換的 display 除外）。
