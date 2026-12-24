@@ -335,7 +335,7 @@ function pageSetup() {
     <div class="grid">
       ${state.payoutMode === 'annuity' ? rangeF('postReturn', '退休後年化報酬', 0, 8, 0.5) : ''}
       ${numF('lifeAgeOverride', '預期壽命', { nullable: true, min: 60, max: 110, step: 0.5, unit: '歲', placeholder: `${(s.retireAge + R.me.payoutMonths / 12).toFixed(1)}（生命表）`, em: '（選填）' })}
-      ${numF('healthAgeOverride', '健康平均壽命', { nullable: true, min: 50, max: 100, step: 0.5, unit: '歲', placeholder: `${tbl.healthAge}（參考值）`, em: '（選填）' })}
+      ${numF('healthAgeOverride', '健康平均壽命', { nullable: true, min: 50, max: 100, step: 0.5, unit: '歲', placeholder: `${tbl.healthAge}（113 年平均）`, em: '（選填）' })}
     </div>
     <p class="note">${out('payout', outVal('payout'))}<br>勞退、舊制、企業信託與投資資產都用同一種方式把「一筆錢」換算成月領；勞保年金本身就是按月給付，不受影響。</p>
   </section>
@@ -740,11 +740,11 @@ function pageAnalysis() {
   </section>
 
   <section class="card"><div class="card-h"><h3>${badge('user', 'rgba(63,143,106,.12)', C.green)}健康期與全壽命總領</h3></div>
-    ${[[`健康期（${s.retireAge}–${me.healthAge.toFixed(0)} 歲）`, totH, healthY], [`全壽命（${s.retireAge}–${me.lifeAge.toFixed(0)} 歲）`, totL, lifeY]].map(([l, v, y]) => `
+    ${[...(healthY > 0 ? [[`健康期（${s.retireAge}–${me.healthAge.toFixed(1)} 歲）`, totH, healthY]] : []), [`全壽命（${s.retireAge}–${me.lifeAge.toFixed(0)} 歲）`, totL, lifeY]].map(([l, v, y]) => `
       <div class="bar-row"><div class="lbl"><span>${l}</span><b>${wan(v)}</b></div>
       <div class="meter"><i style="width:${totL ? (v / totL) * 100 : 0}%;background:${C.green}"></i></div>
       <p class="note" style="margin:-6px 0 0">${y.toFixed(1)} 年 × ${money(R.total)} × 12 個月</p></div>`).join('')}
-    <p class="note">能自由活動的健康期比全部餘命短得多；旅遊等開銷宜集中規劃在前段。</p>
+    <p class="note">${healthY > 0 ? '能自由活動的健康期比全部餘命短得多；旅遊等開銷宜集中規劃在前段。' : `${s.retireAge} 歲退休時已過健康平均壽命 ${me.healthAge.toFixed(1)} 歲，旅遊等開銷可以提早到退休前安排。`}${state.healthAgeOverride === null ? '健康平均壽命是衛福部 113 年統計（出生時的平均），個人狀況會有差異，可在「起點設定」自己改。' : ''}</p>
   </section>
 
   <section class="card">
@@ -914,7 +914,7 @@ function retireTaxCard() {
     ${t.laborEligible && t.excess === 0 ? `<p class="note">勞退月領每月還有約 ${money(t.monthlyRoom)} 的免稅空間。` : '<p class="note">'}稅額以單身、只有這筆所得、扣除一般免稅額與標準扣除額粗估。</p>
     <h4 class="sub4">健保費</h4>
     <ul class="fit-items">${nhiTiles.map(row).join('')}</ul>
-    <p class="note">退休後每月至少要預留約 ${money(NHI.region6Monthly)} 的健保費，建議算進「退休後每月生活費」。補充保費是「每次入帳」滿 2 萬元才扣，同樣的年收入分成較多次入帳（例如月配息）可能就不用扣。依據：衛生福利部中央健康保險署（一般保費與第六類定額自 110 年起適用、115 年沿用；補充保費 2.11%）。部分縣市對長者或特定身分有健保費補助，請洽戶籍地。</p>
+    <p class="note">退休後每月至少要預留約 ${money(NHI.region6Monthly)} 的健保費，建議算進「退休後每月生活費」。補充保費是「每次入帳」滿 2 萬元才扣，同樣的年收入分成較多次入帳（例如月配息）可能就不用扣。依據：衛生福利部中央健康保險署（一般保費與第六類定額自 110 年起適用，健保署目前列的仍是這一版；補充保費 2.11%）。部分縣市對長者或特定身分有健保費補助，請洽戶籍地。</p>
   </section>`;
 }
 
@@ -1382,7 +1382,7 @@ function renderAside() {
       <div class="cpi-q" role="group" aria-label="通膨假設"><span>通膨假設<small>改了會影響今日購買力</small></span><span class="cpi-b">${[1.5, 2, 2.5, 3].map((v) => `<button type="button" data-set="cpi" data-val="${v}" aria-pressed="${state.cpi === v}">${v}%</button>`).join('')}</span></div>
       <div class="kv"><span>距離退休</span><b>${R.n} 年</b></div>
       <div class="kv"><span>退休金要撐多久<small>退休到預期壽命 ${me.lifeAge.toFixed(0)} 歲</small></span><b>${(me.payoutMonths / 12).toFixed(1)} 年</b></div>
-      <div class="kv"><span>退休後還能自由活動<small>到健康平均壽命 ${me.healthAge.toFixed(0)} 歲，旅遊宜趁早</small></span><b>${Math.max(0, me.healthAge - state.self.retireAge).toFixed(1)} 年</b></div>
+      <div class="kv"><span>退休後還能自由活動<small>${me.healthAge > state.self.retireAge ? `到健康平均壽命 ${me.healthAge.toFixed(1)} 歲，旅遊宜趁早` : `${state.self.retireAge} 歲退休已過健康平均壽命 ${me.healthAge.toFixed(1)} 歲，想做的事別等到退休`}</small></span><b>${me.healthAge > state.self.retireAge ? `${(me.healthAge - state.self.retireAge).toFixed(1)} 年` : '—'}</b></div>
       <div class="kv"><span>不工作也夠用的年齡<small>投資資產足以支應生活費（財務自由）</small></span><b>${R.fireAge === null ? '—' : `${R.fireAge} 歲`}</b></div>
     </div>
     <button type="button" class="btn" style="justify-content:center" data-act="print">列印／存成 PDF 報告</button>

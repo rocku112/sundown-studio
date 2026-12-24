@@ -994,3 +994,12 @@ test('頁面上寫的題數和簡單版實際題數一致', () => {
   assert.match(read('easy.html'), new RegExp(`回答 ${steps} 個問題`));
   assert.match(read('zitui.html'), new RegExp(`<span>${steps} 題就算完</span>`));
 });
+
+test('健康平均壽命用衛福部 113 年統計，可自訂，且不影響金額', () => {
+  const s = defaults(2026);
+  s.self.gender = 'male'; assert.equal(compute(s, 2026).me.healthAge, 70.28);
+  s.self.gender = 'female'; const base = compute(s, 2026); assert.equal(base.me.healthAge, 75.58);
+  s.healthAgeOverride = 82; const own = compute(s, 2026);
+  assert.equal(own.me.healthAge, 82);
+  assert.equal(own.total, base.total);
+});
