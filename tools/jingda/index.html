@@ -1120,7 +1120,7 @@ body:not([data-v=estimate]) .tip{display:none;} .tip{margin:9px 0 0;color:#4A3A1
             const v = id => $id(id).value.trim();
             const name = [v('ci-plate'), v('ci-owner')].filter(Boolean).join('　'), c = $id('case-select').selectedOptions[0], cn = (currentCase() || {}).name || '';
             $id('case-now').textContent = name || cn; $id('case-sub').textContent = (name ? [v('ci-caseno'), cn] : [v('ci-caseno') || '還沒填車牌、車主']).filter(Boolean).join(' · ');
-            $id('ci-strip').innerHTML = '<b>' + esc(name || '還沒填案件資料') + '</b>' + (v('ci-model') ? '<span>' + esc(v('ci-model')) + '</span>' : '') + (v('ci-accident') ? '<span>事故 ' + esc(rocFmt(v('ci-accident'))) + '</span>' : '') + '<button type="button" class="lnk" onclick="$id(\'case-info\').classList.remove(\'shut\');$id(\'ci-caseno\').focus()">' + (name ? '修改' : '填寫') + '</button>';
+            const strip = '<b>' + esc(name || '還沒填案件資料') + '</b>' + (v('ci-model') ? '<span>' + esc(v('ci-model')) + '</span>' : '') + (v('ci-accident') ? '<span>事故 ' + esc(rocFmt(v('ci-accident'))) + '</span>' : '') + '<button type="button" class="lnk" onclick="$id(\'case-info\').classList.remove(\'shut\');$id(\'ci-caseno\').focus()">' + (name ? '修改' : '填寫') + '</button>'; if ($id('ci-strip').dataset.h !== strip) { $id('ci-strip').innerHTML = strip; $id('ci-strip').dataset.h = strip; }
             uiBars();
             [['mc-n-teeth', 4], ['mc-n-prosth', 3], ['mc-n-eye', 5]].forEach(x => { $id(x[0]).closest('.f').hidden = !(parseFloat($id(x[0]).value) > 0 || parseInt($id('mg-sum-' + x[1]).textContent.replace(/,/g, '')) > 0); });
         }
@@ -1301,7 +1301,10 @@ const empty = blankOnly();
             const multi = !pMerge && people.length > 1, box = $id('ppl-bar'), v = $id('view-cali');
             v.dataset.mode = pMerge ? 'merge' : multi ? 'multi' : 'one';
             $id('merge-note').hidden = !pMerge; $id('split-note').hidden = !pOld || pMerge; $id('split-note-t').textContent = pOld;
-            box.innerHTML = pMerge ? '' : (multi ? people.map((p, i) => '<button type="button" class="pt' + (i === pIdx ? ' on' : '') + '" aria-pressed="' + (i === pIdx) + '" onclick="showPerson(' + i + ')"><b>' + esc(pName(i)) + '</b><small class="num-font">$ ' + Math.round(all.list[i].total).toLocaleString() + '</small></button>').join('') : '<span class="pt-one">受傷的人不只一位時，每個人分開填，上限才會各算各的。</span>') + '<button type="button" class="btn btn-gold" onclick="addPerson()">' + IC.plus + '加一位傷者</button>';
+            // 按鈕留著原地改字：重畫的話，打完字直接按按鈕，那一下會不見
+            const want = (pMerge ? 'm' : '') + people.length;
+            if (box.dataset.n === want) box.querySelectorAll('.pt').forEach((b, i) => { b.classList.toggle('on', i === pIdx); b.setAttribute('aria-pressed', i === pIdx); b.children[0].textContent = pName(i); b.children[1].textContent = '$ ' + Math.round(all.list[i].total).toLocaleString(); });
+            else { box.dataset.n = want; box.innerHTML = pMerge ? '' : (multi ? people.map((p, i) => '<button type="button" class="pt' + (i === pIdx ? ' on' : '') + '" aria-pressed="' + (i === pIdx) + '" onclick="showPerson(' + i + ')"><b>' + esc(pName(i)) + '</b><small class="num-font">$ ' + Math.round(all.list[i].total).toLocaleString() + '</small></button>').join('') : '<span class="pt-one">受傷的人不只一位時，每個人分開填，上限才會各算各的。</span>') + '<button type="button" class="btn btn-gold" onclick="addPerson()">' + IC.plus + '加一位傷者</button>'; }
             $id('ppl-h').textContent = multi ? pName(pIdx) : pMerge ? '死亡、失能' : '傷者';
             moveOptions();
         }
