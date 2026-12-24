@@ -3,7 +3,7 @@
    金額單位一律為新台幣元；「月領」皆為退休當年的名目金額，另附今日幣值換算。 */
 
 import {
-  INSURANCE_GRADES, PENSION_WAGE_MAX, EMPLOYER_RATE, NEW_SYSTEM_START, LABOR_PENSION_AGE,
+  INSURANCE_GRADES, PENSION_WAGE_GRADES, EMPLOYER_RATE, NEW_SYSTEM_START, LABOR_PENSION_AGE,
   legalPensionAge, NHI, PENSION_ADJ_PER_YEAR, PENSION_ADJ_MAX_YEARS, PENSION_MIN_YEARS, LIFE_TABLE, TAX, LABOR_MONTHLY, LABOR_FUND, PENSION_CPI_TRIGGER,
 } from './data.js';
 
@@ -58,6 +58,12 @@ export function insuranceGrade(salary) {
   return { grade: idx + 1, salary: INSURANCE_GRADES[idx] };
 }
 
+/** 勞退月提繳工資：實際月薪對應月提繳分級表的級距金額（施行細則第 15 條），最高 150,000 */
+export function pensionWage(salary) {
+  if (!(salary > 0)) return 0;
+  return PENSION_WAGE_GRADES.find((g) => salary <= g + 1e-6) ?? PENSION_WAGE_GRADES.at(-1);
+}
+
 /**
  * 勞保老年年金的「平均月投保薪資」：退休前最高 60 個月的平均（勞工保險條例第 19 條）。
  * 薪資逐年成長時，每個月依當時月薪對應級距，取退休前最後 60 個月平均；
@@ -74,12 +80,13 @@ export function avgInsuredSalary(salary, growthPct, yearsToRetire, months = 60) 
 /* ── 法定給付 ─────────────────────────────────── */
 
 /** 勞保老年給付：滿 15 年請領年金（A/B 式擇優，提前／延後 ±4%/年）；未滿請領一次金 */
-export function laborInsurance({ base, years, birthYear, claimAge }) {
+export function laborInsurance({ base, years, birthYear, claimAge, after60 = 0 }) {
   const y = Math.max(0, years);
   const legal = legalPensionAge(birthYear);
   if (y < PENSION_MIN_YEARS) {
-    // 一次金：每滿 1 年給付 1 個月平均投保薪資（簡化，不計 60 歲後加計）
-    return { kind: 'lump', lump: Math.round(base * y), monthly: 0, years: y, legal, startAge: claimAge, adj: 0 };
+    // 老年一次金：每滿 1 年給付 1 個月平均投保薪資；60 歲以後的年資最多計 5 年（第 59 條）
+    const counted = y - Math.max(0, Math.min(y, after60) - 5);
+    return { kind: 'lump', lump: Math.round(base * counted), monthly: 0, years: y, legal, startAge: claimAge, adj: 0 };
   }
   const a = base * y * 0.00775 + 3000;
   const b = base * y * 0.0155;
@@ -99,7 +106,7 @@ export function laborPensionAccount({ salary, growthPct, selfRate, returnPct, wo
   const rate = (EMPLOYER_RATE + selfRate) / 100;
   const r = returnPct / 100 / 12;
   const g = Math.pow(1 + growthPct / 100, 1 / 12);
-  const wage = (s) => Math.min(s, PENSION_WAGE_MAX);
+  const wage = pensionWage; // 依月提繳分級表的級距金額提繳
 
   let acc;
   let pastYears = 0;
@@ -191,6 +198,13 @@ export function pastInsured(p, age) {
   return clamp(num(p.pastInsYears), 0, Math.max(0, age - 15));
 }
 
+/** 60 歲以後的保險年資（到退休為止）：過去的部分以「60 歲到現在」和已累積年資取小 */
+export function insuredAfter60(p, age) {
+  const from = Math.max(60, p.workStartAge);
+  const pastPart = Math.min(pastInsured(p, age), Math.max(0, age - from));
+  return pastPart + Math.max(0, p.retireAge - Math.max(from, age));
+}
+
 function person(p, ctx) {
   const age = ctx.nowYear - p.birthYear;
   const yearsToRetire = Math.max(0, p.retireAge - age);
@@ -209,7 +223,7 @@ function person(p, ctx) {
   const insYears = past + future;
   // 勞保請領年齡：未指定時同退休年齡；不能早於退休（仍在職投保時不能請領）
   const claimAge = Math.max(p.retireAge, p.insClaimAge ?? p.retireAge);
-  const ins = laborInsurance({ base, years: insYears, birthYear: p.birthYear, claimAge });
+  const ins = laborInsurance({ base, years: insYears, birthYear: p.birthYear, claimAge, after60: insuredAfter60(p, age) });
   // 勞保一次金同樣要到法定請領年齡才能領，以開始領取後的月數換算
   const insStart = ins.kind === 'annuity' ? Math.max(p.retireAge, ins.startAge) : Math.max(p.retireAge, ins.legal);
   const insFull = ins.kind === 'annuity' ? ins.monthly
@@ -615,7 +629,7 @@ export function yearIncomeTax({ salaryIncome = 0, other = 0, dividend = 0 }) {
 export function selfContributionTax(salary, selfRate, bonusMonths = 0, rateOverride = null, otherIncome = 0, interest = 0, dividend = 0) {
   // 年所得含年終獎金；自提只依月薪計算（年終不提繳）
   const annual = Math.max(0, salary) * (12 + Math.max(0, num(bonusMonths)));
-  const contrib = Math.round(Math.min(Math.max(0, salary), PENSION_WAGE_MAX) * selfRate / 100) * 12;
+  const contrib = Math.round(pensionWage(salary) * selfRate / 100) * 12; // 依月提繳分級表
   // 其他應稅所得（租金、兼職等）一併計入綜合所得；薪資特別扣除額只扣薪資
   // 存款利息先扣儲蓄投資特別扣除額（全年上限 27 萬），超過的部分才計入
   const other = Math.max(0, num(otherIncome)) + Math.max(0, num(interest) - TAX.savingsDeduction);
@@ -922,8 +936,10 @@ export function insCpiFactor(cpiPct, years) {
 /**
  * 勞保一次請領老年給付 vs 老年年金（勞工保險條例第 58、59、19 條）：
  * - 資格：98 年 1 月 1 日（97 年修正條文施行）前已有保險年資者，可選擇一次請領。
- * - 一次請領：年資每滿 1 年給 1 個月，超過 15 年部分每年 2 個月，上限 45 個月；
- *   60 歲後年資最多計 5 年，合併上限 50 個月。平均月投保薪資取退保前 3 年。
+ * - 一次請領：年資每滿 1 年給 1 個月，超過 15 年部分每年 2 個月，60 歲前的部分上限 45 個月；
+ *   60 歲後年資最多計 5 年，合併上限 50 個月。未滿 1 年依實際月數比例計算（第 19 條）。平均月投保薪資取退保前 3 年。
+ *   勞保局實例：60 歲前 20 年 6 個月＋60 歲後 6 年 → 15＋5.5×2＋5×2 = 36 個月（https://www.bli.gov.tw/Files/25292）。
+ * - lumpAge：最早可一次請領的年齡（滿 25 年 50 歲、滿 15 年 55 歲），早於退休時以退休年齡計。
  */
 export function insuranceLumpVsAnnuity(state, nowYear = new Date().getFullYear()) {
   const r = compute(state, nowYear);
@@ -932,23 +948,25 @@ export function insuranceLumpVsAnnuity(state, nowYear = new Date().getFullYear()
   const eligible = firstInsuredYear < 2009 && r.me.ins.kind === 'annuity';
   if (!eligible) return { eligible: false, firstInsuredYear };
   const years = r.me.insYears;
-  const after60 = Math.min(years, Math.max(0, p.retireAge - Math.max(60, p.workStartAge, r.me.age)));
+  const after60 = Math.min(years, insuredAfter60(p, r.me.age));
   const pre60 = years - after60;
   const post60 = Math.min(5, after60);
-  const counted = Math.floor(pre60 + post60);
-  let months = counted <= 15 ? counted : 15 + 2 * (counted - 15);
-  months = Math.min(months, post60 > 0 ? 50 : 45);
+  const counted = Math.round((pre60 + post60) * 12) / 12;
+  const tier = (y) => Math.min(y, 15) + 2 * Math.max(0, y - 15);
+  const months = Math.round(Math.min(50, Math.min(45, tier(pre60)) + tier(counted) - tier(pre60)) * 100) / 100;
+  const lumpAge = Math.max(p.retireAge, years >= 25 ? 50 : 55);
   const base3 = p.insMode === 'manual' ? r.me.insBaseNow : Math.round(avgInsuredSalary(p.salary, num(state.salaryGrowth), r.n, 36));
-  const lump = months * base3;
+  const lump = Math.round(months * base3);
   const annuity = r.me.insMonthly;
   const claimAge = r.me.ins.startAge;
   const breakEvenAge = annuity > 0 ? claimAge + lump / annuity / 12 : null;
   // 若一次領的錢以退休後報酬滾存，年金要領到幾歲現值才追上
   const j = Math.pow(1 + num(state.postReturn) / 100, 1 / 12) - 1;
   let pv = 0, k = 0;
-  while (annuity > 0 && pv < lump && k < 12 * 60) { pv += annuity / Math.pow(1 + j, k); k++; }
+  const wait = Math.max(0, Math.round((claimAge - lumpAge) * 12)); // 一次領比年金早拿到的月數，先滾存
+  while (annuity > 0 && pv < lump && k < 12 * 60) { pv += annuity / Math.pow(1 + j, k + wait); k++; }
   return {
-    eligible: true, firstInsuredYear, months, base3, lump, annuity, claimAge, counted,
+    eligible: true, firstInsuredYear, months, base3, lump, annuity, claimAge, lumpAge, counted,
     breakEvenAge, breakEvenDiscounted: pv >= lump ? claimAge + k / 12 : null, lifeAge: r.me.lifeAge,
   };
 }
@@ -1224,9 +1242,9 @@ export function insLumpFit(state, nowYear = new Date().getFullYear()) {
   // 累計領取：年金逐年累加、一次領為定額、一次領拿去投資則逐年滾存
   const g = num(state.postReturn) / 100;
   const curve = [];
-  for (let age = c.claimAge; age <= 100; age++) {
-    const t = age - c.claimAge;
-    curve.push({ age, annuity: c.annuity * 12 * t, lump: c.lump, invested: c.lump * Math.pow(1 + g, t) });
+  for (let age = Math.min(c.lumpAge, c.claimAge); age <= 100; age++) {
+    const got = age >= c.lumpAge;
+    curve.push({ age, annuity: c.annuity * 12 * Math.max(0, age - c.claimAge), lump: got ? c.lump : 0, invested: got ? c.lump * Math.pow(1 + g, age - c.lumpAge) : 0 });
   }
   return { ...fitLevel(items), c, curve };
 }
@@ -1294,7 +1312,7 @@ export function laborEarlyClaim(state, nowYear = new Date().getFullYear()) {
 }
 
 /**
- * 退休後的稅：勞保年金屬保險給付免稅；勞退月退屬退職所得，每年 TAX.pensionExempt 以內免稅（115 年度）。
+ * 退休後的稅：勞保年金屬保險給付免稅；勞退月退屬退職所得，每年 TAX.pensionExempt 以內免稅（116 年度，與 115 年度相同）。
  * 以今日幣值、單身、只有這筆所得的情況估算超過免稅額的稅額。投資收益與健保費未計入。
  */
 export function retirementTax(state, nowYear = new Date().getFullYear()) {

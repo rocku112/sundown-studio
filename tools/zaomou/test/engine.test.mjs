@@ -25,10 +25,10 @@ test('提領：除數法與年金化', () => {
   assert.ok(a.toMonthly(2400000) > 10000, '有報酬時年金化月領應高於除數法');
 });
 
-test('勞保投保薪資分級（115 年 11 級）', () => {
-  assert.deepEqual(insuranceGrade(25000), { grade: 1, salary: 29500 });
-  assert.deepEqual(insuranceGrade(29501), { grade: 2, salary: 30300 });
-  assert.deepEqual(insuranceGrade(200000), { grade: 11, salary: 45800 });
+test('勞保投保薪資分級（116 年 10 級）', () => {
+  assert.deepEqual(insuranceGrade(25000), { grade: 1, salary: 30900 });
+  assert.deepEqual(insuranceGrade(30901), { grade: 2, salary: 31800 });
+  assert.deepEqual(insuranceGrade(200000), { grade: 10, salary: 45800 });
 });
 
 test('勞保老年年金：A/B 式擇優、請領年齡與調整', () => {
@@ -202,7 +202,7 @@ test('目標反算：已達標時不需補足', () => {
 import { avgInsuredSalary } from '../js/engine.js';
 
 test('勞保平均投保薪資：隨薪資成長升級、上限 45,800', () => {
-  assert.equal(avgInsuredSalary(30000, 0, 30), 30300);           // 不成長：維持目前級距
+  assert.equal(avgInsuredSalary(30000, 0, 30), 30900);           // 不成長：維持目前級距
   assert.equal(avgInsuredSalary(30000, 2, 30), 45800);           // 30 年後早已超過上限
   assert.equal(avgInsuredSalary(80000, 2, 10), 45800);
   const near = avgInsuredSalary(36000, 2, 1);                    // 只剩 1 年：混合過去 4 年回推月薪
@@ -211,7 +211,7 @@ test('勞保平均投保薪資：隨薪資成長升級、上限 45,800', () => {
   const s = defaults(2026);
   s.self.salary = 30000;
   const auto = compute(s, 2026).me.insMonthly;
-  s.self.insMode = 'manual'; s.self.insGrade = 2; // 30,300
+  s.self.insMode = 'manual'; s.self.insGrade = 1; // 30,900
   assert.ok(auto > compute(s, 2026).me.insMonthly);
 });
 
@@ -275,7 +275,7 @@ test('方案摘要：與 compute 一致、晚退休數字較高', () => {
 
 import { incomeTax, selfContributionTax } from '../js/engine.js';
 
-test('綜所稅級距（115 年度公告）', () => {
+test('綜所稅級距（116 年度，與 115 年度相同）', () => {
   assert.equal(incomeTax(0), 0);
   assert.equal(incomeTax(610000), 30500);
   assert.equal(incomeTax(1380000), 30500 + 770000 * 0.12);       // = 122,900
@@ -286,10 +286,10 @@ test('綜所稅級距（115 年度公告）', () => {
 });
 
 test('勞退自提節稅', () => {
-  // 月薪 5 萬、自提 6%：年提 36,000；淨額 600,000−101,000−136,000−227,000=136,000 → 5% 級距
+  // 月薪 5 萬、提繳級距 50,600、自提 6%：年提 36,432；淨額 600,000−101,000−136,000−227,000=136,000 → 5% 級距
   const a = selfContributionTax(50000, 6);
-  assert.equal(a.contrib, 36000);
-  assert.equal(a.saving, 1800);
+  assert.equal(a.contrib, 3036 * 12);
+  assert.equal(a.saving, Math.round(3036 * 12 * 0.05));
   assert.equal(a.marginal, 0.05);
   // 月薪 15 萬：淨額 1,800,000−464,000=1,336,000 → 12%；提撥 108,000 全落在 12% 級距
   const b = selfContributionTax(150000, 6);
@@ -493,7 +493,7 @@ test('勞退自提決策分析', () => {
   const s = defaults(2026); // 月薪 45,000、5% 級距、勞退收益 4%、新增投資 6%
   const a = selfContributionAnalysis(s, 2026);
   assert.equal(a.rate, 6);
-  assert.equal(a.monthly, 2700);
+  assert.equal(a.monthly, 2748); // 45,000 → 提繳級距 45,800 × 6%
   assert.equal(a.annualSaving, selfContributionTax(45000, 6).saving);
   assert.ok(a.afterTaxMonthly < a.monthly);
   assert.ok(a.viaPensionFloor < a.viaPension, '保證收益是最差情況');
@@ -623,7 +623,7 @@ test('自提節稅：可指定稅率級距、累積節稅', () => {
   const t = selfContributionTax(45000, 6, 0, 20); // 已婚合併、其他所得等，自行指定 20%
   assert.equal(t.manual, true);
   assert.equal(t.marginal, 0.2);
-  assert.equal(t.saving, Math.round(32400 * 0.2));
+  assert.equal(t.saving, Math.round(2748 * 12 * 0.2)); // 45,000 → 提繳級距 45,800
   const s = defaults(2026);
   const a = selfContributionAnalysis(s, 2026);
   assert.equal(a.totalSaving, a.annualSaving * a.years);
@@ -927,4 +927,46 @@ test('勞退未分配收益：依最近月份收益率概估；當年收益已�
   assert.equal(u.amount, Math.round(20000 + 1000 * 0.2 * 7.5 / 8 + 1000 * 0.2 * 0.5 / 8));
   assert.equal(laborUndistributed({ lastYear: ly }, { year: 113, month: 8, rate: 20 }), null);
   assert.ok(cut);
+});
+
+import { pensionWage } from '../js/engine.js';
+import { INSURANCE_GRADES, PENSION_WAGE_GRADES } from '../js/data.js';
+
+test('勞退：依月提繳分級表提繳（施行細則第 15 條）', () => {
+  assert.equal(PENSION_WAGE_GRADES.length, 62);
+  assert.equal(pensionWage(0), 0);
+  assert.equal(pensionWage(1500), 1500);
+  assert.equal(pensionWage(30900), 30900);
+  assert.equal(pensionWage(30901), 31800);
+  assert.equal(pensionWage(45000), 45800);
+  assert.equal(pensionWage(147900), 147900);
+  assert.equal(pensionWage(147901), 150000);
+  assert.equal(pensionWage(300000), 150000);
+});
+
+test('勞保一次請領：60 歲後年資與未滿 1 年年資（第 19、59 條）', () => {
+  const at = (o) => { const s = defaults(2026); Object.assign(s.self, { salary: 70000 }, o); return insuranceLumpVsAnnuity(s, 2026).months; };
+  // 勞保局實例：66 歲退保，60 歲前 20 年 6 個月、60 歲後 6 年 → 15 + 5.5×2 + 5×2 = 36
+  assert.equal(at({ birthYear: 1960, workStartAge: 39, retireAge: 66, pastInsYears: 26.5 }), 36);
+  // 現在已過 60 歲的人，60 歲後最多仍只計 5 年
+  assert.equal(at({ birthYear: 1961, workStartAge: 45, retireAge: 67 }), 25);
+  // 60 歲前已滿 45 個月，再加 60 歲後 2 年 → 49，不是 50
+  assert.equal(at({ birthYear: 1970, workStartAge: 20, retireAge: 62 }), 49);
+  // 29 年 6 個月 → 15 + 14.5×2 = 44
+  assert.equal(at({ birthYear: 1980, workStartAge: 22, retireAge: 60, pastInsYears: 15.5 }), 44);
+});
+
+test('老年一次金：60 歲後年資最多計 5 年', () => {
+  assert.equal(laborInsurance({ base: 40000, years: 12, birthYear: 1962, claimAge: 70, after60: 8 }).lump, 40000 * 9);
+  assert.equal(laborInsurance({ base: 40000, years: 12, birthYear: 1962, claimAge: 65 }).lump, 40000 * 12);
+});
+
+test('舊設定的勞保級距（115 年第幾級）換成 116 年的級距', () => {
+  const g = (n) => normalize({ self: { insMode: 'manual', insGrade: n } }).self.insGrade;
+  assert.equal(INSURANCE_GRADES[g(1) - 1], 30900);
+  assert.equal(INSURANCE_GRADES[g(2) - 1], 30900);
+  assert.equal(INSURANCE_GRADES[g(3) - 1], 31800);
+  assert.equal(INSURANCE_GRADES[g(11) - 1], 45800);
+  const once = normalize({ self: { insMode: 'manual', insGrade: 8 } });
+  assert.equal(normalize(once).self.insGrade, once.self.insGrade, '換過一次就不再換');
 });

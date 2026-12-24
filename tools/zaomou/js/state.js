@@ -1,5 +1,7 @@
 /* 早謀遠算 · 狀態：預設值、儲存、匯出入、舊版遷移 */
 
+import { INSURANCE_GRADES, INSURANCE_GRADES_115 } from './data.js';
+
 export const STORAGE_KEY = 'zaomou_v2';
 export const SEED_KEY = 'zaomou_seed'; // 介紹頁迷你試算帶入完整版的數字（sessionStorage）
 const LEGACY_KEY = 'nuclear_retirement_v1';
@@ -11,15 +13,16 @@ export const uid = (p) => `${p}${Date.now().toString(36)}${(seq++).toString(36)}
 export function defaults(nowYear = new Date().getFullYear()) {
   return {
     schema: SCHEMA,
+    gradeYear: 116, // insGrade 對應哪一年的勞保分級表
     self: {
       birthYear: nowYear - 35, gender: 'male', workStartAge: 23, retireAge: 65,
-      salary: 45000, insMode: 'auto', insGrade: 11,
+      salary: 45000, insMode: 'auto', insGrade: 10,
       selfRate: 0, laborReturn: 4, laborBalance: null, oldSystemYears: 0, insClaimAge: null, bonusMonths: 0, taxRateOverride: null, otherIncome: 0, interestIncome: 0, dividendIncome: 0,
       pastInsYears: null, // 已累積勞保年資（選填）：工作中斷或打工時填，留白表示開始投保後沒有中斷
     },
     spouse: {
       enabled: false, name: '配偶', birthYear: nowYear - 35, gender: 'female', workStartAge: 23, retireAge: 65,
-      salary: 40000, insMode: 'auto', insGrade: 11, selfRate: 0, laborReturn: 4, laborBalance: null, oldSystemYears: 0, insClaimAge: null, pastInsYears: null,
+      salary: 40000, insMode: 'auto', insGrade: 10, selfRate: 0, laborReturn: 4, laborBalance: null, oldSystemYears: 0, insClaimAge: null, pastInsYears: null,
     },
     salaryGrowth: 2,
     cpi: 2,
@@ -98,9 +101,18 @@ function merge(base, src) {
   return typeof src === 'string' ? src : base;
 }
 
+const num0 = (v) => (Number.isFinite(+v) ? +v : 0);
 export function normalize(raw) {
   const s = merge(defaults(), raw || {});
   s.schema = SCHEMA;
+  // 舊設定的「第幾級」是 115 年 11 級表：先換回金額，再找 116 年表裡不低於它的那一級
+  if (raw?.self && num0(raw.gradeYear) < 116) {
+    for (const who of ['self', 'spouse']) {
+      const amt = INSURANCE_GRADES_115[Math.max(1, Math.min(11, num0(raw[who]?.insGrade) || 11)) - 1];
+      s[who].insGrade = INSURANCE_GRADES.findIndex((g) => amt <= g) + 1;
+    }
+  }
+  s.gradeYear = 116;
   s.holdings = s.holdings.map((h) => merge({ id: uid('h'), name: '資產', kind: 'tw', shares: 0, price: 0, amount: 0, rate: 0 }, h));
   s.events = s.events.map((e) => merge({ id: uid('e'), name: '事件', age: 50, amount: 0, kind: 'out' }, e));
   s.portfolios = s.portfolios.map((p) => ({
@@ -128,7 +140,7 @@ export function migrateLegacy(d) {
   if (d.retireAge) s.self.retireAge = d.retireAge;
   if (d.workStartAge) s.self.workStartAge = d.workStartAge;
   if (d.insMode) s.self.insMode = d.insMode;
-  if (d.manualInsGrade) s.self.insGrade = Math.max(1, Math.min(11, d.manualInsGrade - 1));
+  if (d.manualInsGrade) s.self.insGrade = Math.max(1, Math.min(10, d.manualInsGrade - 2));
   if (d.selfRate !== undefined) s.self.selfRate = d.selfRate;
   if (d.returnRate) s.self.laborReturn = d.returnRate;
   if (d.hasOldSystem && d.oldSystemYears) s.self.oldSystemYears = d.oldSystemYears;

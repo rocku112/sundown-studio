@@ -2,7 +2,7 @@
    畫面分兩種：含輸入欄位的分頁（起點設定、投資資產、目標與行動）只在結構改變時重繪，
    數字靠 data-o 局部更新，避免打字時失焦；純輸出的分頁與側欄則每次重算後整頁重繪。 */
 
-import { compute, holdingValue, growLump, growMonthly, lifecycle, sensitivity, retireAgeOptions, goalPlan, validate, scenarioSummary, selfContributionTax, monteCarlo, actionPlan, planPath, trackProgress, laborLumpVsMonthly, selfContributionAnalysis, insuranceClaimOptions, insCpiFactor, insuranceLumpVsAnnuity, withdrawalStrategies, selfRateDelayOptions, stateDiff, retireHealthPremium, pastInsured, parseLaborStatement, laborStatementSuggestions, householdTimeline, selfRateFit, insClaimFit, insLumpFit, laborChoiceFit, laborEarlyClaim, retirementTax, reviewIcs } from './engine.js';
+import { pensionWage, compute, holdingValue, growLump, growMonthly, lifecycle, sensitivity, retireAgeOptions, goalPlan, validate, scenarioSummary, selfContributionTax, monteCarlo, actionPlan, planPath, trackProgress, laborLumpVsMonthly, selfContributionAnalysis, insuranceClaimOptions, insCpiFactor, insuranceLumpVsAnnuity, withdrawalStrategies, selfRateDelayOptions, stateDiff, retireHealthPremium, pastInsured, parseLaborStatement, laborStatementSuggestions, householdTimeline, selfRateFit, insClaimFit, insLumpFit, laborChoiceFit, laborEarlyClaim, retirementTax, reviewIcs } from './engine.js';
 import { LABOR_MONTHLY, LABOR_FUND, legalPensionAge, INSURANCE_GRADES, MIN_LIVING, EXPENSE_LEVELS, RETURN_PRESETS, LIFE_TABLE, DATA_YEAR, PENSION_WAGE_MAX, dataStale, TAX, NHI } from './data.js';
 import { load, save, defaults, parseImport, getPath, setPath, uid, applySeed, STORAGE_KEY, normalize, loadScenarios, saveScenarios, MAX_SCENARIOS, templates, SHARE_PREFIX, encodeShare, decodeShare } from './state.js';
 import { lineChart, donut, wan, attachTooltips } from './charts.js';
@@ -123,7 +123,7 @@ function outVal(key) {
       return `到現在累計勞保年資 <b>${past.toFixed(1).replace(/\.0$/, '')} 年</b>${state.self.pastInsYears === null ? `（從 ${state.self.workStartAge} 歲起沒有中斷；換過工作、中間沒投保或早年打工，請填實際年資）` : '（依你填的年資）'}，` +
         `退休時共 <b>${me.insYears.toFixed(1).replace(/\.0$/, '')} 年</b>${me.insYears < 15 ? '，<b>未滿 15 年只能領一次金</b>' : ''}。勞保局網站的 e 化服務可以查到投保年資與勞退專戶餘額。`;
     }
-    case 'laborinfo': return `每月提繳 <b>${money(me.acct.monthlyContrib)}</b>（雇主 6% + 自提 ${pct(state.self.selfRate, 1)}，提繳工資上限 ${money(PENSION_WAGE_MAX)}）。` +
+    case 'laborinfo': return `每月提繳 <b>${money(me.acct.monthlyContrib)}</b>（雇主 6% + 自提 ${pct(state.self.selfRate, 1)}，依月提繳分級表的 ${money(pensionWage(state.self.salary))} 計算，上限 ${money(PENSION_WAGE_MAX)}）。` +
       (state.self.laborBalance === null ? `未填餘額，依新制施行後約 <b>${me.acct.estimatedPast.toFixed(1)}</b> 年年資回推估算（假設過去薪資每年成長 ${pct(state.salaryGrowth)}、自提率和現在相同，可能有明顯誤差；填實際餘額或貼上勞退明細最準）。` : '') +
       ` 退休時專戶約 <b>${wan(me.acct.pool)}</b>，依勞保局月退算法約月領 <b>${money(me.laborRetire)}</b>${me.laborOfficial.eligible ? `，領到 ${me.laborOfficial.endAge} 歲` : '（年資未滿 15 年只能一次領）'}。`;
     case 'taxinfo': {
@@ -272,7 +272,7 @@ function pageSetup() {
         <div class="chips">${RETURN_PRESETS.map((p) => `<button type="button" class="chip" data-set="self.laborReturn" data-val="${p.v}" aria-pressed="${s.laborReturn === p.v}">${p.label}</button>`).join('')}</div></div>
     </div>
     <p class="note">${out('laborinfo', outVal('laborinfo'))} 專戶餘額可至勞保局 e 化服務系統或「勞動保障卡」App 查詢，填入後估算最準。</p>
-    <div class="calc">${out('taxinfo', outVal('taxinfo'))}<br><small>依 115 年度綜所稅級距、單身、年所得以月薪 ×（12 + 年終月數）＋其他會報稅的所得計、使用標準扣除額估算；有配偶合併申報、年終獎金或列舉扣除時會不同。</small></div>
+    <div class="calc">${out('taxinfo', outVal('taxinfo'))}<br><small>依 116 年度綜所稅級距（與 115 年度相同）、單身、年所得以月薪 ×（12 + 年終月數）＋其他會報稅的所得計、使用標準扣除額估算；有配偶合併申報、年終獎金或列舉扣除時會不同。</small></div>
   </section>
 
   <section class="card"><div class="card-h"><h3>${badge('history', 'rgba(63,154,110,.12)', C.green)}勞基法舊制年資</h3><span class="hint">94 年 7 月前已在職者</span></div>
@@ -399,7 +399,7 @@ function pageFloor() {
       <div class="row"><div class="k">勞保老年年金<small>A 式：平均月投保薪資 × 年資 × 0.775% + 3,000；B 式：平均月投保薪資 × 年資 × 1.55%，兩者擇優。法定請領年齡 ${legalPensionAge(s.birthYear)} 歲，每提前 1 年減給 4%、每延後 1 年增給 4%，各以 5 年為限。年資未滿 15 年改請領一次金。</small></div></div>
       <div class="row"><div class="k">勞退新制<small>雇主每月提繳 6%＋個人自提，依薪資年增率逐月累積、以勞退基金收益月複利滾存；退休時的專戶金額依提領方式換算月領。</small></div></div>
       <div class="row"><div class="k">勞基法舊制<small>前 15 年每年 2 個基數，第 16 年起每年 1 個基數，最高 45 個基數；基數以退休前 6 個月平均工資計，此處以推估的退休時月薪近似。</small></div></div>
-      <div class="row"><div class="k">簡化假設<small>投保薪資依薪資年增率逐月升級、級距表維持 115 年版；月領金額為稅前（勞保年金屬保險給付免稅；勞退月退屬退職所得，115 年度每年 894,000 元以內免稅；投資收益另依個人狀況），不計健保等保費；實際金額以勞保局核定為準。勞退自提的節稅效果另見「關鍵決策」。</small></div></div>
+      <div class="row"><div class="k">簡化假設<small>投保薪資依薪資年增率逐月升級、級距表維持 116 年版；月領金額為稅前（勞保年金屬保險給付免稅；勞退月退屬退職所得，116 年度每年 894,000 元以內免稅；投資收益另依個人狀況），不計健保等保費；實際金額以勞保局核定為準。勞退自提的節稅效果另見「關鍵決策」。</small></div></div>
     </div>
   </section>`;
 }
@@ -848,7 +848,7 @@ function insLumpCard() {
       <li>一次請領適合：健康狀況不佳、有明確大額資金用途、或擔心未來給付被調降的人。</li>
       <li>年金適合：擔心活太久錢不夠、不想自己管理一大筆錢的人——活得越久越划算，等於買了長壽保險。</li>
     </ul>
-    <p class="note">一次請領計算：年資 ${c.counted} 年，每滿 1 年給 1 個月、超過 15 年部分每年 2 個月，上限 45 個月；60 歲後年資最多計 5 年、合併上限 50 個月（第 59 條）。平均投保薪資：年金取最高 60 個月、一次請領取退保前 3 年（第 19 條）。資格依第 58 條。</p>
+    <p class="note">一次請領計算：年資 ${+c.counted.toFixed(2)} 年，每滿 1 年給 1 個月、超過 15 年部分每年 2 個月，60 歲前的部分上限 45 個月；60 歲後年資最多計 5 年、合併上限 50 個月（第 59 條）；未滿 1 年按月數比例計算（第 19 條）。${c.lumpAge > state.self.retireAge ? `依你的年資，一次請領要滿 ${c.lumpAge} 歲（同一公司投保滿 25 年者除外）。` : ''}平均投保薪資：年金取最高 60 個月、一次請領取退保前 3 年（第 19 條）。資格依第 58 條。</p>
   </section>`;
 }
 
@@ -1024,7 +1024,7 @@ function selfRateCard() {
 
     <div class="stats" style="margin-top:12px">
       <div class="stat"><small>每月提撥</small><strong>${money(a.monthly)}</strong><small>不計入薪資所得課稅</small></div>
-      <div class="stat good"><small>每年少繳稅</small><strong>${money(a.annualSaving)}</strong><small>${a.manualTax ? `以 ${mRate}% 級距計算` : '依 115 年度級距估算'}</small></div>
+      <div class="stat good"><small>每年少繳稅</small><strong>${money(a.annualSaving)}</strong><small>${a.manualTax ? `以 ${mRate}% 級距計算` : '依 116 年度級距估算'}</small></div>
       <div class="stat good"><small>${a.years} 年累積少繳稅</small><strong>${wan(a.totalSaving)}</strong><small>以目前薪資與級距估算</small></div>
       <div class="stat"><small>鎖定到 ${a.accessAge} 歲</small><strong>${a.lockedYears} 年</strong><small>滿 60 歲仍在職也能領</small></div>
     </div>
@@ -1328,7 +1328,7 @@ function printReport() {
     ${sens.map((r) => `<tr><td>${r.label}</td><td>${r.lowLabel}：${r.low >= 0 ? '+' : '−'}${money(Math.abs(r.low))}</td><td>${r.highLabel}：${r.high >= 0 ? '+' : '−'}${money(Math.abs(r.high))}</td></tr>`).join('')}
   </table></section>
 
-  <footer class="rp-f">計算依據：勞保 A/B 式擇優、退休前 60 個月平均投保薪資（115 年分級表）；勞退雇主 6% ＋自提、提繳工資上限 150,000、滿 60 歲請領；生命表平均餘命換算提領月數。投資報酬為假設、不計稅負與保費。試算結果僅供參考，不構成理財建議；勞保、勞退實際給付以勞動部勞工保險局核定為準。</footer>`;
+  <footer class="rp-f">計算依據：勞保 A/B 式擇優、退休前 60 個月平均投保薪資（116 年分級表）；勞退雇主 6% ＋自提、提繳工資上限 150,000、滿 60 歲請領；生命表平均餘命換算提領月數。投資報酬為假設、不計稅負與保費。試算結果僅供參考，不構成理財建議；勞保、勞退實際給付以勞動部勞工保險局核定為準。</footer>`;
   let box = $('#report');
   if (!box) { box = document.createElement('div'); box.id = 'report'; document.body.appendChild(box); }
   box.innerHTML = html;
