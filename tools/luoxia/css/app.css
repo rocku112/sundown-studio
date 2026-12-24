@@ -302,8 +302,8 @@ input[type=range]::-moz-range-thumb { width:15px; height:15px; border-radius:50%
 .ann-hint { min-height:24px; margin:10px 4px; font-size:15px; line-height:1.6; color:var(--text2); }
 .ann-hint span { display:none; }
 #annStage:has([data-tool=select].active) [data-for=select], #annStage:has([data-tool=text].active) [data-for=text], #annStage:has([data-tool=draw].active) [data-for=draw], #annStage:has([data-tool=rect].active) [data-for=rect], #annStage:has([data-tool=edittext].active) [data-for=edittext] { display:inline; }
-.ann-stage-wrap { display:flex; justify-content:center; align-items:flex-start; min-height:320px; max-height:calc(100vh - 190px); overflow:auto; scrollbar-gutter:stable; padding:16px; background:var(--cream2); border-radius:14px; }
-.ann-canvas-host { position:relative; flex-shrink:0; background:#fff; box-shadow:0 4px 20px rgba(30,53,84,.22); }
+.ann-stage-wrap { display:flex; align-items:flex-start; min-height:320px; max-height:calc(100vh - 190px); overflow:auto; scrollbar-gutter:stable; padding:16px; background:var(--cream2); border-radius:14px; }
+.ann-canvas-host { position:relative; flex-shrink:0; margin:0 auto; background:#fff; box-shadow:0 4px 20px rgba(30,53,84,.22); }
 .ann-canvas-host > canvas { display:block; }
 #annOverlay { position:absolute; top:0; left:0; touch-action:none; cursor:crosshair; } #annOverlay.tool-select { cursor:default; }
 .ann-textedit { position:absolute; z-index:20; margin:0; padding:1px 3px; border:1.5px solid var(--gold-mid); border-radius:2px; outline:none; resize:none; overflow:hidden; white-space:pre; font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif; line-height:1.25; color:#1a2535; background:rgba(255,255,255,.96); }
