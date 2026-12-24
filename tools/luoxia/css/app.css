@@ -621,7 +621,7 @@ select, input[type=number], input[type=text] { font-family:inherit; }
   .sb-toggle-btn::after { content:'設定'; font-size:11px; font-weight:700; font-family:var(--sans); }
   .brand-sub, .secure-label { display:none; }
   .rb { opacity:1; }
-  #toast { bottom:84px; }
+  #toast { bottom:152px; }
   .drop-area { padding:16px; }
   .tab-btn span.tab-pill { display:none; }
   .tool-nav { padding:0 8px; }
@@ -638,6 +638,13 @@ select, input[type=number], input[type=text] { font-family:inherit; }
 /* ── Office 取圖 ── */
 .of-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;}
 .of-loading{grid-column:1/-1;text-align:center;font-size:13px;color:var(--text3);font-weight:600;padding:16px;font-family:'Noto Sans TC',sans-serif;}
+.of-src{grid-column:1/-1;display:flex;align-items:center;gap:10px;padding:9px 12px;margin-top:4px;background:var(--navy-bg);border-radius:8px;font-family:var(--sans);}
+.of-src-nm{font-size:13px;font-weight:700;color:var(--navy);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;}
+.of-src-n{font-size:11.5px;font-weight:600;color:var(--text2);white-space:nowrap;margin-right:auto;}
+.of-src.none{background:var(--danger-bg);}
+.of-src.none .of-src-n{color:var(--danger);}
+.of-src button{border:1px solid var(--border);background:var(--warm-white);color:var(--text2);font-family:var(--sans);font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:6px;cursor:pointer;white-space:nowrap;}
+.of-src button:hover{border-color:var(--gold-mid);color:var(--navy);}
 .of-note{grid-column:1/-1;font-size:11.5px;line-height:1.7;color:var(--text2);background:var(--gold-tint);border:1px solid rgba(232,184,75,.3);border-radius:var(--rs);padding:9px 12px;font-family:'Noto Sans TC',sans-serif;}
 .of-card{background:var(--warm-white);border:1px solid var(--border);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;}
 .of-thumb{height:120px;display:flex;align-items:center;justify-content:center;background:var(--cream);padding:6px;}
