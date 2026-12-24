@@ -1,7 +1,7 @@
 const fs=require('fs');
-const dir='F:/Github/sundown-studio/tools/luoxia';
+const dir=__dirname;
 const BASE='https://rocku112.github.io/sundown-studio/tools/luoxia/';
-let h=fs.readFileSync(dir+'/index.html','utf8');
+let h=fs.readFileSync(dir+'/index.html','utf8').replace(/\r\n/g,'\n').replace(/<link rel="(?:canonical|alternate)"[^>]*>\n/g,'');   // own canonical/hreflang added below
 
 // ── translate landing only (between lp-wrap and app-wrap) with anchored replacements ──
 const a=h.indexOf('<div id="lp-wrap">'), b=h.indexOf('<div id="app-wrap"');
@@ -39,7 +39,7 @@ const D=[
  ['#8A8E96">圖片壓縮</div>','#8A8E96">Compress</div>'],
  ['#8A8E96">PDF 壓縮</div>','#8A8E96">Compress PDF</div>'],
  ['拖放或點擊選取 PDF 檔案','Drag or click to select PDF files'],
- ['✓ 完成','✓ Done'],
+ ['>完成</div>','>Done</div>'],
  ['處理中...','Processing...'],
  ['+ 加入','+ Add'],
  ['>輸出品質<','>Output quality<'],
@@ -101,7 +101,7 @@ h=h.replace('<html lang="zh-TW">','<html lang="en">');
 h=h.replace('<title>落霞千頁 · SunDown Studio</title>','<title>Free Local File Tools — PDF, Image & HEIC | SunDown Studio</title>');
 h=h.replace(/<meta name="description" content="[^"]*">/,'<meta name="description" content="Free online file tools that run entirely in your browser — PDF to JPG, HEIC to JPG, image compression, resize, merge/split/compress PDF, watermark and annotate. No upload, no account.">');
 h=h.replace(/<meta property="og:title" content="[^"]*">/,'<meta property="og:title" content="SunDown Studio — Free Local File Tools">');
-h=h.replace(/<meta property="og:description" content="[^"]*">/,'<meta property="og:description" content="Ten free file tools, all processed locally in your browser — no upload, no account. PDF to JPG, HEIC, image compression, merge/split/compress PDF, and more.">');
+h=h.replace(/<meta property="og:description" content="[^"]*">/,'<meta property="og:description" content="Eleven free file tools, all processed locally in your browser — no upload, no account. PDF to JPG, HEIC, image compression, merge/split/compress PDF, and more.">');
 h=h.replace(/<meta name="twitter:title" content="[^"]*">/,'<meta name="twitter:title" content="SunDown Studio · Free Local File Tools">');
 h=h.replace(/<meta name="twitter:description" content="[^"]*">/,'<meta name="twitter:description" content="PDF to JPG, HEIC, image compression, merge/split/compress PDF. Processed locally in your browser — no upload.">');
 h=h.replace('<meta property="og:url" content="https://rocku112.github.io/sundown-studio/tools/luoxia/">',

@@ -1,6 +1,6 @@
 *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
 html, body { height:100%; }
-body { -webkit-font-smoothing:antialiased; font-family:'Outfit','Noto Sans TC','Microsoft JhengHei',sans-serif; }
+body { -webkit-font-smoothing:antialiased; font-family:'Jost','Noto Sans TC','Microsoft JhengHei',sans-serif; }
 input[type=range] { -webkit-appearance:none; appearance:none; height:5px; border-radius:3px; outline:none; cursor:pointer; background:rgba(45,74,110,.15); }
 input[type=range]::-webkit-slider-thumb { -webkit-appearance:none; width:17px; height:17px; border-radius:50%; background:#E8B84B; cursor:pointer; border:2px solid #fff; box-shadow:0 1px 6px rgba(0,0,0,.2); }
 input[type=range]::-moz-range-thumb { width:17px; height:17px; border-radius:50%; background:#E8B84B; border:2px solid #fff; }
@@ -19,7 +19,7 @@ select, input[type=number], input[type=text] { font-family:inherit; }
   --shadow:0 1px 8px rgba(30,53,84,.06);
   --shadow-md:0 4px 16px rgba(30,53,84,.1);
   --shadow-lg:0 8px 32px rgba(30,53,84,.13);
-  --sans:'Outfit','Noto Sans TC','Microsoft JhengHei',sans-serif;
+  --sans:'Jost','Noto Sans TC','Microsoft JhengHei',sans-serif;
   --mono:'DM Mono','Consolas','Courier New',monospace;
   --r:8px; --rs:6px;
   --bg:var(--cream); --surface:var(--warm-white);
@@ -183,7 +183,8 @@ select, input[type=number], input[type=text] { font-family:inherit; }
   display:flex; align-items:center; justify-content:center;
   opacity:0; transition:opacity .2s;
 }
-.fc:hover .rb { opacity:1; }
+.fc:hover .rb, .rb:focus-visible { opacity:1; }
+@media (hover:none) { .rb { opacity:1; } }
 .sav { color:var(--success); font-weight:700; font-size:10px; }
 .sbadge {
   position:absolute; bottom:5px; left:5px; right:5px;
@@ -311,7 +312,7 @@ select, input[type=number], input[type=text] { font-family:inherit; }
   position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(20px);
   background:var(--navy); color:#fff;
   padding:10px 22px; border-radius:24px; font-size:13px; font-weight:700;
-  opacity:0; pointer-events:none; transition:all .3s; z-index:1000; white-space:nowrap;
+  opacity:0; pointer-events:none; transition:all .3s; z-index:1000; white-space:pre-line; width:max-content; max-width:min(92vw,640px); text-align:center; line-height:1.55;
   box-shadow:0 8px 24px rgba(30,53,84,.3);
 }
 #toast.show { opacity:1; transform:translateX(-50%) translateY(0); }
@@ -587,16 +588,40 @@ select, input[type=number], input[type=text] { font-family:inherit; }
   }
 }
 
+/* ── Desktop: settings column stays in view, so 開始 is never below the fold ── */
+@media(min-width:901px) {
+  .tab-panel { overflow:visible; }
+  .sidebar {
+    position:sticky; top:var(--app-head,124px); align-self:start;
+    height:calc(100vh - var(--app-top,232px)); min-height:320px;
+  }
+  .drop-zone { max-height:max(420px, calc(100vh - var(--app-top,232px) - 56px)); }
+}
+
 /* ── Narrow / zoomed layout ── */
 @media(max-width:900px) {
-  .tool-layout { grid-template-columns:1fr; grid-template-rows:1fr auto; }
+  /* The main button lives in the settings column. Closed column = just its buttons, stuck to the bottom of the
+     screen; the header button (設定) opens the rest. */
+  .tab-panel { overflow:visible; }
+  .tool-layout { display:flex; flex-direction:column; }
   .sidebar {
-    width:auto; min-width:unset;
-    max-height:0; overflow:hidden;
-    transition:max-height .35s cubic-bezier(.22,1,.36,1);
-    border-top:none; border-left:none;
+    width:auto; min-width:unset; border-left:none; border-top:1px solid var(--border);
+    position:sticky; bottom:0; z-index:30; overflow:hidden; flex-shrink:0;
   }
-  .sidebar.sb-open { max-height:70vh; overflow-y:auto; }
+  .sidebar:not(.sb-open) .ss, .sidebar:not(.sb-open) #annInfo { display:none !important; }
+  /* …but while something is running, show its progress bar */
+  .sidebar:not(.sb-open) .ss:has(.pw[style*="block"]) { display:block !important; padding:10px 16px; border-bottom:none; }
+  .sidebar:not(.sb-open) .ss:has(.pw[style*="block"]) > :not(.pw) { display:none; }
+  .sidebar:not(.sb-open) .ss .pw { margin-top:0 !important; }
+  .sidebar.sb-open { max-height:72vh; overflow-y:auto; box-shadow:0 -8px 28px rgba(30,53,84,.16); }
+  .bgc { flex-direction:row; flex-wrap:wrap; padding:10px 14px; }
+  .bgc .btn { flex:1 1 0; width:auto; min-width:max-content; padding:11px 10px; white-space:nowrap; }
+  .bgc .btn-p { flex-grow:2; }
+  .sb-toggle-btn { width:auto; padding:0 10px; gap:5px; }
+  .sb-toggle-btn::after { content:'設定'; font-size:11px; font-weight:700; font-family:var(--sans); }
+  .brand-sub, .secure-label { display:none; }
+  .rb { opacity:1; }
+  #toast { bottom:84px; }
   .drop-area { padding:16px; }
   .tab-btn span.tab-pill { display:none; }
   .tool-nav { padding:0 8px; }
@@ -621,3 +646,15 @@ select, input[type=number], input[type=text] { font-family:inherit; }
 .of-noimg small{font-size:9px;color:var(--muted);font-weight:600;}
 .of-meta{font-size:10px;color:var(--text3);font-family:var(--mono);padding:6px 8px 0;text-align:center;}
 .of-dl{margin:6px 8px 8px !important;width:auto !important;padding:6px 8px !important;font-size:11px !important;}
+
+/* ── "Add more files" bar above a list ── */
+.add-bar{display:flex;align-items:center;gap:8px;flex-shrink:0;width:100%;padding:11px 16px;background:var(--warm-white);border:1.5px dashed var(--border);border-radius:10px;font-family:var(--sans);font-size:12.5px;font-weight:700;color:var(--navy);cursor:pointer;transition:all .2s;}
+.add-bar:hover{border-color:var(--gold-mid);background:var(--gold-tint);}
+.add-bar span{font-size:11px;font-weight:500;color:var(--text3);}
+@media (hover:none){.add-bar span{display:none;}}
+#ofGridAdd{margin-bottom:0;}
+@media(max-width:480px){
+  .mx-item{grid-template-columns:44px 1fr auto auto !important;gap:8px !important;}
+  .mx-item .mx-drag,.mx-item .mx-type{display:none;}
+  .mx-item .mx-thumb{width:44px;height:58px;}
+}

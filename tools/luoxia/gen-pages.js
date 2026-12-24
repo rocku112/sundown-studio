@@ -1,7 +1,12 @@
 const fs=require('fs'),path=require('path');
-const dir='F:/Github/sundown-studio/tools/luoxia';
+const dir=__dirname;
 const BASE='https://rocku112.github.io/sundown-studio/tools/luoxia/';
-const tpl=fs.readFileSync(dir+'/index.html','utf8');
+const tpl=fs.readFileSync(dir+'/index.html','utf8').replace(/\r\n/g,'\n');
+// English pages reuse the translated landing from en/index.html, so run gen-en-index.js FIRST.
+const lpOf=h=>h.slice(h.indexOf('<div id="lp-wrap'),h.indexOf('<div id="app-wrap'));
+const enLanding=lpOf(fs.readFileSync(dir+'/en/index.html','utf8').replace(/\r\n/g,'\n'));
+// index.html carries its own canonical/hreflang; each generated page must have only its own set.
+const dropLinks=h=>h.replace(/<link rel="(?:canonical|alternate)"[^>]*>\n/g,'');
 
 const TOOLS=[
  {t:'pdf',slug:'pdf-to-jpg',
@@ -41,7 +46,8 @@ function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g
 function urlFor(tool,lang){return BASE+(lang==='en'?'en/':'')+tool.slug+'.html';}
 
 function gen(tool,lang){
-  let h=tpl;const L=LANGS[lang],c=tool[lang];
+  let h=dropLinks(tpl);const L=LANGS[lang],c=tool[lang];
+  if(lang==='en')h=h.replace(lpOf(h),()=>enLanding);
   const zhUrl=urlFor(tool,'zh'),enUrl=urlFor(tool,'en'),canon=urlFor(tool,lang);
   // 1. lang + title + metas
   h=h.replace('<html lang="zh-TW">',`<html lang="${L.code}">`);

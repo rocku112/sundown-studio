@@ -6,25 +6,41 @@ const mxDZ=document.getElementById('mxDZ'),mxFI=document.getElementById('mxFI');
 const mxCvt=document.getElementById('mxCvt'),mxClr=document.getElementById('mxClr');
 const mxList=document.getElementById('mxList');
 
-function escHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 // ── Drag-to-reorder state ──
 let mxDragIdx=null;
 
 mxDZ.onclick=()=>mxFI.click();
-mxFI.onchange=e=>{mxHF([...e.target.files]);mxFI.value='';};
+mxFI.onchange=e=>{mxDropFiles(e.target.files);mxFI.value='';};
 mxDZ.ondragover=e=>{e.preventDefault();mxDZ.classList.add('dragover');};
 mxDZ.ondragleave=()=>mxDZ.classList.remove('dragover');
 mxDZ.ondrop=e=>{
   e.preventDefault();mxDZ.classList.remove('dragover');
-  const files=[...e.dataTransfer.files].filter(f=>f.type.startsWith('image/')||f.name.toLowerCase().endsWith('.pdf'));
-  if(files.length)mxHF(files);
+  mxDropFiles(e.dataTransfer.files);
 };
+function mxDropFiles(files){const ok=pickFiles(files,f=>isPdfFile(f)||isImgFile(f),' PDF 或圖片');if(ok.length)mxHF(ok);}
+// Which way up a JPEG is meant to be shown (EXIF orientation, 1 = as stored). Phones store portrait shots sideways.
+function jpegOrientation(u){
+  if(u[0]!==0xFF||u[1]!==0xD8)return 1;
+  let i=2;
+  while(i+4<u.length&&u[i]===0xFF){
+    const mk=u[i+1],len=(u[i+2]<<8)|u[i+3];
+    if(mk===0xE1&&u[i+4]===0x45&&u[i+5]===0x78&&u[i+6]===0x69&&u[i+7]===0x66){
+      const t=i+10,le=u[t]===0x49,r2=o=>le?u[o]|(u[o+1]<<8):(u[o]<<8)|u[o+1],r4=o=>le?(r2(o)|(r2(o+2)<<16)):((r2(o)<<16)|r2(o+2));
+      const d=t+r4(t+4),n=r2(d);
+      for(let k=0;k<n;k++){const e=d+2+k*12;if(e+12>u.length)break;if(r2(e)===0x0112){const v=r2(e+8);return v>=1&&v<=8?v:1;}}
+      return 1;
+    }
+    if(mk===0xDA)break;
+    i+=2+len;
+  }
+  return 1;
+}
 
 async function mxHF(files){
   for(const f of files){
     if(mxS.items.find(x=>x.name===f.name&&x.size===f.size))continue;
     const id='mx'+Date.now()+Math.random().toString(36).slice(2);
-    const isPdf=f.name.toLowerCase().endsWith('.pdf');
+    const isPdf=isPdfFile(f);
     const en={id,name:f.name,size:f.size,file:f,isPdf,pc:isPdf?0:1,doc:null,thumbUrl:null};
     mxS.items.push(en);
     if(isPdf)mxLoadPdf(f,en); else mxLoadImg(f,en);
@@ -34,14 +50,16 @@ async function mxHF(files){
 
 async function mxLoadPdf(file,en){
   try{
-    const ab=await file.arrayBuffer();
-    const pdf=await pdfjsLib.getDocument({data:ab}).promise;
+    const pdf=await openEditablePdf(file);
     en.doc=pdf;en.pc=pdf.numPages;
     const pg=await pdf.getPage(1),vp=pg.getViewport({scale:.5});
     const cv=document.createElement('canvas');cv.width=vp.width;cv.height=vp.height;
     await pg.render({canvasContext:cv.getContext('2d'),viewport:vp}).promise;
     en.thumbUrl=cv.toDataURL('image/jpeg',.7);
-  }catch(e){en.thumbUrl=null;}
+  }catch(e){
+    if(mxS.items.includes(en)&&!en.pc){toast(pdfErrMsg(e,en.name),true);mxRm(en.id);return;}
+    en.thumbUrl=null;
+  }
   mxRender();mxUI();
 }
 
@@ -49,14 +67,15 @@ async function mxLoadImg(file,en){
   en._thumbRevokeUrl=URL.createObjectURL(file);
   en.thumbUrl=en._thumbRevokeUrl;
   mxRender();mxUI();
+  try{await loadImg(file);}catch(e){if(mxS.items.includes(en)){toast(`「${en.name}」${e.message}，已移除`,true);mxRm(en.id);}}
 }
 
 function mxRender(){
   const hasItems=mxS.items.length>0;
-  mxDZ.style.display=hasItems?'none':'block';
+  mxDZ.style.display=hasItems?'none':'flex';
   document.getElementById('mxAddBar').style.display=hasItems?'flex':'none';
   mxList.style.display=hasItems?'flex':'none';
-  if(!hasItems){mxList.innerHTML='';return;}
+  if(!hasItems){mxList.innerHTML='';document.getElementById('mxs1').textContent='0';document.getElementById('mxs2').textContent='0';return;}
 
   mxList.innerHTML=mxS.items.map((en,i)=>{
     const typeLabel=en.isPdf?'PDF':'IMG';
@@ -104,7 +123,7 @@ function mxDrop(e,toIdx){
 function mxDragEnd(){mxDragIdx=null;document.querySelectorAll('.mx-item').forEach(el=>el.classList.remove('dragging','drag-over'));}
 
 function mxMove(i,d){const j=i+d;if(j<0||j>=mxS.items.length)return;[mxS.items[i],mxS.items[j]]=[mxS.items[j],mxS.items[i]];mxRender();mxUI();}
-function mxRm(id){const en=mxS.items.find(x=>x.id===id);if(en?._thumbRevokeUrl)URL.revokeObjectURL(en._thumbRevokeUrl);mxS.items=mxS.items.filter(x=>x.id!==id);mxRender();mxUI();}
+function mxRm(id){const en=mxS.items.find(x=>x.id===id);try{en?.doc?.destroy();}catch(e){}if(en?._thumbRevokeUrl)URL.revokeObjectURL(en._thumbRevokeUrl);mxS.items=mxS.items.filter(x=>x.id!==id);mxRender();mxUI();}
 
 function mxUI(){
   const h=mxS.items.length>0;
@@ -143,6 +162,7 @@ function mxCalcImgRect(imgW,imgH,pw,ph,align){
 // ── Main convert ──
 mxCvt.onclick=async()=>{
   if(mxS.conv||!mxS.items.length)return;
+  if(mxS.items.some(x=>x.isPdf&&!x.pc)){toast('PDF 還在載入，請稍等一下再按',true);return;}
   mxS.conv=true;mxCvt.disabled=true;mxClr.disabled=true;
 
   // Reset progress bar at the start of every run
@@ -161,13 +181,14 @@ mxCvt.onclick=async()=>{
   const bgHex=document.getElementById('mxBg').value;
   const bgR=parseInt(bgHex.slice(1,3),16)/255,bgG=parseInt(bgHex.slice(3,5),16)/255,bgB=parseInt(bgHex.slice(5,7),16)/255;
 
+  let cur='';
   try{
     const outPdf=await PDFDocument.create();
     const allItems=mxS.items;
     const totalItems=allItems.length;
 
     for(let ii=0;ii<allItems.length;ii++){
-      const en=allItems[ii];
+      const en=allItems[ii];cur=en.name;
       document.getElementById('mxPT').textContent=en.name;
       document.getElementById('mxPF').style.width=Math.round(ii/totalItems*100)+'%';
       document.getElementById('mxPP').textContent=Math.round(ii/totalItems*100)+'%';
@@ -186,13 +207,15 @@ mxCvt.onclick=async()=>{
         const mime=en.file.type||'';
         try{
           if(mime==='image/png') embImg=await outPdf.embedPng(bytes);
+          else if(jpegOrientation(bytes)!==1) throw new Error('needs rotation');   // redraw upright below
           else embImg=await outPdf.embedJpg(bytes);
         }catch(e){
           // fallback: render via canvas to JPEG
           const imgEl=await loadImg(en.file);
-          const cv=document.createElement('canvas');cv.width=imgEl.naturalWidth;cv.height=imgEl.naturalHeight;
-          const ctx=cv.getContext('2d');ctx.fillStyle='#ffffff';ctx.fillRect(0,0,cv.width,cv.height);ctx.drawImage(imgEl,0,0);
-          const blob=await new Promise(r=>cv.toBlob(r,'image/jpeg',.92));
+          const k=fitScale(imgEl.naturalWidth,imgEl.naturalHeight);
+          const cv=document.createElement('canvas');cv.width=Math.max(1,Math.floor(imgEl.naturalWidth*k));cv.height=Math.max(1,Math.floor(imgEl.naturalHeight*k));
+          const ctx=cv.getContext('2d');ctx.fillStyle=bgHex;ctx.fillRect(0,0,cv.width,cv.height);ctx.drawImage(imgEl,0,0,cv.width,cv.height);
+          const blob=await toBlobSafe(cv,'image/jpeg',.93);cv.width=cv.height=0;
           const jb=new Uint8Array(await blob.arrayBuffer());
           embImg=await outPdf.embedJpg(jb);
         }
@@ -212,7 +235,7 @@ mxCvt.onclick=async()=>{
     }
 
     const outBytes=await outPdf.save();
-    const outName=(document.getElementById('mxName').value||'merged')+'.pdf';
+    const outName=(document.getElementById('mxName').value.trim().replace(/\.pdf$/i,'')||'merged')+'.pdf';
     dlBlob(new Blob([outBytes],{type:'application/pdf'}),outName);
 
     document.getElementById('mxPF').style.width='100%';
@@ -223,7 +246,7 @@ mxCvt.onclick=async()=>{
 
   }catch(e){
     document.getElementById('mxPT').textContent='發生錯誤';
-    toast('合併失敗：'+e.message,true);
+    toast('合併失敗：'+pdfErrMsg(e,cur),true);
   }finally{
     // Always re-enable — runs whether success or error
     mxS.conv=false;mxCvt.disabled=false;mxClr.disabled=false;
@@ -231,7 +254,7 @@ mxCvt.onclick=async()=>{
 };
 
 mxClr.onclick=()=>{
-  mxS.items.forEach(en=>{if(en._thumbRevokeUrl)URL.revokeObjectURL(en._thumbRevokeUrl);});
+  mxS.items.forEach(en=>{try{en.doc?.destroy();}catch(e){}if(en._thumbRevokeUrl)URL.revokeObjectURL(en._thumbRevokeUrl);});
   mxS.items=[];mxRender();mxUI();
   document.getElementById('mxPW').style.display='none';
   document.getElementById('mxPF').style.width='0%';

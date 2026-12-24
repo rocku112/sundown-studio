@@ -8,7 +8,7 @@ wmDZ.onclick=()=>wmFI.click();
 wmFI.onchange=e=>{if(e.target.files[0])wmLoad(e.target.files[0]);wmFI.value='';};
 wmDZ.ondragover=e=>{e.preventDefault();wmDZ.classList.add('dragover');};
 wmDZ.ondragleave=()=>wmDZ.classList.remove('dragover');
-wmDZ.ondrop=e=>{e.preventDefault();wmDZ.classList.remove('dragover');const f=[...e.dataTransfer.files].find(x=>x.name.toLowerCase().endsWith('.pdf'));if(f)wmLoad(f);};
+wmDZ.ondrop=e=>{e.preventDefault();wmDZ.classList.remove('dragover');const f=pickFiles(e.dataTransfer.files,isPdfFile,' PDF ')[0];if(f)wmLoad(f);};
 
 // Settings wiring
 const wmBind=(id,vid,fmt)=>{const el=document.getElementById(id);el.oninput=()=>{if(vid)document.getElementById(vid).textContent=fmt?fmt(el.value):el.value;wmPreview();};};
@@ -71,7 +71,7 @@ function wmDraw(ctx,W,H,ptScale,cfg,pageRot){
     ctx.restore();return;
   }
   const px=cfg.size*ptScale;
-  ctx.font=`700 ${px}px 'Noto Sans TC','Microsoft JhengHei','Outfit',sans-serif`;
+  ctx.font=`700 ${px}px 'Noto Sans TC','Microsoft JhengHei',sans-serif`;
   ctx.fillStyle=cfg.color;ctx.textAlign='center';ctx.textBaseline='middle';
   const tw=ctx.measureText(cfg.text).width;
   if(cfg.layout==='tile'){
@@ -105,8 +105,9 @@ async function wmLoad(file){
   wmDZ.style.display='none';
   document.getElementById('wmPrevWrap').style.display='flex';
   try{
-    const ab=await file.arrayBuffer();
-    wmS.doc=await pdfjsLib.getDocument({data:ab}).promise;
+    const doc=await openEditablePdf(file);
+    if(wmS.file!==file){doc.destroy();return;}
+    wmS.doc=doc;
     wmS.pc=wmS.doc.numPages;
     document.getElementById('wmFMeta').textContent=`${wmS.pc} 頁 · ${fmtSz(file.size)}`;
     document.getElementById('wmExport').disabled=false;
@@ -120,7 +121,7 @@ async function wmLoad(file){
     await pg.render({canvasContext:cv.getContext('2d'),viewport:vp}).promise;
     wmS.page1={canvas:cv,ptW:v1.width,ptH:v1.height,scale:S};
     wmPreview();
-  }catch(e){toast('無法讀取 PDF：'+(e.message||e),true);wmClearAll();}
+  }catch(e){if(wmS.file!==file)return;toast(pdfErrMsg(e,file.name),true);wmClearAll();}
 }
 
 function wmPreview(){
@@ -141,7 +142,7 @@ function wmClearAll(){
   if(wmS.doc&&wmS.doc.destroy)try{wmS.doc.destroy();}catch(e){}
   wmS.file=null;wmS.doc=null;wmS.pc=0;wmS.page1=null;
   document.getElementById('wmInfo').style.display='none';
-  wmDZ.style.display='block';
+  wmDZ.style.display='flex';
   const wrap=document.getElementById('wmPrevWrap');wrap.style.display='none';wrap.innerHTML='<div class="wm-prev-empty">預覽載入中…</div>';
   document.getElementById('wmExport').disabled=true;
   document.getElementById('wmClr').disabled=true;
@@ -165,13 +166,13 @@ document.getElementById('wmExport').onclick=async()=>{
     let targets;
     if(document.getElementById('wmPageMode').value==='range'){
       targets=new Set(parsePageRange(document.getElementById('wmRange').value,total).map(n=>n-1));
-      if(!targets.size){toast('範圍無效，請檢查格式',true);wmS.conv=false;document.getElementById('wmExport').disabled=false;return;}
+      if(!targets.size){toast('頁面範圍沒有對到任何一頁，請檢查範圍（例：1-3,5）',true);wmS.conv=false;document.getElementById('wmExport').disabled=false;return;}
     }else{targets=new Set(pages.map((_,i)=>i));}
     const cache=new Map();  // sizeKey -> embedded image
     for(let i=0;i<total;i++){
       if(!targets.has(i))continue;
       const page=pages[i];
-      const {width:pw,height:ph}=page.getSize();
+      const {x:bx,y:by,width:pw,height:ph}=visBox(page);   // cropped pages: use the visible box, not the paper
       const pageRot=(((page.getRotation().angle||0)%360)+360)%360;
       const key=Math.round(pw)+'x'+Math.round(ph)+'r'+pageRot;
       let embedded=cache.get(key);
@@ -185,13 +186,13 @@ document.getElementById('wmExport').onclick=async()=>{
         embedded=await doc.embedPng(pngBytes);
         cache.set(key,embedded);
       }
-      page.drawImage(embedded,{x:0,y:0,width:pw,height:ph});
+      page.drawImage(embedded,{x:bx,y:by,width:pw,height:ph});
     }
     const bytes=await doc.save();
     const base=wmS.file.name.replace(/\.pdf$/i,'');
     dlBlob(new Blob([bytes],{type:'application/pdf'}),`${base}_watermark.pdf`);
     toast(`已加上浮水印（${targets.size} 頁）`);
     if(typeof showChain==='function')showChain('pdfwm');
-  }catch(e){toast('處理失敗：'+(e.message||e),true);}
+  }catch(e){toast('處理失敗：'+pdfErrMsg(e,wmS.file?.name||'PDF'),true);}
   finally{wmS.conv=false;document.getElementById('wmExport').disabled=false;}
 };

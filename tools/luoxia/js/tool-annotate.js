@@ -68,7 +68,7 @@ annDZ.onclick=()=>annFI.click();
 annFI.onchange=e=>{if(e.target.files[0])anLoad(e.target.files[0]);annFI.value='';};
 annDZ.ondragover=e=>{e.preventDefault();annDZ.classList.add('dragover');};
 annDZ.ondragleave=()=>annDZ.classList.remove('dragover');
-annDZ.ondrop=e=>{e.preventDefault();annDZ.classList.remove('dragover');const f=[...e.dataTransfer.files].find(x=>x.name.toLowerCase().endsWith('.pdf'));if(f)anLoad(f);};
+annDZ.ondrop=e=>{e.preventDefault();annDZ.classList.remove('dragover');const f=pickFiles(e.dataTransfer.files,isPdfFile,' PDF ')[0];if(f)anLoad(f);};
 
 // Style controls double as: (a) defaults for new elements, (b) live-edit the selected/editing element
 function anEditSelected(prop,value){
@@ -128,8 +128,9 @@ async function anLoad(file){
   document.getElementById('annFName').textContent=file.name;
   document.getElementById('annFMeta').textContent='載入中…';
   try{
-    const ab=await file.arrayBuffer();
-    anS.doc=await pdfjsLib.getDocument({data:ab}).promise;
+    const doc=await openEditablePdf(file);
+    if(anS.file!==file){doc.destroy();return;}
+    anS.doc=doc;
     anS.pc=anS.doc.numPages;
     anPages=new Array(anS.pc).fill(null);
     document.getElementById('annFMeta').textContent=`${anS.pc} 頁 · ${fmtSz(file.size)}`;
@@ -139,7 +140,7 @@ async function anLoad(file){
     document.getElementById('annClr').disabled=false;
     await anGoPage(0);
     anStats();
-  }catch(e){toast('無法讀取 PDF：'+(e.message||e),true);anClearAll();}
+  }catch(e){if(anS.file!==file)return;toast(pdfErrMsg(e,file.name),true);anClearAll();}
 }
 
 let anPageBusy=false;
@@ -151,7 +152,9 @@ async function anGoPage(idx){
     anHideTextEdit();anSel=null;anDraft=null;anS.cur=idx;
     const pg=await anS.doc.getPage(idx+1);
     const v1=pg.getViewport({scale:1});
-    const S=Math.min(2,820/v1.width);
+    // fit the stage: a fixed 820px page can't be panned on a phone because drawing owns the touch
+    const wrap=document.querySelector('.ann-stage-wrap'),room=wrap&&wrap.clientWidth?wrap.clientWidth-34:820;
+    const S=Math.min(2,Math.min(820,Math.max(240,room))/v1.width);
     const vp=pg.getViewport({scale:S});
     const W=Math.round(vp.width),H=Math.round(vp.height);
     annPageCanvas.width=W;annPageCanvas.height=H;annOverlay.width=W;annOverlay.height=H;
@@ -406,7 +409,8 @@ function anShowTextEdit(el,isNew){
   ta.value=el.text||'';ta.rows=1;
   ta.oninput=()=>{el.text=ta.value;};
   ta.onblur=()=>anCommitText();
-  ta.onkeydown=ev=>{if(ev.key==='Escape'){ev.preventDefault();annCommitToSelect=true;ta.blur();}else if(ev.key==='Enter'&&(ev.ctrlKey||ev.metaKey)){ev.preventDefault();annCommitToSelect=true;ta.blur();}};
+  ta.onkeydown=ev=>{ev.stopPropagation();   // Esc / Ctrl+Enter end the text only — never reach the page shortcuts (clear all / export)
+    if(ev.key==='Escape'){ev.preventDefault();annCommitToSelect=true;ta.blur();}else if(ev.key==='Enter'&&(ev.ctrlKey||ev.metaKey)){ev.preventDefault();annCommitToSelect=true;ta.blur();}};
   annHost.appendChild(ta);anSyncControls(el);setTimeout(()=>{ta.focus();ta.select();},0);
 }
 // Remove an element; if it's a 改字 replacement text, remove its white-out cover too
@@ -471,7 +475,7 @@ function anClearAll(){
   anS.file=null;anS.doc=null;anS.pc=0;anS.cur=0;anPages=[];anImgs={};anSel=null;anDraft=null;anDrag=null;anResize=null;anTextItems=[];
   document.getElementById('annInfo').style.display='none';
   document.getElementById('annStage').style.display='none';
-  document.getElementById('annDZ').style.display='block';
+  document.getElementById('annDZ').style.display='flex';
   document.getElementById('annExport').disabled=true;
   document.getElementById('annClr').disabled=true;
   ['anns1','anns2','anns3'].forEach(id=>document.getElementById(id).textContent='0');
@@ -498,7 +502,7 @@ document.getElementById('annExport').onclick=async()=>{
     const idxs=anPages.map((a,i)=>(a&&a.length)?i:-1).filter(i=>i>=0);
     for(let n=0;n<idxs.length;n++){
       const i=idxs[n];const page=pages[i];if(!page)continue;
-      const {width:pw2,height:ph2}=page.getSize();
+      const {x:bx,y:by,width:pw2,height:ph2}=visBox(page);   // cropped pages: use the visible box, not the paper
       const pageRot=(((page.getRotation().angle||0)%360)+360)%360;
       const swap=(pageRot===90||pageRot===270);
       const vw=swap?ph2:pw2, vh=swap?pw2:ph2;                  // visible dims (points)
@@ -515,7 +519,7 @@ document.getElementById('annExport').onclick=async()=>{
       }
       const png=Uint8Array.from(atob(embedCv.toDataURL('image/png').split(',')[1]),c=>c.charCodeAt(0));
       const emb=await doc.embedPng(png);
-      page.drawImage(emb,{x:0,y:0,width:pw2,height:ph2});
+      page.drawImage(emb,{x:bx,y:by,width:pw2,height:ph2});
       setProg((n+1)/idxs.length*100,'處理頁面…');
     }
     const bytes=await doc.save();
@@ -523,6 +527,6 @@ document.getElementById('annExport').onclick=async()=>{
     dlBlob(new Blob([bytes],{type:'application/pdf'}),`${base}_annotated.pdf`);
     toast(`已輸出（${idxs.length} 頁含標註）`);
     if(typeof showChain==='function')showChain('pdfann');
-  }catch(e){toast('輸出失敗：'+(e.message||e),true);}
+  }catch(e){toast('輸出失敗：'+pdfErrMsg(e,anS.file?.name||'PDF'),true);}
   finally{anS.conv=false;document.getElementById('annExport').disabled=false;setTimeout(()=>{pw.style.display='none';},600);}
 };

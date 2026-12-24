@@ -142,7 +142,7 @@ test('heic tool: JFIF → JPG is lossless passthrough (bytes unchanged)',async()
 test('pdf folder-batch: recurse + write JPGs back into each source folder',async()=>{
   const writes=[];
   const mkFile=(name)=>({kind:'file',name,getFile:async()=>new File([new Uint8Array([1])],name)});
-  const mkDir=(name,entries)=>({kind:'directory',name,async*values(){for(const e of entries)yield e;},getFileHandle:async(fn)=>{writes.push(name+'/'+fn);return{createWritable:async()=>({write:async()=>{},close:async()=>{}})};}});
+  const mkDir=(name,entries)=>({kind:'directory',name,async*values(){for(const e of entries)yield e;},getFileHandle:async(fn,o)=>{if(!(o&&o.create)){const e=new Error('nf');e.name='NotFoundError';throw e;}writes.push(name+'/'+fn);return{createWritable:async()=>({write:async()=>{},close:async()=>{}})};}});
   const root=mkDir('root',[mkFile('top.pdf'),mkDir('sub',[mkFile('a.pdf'),mkFile('x.txt')])]);
   eq((await pdfCollectPdfs(root)).length,2,'found 2 pdfs, skipped .txt');
   const oR=window.pdfRenderToJpgs,oP=window.showDirectoryPicker;

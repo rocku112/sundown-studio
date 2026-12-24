@@ -13,7 +13,7 @@ pmDZ.onclick=()=>pmFI.click();
 pmFI.onchange=e=>{if(e.target.files[0])pmLoad(e.target.files[0]);pmFI.value='';};
 pmDZ.ondragover=e=>{e.preventDefault();pmDZ.classList.add('dragover');};
 pmDZ.ondragleave=()=>pmDZ.classList.remove('dragover');
-pmDZ.ondrop=e=>{e.preventDefault();pmDZ.classList.remove('dragover');const f=[...e.dataTransfer.files].find(x=>x.name.toLowerCase().endsWith('.pdf'));if(f)pmLoad(f);};
+pmDZ.ondrop=e=>{e.preventDefault();pmDZ.classList.remove('dragover');const f=pickFiles(e.dataTransfer.files,isPdfFile,' PDF ')[0];if(f)pmLoad(f);};
 
 async function pmThumbFor(pg,rot){
   const base=(pg.rotate||0)+rot;
@@ -34,24 +34,26 @@ async function pmLoad(file){
   pmDZ.style.display='none';
   pmGrid.innerHTML='<div class="pm-loading">正在載入頁面縮圖…</div>';
   try{
-    const ab=await file.arrayBuffer();
-    pmS.doc=await pdfjsLib.getDocument({data:ab}).promise;
+    const doc=await openEditablePdf(file);
+    if(pmS.file!==file){doc.destroy();return;}
+    pmS.doc=doc;
     pmS.pc=pmS.doc.numPages;
     document.getElementById('pmFMeta').textContent=`${pmS.pc} 頁 · ${fmtSz(file.size)}`;
     pmBaseThumb=new Array(pmS.pc).fill(null);
     pmPages=[];
     for(let i=0;i<pmS.pc;i++){
       const pg=await pmS.doc.getPage(i+1);
-      const view=pg.view||[0,0,595.28,841.89];
-      const ptW=view[2]-view[0],ptH=view[3]-view[1];
+      const v1=pg.getViewport({scale:1});           // size as displayed (page's own rotation included)
+      const ptW=v1.width,ptH=v1.height;
       const thumb=await pmThumbFor(pg,0);
+      if(pmS.file!==file)return;
       pmBaseThumb[i]=thumb;
       pmPages.push({id:pmUID(),kind:'page',src:i,rot:0,del:false,thumb,ptW,ptH});
       // Progressive render so long PDFs feel responsive
       if(i%3===0||i===pmS.pc-1){pmRender();await tick();}
     }
     pmRender();pmUI();
-  }catch(e){toast('無法讀取 PDF：'+(e.message||e),true);pmClearAll();}
+  }catch(e){if(pmS.file!==file)return;toast(pdfErrMsg(e,file.name),true);pmClearAll();}
 }
 
 function pmSVG(name){
@@ -120,7 +122,8 @@ function pmToggleDel(i){
 }
 function pmInsertBlank(i){
   const ref=pmPages[i]||pmPages[pmPages.length-1];
-  const ptW=ref?ref.ptW:595.28,ptH=ref?ref.ptH:841.89;
+  let ptW=ref?ref.ptW:595.28,ptH=ref?ref.ptH:841.89;
+  if(ref&&ref.kind==='page'&&ref.rot%180!==0)[ptW,ptH]=[ptH,ptW];   // match how the previous page looks right now
   pmPages.splice(i+1,0,{id:pmUID(),kind:'blank',ptW,ptH,del:false});
   pmRender();pmUI();
 }
@@ -159,7 +162,7 @@ function pmClearAll(){
   pmS.file=null;pmS.doc=null;pmS.pc=0;pmPages=[];pmBaseThumb=[];pmDragIdx=null;
   pmGrid.innerHTML='';
   document.getElementById('pmInfo').style.display='none';
-  pmDZ.style.display='block';
+  pmDZ.style.display='flex';
   ['pms1','pms2','pms3','pms4'].forEach(id=>document.getElementById(id).textContent='0');
   const pw=document.getElementById('pmPW');if(pw)pw.style.display='none';
   pmUI();
@@ -205,10 +208,10 @@ document.getElementById('pmExport').onclick=async()=>{
     }
     setProg(100,'儲存中…');
     const bytes=await out.save();
-    const name=(document.getElementById('pmName').value.trim()||'edited')+'.pdf';
+    const name=(document.getElementById('pmName').value.trim().replace(/\.pdf$/i,'')||'edited')+'.pdf';
     dlBlob(new Blob([bytes],{type:'application/pdf'}),name);
     toast(`已輸出 ${keep.length} 頁`);
     if(typeof showChain==='function')showChain('pageman');
-  }catch(e){toast('輸出失敗：'+(e.message||e),true);}
+  }catch(e){toast('輸出失敗：'+pdfErrMsg(e,pmS.file?.name||'PDF'),true);}
   finally{pmS.conv=false;setTimeout(()=>{pw.style.display='none';},600);pmUI();}
 };

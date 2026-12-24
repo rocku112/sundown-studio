@@ -9,6 +9,7 @@ function launchTool(tid) {
 function goHome() {
   document.getElementById('app-wrap').classList.add('hidden');
   document.getElementById('lp-wrap').classList.remove('hidden');
+  history.replaceState(null, '', location.pathname + location.search);   // so a reload stays on the home page
   window.scrollTo({top:0,behavior:'smooth'});
 }
 // back button is in HTML
@@ -36,35 +37,17 @@ document.querySelectorAll('.radio-g').forEach(g => {
   g.addEventListener('change', () => syncRadioGroup(g));
 });
 
-// ─── Fix toast class name bug ───────────────────────────────────────────────
-(function(){
-  const origToast = window.toast;
-  window.toast = function(msg, err=false) {
-    const el = document.getElementById('toast');
-    el.textContent = msg;
-    el.className = err ? 'err show' : 'show';
-    clearTimeout(window._tt);
-    window._tt = setTimeout(() => el.className = '', 3500);
-  };
-})();
-
 // ═══════════════════════════════════════════════════════════════════════════
 // HASH ROUTING — load correct tab from URL hash
 // ═══════════════════════════════════════════════════════════════════════════
 (function() {
   const hash = location.hash.replace('#','');
   const valid = ['pdf','heic','compress','resize','pdfops','pdfcmp','pdfmix','pageman','pdfwm','pdfann','officeimg'];
-  if (valid.includes(hash)) {
-    // Only apply if app-wrap is visible (user navigated directly to tool)
-    const tryApply = () => {
-      const aw = document.getElementById('app-wrap');
-      if (aw && !aw.classList.contains('hidden')) switchTab(hash);
-    };
-    setTimeout(tryApply, 100);
-  }
+  // A link like …/luoxia/#officeimg must open that tool, not the home page
+  if (valid.includes(hash)) setTimeout(() => launchTool(hash), 0);
   window.addEventListener('hashchange', () => {
     const h = location.hash.replace('#','');
-    if (valid.includes(h)) switchTab(h);
+    if (valid.includes(h)) launchTool(h);
   });
 })();
 
@@ -141,7 +124,8 @@ document.addEventListener('click', function(e) {
 // ═══════════════════════════════════════════════════════════════════════════
 document.addEventListener('paste', function(e) {
   if (document.getElementById('app-wrap').classList.contains('hidden')) return;
-  if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+  const ae = document.activeElement;
+  if (ae && (ae.tagName === 'TEXTAREA' || (ae.tagName === 'INPUT' && /^(text|number|search)$/.test(ae.type)))) return;
   const items = [...(e.clipboardData?.items || [])];
   const imageFiles = items
     .filter(it => it.kind === 'file' && it.type.startsWith('image/'))
@@ -151,8 +135,8 @@ document.addEventListener('paste', function(e) {
   const tab = document.querySelector('.tab-btn.active')?.dataset.tab;
   if (tab === 'compress') { cpHF(imageFiles); toast('已貼上 ' + imageFiles.length + ' 張圖片'); }
   else if (tab === 'resize')   { rzHF(imageFiles); toast('已貼上 ' + imageFiles.length + ' 張圖片'); }
-  else if (tab === 'pdfmix')   { mxAddImgFiles && mxAddImgFiles(imageFiles); toast('已貼上 ' + imageFiles.length + ' 張圖片'); }
-  else toast('請切換到圖片壓縮或尺寸調整工具後再貼上');
+  else if (tab === 'pdfmix')   { mxHF(imageFiles); toast('已貼上 ' + imageFiles.length + ' 張圖片'); }
+  else toast('請切換到圖片壓縮、尺寸調整或混合合併後再貼上');
 });
 
 // ═══════════════════════════════════════════════════════════════════════════
@@ -164,8 +148,10 @@ document.addEventListener('keydown', function(e) {
   if (document.getElementById('app-wrap').classList.contains('hidden')) return;
   const tag = document.activeElement?.tagName;
   if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+  if (e.ctrlKey || e.metaKey || e.altKey) return;               // leave browser shortcuts alone
+  if (e.key === 'Enter' && (tag === 'BUTTON' || tag === 'A')) return;   // Enter presses the focused button
 
-  // 1-7: switch tool
+  // 1-0: switch tool
   if (TAB_KEYS[e.key]) { switchTab(TAB_KEYS[e.key]); return; }
 
   const tab = document.querySelector('.tab-btn.active')?.dataset.tab;
@@ -175,10 +161,8 @@ document.addEventListener('keydown', function(e) {
     e.preventDefault();
     const btnMap = {pdf:'pdfCvt',heic:'hCvt',compress:'cpCvt',resize:'rzCvt',pdfcmp:'pcCvt',pdfmix:'mxCvt',pageman:'pmExport',pdfwm:'wmExport',pdfann:'annExport',officeimg:'ofZip'};
     if (tab === 'pdfops') {
-      const mergeBtn = document.getElementById('poMCvt');
-      const splitBtn = document.getElementById('poSCvt');
-      const active = (mergeBtn && !mergeBtn.closest('[style*="display:none"]') && !mergeBtn.disabled) ? mergeBtn
-                   : (splitBtn && !splitBtn.disabled) ? splitBtn : null;
+      const btn = document.getElementById(poMode === 'split' ? 'poSCvt' : 'poMCvt');
+      const active = btn && !btn.disabled ? btn : null;
       if (active) active.click();
     } else {
       const btn = document.getElementById(btnMap[tab]);
@@ -188,9 +172,9 @@ document.addEventListener('keydown', function(e) {
 
   // Escape: clear current tool
   if (e.key === 'Escape') {
-    const clrMap = {pdf:'pdfClr',heic:'hClr',compress:'cpClr',resize:'rzClr',pdfcmp:'pcClr',pdfmix:'mxClr',pageman:'pmClr',pdfwm:'wmClr',pdfann:'annClr',officeimg:'ofClr'};
+    const clrMap = {pdf:'pdfClr',heic:'hClr',compress:'cpClr',resize:'rzClr',pdfcmp:'pcClr',pdfmix:'mxClr',pageman:'pmClr',pdfwm:'wmClr',pdfann:'annClr',officeimg:'ofClr',pdfops:poMode==='split'?'poSClr':'poMClr'};
     const btn = document.getElementById(clrMap[tab]);
-    if (btn && !btn.disabled) btn.click();
+    if (btn && !btn.disabled && (tab === 'pdfann' || confirm('清除目前加入的檔案？'))) btn.click();
   }
 });
 
@@ -219,7 +203,7 @@ function showChain(tab) {
   if (!banner) return;
   const targets = CHAIN_MAP[tab] || [];
   banner.innerHTML =
-    '<span class="chain-banner-label">✓ 完成！繼續用：</span>' +
+    '<span class="chain-banner-label">完成！繼續用：</span>' +
     targets.map(([t,label]) =>
       `<button class="chain-btn" onclick="switchTab('${t}');this.closest('.chain-banner').classList.remove('show')">${label} →</button>`
     ).join('') +
@@ -259,3 +243,44 @@ function loadSampleImg(tool) {
 
 // Per-tool SEO landing pages (pdf-to-jpg.html, en/…) set window.SD_TOOL to open that tool directly.
 if (window.SD_TOOL) { try { launchTool(window.SD_TOOL); } catch(e){} }
+
+// ═══════════════════════════════════════════════════════════════════════════
+// DROP ANYWHERE — a file dropped outside the box used to make the browser open it and lose the work
+// ═══════════════════════════════════════════════════════════════════════════
+(function(){
+  const one = (dz, load) => f => {
+    if (document.getElementById(dz).style.display === 'none') { toast('要換檔案請先按「換檔」或「清除全部」', true); return; }
+    const p = pickFiles(f, isPdfFile, ' PDF ')[0]; if (p) load(p);
+  };
+  const add = {
+    pdf: f => pdfHF(pickFiles(f, isPdfFile, ' PDF ')), heic: f => hAddF([...f]),
+    compress: f => cpHF(pickFiles(f, isImgFile, '圖片')), resize: f => rzHF(pickFiles(f, isImgFile, '圖片')),
+    pdfops: f => poMode === 'split' ? one('poSDZ', poSLoad)(f) : poMAddF(pickFiles(f, isPdfFile, ' PDF ')),
+    pdfcmp: f => pcHF(pickFiles(f, isPdfFile, ' PDF ')), pdfmix: f => mxDropFiles(f),
+    pageman: one('pmDZ', pmLoad), pdfwm: one('wmDZ', wmLoad), pdfann: one('annDZ', anLoad), officeimg: f => ofHandle([...f]),
+  };
+  const hasFiles = e => [...(e.dataTransfer?.types || [])].includes('Files');
+  document.addEventListener('dragover', e => { if (hasFiles(e)) e.preventDefault(); });
+  document.addEventListener('drop', e => {
+    if (e.defaultPrevented || !e.dataTransfer?.files?.length) return;     // a drop zone already took it
+    e.preventDefault();
+    if (document.getElementById('app-wrap').classList.contains('hidden')) { toast('請先選一個工具，再把檔案拖進來', true); return; }
+    const tab = document.querySelector('.tab-btn.active')?.dataset.tab;
+    if (add[tab]) add[tab](e.dataTransfer.files);
+  });
+})();
+
+// ═══════════════════════════════════════════════════════════════════════════
+// LAYOUT — keep the settings column (and its main button) inside the window on desktop
+// ═══════════════════════════════════════════════════════════════════════════
+function fitLayout() {
+  const lay = document.querySelector('.tab-panel.active .tool-layout'), head = document.getElementById('app-header');
+  if (!lay || !head) return;
+  const top = lay.getBoundingClientRect().top + (window.scrollY || 0);
+  const root = document.documentElement.style;
+  root.setProperty('--app-head', head.offsetHeight + 'px');
+  root.setProperty('--app-top', Math.round(top) + 'px');
+}
+window.addEventListener('resize', fitLayout);
+window.addEventListener('load', fitLayout);
+fitLayout();
