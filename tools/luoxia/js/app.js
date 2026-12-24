@@ -61,11 +61,12 @@ document.querySelectorAll('.radio-g').forEach(g => {
 // SETTINGS MEMORY — save/restore all sidebar inputs via localStorage
 // ═══════════════════════════════════════════════════════════════════════════
 const SDS_KEY = 'sds_luoxia_settings_v1';
+const NOT_SAVED = ['poMName','mxName','pmName'];   // output names can hold a customer's name
 
 function saveSettings() {
   const out = {};
   document.querySelectorAll('.sidebar input:not([type=file]), .sidebar select').forEach(el => {
-    if (!el.id) return;
+    if (!el.id || NOT_SAVED.includes(el.id)) return;
     if (el.type === 'radio') out['radio_' + el.name] = el.checked ? el.value : (out['radio_' + el.name] || '');
     else if (el.type === 'checkbox') out[el.id] = el.checked;
     else if (el.type === 'color') out[el.id] = el.value;
@@ -85,7 +86,7 @@ function loadSettings() {
       if (radio) radio.checked = true;
     } else {
       const el = document.getElementById(k);
-      if (!el) return;
+      if (!el || NOT_SAVED.includes(k)) return;
       if (el.type === 'checkbox') el.checked = !!v;
       else el.value = v;
       // fire input/change to update display spans & visibility

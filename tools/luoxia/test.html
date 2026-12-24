@@ -30,7 +30,7 @@ frame.addEventListener('load',()=>{
     else if(n>0) setTimeout(()=>waitApp(n-1),100);
     else { document.getElementById('summary').className='fail'; document.getElementById('summary').textContent='App 未載入（switchTab 未定義）'; }
   })(50);
-  function poll(n=100){
+  function poll(n=600){
     const R=W.__testResults;
     if(R){ render(R); }
     else if(n>0) setTimeout(()=>poll(n-1),150);

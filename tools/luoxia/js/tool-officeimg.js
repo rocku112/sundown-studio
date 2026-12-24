@@ -6,7 +6,7 @@ let ofItems=[];   // {id,src,name,blob,thumbUrl,w,h,ok,converted,best,ext}
 let ofSrcs=[];    // one per Office file: {id,name,size,base,note} — base is unique, so output names never collide
 let ofQueue=Promise.resolve();   // files dropped while others are still being read wait their turn
 const ofDZ=document.getElementById('ofDZ'),ofFI=document.getElementById('ofFI'),ofGrid=document.getElementById('ofGrid');
-const OF_ZIP_EXT=/\.(docx|pptx|xlsx|docm|pptm|xlsm|dotx|potx|ppsx)$/i, OF_BIN_EXT=/\.(doc|ppt|xls|pps|dot)$/i;
+const OF_ZIP_EXT=/\.(docx|pptx|xlsx|docm|pptm|xlsm|dotx|potx|ppsx|odt|ods|odp)$/i, OF_BIN_EXT=/\.(doc|ppt|xls|pps|dot)$/i;
 const ofUID=()=>'of'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 
 ofDZ.onclick=()=>ofFI.click();
@@ -15,27 +15,26 @@ ofDZ.ondragover=e=>{e.preventDefault();ofDZ.classList.add('dragover');};
 ofDZ.ondragleave=()=>ofDZ.classList.remove('dragover');
 ofDZ.ondrop=e=>{e.preventDefault();ofDZ.classList.remove('dragover');ofHandle([...e.dataTransfer.files]);};
 
+const isOfficeFile=f=>!/^~\$/.test(f.name)&&(OF_ZIP_EXT.test(f.name)||OF_BIN_EXT.test(f.name));
 function ofHandle(files){return ofQueue=ofQueue.then(()=>ofRead(files)).catch(e=>console.warn('[Office]',e));}
 async function ofRead(files){
   // Word keeps a hidden "~$…" lock file next to an open document; dropping a whole folder selection brings those along
   const real=files.filter(f=>!/^~\$/.test(f.name));
-  const valid=real.filter(f=>OF_ZIP_EXT.test(f.name)||OF_BIN_EXT.test(f.name));
+  const valid=real.filter(isOfficeFile);
   const skipped=real.length-valid.length;
   if(skipped)toast(`略過 ${skipped} 個不是 Word / PowerPoint / Excel 的檔案`,true);
-  const todo=valid.filter(f=>!ofSrcs.some(s=>s.name===f.name&&s.size===f.size&&s.time===f.lastModified));
+  const todo=valid.filter(f=>!hasFile(ofSrcs,f));
   if(!todo.length)return;
   ofDZ.style.display='none';addBar('ofGrid',true,()=>ofFI.click());
   const n0=ofItems.length,used=new Set(ofSrcs.map(s=>s.base.toLowerCase())),failed=[],empty=[];
   let k=0;
   for(const f of todo){
     k++;ofGrid.innerHTML=`<div class="of-loading">讀取中 ${k} / ${todo.length}：${escHtml(f.name)}</div>`;await tick();
-    const src={id:ofUID(),name:f.name,size:f.size,time:f.lastModified,base:uniqueName(used,f.name.replace(/\.[^.]+$/,'')+'.x').replace(/\.x$/,''),note:''};
+    const src={id:ofUID(),name:f.name,key:fileKey(f),path:f._path||'',size:f.size,base:uniqueName(used,f.name.replace(/\.[^.]+$/,'')+'.x').replace(/\.x$/,''),note:''};
     ofSrcs.push(src);
     const before=ofItems.length;
     try{
-      const best=!OF_ZIP_EXT.test(f.name);
-      const raws=best?await ofCarve(f):await ofFromZip(f);
-      for(const r of raws)await ofAddImage(r,src,best);
+      for(const im of await ofExtract(f,src.base))ofItems.push({id:ofUID(),src:src.id,...im,thumbUrl:im.ok?URL.createObjectURL(im.blob):null});
       if(ofItems.length===before){src.note='裡面沒有圖片';empty.push(f.name);}
     }catch(err){src.note='讀不出來，檔案可能損壞或有密碼';failed.push(f.name);}
   }
@@ -47,7 +46,7 @@ async function ofRead(files){
 // ── clean extraction from OOXML zip (word/ppt/xl media) ──
 async function ofFromZip(file){
   const zip=await JSZip.loadAsync(await file.arrayBuffer());
-  const paths=Object.keys(zip.files).filter(p=>/(word|ppt|xl)\/media\/[^\/]+\.(png|jpe?g|jfif|gif|bmp|webp|emf|wmf|tiff?)$/i.test(p))
+  const paths=Object.keys(zip.files).filter(p=>/(?:(?:word|ppt|xl)\/media|^Pictures)\/[^\/]+\.(png|jpe?g|jfif|gif|bmp|webp|emf|wmf|svm|svg|tiff?)$/i.test(p))
     .sort((a,b)=>a.localeCompare(b,'en',{numeric:true}));   // image2 before image10
   const out=[];
   for(const p of paths){
@@ -136,21 +135,22 @@ async function ofCarve(file){
   return out.filter(r=>{let h=r.bytes.length;for(let i=0;i<r.bytes.length;i+=Math.max(1,r.bytes.length>>8))h=(h*31+r.bytes[i])|0;const k=r.bytes.length+':'+h;return seen.has(k)?false:seen.add(k);});
 }
 
-async function ofAddImage(raw,src,best){
-  const ext=raw.ext,isJpg=/^(jpe?g|jfif)$/.test(ext),rawBlob=new Blob([raw.bytes]);
-  const no=String(ofItems.filter(x=>x.src===src.id).length+1).padStart(2,'0'),base=src.base;
-  if(/^(png|jpe?g|jfif|gif|bmp|webp)$/i.test(ext)){
-    try{
-      const img=await loadImg(rawBlob);
-      if(best&&(img.naturalWidth<48||img.naturalHeight<48))return;   // drop tiny carve junk (icons)
-      let blob,converted;
-      if(isJpg){blob=rawBlob;converted=false;}
-      else{const cv=imgToCanvas(img,img.naturalWidth,img.naturalHeight,'image/jpeg');blob=await toBlobSafe(cv,'image/jpeg',0.92);converted=true;}
-      ofItems.push({id:ofUID(),src:src.id,name:`${base}_${no}.jpg`,blob,thumbUrl:URL.createObjectURL(blob),w:img.naturalWidth,h:img.naturalHeight,ok:true,converted,best});
-      return;
-    }catch(e){if(best)return;}   // carve false-positive → skip; zip decode-fail → list as unsupported below
+// Every picture in one Office file: {name,blob,ok,w,h,converted,ext,best}. ok=false → the browser can't read it, blob is the original
+async function ofExtract(file,base){
+  const best=!OF_ZIP_EXT.test(file.name),out=[];
+  for(const raw of best?await ofCarve(file):await ofFromZip(file)){
+    const ext=raw.ext,no=String(out.length+1).padStart(2,'0'),rawBlob=new Blob([raw.bytes]);
+    if(/^(png|jpe?g|jfif|gif|bmp|webp)$/i.test(ext)){
+      try{
+        const img=await loadImg(rawBlob),w=img.naturalWidth,h=img.naturalHeight,converted=!/^(jpe?g|jfif)$/.test(ext);
+        if(best&&(w<48||h<48))continue;   // drop tiny carve junk (icons)
+        out.push({name:`${base}_${no}.jpg`,blob:converted?await toBlobSafe(imgToCanvas(img,w,h,'image/jpeg'),'image/jpeg',0.92):rawBlob,w,h,ok:true,converted,ext,best});
+        continue;
+      }catch(e){if(best)continue;}   // carve false-positive → skip; zip decode-fail → keep the original below
+    }
+    out.push({name:`${base}_${no}.${ext||'bin'}`,blob:rawBlob,ok:false,ext,best});
   }
-  ofItems.push({id:ofUID(),src:src.id,name:`${base}_${no}.${ext||'bin'}`,blob:rawBlob,thumbUrl:null,ok:false,ext,best});
+  return out;
 }
 
 const ofCard=it=>`<div class="of-card">
@@ -164,7 +164,7 @@ function ofRender(){
   const note=ofItems.some(x=>x.best)?'<div class="of-note">舊版 .doc、.ppt、.xls 的圖可能抓不齊，請核對張數。有缺的話，在 Office 另存成新版格式再試一次。</div>':'';
   ofGrid.innerHTML=note+ofSrcs.map(s=>{
     const its=ofItems.filter(x=>x.src===s.id),ok=its.filter(x=>x.ok).length;
-    return `<div class="of-src${its.length?'':' none'}"><span class="of-src-nm" title="${escHtml(s.name)}">${escHtml(s.name)}</span><span class="of-src-n">${its.length?`${its.length} 張`:escHtml(s.note||'沒有圖片')}</span>${ok&&ofSrcs.length>1?`<button onclick="ofZipOne('${s.id}')">下載這份</button>`:''}<button onclick="ofRm('${s.id}')">移除</button></div>`+its.map(ofCard).join('');
+    return `<div class="of-src${its.length?'':' none'}"><span class="of-src-nm" title="${escHtml(s.path+s.name)}">${escHtml(s.name)}</span><span class="of-src-n">${its.length?`${its.length} 張`:escHtml(s.note||'沒有圖片')}</span>${ok&&ofSrcs.length>1?`<button onclick="ofZipOne('${s.id}')">下載這份</button>`:''}<button onclick="ofRm('${s.id}')">移除</button></div>`+its.map(ofCard).join('');
   }).join('');
   if(typeof lucide!=='undefined')try{lucide.createIcons();}catch(e){}
 }
@@ -181,7 +181,7 @@ async function ofMakeZip(items,zipName){
   dlBlob(await zip.generateAsync({type:'blob'}),zipName);
 }
 async function ofZipOne(id){
-  const ok=ofItems.filter(x=>x.ok&&x.src===id),s=ofSrcs.find(x=>x.id===id);if(!ok.length||!s)return;
+  const ok=ofItems.filter(x=>x.src===id),s=ofSrcs.find(x=>x.id===id);if(!ok.length||!s)return;
   await ofMakeZip(ok,`${s.base}_圖片.zip`);toast(`已下載「${s.name}」的 ${ok.length} 張圖`);
 }
 
@@ -194,14 +194,12 @@ document.getElementById('ofAll').onclick=async()=>{
   toast(`已下載 ${ok.length} 張 JPG`);
 };
 document.getElementById('ofZip').onclick=async()=>{
-  const ok=ofItems.filter(x=>x.ok);
-  if(!ok.length){toast('沒有可打包的圖片',true);return;}
-  await ofMakeZip(ok,`office_images_${Date.now()}.zip`);
-  const no=ofItems.length-ok.length;
-  const nf=new Set(ok.map(x=>x.src)).size;
-  toast(`已打包 ${nf>1?`${nf} 份檔案、共 `:''}${ok.length} 張圖片`+(no?`（另有 ${no} 個無法轉成 JPG，沒放進 ZIP，可個別下載原檔）`:''));
+  if(!ofItems.length){toast('沒有可打包的圖片',true);return;}
+  await ofMakeZip(ofItems,`office_images_${Date.now()}.zip`);
+  const no=ofItems.filter(x=>!x.ok).length,nf=new Set(ofItems.map(x=>x.src)).size;
+  toast(`已打包 ${nf>1?`${nf} 份檔案、共 `:''}${ofItems.length} 張圖片`+(no?`（其中 ${no} 張不能轉 JPG，放的是原檔）`:''));
   if(typeof showChain==='function')showChain('officeimg');
 };
 document.getElementById('ofClr').onclick=ofClear;
 function ofClear(){ofItems.forEach(it=>it.thumbUrl&&URL.revokeObjectURL(it.thumbUrl));ofItems=[];ofSrcs=[];ofGrid.innerHTML='';ofDZ.style.display='flex';ofUI();}
-function ofUI(){const anyOk=ofItems.some(x=>x.ok);document.getElementById('ofAll').disabled=!anyOk;document.getElementById('ofZip').disabled=!anyOk;document.getElementById('ofClr').disabled=!ofSrcs.length;addBar('ofGrid',ofItems.length>0,()=>ofFI.click());}
+function ofUI(){const anyOk=ofItems.some(x=>x.ok);document.getElementById('ofAll').disabled=!anyOk;document.getElementById('ofZip').disabled=!ofItems.length;document.getElementById('ofClr').disabled=!ofSrcs.length;addBar('ofGrid',ofItems.length>0,()=>ofFI.click());}

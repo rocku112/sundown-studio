@@ -40,8 +40,8 @@ window.addEventListener('error', function(e) {
 <script src="vendor/jszip.min.js"></script>
 <script src="vendor/FileSaver.min.js"></script>
 <script src="vendor/lucide.min.js"></script>
-<link rel="stylesheet" href="css/app.css?v=20261225d">
-<link rel="stylesheet" href="css/landing.css?v=20261225d">
+<link rel="stylesheet" href="css/app.css?v=20261225e">
+<link rel="stylesheet" href="css/landing.css?v=20261225e">
 </head>
 <body>
 
@@ -170,7 +170,7 @@ window.addEventListener('error', function(e) {
         </div>
       </div>
       <div class="ss st"><div class="sg"><div class="sb2"><span class="v" id="ps1">0</span><span class="l">份</span></div><div class="sb2"><span class="v" id="ps2">0</span><span class="l">頁</span></div><div class="sb2"><span class="l">完成</span><span class="v" id="ps3">0</span></div><div class="sb2"><span class="l">輸出</span><span class="v" id="ps4">0</span></div></div><div class="pw" id="pdfPW" style="display:none;"><div class="pl"><span id="pdfPT">處理中…</span><span id="pdfPP">0%</span></div><div class="pt"><div class="pf" id="pdfPF"></div></div></div></div>
-      <div class="bgc"><button class="btn btn-p" id="pdfCvt" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>開始轉換</button><button class="btn btn-s" id="pdfBatch" style="display:none;" onclick="pdfBatchFolder()"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-1"/><path d="M2 13h10"/><path d="m9 16 3-3-3-3"/></svg>整個資料夾，存回原處</button><button class="btn btn-s" id="pdfClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
+      <div class="bgc"><button class="btn btn-p" id="pdfCvt" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>開始轉換</button><button class="btn btn-s" id="pdfClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
   </aside>
 </div></div>
 
@@ -192,6 +192,7 @@ window.addEventListener('error', function(e) {
   <aside class="sidebar">
       <div class="ss"><h3>輸出</h3>
         <div class="sr"><div><div class="sl">畫質</div><div class="sb">JFIF 直接改檔名，不重新壓縮</div></div><div class="sw"><input type="range" class="cr" id="hQual" min="50" max="100" step="5" value="90"><span class="rv" id="hQualV">90%</span></div></div>
+        <div class="sr"><div><div class="sl">保留拍攝時間地點</div></div><label class="tg"><input type="checkbox" id="hMeta" checked><span class="tg-t"></span></label></div>
         <div class="sr"><div><div class="sl">下載</div></div><div class="radio-g"><label><input type="radio" name="hDL" value="zip" checked> ZIP</label><label><input type="radio" name="hDL" value="ind"> 逐張</label></div></div>
       </div>
       <div class="ss st"><div class="hstats sg" id="hSt"><div class="sb2"><span class="l">完成</span><span class="v" id="hs1">0</span></div><div class="sb2"><span class="l">失敗</span><span class="v" id="hs2">0</span></div><span id="hs3" hidden></span><div class="sb2"><span class="l">共</span><span class="v" id="hs4">—</span></div></div>
@@ -210,7 +211,7 @@ window.addEventListener('error', function(e) {
         <button class="drop-btn" onclick="document.getElementById('cpFI').click();event.stopPropagation()">選擇檔案</button>
         <p>可以一次放多個，檔案不會上傳</p>
         <button class="sample-btn" onclick="loadSampleImg('compress');event.stopPropagation()">先用範例圖片試試</button>
-        <input type="file" id="cpFI" accept="image/*" multiple>
+        <input type="file" id="cpFI" accept="image/*,.heic,.heif" multiple>
       </div>
       <div id="cpGrid" class="fgrid" style="display:none;"></div>
       <div class="chain-banner" id="chain-compress"></div>
@@ -221,6 +222,7 @@ window.addEventListener('error', function(e) {
         <div class="sr" id="cpQR"><div><div class="sl">畫質</div><div class="sb">越低檔案越小</div></div><div class="sw"><input type="range" class="cr" id="cpQual" min="10" max="95" step="5" value="75"><span class="rv" id="cpQualV">75</span></div></div>
         <div class="sr" id="cpTR" style="display:none;"><div><div class="sl">每張最多</div></div><div class="nu"><input class="ti" type="number" id="cpTKB" value="500" min="10"><span>KB</span></div></div>
         <div class="sr"><div><div class="sl">格式</div></div><select class="cs" id="cpFmt"><option value="image/jpeg">JPG</option><option value="image/webp">WebP</option><option value="keep">跟原本一樣</option></select></div>
+        <div class="sr"><div><div class="sl">保留拍攝時間地點</div></div><label class="tg"><input type="checkbox" id="cpMeta" checked><span class="tg-t"></span></label></div>
         <div class="sr"><div><div class="sl">打包成 ZIP</div></div><label class="tg"><input type="checkbox" id="cpZip" checked><span class="tg-t"></span></label></div>
       </div>
       <div class="ss st"><div class="sg"><div class="sb2"><span class="v" id="cps1">0</span><span class="l">張</span></div><div class="sb2"><span class="l">完成</span><span class="v" id="cps2">0</span></div><div class="sb2 save"><span class="l">省下</span><span class="v" id="cpSaved">—</span></div></div><div class="pw" id="cpPW" style="display:none;"><div class="pl"><span id="cpPT">處理中…</span><span id="cpPP">0%</span></div><div class="pt"><div class="pf" id="cpPF"></div></div></div></div>
@@ -238,16 +240,18 @@ window.addEventListener('error', function(e) {
         <button class="drop-btn" onclick="document.getElementById('rzFI').click();event.stopPropagation()">選擇檔案</button>
         <p>可以一次放多個，檔案不會上傳</p>
         <button class="sample-btn" onclick="loadSampleImg('resize');event.stopPropagation()">先用範例圖片試試</button>
-        <input type="file" id="rzFI" accept="image/*" multiple>
+        <input type="file" id="rzFI" accept="image/*,.heic,.heif" multiple>
       </div>
       <div id="rzGrid" class="fgrid" style="display:none;"></div>
       <div class="chain-banner" id="chain-resize"></div>
   </div>
   <aside class="sidebar">
       <div class="ss"><h3>輸出</h3>
-        <div class="sr"><div><div class="sl">調整方式</div></div><select class="cs" id="rzMode"><option value="width">固定寬度</option><option value="height">固定高度</option><option value="percent">百分比</option><option value="custom">自訂寬高</option></select></div>
+        <div class="sr"><div><div class="sl">調整方式</div></div><select class="cs" id="rzMode"><option value="width">固定寬度</option><option value="height">固定高度</option><option value="long">最長邊</option><option value="percent">百分比</option><option value="custom">自訂寬高</option></select></div>
         <div class="sr" id="rzWR"><div><div class="sl">寬度</div><div class="sb">高度等比例</div></div><div class="nu"><input class="ti" type="number" id="rzW" value="1920" min="1"><span>px</span></div></div>
         <div class="sr" id="rzHR" style="display:none;"><div><div class="sl">高度</div><div class="sb">寬度等比例</div></div><div class="nu"><input class="ti" type="number" id="rzH" value="1080" min="1"><span>px</span></div></div>
+        <div class="sr" id="rzLR" style="display:none;"><div><div class="sl">最長邊</div><div class="sb">直的橫的一樣大</div></div><div class="nu"><input class="ti" type="number" id="rzL" value="1920" min="1"><span>px</span></div></div>
+        <div class="sr" id="rzUR"><div><div class="sl">比較小的不放大</div></div><label class="tg"><input type="checkbox" id="rzNoUp" checked><span class="tg-t"></span></label></div>
         <div class="sr" id="rzPR" style="display:none;"><div><div class="sl">比例</div></div><div class="sw"><input type="range" class="cr" id="rzPct" min="5" max="200" step="5" value="50"><span class="rv" id="rzPctV">50%</span></div></div>
         <div id="rzCR" style="display:none;">
         <div class="sr"><div><div class="sl">寬 × 高</div></div><div class="nu wh"><input class="ti" type="number" id="rzCW" value="800" min="1"><span>×</span><input class="ti" type="number" id="rzCH" value="600" min="1"></div></div>
@@ -255,6 +259,7 @@ window.addEventListener('error', function(e) {
         </div>
         <div class="sr"><div><div class="sl">格式</div></div><select class="cs" id="rzFmt"><option value="keep">跟原本一樣</option><option value="image/jpeg">JPG</option><option value="image/png">PNG</option><option value="image/webp">WebP</option></select></div>
         <div class="sr"><div><div class="sl">畫質</div><div class="sb">JPG、WebP 才有差</div></div><div class="sw"><input type="range" class="cr" id="rzQual" min="50" max="100" step="5" value="90"><span class="rv" id="rzQualV">90</span></div></div>
+        <div class="sr"><div><div class="sl">保留拍攝時間地點</div></div><label class="tg"><input type="checkbox" id="rzMeta" checked><span class="tg-t"></span></label></div>
         <div class="sr"><div><div class="sl">打包成 ZIP</div></div><label class="tg"><input type="checkbox" id="rzZip" checked><span class="tg-t"></span></label></div>
       </div>
       <div class="ss st"><div class="sg"><div class="sb2"><span class="v" id="rzs1">0</span><span class="l">張</span></div><div class="sb2"><span class="l">完成</span><span class="v" id="rzs2">0</span></div></div><div class="pw" id="rzPW" style="display:none;"><div class="pl"><span id="rzPT">處理中…</span><span id="rzPP">0%</span></div><div class="pt"><div class="pf" id="rzPF"></div></div></div></div>
@@ -329,17 +334,21 @@ window.addEventListener('error', function(e) {
   </div>
   <aside class="sidebar">
       <div class="ss"><h3>輸出</h3>
-        <div class="sr"><div><div class="sl">畫質</div></div><div class="sw"><input type="range" class="cr" id="pcQual" min="50" max="98" step="2" value="82"><span class="rv" id="pcQualV">82</span></div></div>
+        <div class="sr"><div><div class="sl">壓縮方式</div></div><select class="cs" id="pcMode"><option value="quality">照畫質</option><option value="target">照檔案大小</option></select></div>
+        <div class="sr" id="pcTR" style="display:none;"><div><div class="sl">每份最多</div></div><div class="nu"><input class="ti" type="number" id="pcTMB" value="10" min="0.1" step="0.5"><span>MB</span></div></div>
+        <div class="sr" id="pcQR"><div><div class="sl">畫質</div></div><div class="sw"><input type="range" class="cr" id="pcQual" min="50" max="98" step="2" value="82"><span class="rv" id="pcQualV">82</span></div></div>
         <div class="sr"><div><div class="sl">顏色</div></div><select class="cs" id="pcColor"><option value="auto" selected>自動判斷</option><option value="color">彩色</option><option value="gray">灰階</option></select></div>
-        <div class="sr"><div><div class="sl">最長邊</div><div class="sb">越大越清楚</div></div><select class="cs" id="pcMaxPx"><option value="2000">2000 px</option><option value="1500">1500 px</option><option value="1200" selected>1200 px</option><option value="900">900 px</option><option value="0">不限（300 DPI）</option></select></div>
+        <div class="sr" id="pcPR"><div><div class="sl">最長邊</div><div class="sb">越大越清楚</div></div><select class="cs" id="pcMaxPx"><option value="2000">2000 px</option><option value="1500">1500 px</option><option value="1200" selected>1200 px</option><option value="900">900 px</option><option value="0">不限（300 DPI）</option></select></div>
         <div class="sr"><div><div class="sl">補白底</div><div class="sb">避免透明底變黑</div></div><label class="tg"><input type="checkbox" id="pcWhite" checked><span class="tg-t"></span></label></div>
+        <div class="sr"><div><div class="sl">打包成 ZIP</div></div><label class="tg"><input type="checkbox" id="pcZip" checked><span class="tg-t"></span></label></div>
         <p class="note">每頁會變成圖片，之後不能選取或搜尋文字。</p>
       </div>
       <div class="ss st"><div class="sg"><div class="sb2"><span class="v" id="pcs1">0</span><span class="l">份</span></div><div class="sb2"><span class="v" id="pcs2">0</span><span class="l">頁</span></div><div class="sb2"><span class="l">原本</span><span class="v" id="pcs3">—</span></div><div class="sb2 save"><span class="l">縮小</span><span class="v" id="pcs4">—</span></div></div><div class="pw" id="pcPW" style="display:none;"><div class="pl"><span id="pcPT">處理中…</span><span id="pcPP">0%</span></div><div class="pt"><div class="pf" id="pcPF"></div></div></div></div>
       <div class="bgc"><button class="btn btn-p" id="pcCvt" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>開始壓縮</button><button class="btn btn-s" id="pcClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
   </aside>
 </div></div>
-<script src="js/core.js?v=20261225d"></script>
+<script src="js/core.js?v=20261225e"></script>
+<script src="js/photo.js?v=20261225e"></script>
 
 <!-- ═══════════ 混合合併 ═══════════ -->
 <div class="tab-panel" id="panel-pdfmix"><div class="tool-layout">
@@ -350,9 +359,9 @@ window.addEventListener('error', function(e) {
         <h2>把 PDF 和圖片拖到這裡</h2>
         <button class="drop-btn" onclick="document.getElementById('mxFI').click();event.stopPropagation()">選擇檔案</button>
         <p>可以一次放多個，檔案不會上傳</p>
-        <input type="file" id="mxFI" accept=".pdf,image/jpeg,image/png,image/webp,image/gif" multiple>
+        <input type="file" id="mxFI" accept=".pdf,image/*,.heic,.heif" multiple>
       </div>
-      <button type="button" id="mxAddBar" class="add-bar" style="display:none;" onclick="mxFI.click()" ondragover="event.preventDefault()" ondrop="event.preventDefault();mxHF([...event.dataTransfer.files].filter(f=>f.type.startsWith('image/')||f.name.toLowerCase().endsWith('.pdf')))"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>繼續加檔案</button>
+      <button type="button" id="mxAddBar" class="add-bar" style="display:none;" onclick="mxFI.click()"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>繼續加檔案</button>
       <div id="mxList" class="mx-list" style="display:none;"></div>
   </div>
   <aside class="sidebar">
@@ -361,6 +370,7 @@ window.addEventListener('error', function(e) {
       </div>
       <div class="ss"><h3>圖片頁</h3>
         <div class="sr"><div><div class="sl">紙張</div></div><select class="cs" id="mxPgSz"><option value="a4">A4</option><option value="letter">Letter</option><option value="fit">跟圖片一樣大</option></select></div>
+        <div class="sr"><div><div class="sl">照片大小</div></div><select class="cs" id="mxImgMax"><option value="0">原本大小</option><option value="2400">縮小，夠列印</option><option value="1600">縮更小，寄信用</option></select></div>
         <div class="sr"><div><div class="sl">擺放</div></div><select class="cs" id="mxAlign"><option value="center">置中</option><option value="fill">填滿（會裁切）</option><option value="contain">等比例縮放</option></select></div>
         <div class="sr"><div><div class="sl">背景色</div></div><input type="color" class="co" id="mxBg" value="#ffffff"></div>
       </div>
@@ -396,7 +406,7 @@ window.addEventListener('error', function(e) {
       <div class="bgc"><button class="btn btn-p" id="pmExport" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>輸出 PDF</button><button class="btn btn-s" id="pmClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
   </aside>
 </div></div>
-<script src="js/tool-pageman.js?v=20261225d"></script>
+<script src="js/tool-pageman.js?v=20261225e"></script>
 
 <!-- ═══════════ PDF 浮水印 ═══════════ -->
 <div class="tab-panel" id="panel-pdfwm"><div class="tool-layout">
@@ -423,7 +433,7 @@ window.addEventListener('error', function(e) {
         </div>
         <div id="wmImgBox" style="display:none;">
         <button class="btn btn-s" id="wmImgPick"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></svg>選擇圖片</button>
-        <input type="file" id="wmImgFI" accept="image/*" hidden><div class="sb" id="wmImgName"></div>
+        <input type="file" id="wmImgFI" accept="image/*,.heic,.heif" hidden><div class="sb" id="wmImgName"></div>
         <div class="sr"><div><div class="sl">大小</div></div><div class="sw"><input type="range" class="cr" id="wmImgScale" min="10" max="150" step="5" value="50"><span class="rv" id="wmImgScaleV">50%</span></div></div>
         </div>
       </div>
@@ -438,7 +448,7 @@ window.addEventListener('error', function(e) {
       <div class="bgc"><button class="btn btn-p" id="wmExport" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>輸出 PDF</button><button class="btn btn-s" id="wmClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
   </aside>
 </div></div>
-<script src="js/tool-watermark.js?v=20261225d"></script>
+<script src="js/tool-watermark.js?v=20261225e"></script>
 
 <!-- ═══════════ 標註／簽名 ═══════════ -->
 <div class="tab-panel" id="panel-pdfann"><div class="tool-layout">
@@ -454,7 +464,7 @@ window.addEventListener('error', function(e) {
       <div id="annStage" style="display:none;">
         <div class="ann-toolbar">
           <button class="ann-tool active" data-tool="select" onclick="anSetTool('select')"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 4 7.07 17 2.51-7.39L21 11.07z"/></svg>選取</button><button class="ann-tool" data-tool="text" onclick="anSetTool('text')"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" x2="15" y1="20" y2="20"/><line x1="12" x2="12" y1="4" y2="20"/></svg>文字</button><button class="ann-tool" data-tool="draw" onclick="anSetTool('draw')"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>簽名</button><button class="ann-tool" data-tool="image" onclick="document.getElementById('annImgFI').click()"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>圖章</button><button class="ann-tool" data-tool="rect" onclick="anSetTool('rect')"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/></svg>畫框</button><button class="ann-tool" data-tool="edittext" onclick="anSetTool('edittext')"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4c0-1.1.9-2 2-2"/><path d="M20 2c1.1 0 2 .9 2 2"/><path d="M22 8c0 1.1-.9 2-2 2"/><path d="M16 10c-1.1 0-2-.9-2-2"/><path d="m3 7 3 3 3-3"/><path d="M6 10V5c0-1.7 1.3-3 3-3h1"/><rect width="8" height="8" x="2" y="14" rx="2"/></svg>改字</button>
-          <input type="file" id="annImgFI" accept="image/*" hidden>
+          <input type="file" id="annImgFI" accept="image/*,.heic,.heif" hidden>
           <span class="ann-sep"></span>
           <button class="ann-tool" onclick="anUndo()"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5v0a5.5 5.5 0 0 1-5.5 5.5H11"/></svg>復原</button><button class="ann-tool" onclick="anDeleteSel()"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>刪除</button>
           <div class="ann-nav"><button class="ann-navbtn" id="annPrev" aria-label="上一頁" onclick="anGoPage(anS.cur-1)"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><span class="ann-pglabel" id="annPgLabel">1 / 1</span><button class="ann-navbtn" id="annNext" aria-label="下一頁" onclick="anGoPage(anS.cur+1)"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></div>
@@ -483,8 +493,8 @@ window.addEventListener('error', function(e) {
       <div class="bgc"><button class="btn btn-p" id="annExport" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>輸出 PDF</button><button class="btn btn-s" id="annClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
   </aside>
 </div></div>
-<script src="js/tool-annotate.js?v=20261225d"></script>
-<script src="js/tool-mix.js?v=20261225d"></script>
+<script src="js/tool-annotate.js?v=20261225e"></script>
+<script src="js/tool-mix.js?v=20261225e"></script>
 
 <!-- ═══════════ 個資遮蔽 ═══════════ -->
 <div class="tab-panel" id="panel-redact"><div class="tool-layout">
@@ -523,7 +533,7 @@ window.addEventListener('error', function(e) {
       <div class="bgc"><button class="btn btn-p" id="rdExport" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><span id="rdBtnT">遮蔽並輸出</span></button><button class="btn btn-s" id="rdClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
   </aside>
 </div></div>
-<script src="js/tool-redact.js?v=20261225d"></script>
+<script src="js/tool-redact.js?v=20261225e"></script>
 
 <!-- ═══════════ Office 取圖 ═══════════ -->
 <div class="tab-panel" id="panel-officeimg"><div class="tool-layout">
@@ -534,7 +544,7 @@ window.addEventListener('error', function(e) {
         <h2>把 Word、PPT、Excel 拖到這裡</h2>
         <button class="drop-btn" onclick="document.getElementById('ofFI').click();event.stopPropagation()">選擇檔案</button>
         <p>可以一次放多個，檔案不會上傳</p>
-        <input type="file" id="ofFI" accept=".docx,.pptx,.xlsx,.docm,.pptm,.xlsm,.ppsx,.doc,.ppt,.xls" multiple>
+        <input type="file" id="ofFI" accept=".docx,.pptx,.xlsx,.docm,.pptm,.xlsm,.ppsx,.doc,.ppt,.xls,.odt,.odp,.ods" multiple>
       </div>
       <div id="ofGrid" class="of-grid"></div>
       <div class="chain-banner" id="chain-officeimg"></div>
@@ -542,16 +552,17 @@ window.addEventListener('error', function(e) {
   <aside class="sidebar">
       <div class="ss"><h3>下載</h3>
         <p class="note plain">多份檔案時，ZIP 裡一份一個資料夾。</p>
-        <p class="note">舊版 .doc、.ppt、.xls 的圖可能抓不齊。EMF、WMF 不能轉成 JPG，只能下載原檔。</p>
+        <p class="note">舊版 .doc、.ppt、.xls 的圖可能抓不齊。EMF、WMF 不能轉成 JPG，會放原檔。</p>
       </div>
       <div class="bgc"><button class="btn btn-p" id="ofZip" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>下載 ZIP</button><button class="btn btn-s" id="ofAll" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 22H4a2 2 0 0 1-2-2V6"/><path d="m22 13-1.296-1.296a2.41 2.41 0 0 0-3.408 0L11 18"/><circle cx="12" cy="8" r="2"/><rect width="16" height="16" x="6" y="2" rx="2"/></svg>逐張下載</button><button class="btn btn-s" id="ofClr" disabled><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>清除</button></div>
   </aside>
 </div></div>
-<script src="js/tool-officeimg.js?v=20261225d"></script>
+<script src="js/tool-officeimg.js?v=20261225e"></script>
 <section class="sd-seo"><h2>圖片尺寸調整 — 批量縮放</h2><p>批量調整圖片尺寸，支援固定寬、固定高、百分比或自訂寬高並可鎖定比例。全部在瀏覽器本機處理，不上傳。</p></section>
 </div>
 
-<script src="js/app.js?v=20261225d"></script>
+<script src="js/folder.js?v=20261225e"></script>
+<script src="js/app.js?v=20261225e"></script>
 
 <script>
 window.SD_CONFIG = {

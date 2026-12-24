@@ -38,10 +38,10 @@ function jpegOrientation(u){
 
 async function mxHF(files){
   for(const f of files){
-    if(mxS.items.find(x=>x.name===f.name&&x.size===f.size))continue;
+    if(hasFile(mxS.items,f))continue;
     const id='mx'+Date.now()+Math.random().toString(36).slice(2);
     const isPdf=isPdfFile(f);
-    const en={id,name:f.name,size:f.size,file:f,isPdf,pc:isPdf?0:1,doc:null,thumbUrl:null};
+    const en={id,name:f.name,key:fileKey(f),path:f._path||'',size:f.size,file:f,isPdf,pc:isPdf?0:1,doc:null,thumbUrl:null,busy:true};
     mxS.items.push(en);
     if(isPdf)mxLoadPdf(f,en); else mxLoadImg(f,en);
   }
@@ -52,35 +52,52 @@ async function mxLoadPdf(file,en){
   try{
     const pdf=await openEditablePdf(file);
     en.doc=pdf;en.pc=pdf.numPages;
-    const pg=await pdf.getPage(1),vp=pg.getViewport({scale:.5});
-    const cv=document.createElement('canvas');cv.width=vp.width;cv.height=vp.height;
+    const pg=await pdf.getPage(1),v1=pg.getViewport({scale:1}),vp=pg.getViewport({scale:120/Math.max(v1.width,v1.height)});
+    const cv=document.createElement('canvas');cv.width=Math.max(1,vp.width);cv.height=Math.max(1,vp.height);
     await pg.render({canvasContext:cv.getContext('2d'),viewport:vp}).promise;
     en.thumbUrl=cv.toDataURL('image/jpeg',.7);
   }catch(e){
-    if(mxS.items.includes(en)&&!en.pc){toast(pdfErrMsg(e,en.name),true);mxRm(en.id);return;}
+    if(mxS.items.includes(en)&&!en.pc){noteBad(file,pdfWhy(e));mxRm(en.id);return;}
     en.thumbUrl=null;
   }
-  mxRender();mxUI();
+  en.busy=false;mxUpdate(en);
 }
 
-async function mxLoadImg(file,en){
-  en._thumbRevokeUrl=URL.createObjectURL(file);
-  en.thumbUrl=en._thumbRevokeUrl;
-  mxRender();mxUI();
-  try{await loadImg(file);}catch(e){if(mxS.items.includes(en)){toast(`「${en.name}」${e.message}，已移除`,true);mxRm(en.id);}}
+// One picture at a time: a folder of phone photos decoded all at once can use up the memory
+let mxThumbQ=Promise.resolve();
+function mxLoadImg(file,en){
+  return mxThumbQ=mxThumbQ.then(async()=>{
+    if(!mxS.items.includes(en))return;
+    try{
+      en.file=await photoSource(file);            // HEIC → JPEG once
+      const img=await loadImg(en.file),k=Math.min(1,120/Math.max(img.naturalWidth,img.naturalHeight));
+      const cv=imgToCanvas(img,Math.max(1,Math.round(img.naturalWidth*k)),Math.max(1,Math.round(img.naturalHeight*k)),'image/jpeg');
+      en.thumbUrl=cv.toDataURL('image/jpeg',.7);en.busy=false;mxUpdate(en);
+    }catch(e){if(mxS.items.includes(en)){noteBad(file,e.message);mxRm(en.id);}}
+  });
 }
+const mxMeta=en=>(en.isPdf?(en.pc?`${en.pc} 頁 · ${fmtSz(en.size)}`:'載入中…'):`圖片 · ${fmtSz(en.size)}`);
+// refresh one row in place (re-drawing the whole list for every loaded file is slow with a big folder)
+function mxUpdate(en){
+  const row=document.getElementById(en.id);if(!row)return;
+  if(en.thumbUrl)row.querySelector('.mx-thumb').innerHTML=`<img src="${en.thumbUrl}">`;
+  row.querySelector('.mx-meta').textContent=(en.path?en.path+' · ':'')+mxMeta(en);
+  document.getElementById('mxs2').textContent=mxS.items.reduce((s,x)=>s+x.pc,0)||'?';
+}
+const mxSort=()=>{mxS.items.sort(byPath);mxRender();};
 
 function mxRender(){
   const hasItems=mxS.items.length>0;
   mxDZ.style.display=hasItems?'none':'flex';
   document.getElementById('mxAddBar').style.display=hasItems?'flex':'none';
   mxList.style.display=hasItems?'flex':'none';
+  sortBar('mxList',mxS.items.length,'pdfmix',()=>mxSort());
   if(!hasItems){mxList.innerHTML='';document.getElementById('mxs1').textContent='0';document.getElementById('mxs2').textContent='0';return;}
 
   mxList.innerHTML=mxS.items.map((en,i)=>{
     const typeLabel=en.isPdf?'PDF':'IMG';
     const typeCls=en.isPdf?'pdf':'img';
-    const metaTxt=en.isPdf?(en.pc?`${en.pc} 頁 · ${fmtSz(en.size)}`:'載入中…'):`圖片 · ${fmtSz(en.size)}`;
+    const metaTxt=escHtml((en.path?en.path+' · ':'')+mxMeta(en));
     const safeName=escHtml(en.name);
     const thumbInner=en.thumbUrl?`<img src="${en.thumbUrl}">`:`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d8d2c8" stroke-width="1.5"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>`;
     return `<div class="mx-item" id="${en.id}" draggable="true"
@@ -123,7 +140,7 @@ function mxDrop(e,toIdx){
 function mxDragEnd(){mxDragIdx=null;document.querySelectorAll('.mx-item').forEach(el=>el.classList.remove('dragging','drag-over'));}
 
 function mxMove(i,d){const j=i+d;if(j<0||j>=mxS.items.length)return;[mxS.items[i],mxS.items[j]]=[mxS.items[j],mxS.items[i]];mxRender();mxUI();}
-function mxRm(id){const en=mxS.items.find(x=>x.id===id);try{en?.doc?.destroy();}catch(e){}if(en?._thumbRevokeUrl)URL.revokeObjectURL(en._thumbRevokeUrl);mxS.items=mxS.items.filter(x=>x.id!==id);mxRender();mxUI();}
+function mxRm(id){const en=mxS.items.find(x=>x.id===id);try{en?.doc?.destroy();}catch(e){}mxS.items=mxS.items.filter(x=>x.id!==id);mxRender();mxUI();}
 
 function mxUI(){
   const h=mxS.items.length>0;
@@ -162,7 +179,6 @@ function mxCalcImgRect(imgW,imgH,pw,ph,align){
 // ── Main convert ──
 mxCvt.onclick=async()=>{
   if(mxS.conv||!mxS.items.length)return;
-  if(mxS.items.some(x=>x.isPdf&&!x.pc)){toast('PDF 還在載入，請稍等一下再按',true);return;}
   mxS.conv=true;mxCvt.disabled=true;mxClr.disabled=true;
 
   // Reset progress bar at the start of every run
@@ -171,6 +187,8 @@ mxCvt.onclick=async()=>{
   document.getElementById('mxPF').style.width='0%';
   document.getElementById('mxPP').textContent='0%';
   document.getElementById('mxPT').textContent='準備中...';
+  while(mxS.items.some(x=>x.busy)){document.getElementById('mxPT').textContent='等檔案載入…';await new Promise(r=>setTimeout(r,80));}
+  if(!mxS.items.length){mxS.conv=false;mxUI();mxPW.style.display='none';return;}
 
   const ok=await ensurePdfLib();
   if(!ok){toast('PDF 函式庫載入失敗，請重新整理後再試',true);mxS.conv=false;mxCvt.disabled=false;mxClr.disabled=false;return;}
@@ -178,6 +196,7 @@ mxCvt.onclick=async()=>{
   const {PDFDocument,rgb} = PDFLib;
   const pgSzMode=document.getElementById('mxPgSz').value;
   const alignMode=document.getElementById('mxAlign').value;
+  const maxPx=+document.getElementById('mxImgMax').value;
   const bgHex=document.getElementById('mxBg').value;
   const bgR=parseInt(bgHex.slice(1,3),16)/255,bgG=parseInt(bgHex.slice(3,5),16)/255,bgB=parseInt(bgHex.slice(5,7),16)/255;
 
@@ -206,16 +225,17 @@ mxCvt.onclick=async()=>{
         let embImg;
         const mime=en.file.type||'';
         try{
+          if(maxPx){const p=await loadImg(en.file);if(Math.max(p.naturalWidth,p.naturalHeight)>maxPx)throw new Error('needs shrinking');}   // redraw smaller below
           if(mime==='image/png') embImg=await outPdf.embedPng(bytes);
           else if(jpegOrientation(bytes)!==1) throw new Error('needs rotation');   // redraw upright below
           else embImg=await outPdf.embedJpg(bytes);
         }catch(e){
           // fallback: render via canvas to JPEG
           const imgEl=await loadImg(en.file);
-          const k=fitScale(imgEl.naturalWidth,imgEl.naturalHeight);
+          const big=Math.max(imgEl.naturalWidth,imgEl.naturalHeight),k=Math.min(fitScale(imgEl.naturalWidth,imgEl.naturalHeight),maxPx?maxPx/big:1);
           const cv=document.createElement('canvas');cv.width=Math.max(1,Math.floor(imgEl.naturalWidth*k));cv.height=Math.max(1,Math.floor(imgEl.naturalHeight*k));
-          const ctx=cv.getContext('2d');ctx.fillStyle=bgHex;ctx.fillRect(0,0,cv.width,cv.height);ctx.drawImage(imgEl,0,0,cv.width,cv.height);
-          const blob=await toBlobSafe(cv,'image/jpeg',.93);cv.width=cv.height=0;
+          const ctx=cv.getContext('2d');ctx.imageSmoothingQuality='high';ctx.fillStyle=bgHex;ctx.fillRect(0,0,cv.width,cv.height);ctx.drawImage(imgEl,0,0,cv.width,cv.height);
+          const blob=await toBlobSafe(cv,'image/jpeg',maxPx?.85:.93);cv.width=cv.height=0;
           const jb=new Uint8Array(await blob.arrayBuffer());
           embImg=await outPdf.embedJpg(jb);
         }
@@ -254,8 +274,8 @@ mxCvt.onclick=async()=>{
 };
 
 mxClr.onclick=()=>{
-  mxS.items.forEach(en=>{try{en.doc?.destroy();}catch(e){}if(en._thumbRevokeUrl)URL.revokeObjectURL(en._thumbRevokeUrl);});
-  mxS.items=[];mxRender();mxUI();
+  mxS.items.forEach(en=>{try{en.doc?.destroy();}catch(e){}});
+  mxS.items=[];document.getElementById('mxName').value='merged';mxRender();mxUI();
   document.getElementById('mxPW').style.display='none';
   document.getElementById('mxPF').style.width='0%';
   document.getElementById('mxPT').textContent='處理中...';

@@ -95,6 +95,29 @@ button, select, input, textarea { font-family:inherit; color:inherit; }
 .add-bar { display:flex; align-items:center; justify-content:center; gap:8px; flex-shrink:0; width:100%; min-height:48px; background:transparent; border:2px dashed var(--border); border-radius:12px; font-size:16px; font-weight:700; color:var(--navy); cursor:pointer; transition:all .15s; }
 .add-bar:hover { border-color:var(--gold-mid); background:var(--gold-tint); }
 
+/* ── 整個資料夾 ── */
+.fb-btn { margin-top:10px; min-height:44px; padding:0 22px; display:flex; align-items:center; gap:8px; border:1px solid var(--border); border-radius:12px; background:#fff; font-size:16px; font-weight:700; color:var(--navy); cursor:pointer; }
+.fb-btn:hover { background:var(--cream); border-color:#BFAF8D; }
+.fb-btn.bar { margin:0; min-height:40px; padding:0 16px; font-size:15px; }
+.fb { display:flex; flex-direction:column; gap:12px; padding:22px 24px; background:var(--warm-white); border:1px solid var(--border2); border-radius:18px; }
+.fb[hidden], .fb:not([hidden]) + .drop-zone { display:none !important; }
+.fb-h { display:flex; align-items:center; gap:10px; font-size:20px; font-weight:800; line-height:1.4; color:var(--navy); overflow-wrap:anywhere; }
+.fb p { font-size:16px; line-height:1.65; overflow-wrap:anywhere; }
+.fb p.sub { font-size:15px; color:var(--text2); }
+.fb-now { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-size:15px; color:var(--text2); }
+.fb label { display:flex; align-items:center; gap:10px; min-height:44px; font-size:16px; cursor:pointer; }
+.fb label input { width:20px; height:20px; flex-shrink:0; accent-color:var(--navy); }
+.fb-act { display:flex; flex-wrap:wrap; gap:10px; margin-top:4px; }
+.fb-act .btn { width:auto; min-height:48px; padding:0 24px; } .fb-act .btn-p { padding:0 34px; font-size:17px; }
+.fb-list { max-height:min(320px,40vh); overflow-y:auto; border-radius:var(--rs); background:var(--cream); }
+.fb-list div { padding:10px 14px; font-size:15px; line-height:1.5; overflow-wrap:anywhere; } .fb-list div + div { border-top:1px solid var(--border2); }
+.fb-list small { display:block; font-size:14px; color:var(--text2); } .fb-list .bad small { color:var(--danger); }
+.list-bar { display:flex; align-items:center; gap:10px; } .sort-btn { margin-left:auto; }
+.pdfo-nm small { margin-right:8px; font-size:13.5px; font-weight:500; color:var(--text2); }
+.pdfo-item { cursor:grab; } .pdfo-item.drag-over { box-shadow:0 -3px 0 var(--gold-mid); }
+.pdf-pw { display:flex; flex-direction:column; align-items:center; gap:9px; padding:10px; font-size:15px; color:var(--navy); }
+.pdf-pw .ti { width:128px; text-align:center; -webkit-text-security:disc; }
+
 /* ── 檔案卡 ── */
 .fgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(164px,1fr)); gap:14px; align-content:start; }
 .fc { position:relative; display:flex; flex-direction:column; overflow:hidden; background:var(--warm-white); border:1px solid var(--border2); border-radius:12px; transition:box-shadow .18s; }

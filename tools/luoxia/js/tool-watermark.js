@@ -112,16 +112,17 @@ async function wmLoad(file){
     document.getElementById('wmFMeta').textContent=`${wmS.pc} 頁 · ${fmtSz(file.size)}`;
     document.getElementById('wmExport').disabled=false;
     document.getElementById('wmClr').disabled=false;
-    // Render page 1 for preview backdrop
-    const pg=await wmS.doc.getPage(1);
-    const v1=pg.getViewport({scale:1});
-    const S=Math.min(1.5,360/v1.width);
-    const vp=pg.getViewport({scale:S});
-    const cv=document.createElement('canvas');cv.width=Math.round(vp.width);cv.height=Math.round(vp.height);
-    await pg.render({canvasContext:cv.getContext('2d'),viewport:vp}).promise;
-    wmS.page1={canvas:cv,ptW:v1.width,ptH:v1.height,scale:S};
-    wmPreview();
+    await wmBackdrop(doc);
   }catch(e){if(wmS.file!==file)return;toast(pdfErrMsg(e,file.name),true);wmClearAll();}
+}
+
+// Render page 1 as the backdrop of the preview
+async function wmBackdrop(doc){
+  const pg=await doc.getPage(1),v1=pg.getViewport({scale:1}),S=Math.min(1.5,360/v1.width),vp=pg.getViewport({scale:S});
+  const cv=document.createElement('canvas');cv.width=Math.round(vp.width);cv.height=Math.round(vp.height);
+  await pg.render({canvasContext:cv.getContext('2d'),viewport:vp}).promise;
+  wmS.page1={canvas:cv,ptW:v1.width,ptH:v1.height,scale:S};
+  wmPreview();
 }
 
 function wmPreview(){
@@ -149,50 +150,49 @@ function wmClearAll(){
 }
 document.getElementById('wmClr').onclick=()=>wmClearAll();
 
+function wmCheck(cfg){
+  if(cfg.type==='image'&&!wmS.img)return '請先選擇浮水印圖片';
+  if(cfg.type==='text'&&!document.getElementById('wmText').value.trim())return '請輸入浮水印文字';
+  return '';
+}
+// Watermark one PDF. range = '' for every page. Returns {bytes,pages}; pages is 0 when the range matches nothing.
+async function wmStamp(ab,cfg,range){
+  const doc=await PDFLib.PDFDocument.load(ab),pages=doc.getPages(),total=pages.length;
+  const targets=range===''?new Set(pages.map((_,i)=>i)):new Set(parsePageRange(range,total).map(n=>n-1));
+  if(!targets.size)return {pages:0};
+  const cache=new Map();  // sizeKey -> embedded image
+  for(let i=0;i<total;i++){
+    if(!targets.has(i))continue;
+    const page=pages[i];
+    const {x:bx,y:by,width:pw,height:ph}=visBox(page);   // cropped pages: use the visible box, not the paper
+    const pageRot=(((page.getRotation().angle||0)%360)+360)%360;
+    const key=Math.round(pw)+'x'+Math.round(ph)+'r'+pageRot;
+    let embedded=cache.get(key);
+    if(!embedded){
+      const S=Math.min(2.5,3000/Math.max(pw,ph));
+      const W=Math.max(1,Math.round(pw*S)),H=Math.max(1,Math.round(ph*S));
+      const cv=document.createElement('canvas');cv.width=W;cv.height=H;
+      wmDraw(cv.getContext('2d'),W,H,S,cfg,pageRot);
+      embedded=await doc.embedPng(new Uint8Array(await (await toBlobSafe(cv,'image/png')).arrayBuffer()));cv.width=cv.height=0;
+      cache.set(key,embedded);
+    }
+    page.drawImage(embedded,{x:bx,y:by,width:pw,height:ph});
+  }
+  return {bytes:await doc.save(),pages:targets.size};
+}
+const wmRangeVal=()=>document.getElementById('wmPageMode').value==='range'?document.getElementById('wmRange').value||' ':'';
+
 document.getElementById('wmExport').onclick=async()=>{
   if(wmS.conv||!wmS.file)return;
-  const cfg=wmCfg();
-  if(cfg.type==='image'&&!wmS.img){toast('請先選擇浮水印圖片',true);return;}
-  if(cfg.type==='text'&&!document.getElementById('wmText').value.trim()){toast('請輸入浮水印文字',true);return;}
+  const cfg=wmCfg(),bad=wmCheck(cfg);if(bad){toast(bad,true);return;}
   wmS.conv=true;document.getElementById('wmExport').disabled=true;
-  const ok=await ensurePdfLib();
-  if(!ok){toast('PDF 函式庫載入失敗，請重新整理後再試',true);wmS.conv=false;document.getElementById('wmExport').disabled=false;return;}
   try{
-    const {PDFDocument}=PDFLib;
-    const ab=await wmS.file.arrayBuffer();
-    const doc=await PDFDocument.load(ab);
-    const pages=doc.getPages();
-    const total=pages.length;
-    let targets;
-    if(document.getElementById('wmPageMode').value==='range'){
-      targets=new Set(parsePageRange(document.getElementById('wmRange').value,total).map(n=>n-1));
-      if(!targets.size){toast('頁面範圍沒有對到任何一頁，請檢查範圍（例：1-3,5）',true);wmS.conv=false;document.getElementById('wmExport').disabled=false;return;}
-    }else{targets=new Set(pages.map((_,i)=>i));}
-    const cache=new Map();  // sizeKey -> embedded image
-    for(let i=0;i<total;i++){
-      if(!targets.has(i))continue;
-      const page=pages[i];
-      const {x:bx,y:by,width:pw,height:ph}=visBox(page);   // cropped pages: use the visible box, not the paper
-      const pageRot=(((page.getRotation().angle||0)%360)+360)%360;
-      const key=Math.round(pw)+'x'+Math.round(ph)+'r'+pageRot;
-      let embedded=cache.get(key);
-      if(!embedded){
-        const S=Math.min(2.5,3000/Math.max(pw,ph));
-        const W=Math.max(1,Math.round(pw*S)),H=Math.max(1,Math.round(ph*S));
-        const cv=document.createElement('canvas');cv.width=W;cv.height=H;
-        wmDraw(cv.getContext('2d'),W,H,S,cfg,pageRot);
-        const dataUrl=cv.toDataURL('image/png');
-        const pngBytes=Uint8Array.from(atob(dataUrl.split(',')[1]),c=>c.charCodeAt(0));
-        embedded=await doc.embedPng(pngBytes);
-        cache.set(key,embedded);
-      }
-      page.drawImage(embedded,{x:bx,y:by,width:pw,height:ph});
-    }
-    const bytes=await doc.save();
-    const base=wmS.file.name.replace(/\.pdf$/i,'');
-    dlBlob(new Blob([bytes],{type:'application/pdf'}),`${base}_watermark.pdf`);
-    toast(`已加上浮水印（${targets.size} 頁）`);
-    if(typeof showChain==='function')showChain('pdfwm');
+    if(!(await ensurePdfLib())){toast('PDF 函式庫載入失敗，請重新整理後再試',true);return;}
+    const r=await wmStamp(await wmS.file.arrayBuffer(),cfg,wmRangeVal());
+    if(!r.pages){toast(PDF_NO_PAGE,true);return;}
+    dlBlob(new Blob([r.bytes],{type:'application/pdf'}),`${wmS.file.name.replace(/\.pdf$/i,'')}_watermark.pdf`);
+    toast(`已加上浮水印（${r.pages} 頁）`);
+    showChain('pdfwm');
   }catch(e){toast('處理失敗：'+pdfErrMsg(e,wmS.file?.name||'PDF'),true);}
-  finally{wmS.conv=false;document.getElementById('wmExport').disabled=false;}
+  finally{wmS.conv=false;document.getElementById('wmExport').disabled=!wmS.file;}
 };

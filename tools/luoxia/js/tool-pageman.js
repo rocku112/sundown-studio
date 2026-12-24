@@ -38,6 +38,7 @@ async function pmLoad(file){
     if(pmS.file!==file){doc.destroy();return;}
     pmS.doc=doc;
     pmS.pc=pmS.doc.numPages;
+    document.getElementById('pmName').value=file.name.replace(/\.pdf$/i,'')+'_edited';
     document.getElementById('pmFMeta').textContent=`${pmS.pc} 頁 · ${fmtSz(file.size)}`;
     pmBaseThumb=new Array(pmS.pc).fill(null);
     pmPages=[];
@@ -108,11 +109,11 @@ function pmRender(){
   document.getElementById('pms4').textContent=pmPages.filter(p=>p.del).length;
 }
 
-async function pmRotate(i,delta){
+async function pmRotate(i,delta,quiet){
   const it=pmPages[i];if(!it||it.kind!=='page')return;
   it.rot=(((it.rot+delta)%360)+360)%360;
   try{const pg=await pmS.doc.getPage(it.src+1);it.thumb=it.rot===0?pmBaseThumb[it.src]:await pmThumbFor(pg,it.rot);}catch(e){}
-  pmRender();pmUI();
+  if(!quiet){pmRender();pmUI();}
 }
 function pmToggleDel(i){
   const it=pmPages[i];if(!it)return;
@@ -146,7 +147,8 @@ async function pmResetAll(){
   pmRender();pmUI();
 }
 async function pmRotateAll(delta){
-  for(let i=0;i<pmPages.length;i++){if(pmPages[i].kind==='page'){await pmRotate(i,delta);}}
+  for(let i=0;i<pmPages.length;i++)if(pmPages[i].kind==='page')await pmRotate(i,delta,true);   // draw once at the end, long PDFs were slow
+  pmRender();pmUI();
 }
 
 function pmUI(){
