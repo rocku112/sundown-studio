@@ -325,6 +325,8 @@ input[type=range]::-moz-range-thumb { width:15px; height:15px; border-radius:50%
 .rd-row input { width:20px; height:20px; flex-shrink:0; accent-color:var(--navy); cursor:pointer; }
 .rd-v { font-size:15px; font-weight:600; overflow-wrap:anywhere; }
 .rd-row i { padding:1px 7px; border-radius:20px; background:var(--danger-bg); color:var(--danger); font-size:13px; font-style:normal; font-weight:600; white-space:nowrap; }
+/* 還沒選檔案，清單和找字都用不到 */
+.sidebar:has(#rdClr:disabled) .ss:has(#rdList, .rd-find) { display:none; }
 .rd-none { font-size:15px; color:var(--text2); }
 @media(max-width:900px) { .rd-open { display:inline-block; } }
 
@@ -380,6 +382,7 @@ input[type=range]::-moz-range-thumb { width:15px; height:15px; border-radius:50%
   .ann-stage-wrap { padding:10px; max-height:none; }
   .sd-seo { padding:28px 16px 34px; }
 }
+@media(max-width:430px) { .brand-nm { display:none; } }
 @media(max-width:480px) {
   .mx-drag { display:none; }
   .mx-item, .pdfo-item, .frow { gap:8px; padding-left:12px; }
