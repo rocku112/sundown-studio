@@ -19,10 +19,11 @@
 <p style="font-size:12px;color:#6b7d94;">在瀏覽器開此頁即自動跑測試；載入真實 App（index.html）於隱藏 iframe，把 test-suite.js 注入其作用域執行。</p>
 <div id="summary" class="run">載入 App 中…</div>
 <table id="results"></table>
-<iframe id="app" src="index.html"></iframe>
+<iframe id="app"></iframe>
 <script>
 const frame=document.getElementById('app');
 frame.addEventListener('load',()=>{
+  if(!/index\.html/.test(frame.contentWindow.location.href))return;   // the empty frame before src is set
   // wait until the app's own scripts have run, then inject the suite into the iframe's scope
   const W=frame.contentWindow, D=frame.contentDocument;
   (function waitApp(n){
@@ -43,6 +44,7 @@ frame.addEventListener('load',()=>{
     window.__testResults=R; // mirror for CDP reads on the top page
   }
 });
+frame.src='index.html?v='+Date.now();   // never test a cached older page
 </script>
 </body>
 </html>
