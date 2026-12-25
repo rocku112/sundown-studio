@@ -138,6 +138,8 @@ body{font-family:'Jost','Noto Sans TC','Microsoft JhengHei',sans-serif;backgroun
   width:min(440px,42vw);height:min(440px,42vw);
   z-index:1;pointer-events:none;
 }
+/* 平板寬度標題會碰到太陽，改放右下角 */
+@media(max-width:940px){.sunset{width:300px;height:300px;right:-60px;top:auto;bottom:-80px;transform:none}}
 @media(max-width:720px){.sunset{width:210px;height:210px;right:-70px;top:auto;bottom:-50px;transform:none;opacity:.6}}
 
 .sun-atmo{position:absolute;inset:-30%;border-radius:50%;background:radial-gradient(circle at 50% 50%,rgba(232,184,75,.14) 0%,rgba(210,155,40,.08) 45%,transparent 70%);animation:breathe 7s ease-in-out infinite alternate}
@@ -165,6 +167,7 @@ body{font-family:'Jost','Noto Sans TC','Microsoft JhengHei',sans-serif;backgroun
 .hero-studio{display:flex;align-items:center;gap:16px;margin-top:8px;margin-bottom:14px;animation:fadein-up .45s cubic-bezier(.22,1,.36,1) both;animation-delay:0.14s}
 .hero-studio-word{font-size:clamp(18px,3vw,28px);font-weight:200;letter-spacing:.35em;color:var(--text3);text-transform:uppercase}
 .hero-studio-zh{font-size:clamp(12px,1.8vw,15px);font-family:'Noto Sans TC',sans-serif;font-weight:400;letter-spacing:.3em;color:var(--gold-text);padding-left:16px;border-left:1px solid rgba(200,150,30,.35)}
+@media(max-width:380px){.sunset{right:-105px}.hero-studio{gap:10px}.hero-studio-word{letter-spacing:.2em;white-space:nowrap}.hero-studio-zh{letter-spacing:.15em;white-space:nowrap;padding-left:10px}}
 .hero-tagline{font-size:clamp(13px,1.6vw,16px);font-weight:300;letter-spacing:.04em;color:var(--text2);line-height:1.7;max-width:420px;border-left:2px solid rgba(200,150,30,.4);padding-left:16px;animation:fadein-up .45s cubic-bezier(.22,1,.36,1) both;animation-delay:0.17s;font-family:'Noto Sans TC',sans-serif}
 .hero-tagline span{display:none}
 @media(min-width:721px){.hero-tagline{max-width:none}.hero-tagline br{display:none}.hero-tagline span{display:inline}}
