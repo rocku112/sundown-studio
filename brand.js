@@ -179,8 +179,10 @@
           <div class="sd-footer-col-title">產品</div>
           <a href="${portalUrl}#product-0">傷當有計</a>
           <a href="${portalUrl}#product-1">早謀遠算</a>
-          <a href="${portalUrl}#product-2">永續學習平台</a>
-          <a href="${portalUrl}#product-3">文件工具套件</a>
+          <a href="${portalUrl}#product-2">永續知幾</a>
+          <a href="${portalUrl}#product-3">落霞千頁</a>
+          <a href="${portalUrl}#product-4">暮卜先知</a>
+          <a href="${portalUrl}#product-5">提詞挈領</a>
         </div>
         <div class="sd-footer-col">
           <div class="sd-footer-col-title">關於</div>
@@ -194,7 +196,7 @@
         <div class="sd-footer-bottom-logo">${LOGO_SVG}</div>
         <div class="sd-footer-product-line"><span>SunDown</span> Studio &nbsp;©&nbsp; 日落工作室${productName ? ' · ' + productName : ''}</div>
       </div>
-      <div class="sd-footer-copy">© 2025 SunDown Studio · All rights reserved</div>
+      <div class="sd-footer-copy">© 2025–2026 SunDown Studio · All rights reserved</div>
     </div>
   `;
   document.body.appendChild(footer);
