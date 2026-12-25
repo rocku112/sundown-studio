@@ -292,10 +292,10 @@ footer{border-top:1px solid #465469;padding:22px max(4vw,16px) 34px;display:flex
  scene.classList.add('play');$('hud').hidden=false;pad.hidden=false;
  if(touch)$('bub').innerHTML='<path id="bubp" fill="#fff8e8" stroke="#171b24" stroke-width="3" d="M43.69999999999999 365h292.6v41H198l-8 9-8-9H43.69999999999999z"></path><text id="bubt" text-anchor="middle" fill="#171b24" style="font-size: 21px;" x="190" y="393.06">找 8 條小魚乾，蓋 4 個章</text>';
  else if($('street').getBoundingClientRect().bottom+scrollY>innerHeight+30){
-  [['a',1212],['cat',1242],['b',1272]].forEach(function(p){var e=$('ch-'+p[0]);e.setAttribute('transform','translate('+p[1]+' 32)');e.firstElementChild.setAttribute('transform','scale(-1 1)')});
-  $('bub').setAttribute('transform','translate(1022 -460)')}
+  [['a',925],['cat',955],['b',985]].forEach(function(p){var e=$('ch-'+p[0]);e.setAttribute('transform','translate('+p[1]+' 4)');e.firstElementChild.setAttribute('transform','scale(-1 1)')});
+  $('bub').setAttribute('transform','translate(735 -488)')}
  z=setTimeout(function(){var c=$('ch-cat');c.querySelector('.up1').style.display='none';c.querySelector('.nap').style.display=''},4200);
- function load(f){go=f;up=false;if(on)return;on=true;clearTimeout(z);var s=document.createElement('script');s.src='street.js?v=1';
+ function load(f){go=f;up=false;if(on)return;on=true;clearTimeout(z);var s=document.createElement('script');s.src='street.js?v=2';
   s.onload=function(){off();go()};s.onerror=function(){on=false;s.remove()};document.head.appendChild(s)}
  function key(e){var k=e.key;if(e.ctrlKey||e.metaKey||e.altKey||e.target!==document.body||!/^(Arrow(Left|Right)|[adAD])$/.test(k))return;
   var r=$('street').getBoundingClientRect();if(r.bottom<=120||r.top>=innerHeight-60)return;e.preventDefault();

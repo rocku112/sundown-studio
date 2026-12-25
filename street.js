@@ -40,8 +40,8 @@ try{new FontFace('SD Game','url(data:font/woff2;base64,d09GMgABAAAAAF5cABIAAAAAo
   bubp.setAttribute('d','M'+(x-w/2)+' '+(y-h)+'h'+w+'v'+h+'H'+(c.x+8)+'l-8 9-8-9H'+(x-w/2)+'z')}
  function rec(){hist.push([c.x,c.y,c.dir,!c.on,c.on]);if(hist.length>400){hist.splice(0,200);fi[1]-=200;fi[2]-=200}}
  function line(){hist=[];for(var i=0;i<=GAP*2;i++)hist.push([c.x-c.dir*(GAP*2-i)*2.25,c.on[2],c.dir,false,c.on]);fi=[0,GAP,0];ofs=[0,0,0]}
- /* 螢幕矮、看不到馬路時，改從最右邊那棟的屋頂出發，一打開就看得到人 */
- if(street.getBoundingClientRect().bottom+scrollY>innerHeight+30&&!touch.matches){c.on=P.filter(function(p){return p[0]===1080&&p[2]===H[3]})[0];c.x=1212;c.y=H[3];c.dir=-1}
+ /* 螢幕矮、看不到馬路時，改從第三棟的屋頂出發，一打開就看得到人 */
+ if(street.getBoundingClientRect().bottom+scrollY>innerHeight+30&&!touch.matches){c.on=P.filter(function(p){return p[0]===720&&p[2]===H[2]})[0];c.x=925;c.y=H[2];c.dir=-1}
  function show(t){var i,e,h,x,y,w;now=t;C[ord[0]].dy=0;pose(C[ord[0]],c.x,c.y,c.dir,!c.on,t);
   for(i=1;i<3;i++){e=hist[fi[i]];h=C[ord[i]];x=e[0]+ofs[i];y=e[4]?yAt(e[4],x):e[1];
    /* 貓走電線時，兩個人在底下的屋頂跟著 */
