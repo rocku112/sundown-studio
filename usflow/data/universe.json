@@ -953,13 +953,6 @@
    "auto": true
   },
   {
-   "sym": "ARE",
-   "name": "Alexandria Real Estate Equities",
-   "type": "stock",
-   "sector": "房地產",
-   "auto": true
-  },
-  {
    "sym": "ALGN",
    "name": "Align Technology",
    "type": "stock",
@@ -1412,6 +1405,13 @@
    "name": "Charter Communications",
    "type": "stock",
    "sector": "通訊服務",
+   "auto": true
+  },
+  {
+   "sym": "LNG",
+   "name": "Cheniere Energy",
+   "type": "stock",
+   "sector": "能源",
    "auto": true
   },
   {
@@ -2675,13 +2675,6 @@
    "auto": true
   },
   {
-   "sym": "MOS",
-   "name": "Mosaic Company (The)",
-   "type": "stock",
-   "sector": "原物料",
-   "auto": true
-  },
-  {
    "sym": "MSI",
    "name": "Motorola Solutions",
    "type": "stock",
@@ -3078,6 +3071,13 @@
    "name": "Rockwell Automation",
    "type": "stock",
    "sector": "工業",
+   "auto": true
+  },
+  {
+   "sym": "ROIV",
+   "name": "Roivant Sciences",
+   "type": "stock",
+   "sector": "醫療保健",
    "auto": true
   },
   {
