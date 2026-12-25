@@ -4,20 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SunDown Studio · 日落工作室</title>
-<meta name="description" content="SunDown Studio 日落工作室 — 台灣在地專業工具。法律損害評估、退休財務規劃、ESG 永續學習、文件處理、命理排盤與提示詞學習。">
+<meta name="description" content="SunDown Studio 日落工作室 — 台灣在地專業工具。退休財務規劃、ESG 永續學習、文件處理、命理排盤與提示詞學習。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://rocku112.github.io/sundown-studio/">
 <meta property="og:site_name" content="SunDown Studio">
 <meta property="og:title" content="SunDown Studio · 日落工作室">
-<meta property="og:description" content="台灣在地專業工具。法律損害評估、退休財務規劃、ESG 永續學習、文件處理、命理排盤與提示詞學習。">
+<meta property="og:description" content="台灣在地專業工具。退休財務規劃、ESG 永續學習、文件處理、命理排盤與提示詞學習。">
 <meta property="og:image" content="https://rocku112.github.io/sundown-studio/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="日落工作室的六款工具">
+<meta property="og:image:alt" content="日落工作室的五款工具">
 <meta property="og:locale" content="zh_TW">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SunDown Studio · 日落工作室">
-<meta name="twitter:description" content="台灣在地專業工具。法律損害評估、退休財務規劃、ESG 永續學習、文件處理、命理排盤與提示詞學習。">
+<meta name="twitter:description" content="台灣在地專業工具。退休財務規劃、ESG 永續學習、文件處理、命理排盤與提示詞學習。">
 <meta name="twitter:image" content="https://rocku112.github.io/sundown-studio/og-image.png">
 <link rel="canonical" href="https://rocku112.github.io/sundown-studio/">
 <link rel="icon" type="image/svg+xml" href="/sundown-studio/favicon.svg">
@@ -115,9 +115,9 @@ body{font-family:'Jost','Noto Sans TC','Microsoft JhengHei',sans-serif;backgroun
 
 /* HERO */
 .hero{
-  position:relative;min-height:100vh;
+  position:relative;
   display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
-  padding:100px 8vw 80px;overflow:hidden;
+  padding:82px 8vw 20px;overflow:hidden;
   background:var(--cream);
 }
 
@@ -133,10 +133,10 @@ body{font-family:'Jost','Noto Sans TC','Microsoft JhengHei',sans-serif;backgroun
 /* SUNSET ORB — on light bg it glows warmly */
 .sunset{
   position:absolute;right:-4vw;top:50%;transform:translateY(-52%);
-  width:min(560px,50vw);height:min(560px,50vw);
+  width:min(440px,42vw);height:min(440px,42vw);
   z-index:1;pointer-events:none;
 }
-@media(max-width:720px){.sunset{width:260px;height:260px;right:-70px;top:auto;bottom:-40px;transform:none;opacity:.6}}
+@media(max-width:720px){.sunset{width:210px;height:210px;right:-70px;top:auto;bottom:-50px;transform:none;opacity:.6}}
 
 .sun-atmo{position:absolute;inset:-30%;border-radius:50%;background:radial-gradient(circle at 50% 50%,rgba(232,184,75,.14) 0%,rgba(210,155,40,.08) 45%,transparent 70%);animation:breathe 7s ease-in-out infinite alternate}
 .sun-haze{position:absolute;inset:-10%;border-radius:50%;background:radial-gradient(circle at 50% 50%,rgba(240,185,65,.22) 0%,rgba(220,155,40,.14) 45%,transparent 72%);animation:breathe 5s ease-in-out infinite alternate;animation-delay:.8s}
@@ -147,7 +147,7 @@ body{font-family:'Jost','Noto Sans TC','Microsoft JhengHei',sans-serif;backgroun
 .sun-disc{position:absolute;inset:22%;border-radius:50%;background:radial-gradient(circle at 44% 40%,#fffdf0 0%,#fde68a 22%,#f5c842 50%,#e8a020 78%,#c8801a 100%);animation:sunrise 1.6s cubic-bezier(.22,1,.36,1) both;animation-delay:.4s;box-shadow:0 0 80px rgba(232,184,75,.5),0 0 160px rgba(200,140,30,.2)}
 .sun-disc::before{content:'';position:absolute;top:14%;left:20%;width:35%;height:25%;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.7) 0%,transparent 75%);transform:rotate(-20deg)}
 .sun-horizon{position:absolute;bottom:-15%;left:-25%;right:-25%;height:50%;background:radial-gradient(ellipse 70% 100% at 50% 100%,rgba(210,150,30,.2) 0%,rgba(190,130,20,.1) 35%,transparent 70%);animation:breathe 6s ease-in-out infinite alternate}
-.hero-horizon{position:absolute;bottom:26%;left:0;right:0;z-index:2;height:1px;background:linear-gradient(90deg,transparent 0%,rgba(180,130,40,.12) 30%,rgba(210,165,60,.3) 55%,rgba(180,130,40,.1) 75%,transparent 100%)}
+.hero-horizon{position:absolute;bottom:26%;left:50%;right:0;z-index:2;height:1px;background:linear-gradient(90deg,transparent 0%,rgba(180,130,40,.12) 30%,rgba(210,165,60,.3) 55%,rgba(180,130,40,.1) 75%,transparent 100%)}
 
 @keyframes breathe{from{opacity:.8;transform:scale(.97)}to{opacity:1;transform:scale(1.03)}}
 @keyframes rayrot{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
@@ -155,15 +155,17 @@ body{font-family:'Jost','Noto Sans TC','Microsoft JhengHei',sans-serif;backgroun
 
 /* HERO CONTENT */
 .hero-content{position:relative;z-index:3;max-width:620px}
-.hero-overline{display:inline-flex;align-items:center;gap:12px;margin-bottom:28px;animation:fadein-up .45s cubic-bezier(.22,1,.36,1) both;animation-delay:0.05s}
+.hero-overline{display:inline-flex;align-items:center;gap:12px;margin-bottom:14px;animation:fadein-up .45s cubic-bezier(.22,1,.36,1) both;animation-delay:0.05s}
 .hero-overline-line{width:32px;height:2px;background:var(--gold-mid)}
 .hero-overline-text{font-size:12px;font-weight:600;letter-spacing:.28em;color:var(--gold-text);text-transform:uppercase}
-.hero-title{font-family:'Jost Title','Jost',sans-serif;font-size:clamp(52px,9vw,96px);font-weight:900;line-height:.95;letter-spacing:-.03em;color:var(--navy);animation:fadein-up .45s cubic-bezier(.22,1,.36,1) both;animation-delay:0.09s}
-.hero-title-accent{display:block;color:var(--gold-mid);font-weight:900;animation:fadein-up .45s cubic-bezier(.22,1,.36,1) both;animation-delay:0.12s}
-.hero-studio{display:flex;align-items:center;gap:16px;margin-top:16px;margin-bottom:32px;animation:fadein-up .45s cubic-bezier(.22,1,.36,1) both;animation-delay:0.14s}
+.hero-title{font-family:'Jost Title','Jost',sans-serif;font-size:clamp(32px,10.4vw,72px);white-space:nowrap;font-weight:900;line-height:1;letter-spacing:-.03em;color:var(--navy);animation:fadein-up .45s cubic-bezier(.22,1,.36,1) both;animation-delay:0.09s}
+.hero-title-accent{display:inline-block;color:var(--gold-mid);font-weight:900;animation:fadein-up .45s cubic-bezier(.22,1,.36,1) both;animation-delay:0.12s}
+.hero-studio{display:flex;align-items:center;gap:16px;margin-top:8px;margin-bottom:14px;animation:fadein-up .45s cubic-bezier(.22,1,.36,1) both;animation-delay:0.14s}
 .hero-studio-word{font-size:clamp(18px,3vw,28px);font-weight:200;letter-spacing:.35em;color:var(--text3);text-transform:uppercase}
 .hero-studio-zh{font-size:clamp(12px,1.8vw,15px);font-family:'Noto Sans TC',sans-serif;font-weight:400;letter-spacing:.3em;color:var(--gold-text);padding-left:16px;border-left:1px solid rgba(200,150,30,.35)}
-.hero-tagline{font-size:clamp(13px,1.6vw,16px);font-weight:300;letter-spacing:.04em;color:var(--text2);line-height:1.85;max-width:420px;border-left:2px solid rgba(200,150,30,.4);padding-left:16px;animation:fadein-up .45s cubic-bezier(.22,1,.36,1) both;animation-delay:0.17s;font-family:'Noto Sans TC',sans-serif}
+.hero-tagline{font-size:clamp(13px,1.6vw,16px);font-weight:300;letter-spacing:.04em;color:var(--text2);line-height:1.7;max-width:420px;border-left:2px solid rgba(200,150,30,.4);padding-left:16px;animation:fadein-up .45s cubic-bezier(.22,1,.36,1) both;animation-delay:0.17s;font-family:'Noto Sans TC',sans-serif}
+.hero-tagline span{display:none}
+@media(min-width:721px){.hero-tagline{max-width:none}.hero-tagline br{display:none}.hero-tagline span{display:inline}}
 .hero-cta{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#fff;background:var(--navy);padding:14px 28px;border-radius:4px;text-decoration:none;cursor:pointer;border:none;font-family:inherit;transition:background .2s,transform .2s;animation:fadein-up .45s cubic-bezier(.22,1,.36,1) both;animation-delay:0.20s}
 .hero-cta:hover{background:var(--navy-mid);transform:translateY(-2px)}
 .hero-cta svg{width:14px;height:14px;transition:transform .2s}
@@ -172,15 +174,9 @@ body{font-family:'Jost','Noto Sans TC','Microsoft JhengHei',sans-serif;backgroun
 .hero-cta-secondary:hover{color:var(--gold);gap:12px}
 .hero-cta-secondary svg{width:13px;height:13px;transition:transform .2s}
 .hero-cta-secondary:hover svg{transform:translateX(3px)}
-.hero-ctas{display:flex;align-items:center;flex-wrap:wrap;margin-top:44px}
-.scroll-indicator{position:absolute;bottom:36px;left:8vw;z-index:3;display:flex;flex-direction:column;align-items:center;gap:8px;animation:fadein-up .45s cubic-bezier(.22,1,.36,1) both;animation-delay:0.25s}
-.scroll-label{font-size:12px;font-weight:700;letter-spacing:.25em;color:var(--text3);text-transform:uppercase}
-.scroll-line{width:1px;height:40px;background:linear-gradient(to bottom,var(--gold-mid),transparent);animation:scrollpulse 2s ease-in-out infinite}
-@keyframes scrollpulse{0%,100%{opacity:.3;transform:scaleY(.6);transform-origin:top}50%{opacity:1;transform:scaleY(1);transform-origin:top}}
+.hero-ctas{display:flex;align-items:center;flex-wrap:wrap;margin-top:20px}
 @keyframes fadein-up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
 
-/* 視窗矮的時候，捲動提示會壓到按鈕 */
-@media(max-height:760px){.scroll-indicator{display:none}}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -188,17 +184,28 @@ body{font-family:'Jost','Noto Sans TC','Microsoft JhengHei',sans-serif;backgroun
 }
 
 /* section transition */
-.wave-divider{display:block;width:100%;height:64px;background:linear-gradient(to bottom,var(--cream) 0%,var(--warm-white) 100%);margin-top:-1px}
+.wave-divider{display:block;width:100%;height:16px;background:linear-gradient(to bottom,var(--cream) 0%,var(--warm-white) 100%);margin-top:-1px}
 
 /* home product preview */
-.home-preview{background:var(--warm-white);padding:64px 8vw 80px;position:relative}
+.home-preview{background:var(--warm-white);padding:18px 8vw 80px;position:relative}
 .home-preview::before{content:'';position:absolute;top:0;left:8vw;width:48px;height:3px;background:var(--gold-mid)}
-.home-preview-header{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:40px;flex-wrap:wrap;gap:16px}
+.home-preview-header{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:18px;flex-wrap:wrap;gap:8px 16px}
+.home-preview-header .section-title{font-size:clamp(24px,3vw,32px)}
 .home-preview-more{font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--navy);cursor:pointer;display:flex;align-items:center;gap:6px;transition:gap .2s;background:none;border:none;font-family:inherit}
 .home-preview-more:hover{gap:10px}
 .home-preview-more svg{width:13px;height:13px}
-.home-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-@media(max-width:720px){.home-cards{grid-template-columns:1fr}}
+.home-cards,.pd-more-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.home-cards>*,.pd-more-grid>*{grid-column:span 2}
+/* 最後一排剩兩張或一張時，平均分滿整排 */
+.home-cards>:nth-child(3n+1):nth-last-child(2),.home-cards>:nth-child(3n+1):nth-last-child(2)~*,
+.home-cards>:nth-child(3n+1):nth-last-child(4),.home-cards>:nth-child(3n+1):nth-last-child(4)~*,
+.pd-more-grid>:nth-child(3n+1):nth-last-child(2),.pd-more-grid>:nth-child(3n+1):nth-last-child(2)~*,
+.pd-more-grid>:nth-child(3n+1):nth-last-child(4),.pd-more-grid>:nth-child(3n+1):nth-last-child(4)~*{grid-column:span 3}
+@media(max-width:960px){
+  .home-cards>*,.pd-more-grid>*{grid-column:span 3!important}
+  .home-cards>:last-child:nth-child(odd),.pd-more-grid>:last-child:nth-child(odd){grid-column:1/-1!important}
+}
+@media(max-width:720px){.home-cards>*,.pd-more-grid>*{grid-column:1/-1!important}}
 
 /* home about strip — gold tint */
 .home-about-strip{
@@ -217,7 +224,7 @@ body{font-family:'Jost','Noto Sans TC','Microsoft JhengHei',sans-serif;backgroun
 /* ════════════════════════════════
    PRODUCT CARDS
 ════════════════════════════════ */
-.product-card{text-decoration:none;background:var(--warm-white);padding:36px 32px;display:flex;flex-direction:column;color:inherit;position:relative;overflow:hidden;transition:background .2s,box-shadow .2s;border:1px solid var(--border2);cursor:pointer}
+.product-card{background:var(--warm-white);padding:36px 32px;display:flex;flex-direction:column;color:inherit;position:relative;overflow:hidden;transition:background .2s,box-shadow .2s;border:1px solid var(--border2);cursor:pointer}
 .product-card:hover{background:#fff;box-shadow:0 12px 40px rgba(45,74,110,.07)}
 .product-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--card-accent,var(--gold-mid));transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.22,1,.36,1)}
 .product-card:hover::after{transform:scaleX(1)}
@@ -228,9 +235,15 @@ body{font-family:'Jost','Noto Sans TC','Microsoft JhengHei',sans-serif;backgroun
 .card-name{font-size:clamp(22px,3vw,30px);font-weight:900;letter-spacing:-.02em;color:var(--navy);line-height:1.1;margin-bottom:6px}
 .card-hook{font-size:13px;font-weight:600;color:var(--tag-color);margin-bottom:14px;font-family:'Noto Sans TC',sans-serif}
 .card-desc{font-size:13px;color:var(--text2);line-height:1.8;font-family:'Noto Sans TC',sans-serif;margin-bottom:28px;flex:1}
-.card-link{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--navy-mid);padding-top:16px;border-top:1px solid var(--border);transition:gap .2s}
-.product-card:hover .card-link{gap:14px}
-.card-link svg{width:13px;height:13px}
+.card-main{color:inherit;text-decoration:none}
+.card-main::after{content:'';position:absolute;inset:0;z-index:1}
+.card-main:focus-visible{outline:none}
+.card-main:focus-visible::after{outline:3px solid var(--gold);outline-offset:-3px}
+.card-link{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;font-weight:800;letter-spacing:.15em;color:var(--navy-mid);padding-top:14px;border-top:1px solid var(--border)}
+.card-open{position:relative;z-index:2;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:4px;color:#fff;text-decoration:none;white-space:nowrap;transition:opacity .2s}
+.card-open:hover{opacity:.88}
+.card-open svg{width:13px;height:13px;transition:transform .2s}
+.card-open:hover svg{transform:translateX(3px)}
 .card-coming-soon{opacity:.72;cursor:default}
 .card-coming-soon::after{display:none}
 .card-cs-badge{display:inline-flex;align-items:center;gap:5px;font-size:9px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#fff;background:var(--navy);padding:3px 8px;border-radius:2px;margin-bottom:14px;width:fit-content}
@@ -255,6 +268,9 @@ body{font-family:'Jost','Noto Sans TC','Microsoft JhengHei',sans-serif;backgroun
 .products-page-header{margin-bottom:52px}
 .products-page-sub{font-size:16px;color:var(--text2);font-weight:300;margin-top:12px;max-width:500px;line-height:1.7;font-family:'Noto Sans TC',sans-serif}
 .products-full-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.products-full-grid>:last-child:nth-child(odd){grid-column:1/-1}
+.products-full-grid>*{display:flex}
+.products-full-grid>*>*{flex:1;min-width:0}
 @media(max-width:720px){.products-full-grid{grid-template-columns:1fr}}
 
 /* ════════════════════════════════
@@ -281,8 +297,6 @@ body{font-family:'Jost','Noto Sans TC','Microsoft JhengHei',sans-serif;backgroun
 .pd-launch svg{width:14px;height:14px}
 .pd-divider{height:1px;background:var(--border);margin:64px 0}
 .pd-more-title{font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--text3);margin-bottom:24px}
-.pd-more-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-@media(max-width:720px){.pd-more-grid{grid-template-columns:1fr}}
 
 /* ════════════════════════════════
    PAGE: ABOUT
@@ -377,13 +391,13 @@ h1:focus{outline:none}
     </div>
     <div class="hero-horizon"></div>
     <div class="hero-content">
-      <div class="hero-overline"><div class="hero-overline-line"></div><span class="hero-overline-text">六款工具 · 免費使用</span></div>
-      <h1 class="hero-title">SunDown<span class="hero-title-accent">Studio</span></h1>
+      <div class="hero-overline"><div class="hero-overline-line"></div><span class="hero-overline-text">五款工具 · 免費使用</span></div>
+      <h1 class="hero-title">SunDown <span class="hero-title-accent">Studio</span></h1>
       <div class="hero-studio">
         <span class="hero-studio-word">日落工作室</span>
         <span class="hero-studio-zh">台灣在地專業工具</span>
       </div>
-      <p class="hero-tagline">車禍賠償試算・退休規劃・ESG 考試<br>文件處理・命理排盤・提示詞學習</p>
+      <p class="hero-tagline">退休規劃・ESG 考試・文件處理<span>・</span><br>命理排盤・提示詞學習</p>
       <div class="hero-ctas">
         <button class="hero-cta" onclick="goTo('products')">
           探索產品
@@ -395,17 +409,13 @@ h1:focus{outline:none}
         </button>
       </div>
     </div>
-    <div class="scroll-indicator" aria-hidden="true"><span class="scroll-label">往下看</span><div class="scroll-line"></div></div>
   </section>
 
   <div class="wave-divider"></div>
 
   <section class="home-preview">
     <div class="home-preview-header reveal">
-      <div>
-        <div class="section-overline">旗下工具</div>
-        <h2 class="section-title">六款<em>專業工具</em></h2>
-      </div>
+      <h2 class="section-title">五款<em>專業工具</em></h2>
       <button class="home-preview-more" onclick="goTo('products')">
         查看全部
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
@@ -431,7 +441,6 @@ h1:focus{outline:none}
       <div class="footer-links">
         <div class="footer-col">
           <div class="footer-col-title">產品</div>
-          <a href="#product-0">傷當有計</a>
           <a href="#product-1">早謀遠算</a>
           <a href="#product-2">永續知幾</a>
           <a href="#product-3">落霞千頁</a>
@@ -457,7 +466,7 @@ h1:focus{outline:none}
   <section class="products-page">
     <div class="products-page-header reveal">
       <div class="section-overline">旗下工具</div>
-      <h1 class="section-title" style="font-size:clamp(36px,5vw,52px)">六款<em>專業工具</em></h1>
+      <h1 class="section-title" style="font-size:clamp(36px,5vw,52px)">五款<em>專業工具</em></h1>
       <p class="products-page-sub">當時找不到好用的，就自己做了。</p>
     </div>
     <div class="products-full-grid" id="products-grid"></div>
@@ -526,14 +535,14 @@ h1:focus{outline:none}
     <div class="about-hero reveal">
       <div class="about-overline">關於我們</div>
       <h1 class="about-big-title">台灣的事，<br>用<span>台灣的方式</span><br>算清楚。</h1>
-      <p class="about-manifesto">法律文件難懂，退休金難算，ESG 報告動輒幾百頁，沒有人真的讀完。</p>
+      <p class="about-manifesto">文件難整理，退休金難算，ESG 報告動輒幾百頁，沒有人真的讀完。</p>
       <p class="about-manifesto"><strong>複雜的事可以做得更清楚</strong>，能幫的人多幫一個是一個。做完就下班。</p>
     </div>
     <div class="about-values reveal">
       <div class="about-value">
         <div class="av-num" style="color:var(--terracotta)">01</div>
         <div class="av-title">用台灣的資料</div>
-        <p class="av-body">法規、判決、各縣市標準，以台灣的為準。</p>
+        <p class="av-body">法規、費率、考試範圍，以台灣的為準。</p>
       </div>
       <div class="about-value">
         <div class="av-num">02</div>
@@ -574,28 +583,29 @@ h1:focus{outline:none}
 
 <script>
 const PRODUCTS = [
-  {id:0,color:'card-terracotta',accent:'#C0622A',btn:'#A9531F',iconColor:'#C0622A',tagColor:'#7A3010',iconBg:'rgba(192,98,42,.07)',tag:'法律 · 保險理賠',name:'傷當有計',hook:'法官判多少，你心裡該有數。',desc:'台灣法院判決資料庫驅動的損害賠償計算工具。六種條件篩選判決，算完可以產生報告，另外附十國算法比較。',longDesc:'傷當有計整理司法院公開的民國 105 到 115 年判決，可以依法院層級、嚴重程度、傷勢部位、被害人身分、攻防方向和適用情境篩選，再試算體傷、失能、死亡三種案件的金額。結果是試算和參考依據，實際金額由法院依個案決定。',features:['六種條件篩選判決（法院層級、嚴重程度、傷勢部位、被害人身分、攻防方向、適用情境）','損害賠償試算（工作損失、醫療費用、精神慰撫金）','台灣、日本、德國、英國等十國算法比較','產生評估報告，可以複製全文','判決資料更新到 2026 年 5 月'],file:'sundown-calc/index.html',icon:'<path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="12" y2="17"/>'},
   {id:1,color:'card-gold',accent:'#C49A2A',btn:'#8A5E00',iconColor:'#8a5e00',tagColor:'#8a5e00',iconBg:'rgba(201,150,10,.08)',tag:'財務 · 退休規劃',name:'早謀遠算',hook:'退休金不夠不是命，是沒算清楚。',desc:'整合勞保、勞退、勞基法舊制與投資複利的退休試算工具。含通膨、配偶雙薪、台美股票，也能反算每月還要存多少。',longDesc:'早謀遠算整合勞工保險老年給付（A/B 式擇優、提前延後增減給）、勞工退休金新制個人專戶、勞基法舊制年資，以及現有資產與定期投資的複利試算，依生命表餘命換算退休月領，並對照衛福部與六都公告的最低生活費，算出缺口與每月需要再投入的金額。所有計算在瀏覽器本機進行，不需帳號、不上傳資料。',features:['勞保老年年金 A/B 式擇優＋提前延後 ±4%','勞退新制專戶與勞基法舊制年資','現有資產與多組定期投資複利模擬','配偶雙薪合計、通膨後生活費缺口','目標反算：每月還要再投資多少','勞退自提指南：客觀比較自提與自己投資','計畫成功率、敏感度分析等圖表，資料只存在本機'],file:'tools/zaomou/',icon:'<polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>'},
   {id:2,color:'card-matcha',accent:'#7A9A5A',btn:'#557339',iconColor:'#7A9A5A',tagColor:'#2E4E20',iconBg:'rgba(122,154,90,.07)',tag:'ESG · 永續發展',name:'永續知幾',hook:'ESG 報告厚得可以當枕頭，但考試不用全背。',desc:'準備永續發展考試用的，精華筆記、考點卡片、歷屆題庫都在這裡，每一題附解析。',longDesc:'永續知幾針對 ESG 永續發展相關認證考試設計，把課綱整理成精華筆記、課文、考點卡片和題庫，不用自己從幾百頁裡找重點。',features:['精華筆記（重點摘要）','永續課文（完整課文閱讀）','考點卡片（高頻考點整理）','歷屆題庫（含解析）','永續題庫（分類練習）','模擬考試（交卷後看成績和解析）'],file:'learn/esg/index.html',icon:'<circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/>'},
   {id:3,color:'card-rust',accent:'#B03020',btn:'#B03020',iconColor:'#993C1D',tagColor:'#711f13',iconBg:'rgba(176,48,32,.06)',tag:'文書 · 效率工具',name:'落霞千頁',hook:'文書工作占了你半條命，至少讓它快一點。',desc:'PDF 轉圖、HEIC 轉換、圖片壓縮、PDF 合併拆分壓縮、浮水印、個資遮蔽等 12 種工具。所有檔案本機處理，不上傳伺服器。',longDesc:'落霞千頁把 12 種常用的文書處理放在同一頁。檔案都在你的電腦上處理，不用帳號，也不會上傳。',features:['PDF 轉 JPG（逐頁輸出）','HEIC 轉 JPG（iPhone 圖片轉換）','圖片壓縮與尺寸調整','PDF 合併 / 拆分 / 壓縮，也能和圖片混合合併','PDF 頁面管理、浮水印、標註簽名、個資遮蔽','Office 檔案取出圖片','免費、免帳號，檔案不上傳'],file:'tools/luoxia/',icon:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>'},
   {id:4,color:'card-blue',accent:'#2D4A6E',btn:'#2D4A6E',iconColor:'#2D4A6E',tagColor:'#2D4A6E',iconBg:'rgba(45,74,110,.06)',tag:'命理 · 占卜排盤',name:'暮卜先知',hook:'日暮觀星，未卜先知。',desc:'完全免費的 19 項中西命理排盤：八字、紫微斗數、六爻、大六壬、奇門遁甲、姓名學、塔羅、西洋占星、合婚合盤、生命靈數、每日運勢……排盤在瀏覽器本機運算，無需註冊。',longDesc:'暮卜先知內建天文級曆算引擎（節氣、農曆、行星黃經、京房納甲皆即時計算），提供 19 項中西命理排盤與內建解讀，全部免費、無需帳號。排盤在本機執行，不會上傳。只有按下「AI 深度解讀」時，排盤內容和你的提問才會送到 AI 服務；預設用本站提供的免費額度，也可以改填自己的 API Key。',features:['八字命理（四柱十神、五行喜忌、大運流年）','紫微斗數（十四主星、四化、大限流年）','六爻卜卦・大六壬・梅花易數・奇門遁甲・小六壬','姓名學取名（三才五格＋81數理＋生肖＋八字喜用）','塔羅牌・求籤・西洋占星（Placidus 星盤）','八字合婚・占星合盤・生命靈數・數字能量','姓名速配・擇日・農民曆・每日運勢・三合一綜合命盤','AI 深度解讀，可以追問（按下後才會把內容送到 AI 服務）'],file:'tools/mubu/',icon:'<path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/><line x1="17" y1="4" x2="17" y2="8"/><line x1="15" y1="6" x2="19" y2="6"/>'},
   {id:5,color:'card-teal',accent:'#1D9E75',btn:'#14785A',iconColor:'#1D9E75',tagColor:'#085041',iconBg:'rgba(29,158,117,.07)',tag:'學習 · 提示詞工程',name:'提詞挈領',hook:'提示詞不是唸咒，是有規矩的。',desc:'用闖關學寫提示詞。從候選句子裡挑出對的，一段一段組起來，馬上知道對不對、為什麼。共 142 關。',longDesc:'提詞挈領把九家模型廠商官方文件的兩百多條提示詞技法，整併成一趟走得完的旅程。多數關卡不需要打字——你是從幾個候選句子裡挑出對的那一個，把提示詞刻出來；選錯不會失敗，介面只會把它推回來，並用白話告訴你為什麼站不住。評分完全在瀏覽器裡跑，101 條結構檢核逐項給分，不呼叫任何模型、不連任何後端。',features:['142 關卡：130 塊教學碑 + 12 場應用試煉','12 境涵蓋清晰具體、結構模板、範例、推理控制、長脈絡、抗幻覺、輸出格式、工具呼叫、代理系統','11 種題板：碑文刻寫、守門叩問、瑕碑修補、模板填格、約束儀盤、自由書寫……','101 條結構檢核，S / A / B / C 四等評分，並擋下關鍵字堆砌','選錯不失敗，只被擋下並附白話說明','進度存本機、無帳號、無後端、零外部請求'],file:'tools/tici/',icon:'<path d="M12 2c3 1.6 4.5 4 4.5 7v13h-9V9c0-3 1.5-5.4 4.5-7z"/><line x1="10" y1="12" x2="14" y2="12"/><line x1="10" y1="16" x2="14" y2="16"/>'},
 ];
+/* 編號不重排，舊連結才不會連錯；0 號是傷當有計，已從首頁拿掉，舊連結會到產品列表 */
+const byId=id=>PRODUCTS.find(p=>p.id===id);
 
 function buildCard(p,showNum=true){
   const cs=p.comingSoon;
-  return `<a class="product-card ${p.color}${cs?' card-coming-soon':''}" href="#product-${p.id}">
-    ${showNum?`<div class="card-num">0${p.id+1}</div>`:''}
+  return `<div class="product-card ${p.color}${cs?' card-coming-soon':''}">
+    ${showNum?`<div class="card-num">0${PRODUCTS.indexOf(p)+1}</div>`:''}
     ${cs?`<div class="card-cs-badge"><span class="cs-dot"></span>即將上線</div>`:''}
     <div class="card-icon-wrap" style="background:${p.iconBg}">
       <svg viewBox="0 0 24 24" fill="none" stroke="${p.iconColor}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${p.icon}</svg>
     </div>
     <div class="card-tag" style="color:${p.tagColor}">${p.tag}</div>
-    <div class="card-name">${p.name}</div>
+    <div class="card-name"><a class="card-main" href="#product-${p.id}">${p.name}</a></div>
     <div class="card-hook" style="color:${p.tagColor}">${p.hook}</div>
     <p class="card-desc">${p.desc}</p>
-    ${cs?`<div class="card-link" style="opacity:.4">敬請期待</div>`:`<div class="card-link">了解更多 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M3 8h10M8 3l5 5-5 5"/></svg></div>`}
-  </a>`;
+    ${cs?`<div class="card-link" style="opacity:.4">敬請期待</div>`:`<div class="card-link"><span aria-hidden="true">了解更多</span><a class="card-open" href="${p.file}" style="background:${p.btn}" aria-label="開啟${p.name}">開啟工具 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M8 3l5 5-5 5"/></svg></a></div>`}
+  </div>`;
 }
 
 function toggleDrawer(force){
@@ -634,7 +644,7 @@ function parseHash(){
   const h=location.hash.slice(1);
   if(h.startsWith('product-')){
     const id=Number(h.slice(8));
-    return PRODUCTS[id]&&!PRODUCTS[id].comingSoon?['product',id]:['products'];
+    return byId(id)&&!byId(id).comingSoon?['product',id]:['products'];
   }
   return [h==='products'||h==='about'?h:'home'];
 }
@@ -649,9 +659,14 @@ function showPage(){
     el.classList.toggle('active',on);
     if(on) el.setAttribute('aria-current','page'); else el.removeAttribute('aria-current');
   });
-  document.title=page==='product'?PRODUCTS[id].name+' · 日落工作室':page==='products'?'所有產品 · 日落工作室':page==='about'?'關於 · 日落工作室':SITE_TITLE;
+  document.title=page==='product'?byId(id).name+' · 日落工作室':page==='products'?'所有產品 · 日落工作室':page==='about'?'關於 · 日落工作室':SITE_TITLE;
   shownHash=location.hash;
-  window.scrollTo({top:clicked||first?0:scrollAt[shownHash]||0,behavior:'instant'});
+  let top=clicked?0:scrollAt[shownHash]||0;
+  if(first){
+    const nav=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0];
+    top=nav&&nav.type!=='navigate'?history.state&&history.state.y||0:0;
+  }
+  window.scrollTo({top,behavior:'instant'});
   clicked=false;
   if(!first){
     const h=document.querySelector('.page.active h1');
@@ -662,10 +677,11 @@ function showPage(){
 }
 function go(hash){
   const id=hash.startsWith('#product-')?Number(hash.slice(9)):-1;
-  if(PRODUCTS[id]&&PRODUCTS[id].comingSoon){showToast('此工具即將上線');return;}
+  if(byId(id)&&byId(id).comingSoon){showToast('此工具即將上線');return;}
   clicked=true;
   if(location.hash===hash) showPage(); else location.hash=hash;
 }
+window.addEventListener('pagehide',()=>history.replaceState({y:window.scrollY},''));
 function goTo(page){go('#'+page);}
 document.addEventListener('click',e=>{
   const a=e.target.closest('a[href^="#"]');
@@ -676,7 +692,7 @@ document.addEventListener('click',e=>{
 window.addEventListener('hashchange',showPage);
 
 function renderProductDetail(id){
-  const p=PRODUCTS[id];
+  const p=byId(id);
   document.getElementById('pd-tag').textContent=p.tag;
   document.getElementById('pd-tag').style.color=p.tagColor;
   document.getElementById('pd-title').textContent=p.name;

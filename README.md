@@ -5,8 +5,6 @@ SunDown Studio 日落工作室 · 台灣在地專業工具品牌
 
 永續知幾：https://rocku112.github.io/sundown-studio/learn/esg/
 
-傷當有計：https://rocku112.github.io/sundown-studio/sundown-calc/
-
 早謀遠算：https://rocku112.github.io/sundown-studio/tools/zaomou/
 
 　勞退自提指南：https://rocku112.github.io/sundown-studio/tools/zaomou/zitui.html
@@ -17,3 +15,4 @@ SunDown Studio 日落工作室 · 台灣在地專業工具品牌
 
 提詞挈領：https://rocku112.github.io/sundown-studio/tools/tici/
 
+傷當有計（已從首頁拿掉，網址還能開）：https://rocku112.github.io/sundown-studio/sundown-calc/

@@ -177,7 +177,6 @@
       <div class="sd-footer-links">
         <div class="sd-footer-col">
           <div class="sd-footer-col-title">產品</div>
-          <a href="${portalUrl}#product-0">傷當有計</a>
           <a href="${portalUrl}#product-1">早謀遠算</a>
           <a href="${portalUrl}#product-2">永續知幾</a>
           <a href="${portalUrl}#product-3">落霞千頁</a>
