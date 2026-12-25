@@ -721,7 +721,8 @@
     paused = true;
     $('#title').classList.add('open');
     var go = function (e) {
-      if (e.type === 'keydown' && (e.key === 'F5' || e.key === 'F12')) return;
+      if (e.type === 'keydown' && (e.key === 'F5' || e.key === 'F12' || e.key === 'Tab')) return;
+      if (e.target.closest && e.target.closest('#title-home')) return;   // 點回品牌頁的連結不算開始
       window.removeEventListener('keydown', go);
       window.removeEventListener('pointerdown', go);
       P.audio.unlock();

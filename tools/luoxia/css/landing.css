@@ -31,6 +31,8 @@
 .tc:focus-visible { outline:3px solid var(--gold-mid); outline-offset:-3px; }
 
 .lp-footer { padding:20px 24px 28px; text-align:center; font-size:14px; color:var(--text2); }
+#lp-wrap .lp-footer a { display:inline-block; padding:12px 4px; margin:-12px 0; text-decoration:underline; text-underline-offset:3px; }
+#lp-wrap .lp-footer a:hover { color:var(--navy); }
 
 @media(max-width:960px) { .lp-tc-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
 @media(max-width:720px) {

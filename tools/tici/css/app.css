@@ -483,6 +483,12 @@ input[type=range] { width: 160px; }
   animation: breathe 2.4s ease-in-out infinite;
 }
 #title-go kbd { margin-left: 12px; }
+#title-home {
+  display: inline-block; margin-top: 34px; padding: 12px 8px; font-size: .82em; letter-spacing: .08em;
+  color: var(--ink-faint); text-underline-offset: 4px;
+}
+#title-home:hover { color: var(--ink-dim); }
+a.btn { text-decoration: none; white-space: nowrap; }
 @keyframes breathe { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
 
 /* ---------- 序章 ---------- */

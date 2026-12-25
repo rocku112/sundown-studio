@@ -24,7 +24,7 @@ const D=[
  ['tc-name">圖片壓縮</span><span class="tc-desc">指定畫質或檔案大小<','tc-name">Compress image</span><span class="tc-desc">By quality or file size<'],
  ['tc-name">尺寸調整</span><span class="tc-desc">改寬高或百分比<','tc-name">Resize image</span><span class="tc-desc">By pixels or percentage<'],
  ['tc-name">Office 取圖</span><span class="tc-desc">取出 Word、PPT、Excel 的圖<','tc-name">Office images</span><span class="tc-desc">Pull images out of Word, PowerPoint and Excel<'],
- ['SunDown Studio 日落工作室</footer>','SunDown Studio</footer>'],
+ ['<a href="../../" title="回日落工作室首頁">SunDown Studio 日落工作室</a></footer>','<a href="../../../" title="SunDown Studio home">SunDown Studio</a></footer>'],
 ];
 for(const [zh,en] of D){ if(!L.includes(zh)) console.warn('not found in index.html:',zh); L=L.split(zh).join(en); }
 h=h.slice(0,a)+L+h.slice(b);

@@ -51,7 +51,7 @@ const App = (() => {
       ${dailyCardHTML()}
       <div class="menu-grid" id="menu"></div>
       <footer class="site">
-        暮卜先知 © 日落工作室 SunDown Studio<br>
+        暮卜先知 © <a href="../../" title="回日落工作室首頁">日落工作室 SunDown Studio</a><br>
         所有占卜結果僅供參考娛樂，人生方向由你自己掌握 ✦ 排盤演算全在本機執行，不收集任何個人資料
       </footer>`;
     const menu = el.querySelector('#menu');
