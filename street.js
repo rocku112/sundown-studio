@@ -154,8 +154,8 @@ try{new FontFace('SD Game','url(data:font/woff2;base64,d09GMgABAAAAAF5cABIAAAAAo
   if(k==='d'&&c.on&&c.on[2]===GROUND&&(near<0||stamps[near]))return;
   e.preventDefault();target=null;if(k==='u'){key.u=1;if(!e.repeat)jump()}else if(k==='d'){if(!e.repeat)down()}else key[k]=1;wake()});
  on(window,'keyup',function(e){var k=kk(e);if(k)key[k]=0});
- /* 視窗矮要往下捲時，小魚乾格子和換人按鈕跟著留在上面 */
- on(window,'scroll',function(){$('hud').style.transform=touch.matches?'':'translateY('+Math.max(0,Math.min(scrollY-46,scene.offsetHeight-260))+'px)'},{passive:true});
+ /* 視窗矮要往下捲時，小魚乾格子和換人按鈕跟著留在上面；捲過馬路就不再跟 */
+ on(window,'scroll',function(){$('hud').style.transform=touch.matches?'':'translateY('+Math.max(0,Math.min(scrollY,scrollY+street.getBoundingClientRect().bottom-innerHeight)-46)+'px)'},{passive:true});
  ['wheel','touchmove'].forEach(function(n){on(window,n,function(e){if(!pad.contains(e.target))follow=false},{passive:true})});
  on(window,'blur',function(){key={}});
  [].forEach.call(pad.querySelectorAll('button'),function(b){var k=b.getAttribute('data-k');
