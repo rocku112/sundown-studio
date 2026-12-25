@@ -181,7 +181,6 @@
           <a href="${portalUrl}#product-2">永續知幾</a>
           <a href="${portalUrl}#product-3">落霞千頁</a>
           <a href="${portalUrl}#product-4">暮卜先知</a>
-          <a href="${portalUrl}#product-5">提詞挈領</a>
         </div>
         <div class="sd-footer-col">
           <div class="sd-footer-col-title">關於</div>
