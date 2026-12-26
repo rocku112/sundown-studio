@@ -1,8 +1,8 @@
 /* 早謀遠算 · 介紹頁 */
 :root {
-  --paper: #F6F1E7; --paper-2: #EFE7D8; --card: #FFFDF8; --line: #E3D9C6; --line-2: #D6C9B1;
+  --paper: #F6F1E7; --paper-2: #EFDFBE; --card: #FFFDF8; --line: #E3D9C6; --line-2: #D6C9B1;
   --ink: #16263B; --navy: #1E3554; --navy-2: #2D4A6E; --muted: #5C6573; --faint: #636C79;
-  --gold: #E8B84B; --gold-d: #80600F; --sun: #E59A4F; --green: #2E7353; --red: #B23A33;
+  --gold: #E2A423; --gold-d: #855604; --sun: #E59A4F; --green: #4D7038; --red: #B03020;
   --serif: 'Noto Serif TC', 'Songti TC', serif;
   --sans: 'Outfit', 'Noto Sans TC', system-ui, sans-serif;
   --r: 16px;
@@ -67,7 +67,7 @@ a { color: inherit; }
 .mini { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 26px; box-shadow: var(--shadow-lg); }
 .mini-h { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 18px; }
 .mini-h h2 { font-size: 19px; color: var(--head); }
-.tag { font-size: 11px; font-weight: 700; color: var(--green); background: rgba(63,143,106,.1); padding: 3px 10px; border-radius: 99px; white-space: nowrap; }
+.tag { font-size: 11px; font-weight: 700; color: var(--green); background: rgba(77,112,56,.1); padding: 3px 10px; border-radius: 99px; white-space: nowrap; }
 .mini-f { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 4px 12px; margin-bottom: 14px; }
 .mini-f span { font-size: 14px; color: var(--muted); }
 .mini-f output { font-weight: 700; color: var(--head); font-variant-numeric: tabular-nums; }
@@ -174,7 +174,7 @@ input[type=range]:focus-visible { outline: 3px solid var(--gold); outline-offset
   :root:not([data-theme="light"]) {
   --paper: #0F1620; --paper-2: #1A2430; --card: #161F2A; --line: #2A3647; --line-2: #3A4859;
   --ink: #E7EDF4; --navy: #24406A; --navy-2: #8DB2DE; --muted: #A9B4C2; --faint: #929EAD;
-  --gold-d: #E3B655; --green: #6CC59A; --red: #F08A80;
+  --gold-d: #E3B655; --green: #A9C47F; --red: #F08A80;
   --head: #DCE7F5; --lead: #C3CDD9; --nav-bg: rgba(15,22,32,.86); --final-end: #2A2414; --thumb: #E7EDF4;
   --shadow-lg: 0 24px 60px rgba(0,0,0,.45);
   color-scheme: dark;
@@ -188,7 +188,7 @@ input[type=range]:focus-visible { outline: 3px solid var(--gold); outline-offset
 :root[data-theme="dark"] {
   --paper: #0F1620; --paper-2: #1A2430; --card: #161F2A; --line: #2A3647; --line-2: #3A4859;
   --ink: #E7EDF4; --navy: #24406A; --navy-2: #8DB2DE; --muted: #A9B4C2; --faint: #929EAD;
-  --gold-d: #E3B655; --green: #6CC59A; --red: #F08A80;
+  --gold-d: #E3B655; --green: #A9C47F; --red: #F08A80;
   --head: #DCE7F5; --lead: #C3CDD9; --nav-bg: rgba(15,22,32,.86); --final-end: #2A2414; --thumb: #E7EDF4;
   --shadow-lg: 0 24px 60px rgba(0,0,0,.45);
   color-scheme: dark;

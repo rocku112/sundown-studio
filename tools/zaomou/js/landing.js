@@ -34,7 +34,7 @@ function mini() {
   const r = compute(miniState(), NOW);
   $('m-total').textContent = money(r.totalPV);
   $('m-pv').textContent = `${NOW + r.n} 年實際入帳約 ${money(r.total)}／月（因通膨，購買力約為今天的 ${Math.round(r.pvFactor * 100)}%）`;
-  const parts = [['勞保', r.me.insMonthly * r.pvFactor, '#5BAD85'], ['勞退', r.me.laborRetire * r.pvFactor, '#8FB3DA'], ['投資', r.investMonthly * r.pvFactor, '#E8B84B']];
+  const parts = [['勞保', r.me.insMonthly * r.pvFactor, '#7D9A5E'], ['勞退', r.me.laborRetire * r.pvFactor, '#8FB3DA'], ['投資', r.investMonthly * r.pvFactor, '#E2A423']];
   $('m-stack').innerHTML = parts.filter((p) => p[1] > 0).map((p) => `<i style="flex-grow:${p[1]};background:${p[2]}"></i>`).join('');
   $('m-legend').innerHTML = parts.map((p) => `<li><i style="background:${p[2]}"></i>${p[0]}<b>${money(p[1])}</b></li>`).join('');
 }

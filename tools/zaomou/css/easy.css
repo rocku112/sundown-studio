@@ -17,7 +17,7 @@ body.easy { font-size: 16px; }
 
 /* 題目卡 */
 .ez-card { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 24px 22px; box-shadow: var(--shadow); }
-.ez-q-ic { width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; background: rgba(232,184,75,.18); color: var(--gold2); margin-bottom: 14px; }
+.ez-q-ic { width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; background: rgba(226,164,35,.18); color: var(--gold2); margin-bottom: 14px; }
 .ez-q-ic svg { width: 28px; height: 28px; }
 .ez-q { margin: 0; font: 900 clamp(24px, 6vw, 30px)/1.3 var(--serif); color: var(--navy); }
 .ez-hint { margin: 8px 0 0; color: var(--muted); font-size: 15px; line-height: 1.7; }
@@ -25,7 +25,7 @@ body.easy { font-size: 16px; }
 .ez-field { display: flex; flex-direction: column; gap: 6px; }
 .ez-field > span { font-size: 14px; font-weight: 700; color: var(--muted); }
 .ez-input { width: 100%; font: 800 28px var(--mono); padding: 12px 16px; border-radius: 14px; border: 2px solid var(--border-2); background: var(--field); color: var(--text); }
-.ez-input:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 4px rgba(232,184,75,.2); }
+.ez-input:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 4px rgba(226,164,35,.2); }
 .ez-money { position: relative; display: block; }
 .ez-money b { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); font: 800 24px var(--mono); color: var(--faint); }
 .ez-money .ez-input { padding-left: 40px; }
@@ -62,9 +62,9 @@ body.easy { font-size: 16px; }
 .ez-hero-s { margin: 0 0 16px; font-size: 14px; color: rgba(255,255,255,.7); }
 .ez-meter { position: relative; height: 14px; border-radius: 7px; background: rgba(255,255,255,.18); }
 .ez-meter i { display: block; height: 100%; border-radius: 7px; background: var(--gold); transition: width .4s; }
-.ez-hero.ok .ez-meter i { background: #6CC59A; }
+.ez-hero.ok .ez-meter i { background: #A9C47F; }
 .ez-verdict { display: flex; align-items: center; gap: 10px; margin-top: 14px; font-size: 18px; }
-.ez-verdict svg { width: 30px; height: 30px; padding: 5px; border-radius: 50%; background: #6CC59A; color: #0F1620; flex-shrink: 0; }
+.ez-verdict svg { width: 30px; height: 30px; padding: 5px; border-radius: 50%; background: #A9C47F; color: #0F1620; flex-shrink: 0; }
 .ez-warn { width: 30px; height: 30px; border-radius: 50%; background: var(--gold); color: #16263B; display: grid; place-items: center; font-weight: 900; flex-shrink: 0; }
 
 /* 結果：各區塊 */
@@ -83,7 +83,7 @@ body.easy { font-size: 16px; }
 .ez-fixes { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
 .ez-fix { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; text-align: left; padding: 16px; border-radius: 16px; border: 2px solid var(--border); background: var(--field); color: var(--text); cursor: pointer; transition: border-color .15s, transform .15s; }
 .ez-fix:hover { border-color: var(--gold); transform: translateY(-2px); }
-.ez-fix .ez-pi { background: rgba(232,184,75,.16); color: var(--gold2); margin-bottom: 4px; }
+.ez-fix .ez-pi { background: rgba(226,164,35,.16); color: var(--gold2); margin-bottom: 4px; }
 .ez-fix-t { font-size: 14px; font-weight: 700; color: var(--muted); }
 .ez-fix strong { font-size: 24px; font-weight: 900; color: var(--navy); }
 .ez-fix small { font-size: 13px; color: var(--muted); line-height: 1.5; }

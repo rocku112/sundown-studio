@@ -140,7 +140,7 @@ function renderResult() {
   const ok = have >= need;
   const pv = R.pvFactor;
   const parts = [
-    { k: '勞保年金', ic: 'landmark', v: R.me.insMonthly * pv, c: '#3F8F6A', d: '政府的老年給付，按月領到終身' },
+    { k: '勞保年金', ic: 'landmark', v: R.me.insMonthly * pv, c: '#4D7038', d: '政府的老年給付，按月領到終身' },
     { k: '勞退', ic: 'piggy', v: (R.me.laborRetire + R.me.oldMonthly) * pv, c: '#5B86B8', d: '公司每月幫你存 6%，60 歲後可領' },
     { k: '自己的存款與投資', ic: 'trend', v: R.investMonthly * pv, c: '#D9A43A', d: '退休後慢慢提領，用到預期壽命' },
     ...(R.spouseTotal ? [{ k: '配偶', ic: 'user', v: R.spouseTotal * pv, c: '#B07AA1', d: '配偶的勞保與勞退' }] : []),

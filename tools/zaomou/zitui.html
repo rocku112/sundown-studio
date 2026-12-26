@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" data-shop="zaomou">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -14,7 +14,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1E3554">
+<meta name="theme-color" content="#e2a423">
 <link rel="canonical" href="https://rocku112.github.io/sundown-studio/tools/zaomou/zitui.html">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="manifest" href="manifest.webmanifest">
@@ -22,16 +22,16 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
 <style>
 /* 版面：單欄閱讀文件（最寬 880px）；先講核心比較，再給工具與清單；窄螢幕全部改單欄。色票沿用早謀遠算介紹頁 */
 :root {
   --bg: #F6F1E7; --surface: #FFFDF8; --ink: #16263B; --soft: #3C4A5C; --muted: #5C6573; --line: #E3D9C6;
-  --head: #1E3554; --accent: #2D4A6E; --accent-soft: #E8EDF3;
-  --good: #2E7353; --good-soft: #E5EFE7; --bad: #B23A33; --bad-soft: #F6E3DF; --warn: #80600F; --warn-soft: #F5EACB;
-  --sky: #3A5F8A; --sky-soft: #E6EDF5; --hl: #F6DE9C; --hl-ink: #6B4A00;
-  --coin: #E8B84B; --coin-deep: #A9790F; --coin-ink: #2A1D05; --pig: #F2C6BE;
-  --bar-pension: #1E3554; --bar-floor: #8FA6C4; --bar-alt: #E8B84B;
+  --head: #1E3554; --accent: #2D4A6E; --accent-soft: #FBE7B8;
+  --good: #4D7038; --good-soft: #E4ECD2; --bad: #B03020; --bad-soft: #FBE0D0; --warn: #855604; --warn-soft: #FBE9C8;
+  --sky: #3A5F8A; --sky-soft: #DFE5E4; --hl: #F6DE9C; --hl-ink: #6B4A00;
+  --coin: #E2A423; --coin-deep: #A9790F; --coin-ink: #2A1D05; --pig: #F2C6BE;
+  --bar-pension: #1E3554; --bar-floor: #8AA3BD; --bar-alt: #E2A423;
   --nav-bg: rgba(246, 241, 231, .88);
   --cta-a: #2D4A6E; --cta-b: #1E3554; --cta-c: #121F31;
   --display: 'Noto Serif TC', 'Songti TC', serif;
@@ -42,7 +42,7 @@
   :root:not([data-theme="light"]) {
     --bg: #0F1620; --surface: #161F2A; --ink: #E7EDF4; --soft: #C3CDD9; --muted: #A9B4C2; --line: #2A3647;
     --head: #DCE7F5; --accent: #8DB2DE; --accent-soft: #1D2A3A;
-    --good: #6CC59A; --good-soft: #182B22; --bad: #F08A80; --bad-soft: #35211F; --warn: #E3B655; --warn-soft: #33290F;
+    --good: #A9C47F; --good-soft: #27311E; --bad: #F08A80; --bad-soft: #35211F; --warn: #E3B655; --warn-soft: #33290F;
     --sky: #8DB2DE; --sky-soft: #1C2938; --hl: #4A3B12; --hl-ink: #F6D98A;
     --coin: #F0C35A; --coin-deep: #C99A2E; --pig: #E9A9A3;
     --bar-pension: #8DB2DE; --bar-floor: #3E5778; --bar-alt: #F0C35A;
@@ -53,7 +53,7 @@
 :root[data-theme="dark"] {
   --bg: #0F1620; --surface: #161F2A; --ink: #E7EDF4; --soft: #C3CDD9; --muted: #A9B4C2; --line: #2A3647;
   --head: #DCE7F5; --accent: #8DB2DE; --accent-soft: #1D2A3A;
-  --good: #6CC59A; --good-soft: #182B22; --bad: #F08A80; --bad-soft: #35211F; --warn: #E3B655; --warn-soft: #33290F;
+  --good: #A9C47F; --good-soft: #27311E; --bad: #F08A80; --bad-soft: #35211F; --warn: #E3B655; --warn-soft: #33290F;
   --sky: #8DB2DE; --sky-soft: #1C2938; --hl: #4A3B12; --hl-ink: #F6D98A;
   --coin: #F0C35A; --coin-deep: #C99A2E; --pig: #E9A9A3;
   --bar-pension: #8DB2DE; --bar-floor: #3E5778; --bar-alt: #F0C35A;
@@ -363,6 +363,9 @@ tr.here td:first-child { box-shadow: inset 4px 0 0 var(--coin); font-weight: 700
 @media (prefers-reduced-motion: no-preference) { .delta b { display: inline-block; } .delta.bump b { animation: bump .38s ease; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 </style>
+<link rel="preload" href="../../street/sign.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../street/kit.css">
+<link rel="stylesheet" href="../../street/zaomou.css">
 <script>/* 先套用使用者在早謀遠算指定的主題，避免載入時閃一下 */try{var t=JSON.parse(localStorage.getItem('zaomou_ui')||'{}').theme;if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
 <body>
@@ -395,7 +398,7 @@ tr.here td:first-child { box-shadow: inset 4px 0 0 var(--coin); font-weight: 700
 <header class="zn">
   <div class="zn-in">
     <a class="zn-brand" href="./" title="回早謀遠算首頁">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#1E3554"/><path d="M2 16a14 14 0 0 1 28 0" fill="#E8B84B"/><g stroke="#fff" stroke-width="1.5" stroke-linecap="round"><line x1="4.5" y1="18.5" x2="27.5" y2="18.5" opacity=".85"/><line x1="7" y1="21.5" x2="25" y2="21.5" opacity=".6"/><line x1="10.5" y1="24.5" x2="21.5" y2="24.5" opacity=".4"/></g></svg>
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#1E3554"/><path d="M2 16a14 14 0 0 1 28 0" fill="#E2A423"/><g stroke="#fff" stroke-width="1.5" stroke-linecap="round"><line x1="4.5" y1="18.5" x2="27.5" y2="18.5" opacity=".85"/><line x1="7" y1="21.5" x2="25" y2="21.5" opacity=".6"/><line x1="10.5" y1="24.5" x2="21.5" y2="24.5" opacity=".4"/></g></svg>
       <span><b>早謀遠算</b><small>勞退自提指南</small></span>
     </a>
     <nav class="zn-links" aria-label="頁面導覽"><a href="#s-cmp">核心比較</a><a href="#s-calc">試算</a><a href="#s-check">自我檢查</a><a href="app.html">完整版</a></nav>

@@ -34,7 +34,7 @@ const discount = (h) => +((100 - h) / 10).toFixed(1);
 const money = (v) => (Number.isFinite(v) ? `$${Math.round(v).toLocaleString()}` : '—');
 const pct = (v, d = 1) => `${(+v).toFixed(d)}%`;
 // 文字用色需在米色底上達到 4.5 對比；gold／greenL 僅用於圖形
-const C = { navy: '#2D4A6E', navyL: '#3A5F8A', gold: '#E8B84B', gold2: '#80600F', green: '#2E7353', greenL: '#5BAD85', red: '#B23A33', purple: '#7A6BB8', muted: '#636C79' };
+const C = { navy: '#2D4A6E', navyL: '#3A5F8A', gold: '#E2A423', gold2: '#855604', green: '#4D7038', greenL: '#7D9A5E', red: '#B03020', purple: '#4D5474', muted: '#636C79' };
 
 const ICON = {
   sliders: '<path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/>',
@@ -213,7 +213,7 @@ function pageSetup() {
   <p class="page-sub">填入基本資料，「退休後每月可用」會即時更新。資料只存在這台裝置的瀏覽器裡。</p>
   ${out('issues', outVal('issues'))}
 
-  <section class="card tpl"><div class="card-h"><h3>${badge('sliders', 'rgba(232,184,75,.18)', '#9A7210')}快速開始：選一個最像你的情況</h3><span class="hint">套用後可再逐項調整</span></div>
+  <section class="card tpl"><div class="card-h"><h3>${badge('sliders', 'rgba(226,164,35,.18)', '#855604')}快速開始：選一個最像你的情況</h3><span class="hint">套用後可再逐項調整</span></div>
     <div class="tpls">${templates(NOW).map((t) => `<button type="button" class="tpl-b" data-act="template" data-id="${t.id}"><b>${t.name}</b><small>${t.desc}</small></button>`).join('')}</div>
   </section>
 
@@ -266,7 +266,7 @@ function pageSetup() {
     <p class="note">${out('insgrade', outVal('insgrade'))}<br>勞保依「投保薪資」計算（${DATA_YEAR} 年分級表最高 45,800 元）；勞退依「月提繳工資」計算（上限 150,000 元），兩者分開。</p>
   </section>
 
-  <section class="card"><div class="card-h"><h3>${badge('piggy', 'rgba(63,154,110,.12)', C.green)}勞退新制個人專戶</h3></div>
+  <section class="card"><div class="card-h"><h3>${badge('piggy', 'rgba(77,112,56,.12)', C.green)}勞退新制個人專戶</h3></div>
     <div class="grid two">
       <div class="field">${rangeF('self.laborReturn', '勞退基金年化收益', 1, 10, 0.1).replace(/^\s*<label class="field">|<\/label>\s*$/g, '')}
         <div class="chips">${RETURN_PRESETS.map((p) => `<button type="button" class="chip" data-set="self.laborReturn" data-val="${p.v}" aria-pressed="${s.laborReturn === p.v}">${p.label}</button>`).join('')}</div></div>
@@ -275,12 +275,12 @@ function pageSetup() {
     <div class="calc">${out('taxinfo', outVal('taxinfo'))}<br><small>依 116 年度綜所稅級距（與 115 年度相同）、單身、年所得以月薪 ×（12 + 年終月數）＋其他會報稅的所得計、使用標準扣除額估算；有配偶合併申報、年終獎金或列舉扣除時會不同。</small></div>
   </section>
 
-  <section class="card"><div class="card-h"><h3>${badge('history', 'rgba(63,154,110,.12)', C.green)}勞基法舊制年資</h3><span class="hint">94 年 7 月前已在職者</span></div>
+  <section class="card"><div class="card-h"><h3>${badge('history', 'rgba(77,112,56,.12)', C.green)}勞基法舊制年資</h3><span class="hint">94 年 7 月前已在職者</span></div>
     <div class="grid">${numF('self.oldSystemYears', '保留的舊制年資', { min: 0, max: 45, unit: '年' })}</div>
     <p class="note">${out('oldinfo', outVal('oldinfo'))}<br>前 15 年每年 2 基數、之後每年 1 基數，最高 45 基數；須符合在同一事業單位退休的條件，由雇主一次給付。</p>
   </section>
 
-  <section class="card"><div class="card-h"><h3>${badge('building', 'rgba(122,107,184,.12)', C.purple)}企業福利信託</h3>${sw('benefit.enabled', '啟用企業福利信託')}</div>
+  <section class="card"><div class="card-h"><h3>${badge('building', 'rgba(77,84,116,.12)', C.purple)}企業福利信託</h3>${sw('benefit.enabled', '啟用企業福利信託')}</div>
     ${state.benefit.enabled ? `<div class="grid">
       ${textF('benefit.name', '名稱')}
       ${numF('benefit.self', '員工自提／月', { min: 0, step: 500, unit: '元' })}
@@ -289,7 +289,7 @@ function pageSetup() {
     </div><p class="note">${out('benefit', outVal('benefit'))}</p>` : '<p class="note" style="margin:0">員工持股信託、福利儲蓄計畫等，公司有相對提撥再開啟。</p>'}
   </section>
 
-  <section class="card"><div class="card-h"><h3>${badge('users', 'rgba(122,107,184,.12)', C.purple)}配偶／雙薪家庭</h3>${sw('spouse.enabled', '加入配偶試算')}</div>
+  <section class="card"><div class="card-h"><h3>${badge('users', 'rgba(77,84,116,.12)', C.purple)}配偶／雙薪家庭</h3>${sw('spouse.enabled', '加入配偶試算')}</div>
     ${sp.enabled ? `<div class="grid">
       ${textF('spouse.name', '稱呼')}
       ${numF('spouse.birthYear', '出生年（西元）', { min: 1940, max: NOW - 15 })}
@@ -305,7 +305,7 @@ function pageSetup() {
     </div><p class="note">${out('spouse', outVal('spouse'))}</p>` : '<p class="note" style="margin:0">把配偶的勞保與勞退月領一起算進家庭退休收入。</p>'}
   </section>
 
-  <section class="card"><div class="card-h"><h3>${badge('receipt', 'rgba(201,74,74,.1)', C.red)}生活費與通膨</h3></div>
+  <section class="card"><div class="card-h"><h3>${badge('receipt', 'rgba(176,48,32,.1)', C.red)}生活費與通膨</h3></div>
     <div class="grid two">
       ${rangeF('cpi', '通膨率（CPI）', 0, 5, 0.1)}
     </div>
@@ -319,7 +319,7 @@ function pageSetup() {
     <p class="note">${out('expense', outVal('expense'))}</p>
   </section>
 
-  <section class="card"><div class="card-h"><h3>${badge('users', 'rgba(194,69,61,.1)', C.red)}晚年照護支出</h3>${sw('care.enabled', '加入晚年照護支出')}</div>
+  <section class="card"><div class="card-h"><h3>${badge('users', 'rgba(176,48,32,.1)', C.red)}晚年照護支出</h3>${sw('care.enabled', '加入晚年照護支出')}</div>
     ${state.care.enabled ? `<div class="grid">
       ${numF('care.startAge', '幾歲開始需要照護', { min: 60, max: 100, unit: '歲' })}
       ${numF('care.monthly', '每月照護費（今日幣值）', { unit: '元' })}
@@ -330,7 +330,7 @@ function pageSetup() {
     : '<p class="note" style="margin:0">多數試算只算到「退休生活費」，但晚年照護常是最大的一筆開銷。開啟後，指定年齡起每月會多一筆照護費。</p>'}
   </section>
 
-  <section class="card"><div class="card-h"><h3>${badge('hourglass', 'rgba(232,184,75,.18)', '#9A7210')}退休後提領方式</h3>
+  <section class="card"><div class="card-h"><h3>${badge('hourglass', 'rgba(226,164,35,.18)', '#855604')}退休後提領方式</h3>
       ${seg('payoutMode', [['divisor', '生命表除數'], ['annuity', '年金化']], { label: '提領方式' })}</div>
     <div class="grid">
       ${state.payoutMode === 'annuity' ? rangeF('postReturn', '退休後年化報酬', 0, 8, 0.5) : ''}
@@ -385,7 +385,7 @@ function pageFloor() {
   ${householdCard()}
   ${foldedDecisions()}
 
-  ${me.bridge.years > 0 ? `<section class="card bridge"><div class="card-h"><h3>${badge('hourglass', 'rgba(194,69,61,.1)', C.red)}提早退休的空窗期</h3><span class="tag warn">${s.retireAge}–${s.retireAge + me.bridge.years} 歲</span></div>
+  ${me.bridge.years > 0 ? `<section class="card bridge"><div class="card-h"><h3>${badge('hourglass', 'rgba(176,48,32,.1)', C.red)}提早退休的空窗期</h3><span class="tag warn">${s.retireAge}–${s.retireAge + me.bridge.years} 歲</span></div>
     <div class="stats">
       <div class="stat"><small>勞保年金開始</small><strong>${me.bridge.insStart} 歲</strong><small>${me.bridge.insYears ? `空窗 ${me.bridge.insYears} 年，每月少 ${money(me.insMonthly)}` : '退休即可領'}</small></div>
       <div class="stat"><small>勞退開始</small><strong>${me.bridge.laborStart} 歲</strong><small>${me.bridge.laborYears ? `空窗 ${me.bridge.laborYears} 年，每月少 ${money(me.laborRetire)}` : '退休即可領'}</small></div>
@@ -394,7 +394,7 @@ function pageFloor() {
     <p class="note">勞退須年滿 60 歲才能請領（勞工退休金條例第 24 條）；勞保老年年金最早可提前 5 年請領，但每提前 1 年減給 4%。空窗期的生活費只能靠投資、儲蓄或舊制退休金支應；上方「退休月領總計」是兩者都開始給付後的金額。需另外準備的金額未計投資報酬，偏保守。</p>
   </section>` : ''}
 
-  <section class="card"><div class="card-h"><h3>${badge('landmark', 'rgba(63,154,110,.12)', C.green)}計算依據</h3></div>
+  <section class="card"><div class="card-h"><h3>${badge('landmark', 'rgba(77,112,56,.12)', C.green)}計算依據</h3></div>
     <div class="rows" style="font-size:13px">
       <div class="row"><div class="k">勞保老年年金<small>A 式：平均月投保薪資 × 年資 × 0.775% + 3,000；B 式：平均月投保薪資 × 年資 × 1.55%，兩者擇優。法定請領年齡 ${legalPensionAge(s.birthYear)} 歲，每提前 1 年減給 4%、每延後 1 年增給 4%，各以 5 年為限。年資未滿 15 年改請領一次金。</small></div></div>
       <div class="row"><div class="k">勞退新制<small>雇主每月提繳 6%＋個人自提，依薪資年增率逐月累積、以勞退基金收益月複利滾存；退休時的專戶金額依提領方式換算月領。</small></div></div>
@@ -445,18 +445,18 @@ function pageInvest() {
   return `
   <div class="page-head"><span class="step">STEP 03</span><h2 class="page-title">投資資產</h2></div>
   <p class="page-sub">現有資產以單筆複利、定期投資以每月期末投入計算，滾到退休時再依提領方式換算月領。</p>
-  <section class="card"><div class="card-h"><h3>${badge('coins', 'rgba(232,184,75,.18)', '#9A7210')}現有資產</h3><span class="hint">${out('holdsum', outVal('holdsum'))}</span></div>
+  <section class="card"><div class="card-h"><h3>${badge('coins', 'rgba(226,164,35,.18)', '#855604')}現有資產</h3><span class="hint">${out('holdsum', outVal('holdsum'))}</span></div>
     ${h || '<p class="note" style="margin:0 0 10px">尚未加入資產。</p>'}
     <div class="btn-row" style="margin-top:12px;align-items:flex-end">
       <button type="button" class="btn dashed" style="flex:1" data-act="add-holding">＋ 新增資產</button>
       ${state.holdings.some((x) => x.kind === 'us') ? `<div style="width:160px">${numF('fx', '美元匯率', { min: 1, step: 0.1 })}</div>` : ''}
     </div>
   </section>
-  <section><div class="card-h" style="margin:4px 0 12px"><h3 style="font-size:15px;margin:0;display:flex;gap:8px;align-items:center">${badge('trend', 'rgba(58,95,138,.12)', C.navyL)}定期投資</h3><span class="hint">${out('pfsum', outVal('pfsum'))}</span></div>
+  <section><div class="card-h" style="margin:4px 0 12px"><h3 style="font-size:15px;margin:0;display:flex;gap:8px;align-items:center">${badge('trend', 'rgba(58,101,153,.12)', C.navyL)}定期投資</h3><span class="hint">${out('pfsum', outVal('pfsum'))}</span></div>
     <div class="groups">${groups}
       <button type="button" class="btn dashed" style="min-height:120px" data-act="add-portfolio">＋ 新增投資組合</button></div>
   </section>
-  <section class="card"><div class="card-h"><h3>${badge('receipt', 'rgba(194,69,61,.1)', C.red)}人生重大事件</h3><span class="hint">${out('events', outVal('events'))}</span></div>
+  <section class="card"><div class="card-h"><h3>${badge('receipt', 'rgba(176,48,32,.1)', C.red)}人生重大事件</h3><span class="hint">${out('events', outVal('events'))}</span></div>
     ${state.events.map((ev, i) => `
     <div class="item">
       <div class="item-h"><input class="input txt" type="text" data-k="events.${i}.name" data-t="str" value="${esc(ev.name)}" aria-label="事件名稱" maxlength="20">
@@ -546,7 +546,7 @@ function pagePlan() {
   <div class="page-head"><span class="step">STEP 04</span><h2 class="page-title">目標與行動</h2></div>
   <p class="page-sub">先決定退休後想過的生活，看目前規劃差多少，再把它變成今年就能做的具體行動。</p>
 
-  <section class="card"><div class="card-h"><h3>${badge('target', 'rgba(194,69,61,.1)', C.red)}我的目標</h3></div>
+  <section class="card"><div class="card-h"><h3>${badge('target', 'rgba(176,48,32,.1)', C.red)}我的目標</h3></div>
     <div class="grid two">
       ${numF('targetMonthly', '希望退休後每月可用（今日幣值）', { unit: '元' })}
       ${numF('investReturn', '新增投資的預期年化報酬', { min: 0, max: 15, step: 0.5, unit: '%' })}
@@ -561,7 +561,7 @@ function pagePlan() {
   </section>
 
   ${actionsCard()}
-  <section class="card remind"><div class="card-h"><h3>${badge('history', 'rgba(232,184,75,.18)', '#9A7210')}每年提醒自己回來檢視</h3></div>
+  <section class="card remind"><div class="card-h"><h3>${badge('history', 'rgba(226,164,35,.18)', '#855604')}每年提醒自己回來檢視</h3></div>
     <div class="remind-b"><label class="field"><span>第一次提醒日期</span><input class="input" type="date" id="ics-date" value="${localDate(1)}"></label>
       <button type="button" class="btn primary" data-act="ics">${icon('save').replace('<svg', '<svg width="15" height="15"')}下載行事曆提醒</button></div>
     <p class="note">下載的 .ics 檔可加入 Google 日曆、iPhone 行事曆或 Outlook，之後每年同一天提醒你更新月薪、勞退餘額並記錄進度。不需要帳號，也不會收到推播。</p>
@@ -570,7 +570,7 @@ function pagePlan() {
   ${trackingCard()}
 
   ${g.gapPV > 0 ? `
-  <section><div class="sub-h"><h3>${badge('sliders', 'rgba(232,184,75,.18)', '#9A7210')}還差 ${money(g.gapPV)}／月，可以這樣補</h3><span class="hint">任選一種或組合使用</span></div>
+  <section><div class="sub-h"><h3>${badge('sliders', 'rgba(226,164,35,.18)', '#855604')}還差 ${money(g.gapPV)}／月，可以這樣補</h3><span class="hint">任選一種或組合使用</span></div>
     <div class="opts">${options}</div>
   </section>` : `
   <section class="card"><div class="alert good" style="margin:0"><b>目前規劃已能達成目標，每月約多出 ${money(g.currentPV - g.target)}（今日幣值）。</b>
@@ -578,12 +578,12 @@ function pagePlan() {
     ${earliest ? `<div class="btn-row" style="margin-top:10px"><button type="button" class="btn" data-set="self.retireAge" data-val="${earliest}">改為 ${earliest} 歲退休</button></div>` : ''}</div>
   </section>`}
 
-  ${pathChart ? `<section class="card"><div class="card-h"><h3>${badge('trend', 'rgba(58,95,138,.12)', C.navyL)}資產池路徑</h3><span class="hint">名目金額</span></div>
+  ${pathChart ? `<section class="card"><div class="card-h"><h3>${badge('trend', 'rgba(58,101,153,.12)', C.navyL)}資產池路徑</h3><span class="hint">名目金額</span></div>
     ${pathChart}
     <div class="chart-legend"><span><i style="background:${C.navy}"></i>目前規劃 ${wan(g.havePool)}</span>${extra > 0 ? `<span><i style="background:${C.green}"></i>每月加碼 ${money(ceil100(extra))} 後</span>` : ''}${g.requiredPool > 0 ? `<span><i style="background:${C.red}"></i>退休時需要 ${wan(g.requiredPool)}</span>` : ''}</div>
   </section>` : ''}
 
-  <section class="card"><div class="card-h"><h3>${badge('hourglass', 'rgba(232,184,75,.18)', '#9A7210')}財務自由年齡</h3><strong class="num" style="font-size:22px;color:var(--navy)">${out('fire', outVal('fire'))}</strong></div>
+  <section class="card"><div class="card-h"><h3>${badge('hourglass', 'rgba(226,164,35,.18)', '#855604')}財務自由年齡</h3><strong class="num" style="font-size:22px;color:var(--navy)">${out('fire', outVal('fire'))}</strong></div>
     <p class="note" style="margin:0">投資資產（不含勞保、勞退）已足以支應通膨後的生活費 ${money(R.expenseToday)}／月（今日幣值），一路用到預期壽命 ${me.lifeAge.toFixed(0)} 歲；以退休後年化 ${pct(state.postReturn)} 扣除通膨計算。到這個年齡，工作就成了選項而不是必要。</p>
   </section>`;
 }
@@ -602,11 +602,11 @@ function pageAnalysis() {
   const parts = [
     { label: '勞保年金', value: me.insMonthly, color: C.greenL },
     { label: '勞退新制', value: me.laborRetire, color: C.navy },
-    { label: '勞基法舊制', value: me.oldMonthly, color: '#8FB9A3' },
+    { label: '勞基法舊制', value: me.oldMonthly, color: '#A9BF8A' },
     { label: esc(state.benefit.name || '企業信託'), value: R.benefitMonthly, color: C.purple },
     { label: '現有資產', value: R.holdingsMonthly, color: C.gold },
     { label: '定期投資', value: R.portfolioMonthly, color: C.navyL },
-    { label: esc(state.spouse.name), value: R.spouseTotal, color: '#C79BB8' },
+    { label: esc(state.spouse.name), value: R.spouseTotal, color: '#C9795F' },
   ].filter((d) => d.value > 0);
   const top = [...parts].sort((a, b) => b.value - a.value)[0];
 
@@ -674,7 +674,7 @@ function pageAnalysis() {
   const halfIdx = real.findIndex((p) => p.y <= R.total / 2);
   const realChart = lineChart({
     series: [
-      { name: '實質購買力', points: real, color: '#C0622A', fill: 'rgba(192,98,42,.08)' },
+      { name: '實質購買力', points: real, color: '#A8502F', fill: 'rgba(168,80,47,.08)' },
       { name: '若勞保也不調整', points: realFlat, color: C.muted, dash: true },
     ],
     ...size, xFmt: (x) => `${x}歲`, yFmt: (v) => `${Math.round(v / 1000)}k`,
@@ -700,7 +700,7 @@ function pageAnalysis() {
 
   ${scenarioCard()}
 
-  <section class="card"><div class="card-h"><h3>${badge('trend', 'rgba(58,95,138,.12)', C.navyL)}全生命週期：投資資產池</h3><span class="hint">名目金額</span></div>
+  <section class="card"><div class="card-h"><h3>${badge('trend', 'rgba(58,101,153,.12)', C.navyL)}全生命週期：投資資產池</h3><span class="hint">名目金額</span></div>
     ${hasInvest ? `${lifeChart}
     <div class="chart-legend">${scen.map((x) => `<span><i style="background:${x.c}"></i>${x.l}（報酬 ${x.d > 0 ? '+' : ''}${x.d}%）</span>`).join('')}</div>
     <div class="stats" style="margin-top:14px">${scen.map((x) => `<div class="stat"><small style="color:${x.c};font-weight:700">${x.l}月領</small><strong>${money(x.lc.total)}</strong><small>退休時 ${wan(x.lc.pool)} · ${x.lc.runoutAge ? `${x.lc.runoutAge} 歲用完` : '撐過 100 歲'}</small></div>`).join('')}</div>
@@ -708,7 +708,7 @@ function pageAnalysis() {
     : '<p class="note" style="margin:0">尚未設定投資資產。到「投資資產」加入現有資產或定期投資後，這裡會畫出從現在到 100 歲的資產走勢。</p>'}
   </section>
 
-  <section class="card"><div class="card-h"><h3>${badge('sliders', 'rgba(232,184,75,.18)', '#9A7210')}敏感度：什麼最影響你的月領</h3><span class="hint">今日幣值，與目前 ${money(R.totalPV)} 比較</span></div>
+  <section class="card"><div class="card-h"><h3>${badge('sliders', 'rgba(226,164,35,.18)', '#855604')}敏感度：什麼最影響你的月領</h3><span class="hint">今日幣值，與目前 ${money(R.totalPV)} 比較</span></div>
     <div class="tornado">${tornado}</div>
     <p class="note">一次只改一個條件，其他維持目前設定。排在越上面的影響越大：可控制的項目值得優先調整；通膨屬於外部風險，只能靠提高安全邊際因應。</p>
   </section>
@@ -723,13 +723,13 @@ function pageAnalysis() {
     <p class="note">晚退休有三重效果：多累積幾年、勞保年金延後增給（每年 4%，最多 20%）、提領年數變短。</p>
   </section>
 
-  <section class="card"><div class="card-h"><h3>${badge('chart', 'rgba(232,184,75,.18)', '#9A7210')}月領來源</h3><span class="hint">合計 ${money(R.total)}</span></div>
+  <section class="card"><div class="card-h"><h3>${badge('chart', 'rgba(226,164,35,.18)', '#855604')}月領來源</h3><span class="hint">合計 ${money(R.total)}</span></div>
     <div class="donut-wrap">${donut(parts)}
       <div class="lg">${parts.map((d) => `<div class="bar-row"><div class="lbl"><span><i style="display:inline-block;width:9px;height:9px;border-radius:2px;background:${d.color};margin-right:6px"></i>${d.label}</span><b>${money(d.value)} <small style="color:var(--muted);font-weight:500">${Math.round((d.value / R.total) * 100)}%</small></b></div>
         <div class="meter" style="margin:0"><i style="width:${(d.value / Math.max(...parts.map((p) => p.value))) * 100}%;background:${d.color}"></i></div></div>`).join('')}</div></div>
   </section>
 
-  <section class="card"><div class="card-h"><h3>${badge('receipt', 'rgba(192,98,42,.12)', '#C0622A')}通膨侵蝕：月領的實質購買力</h3></div>
+  <section class="card"><div class="card-h"><h3>${badge('receipt', 'rgba(168,80,47,.12)', '#A8502F')}通膨侵蝕：月領的實質購買力</h3></div>
     <div class="stats">
       <div class="stat"><small>退休當年</small><strong>${money(R.total)}</strong></div>
       <div class="stat"><small>${halfIdx > 0 ? `${real[halfIdx].x} 歲減半` : '購買力減半'}</small><strong>${money(R.total / 2)}</strong></div>
@@ -739,7 +739,7 @@ function pageAnalysis() {
     <p class="note">通膨 ${pct(state.cpi)}。勞保年金在物價累計上漲達 5% 時依漲幅調整（勞工保險條例第 65 條之 4），所以曲線呈階梯狀；勞退、投資等其他收入假設金額固定。虛線是勞保也不調整時的情況。</p>
   </section>
 
-  <section class="card"><div class="card-h"><h3>${badge('user', 'rgba(63,143,106,.12)', C.green)}健康期與全壽命總領</h3></div>
+  <section class="card"><div class="card-h"><h3>${badge('user', 'rgba(77,112,56,.12)', C.green)}健康期與全壽命總領</h3></div>
     ${[...(healthY > 0 ? [[`健康期（${s.retireAge}–${me.healthAge.toFixed(1)} 歲）`, totH, healthY]] : []), [`全壽命（${s.retireAge}–${me.lifeAge.toFixed(0)} 歲）`, totL, lifeY]].map(([l, v, y]) => `
       <div class="bar-row"><div class="lbl"><span>${l}</span><b>${wan(v)}</b></div>
       <div class="meter"><i style="width:${totL ? (v / totL) * 100 : 0}%;background:${C.green}"></i></div>
@@ -828,14 +828,14 @@ function insLumpCard() {
   ];
   const chart = lineChart({
     series: [
-      { name: '年金累計', points: f.curve.map((p) => ({ x: p.age, y: p.annuity })), color: C.green, fill: 'rgba(46,115,83,.08)' },
+      { name: '年金累計', points: f.curve.map((p) => ({ x: p.age, y: p.annuity })), color: C.green, fill: 'rgba(77,112,56,.08)' },
       { name: '一次請領', points: f.curve.map((p) => ({ x: p.age, y: p.lump })), color: C.gold2 },
       { name: `一次領拿去投資 ${pct(state.postReturn)}`, points: f.curve.map((p) => ({ x: p.age, y: p.invested })), color: C.gold2, dash: true },
     ],
     ...chartSize(), xFmt: (x) => `${x}歲`, marks,
     tip: { title: (x) => `${x} 歲`, fmt: wan },
   });
-  return `<section class="card"><div class="card-h"><h3>${badge('landmark', 'rgba(232,184,75,.18)', '#9A7210')}勞保：年金還是一次請領？</h3><span class="hint">${c.firstInsuredYear} 年起投保，可二選一</span></div>
+  return `<section class="card"><div class="card-h"><h3>${badge('landmark', 'rgba(226,164,35,.18)', '#855604')}勞保：年金還是一次請領？</h3><span class="hint">${c.firstInsuredYear} 年起投保，可二選一</span></div>
     ${fitBlock(f, FIT_LABELS.inslump, '98 年前已有年資才能選；核付後不能變更')}
     <div class="vs">
       <div><small>老年年金</small><strong>${money(c.annuity)}／月</strong><span>${c.claimAge} 歲起按月領，物價累計漲 5% 會調整</span></div>
@@ -863,7 +863,7 @@ function householdCard() {
   const size = window.innerWidth < 640 ? { width: 380, height: 210 } : { width: 680, height: 220 };
   const chart = lineChart({
     series: [
-      { name: '家庭保底收入', points: h.years.map((y) => ({ x: y.year, y: y.income })), color: C.purple, fill: 'rgba(122,107,184,.1)' },
+      { name: '家庭保底收入', points: h.years.map((y) => ({ x: y.year, y: y.income })), color: C.purple, fill: 'rgba(77,84,116,.1)' },
       ...(expense > 0 ? [{ name: '生活費', points: [{ x: h.years[0].year, y: expense }, { x: h.years.at(-1).year, y: expense }], color: C.red, dash: true }] : []),
     ],
     ...size, xFmt: (x) => `${x}`, yFmt: (v) => `${Math.round(v / 1000)}k`,
@@ -877,7 +877,7 @@ function householdCard() {
   const verdict = sv
     ? `預期約 ${sv.from} 年起只剩${sv.name === '本人' ? '你' : nm[1]}一人約 ${sv.years} 年，保底收入剩 ${money(sv.income)}（今日幣值）`
     : '兩人預期壽命相同';
-  return fold('household', `<section class="card"><div class="card-h"><h3>${badge('users', 'rgba(122,107,184,.12)', C.purple)}家庭退休時間軸</h3><span class="hint">今日幣值・不含投資</span></div>
+  return fold('household', `<section class="card"><div class="card-h"><h3>${badge('users', 'rgba(77,84,116,.12)', C.purple)}家庭退休時間軸</h3><span class="hint">今日幣值・不含投資</span></div>
     <div class="tbl-wrap"><table class="tbl hh"><thead><tr><th></th><th>退休</th><th>勞保開始</th><th>勞退開始</th><th>預期壽命</th></tr></thead>
       <tbody><tr><th>你</th>${ms(a)}</tr><tr><th>${nm[1]}</th>${ms(b)}</tr></tbody></table></div>
     ${chart}
@@ -951,7 +951,7 @@ function claimAgeCard() {
   const best = o.opts.find((x) => x.age === o.best);
   const curOpt = o.opts.find((x) => x.age === cur);
   const max = Math.max(...o.opts.map((x) => x.cumToLife), 1);
-  return `<section class="card"><div class="card-h"><h3>${badge('landmark', 'rgba(63,143,106,.12)', C.green)}勞保幾歲開始領最划算？</h3><span class="hint">法定請領年齡 ${o.legal} 歲</span></div>
+  return `<section class="card"><div class="card-h"><h3>${badge('landmark', 'rgba(77,112,56,.12)', C.green)}勞保幾歲開始領最划算？</h3><span class="hint">法定請領年齡 ${o.legal} 歲</span></div>
     ${fitBlock(f, FIT_LABELS.claim, `提前每年少 4%、延後每年多 4%，各以 5 年為限`)}
     <h4 class="sub4">每個請領年齡，活到 ${o.lifeAge.toFixed(0)} 歲累計領多少？</h4>
     <div class="hbars">${o.opts.map((x) => `<div class="hbar${x.age === cur ? ' cur' : ''}"><div class="hbar-h"><span>${x.age} 歲起領${x.age === o.legal ? '（法定）' : ''}${x.age === cur ? '<em>目前設定</em>' : ''}${x.age === o.best ? '<em class="best">累計最多</em>' : ''}</span><b class="num">${wan(x.cumToLife)}</b></div>
@@ -992,7 +992,7 @@ function selfRateCard() {
   const flat = (v) => [{ x: 0, y: v }, { x: 12, y: v }];
   const chart = lineChart({
     series: [
-      { name: '自己投資', points: f.curve.map((p) => ({ x: p.r, y: p.v })), color: C.gold2, fill: 'rgba(232,184,75,.12)' },
+      { name: '自己投資', points: f.curve.map((p) => ({ x: p.r, y: p.v })), color: C.gold2, fill: 'rgba(226,164,35,.12)' },
       { name: '自提進勞退', points: flat(a.viaPension), color: C.green },
       { name: '自提最差情況', points: flat(a.viaPensionFloor), color: C.greenL, dash: true },
     ],
@@ -1005,7 +1005,7 @@ function selfRateCard() {
   });
 
   const li = (ic, b, t) => `<li>${icon(ic)}<div><b>${b}</b>${t}</div></li>`;
-  return `<section class="card"><div class="card-h"><h3>${badge('piggy', 'rgba(232,184,75,.18)', '#9A7210')}勞退自提：值不值得？</h3><span class="hint">${cur > 0 ? `目前自提 ${pct(cur)}` : '以自提 6% 試算'}</span></div>
+  return `<section class="card"><div class="card-h"><h3>${badge('piggy', 'rgba(226,164,35,.18)', '#855604')}勞退自提：值不值得？</h3><span class="hint">${cur > 0 ? `目前自提 ${pct(cur)}` : '以自提 6% 試算'}</span></div>
 
     ${fitBlock(f, FIT_LABELS.self, a.marginal ? `每提 100 元，當年少繳約 ${mRate} 元稅` : '你目前不用繳綜所稅，自提沒有節稅效果')}
 
@@ -1066,7 +1066,7 @@ function selfRateCard() {
 function laborChoiceCard() {
   const c = laborLumpVsMonthly(state, NOW);
   if (c.pool <= 0) return '';
-  const head = `<div class="card-h"><h3>${badge('piggy', 'rgba(63,143,106,.12)', C.green)}勞退：月領還是一次領？</h3><span class="hint">${c.startAge} 歲起可請領</span></div>`;
+  const head = `<div class="card-h"><h3>${badge('piggy', 'rgba(77,112,56,.12)', C.green)}勞退：月領還是一次領？</h3><span class="hint">${c.startAge} 歲起可請領</span></div>`;
   const src = `<p class="note">計算依據：勞保局「月退休金計算基礎」，自 113 年 4 月 1 日起適用——利率 ${c.officialRate.toFixed(4)}%（勞動基金運用局 110–112 年平均保證收益率）、內政部 111 年全國簡易生命表平均餘命；公式與官方因子表逐一核對一致。請領方式經核付後不得變更（勞工退休金條例第 24 條）。領月退期間，專戶剩餘金額每年仍參與收益分配，實際可能略多。<a href="https://www.bli.gov.tw/0018437.html" target="_blank" rel="noopener">勞保局說明</a></p>`;
   if (!c.eligible) {
     return `<section class="card">${head}<div class="alert bad"><b>新制年資約 ${c.newYears.toFixed(0)} 年，未滿 15 年，只能一次領約 ${money(c.pool)}</b>
@@ -1077,7 +1077,7 @@ function laborChoiceCard() {
   const e = memo('labor60', laborEarlyClaim);
   const chart = f ? lineChart({
     series: [
-      { name: '月領累計', points: f.curve.map((p) => ({ x: p.age, y: p.monthly })), color: C.green, fill: 'rgba(46,115,83,.08)' },
+      { name: '月領累計', points: f.curve.map((p) => ({ x: p.age, y: p.monthly })), color: C.green, fill: 'rgba(77,112,56,.08)' },
       { name: `一次領自己管理（${pct(self.rate)}）`, points: f.curve.map((p) => ({ x: p.age, y: p.self })), color: C.gold2, dash: true },
     ],
     ...chartSize(), xFmt: (x) => `${x}歲`,
@@ -1164,7 +1164,7 @@ function actionsCard() {
   const applyBtn = (a) => !a.apply || done[a.id] ? ''
     : a.apply.act ? `<button type="button" class="btn ghost" style="color:var(--navy2)" data-act="${a.apply.act}" data-val="${a.apply.value}">直接套用</button>`
       : `<button type="button" class="btn ghost" style="color:var(--navy2)" data-set="${a.apply.path}" data-val="${a.apply.value}">直接套用</button>`;
-  return `<section class="card"><div class="card-h"><h3>${badge('target', 'rgba(63,143,106,.12)', C.green)}今年的行動清單</h3><span class="hint">已完成 ${n}／${items.length}</span></div>
+  return `<section class="card"><div class="card-h"><h3>${badge('target', 'rgba(77,112,56,.12)', C.green)}今年的行動清單</h3><span class="hint">已完成 ${n}／${items.length}</span></div>
     <div class="goal-bar" style="margin:0 0 12px"><i style="width:${items.length ? (n / items.length) * 100 : 0}%;background:${C.green}"></i></div>
     <ul class="actions">${sorted.map((a) => `<li class="${done[a.id] ? 'done' : ''}">
       <button type="button" class="check" role="checkbox" aria-checked="${!!done[a.id]}" data-act="action-done" data-id="${a.id}" aria-label="標記完成：${esc(a.title)}"></button>
@@ -1182,7 +1182,7 @@ function strategyCard() {
     ['percent', '固定比例', `每年領當時資產的 ${(w.rate0 * 100).toFixed(1)}%，永遠不會用完`],
   ];
   const best = rows.reduce((b, r) => (w[r[0]].success > w[b[0]].success ? r : b), rows[0]);
-  return `<section class="card"><div class="card-h"><h3>${badge('sliders', 'rgba(122,107,184,.12)', C.purple)}退休後怎麼領：提領策略比較</h3><span class="hint">同一組 1,000 種市場情境</span></div>
+  return `<section class="card"><div class="card-h"><h3>${badge('sliders', 'rgba(77,84,116,.12)', C.purple)}退休後怎麼領：提領策略比較</h3><span class="hint">同一組 1,000 種市場情境</span></div>
     <div class="tbl-wrap"><table class="tbl">
       <thead><tr><th>策略</th><th>成功率</th><th>平均收入</th><th>最差年份收入</th><th>100 歲時剩餘</th></tr></thead>
       <tbody>${rows.map(([k, l, d]) => `<tr><td><b>${l}</b><br><small style="color:var(--muted);font-family:inherit;white-space:normal">${d}</small></td>
@@ -1202,8 +1202,8 @@ function mcCard(mc, size) {
   const chart = lineChart({
     series: [
       { name: '中位數（P50）', points: mc.band.map((b) => ({ x: b.age, y: b.p50 })), color: C.navy },
-      { name: '樂觀（P90）', points: mc.band.map((b) => ({ x: b.age, y: b.p90 })), color: 'rgba(46,115,83,.6)', dash: true },
-      { name: '悲觀（P10）', points: mc.band.map((b) => ({ x: b.age, y: b.p10 })), color: 'rgba(178,58,51,.7)', dash: true },
+      { name: '樂觀（P90）', points: mc.band.map((b) => ({ x: b.age, y: b.p90 })), color: 'rgba(77,112,56,.6)', dash: true },
+      { name: '悲觀（P10）', points: mc.band.map((b) => ({ x: b.age, y: b.p10 })), color: 'rgba(176,48,32,.7)', dash: true },
     ],
     bands: [{ points: mc.band.map((b) => ({ x: b.age, lo: b.p10, hi: b.p90 })), fill: 'rgba(45,74,110,.10)' }],
     ...size, xFmt: (x) => `${x}歲`,
@@ -1351,7 +1351,7 @@ function exportCsv() {
 function renderAside() {
   const me = R.me;
   const parts = [
-    ['保底', R.floor, C.greenL], ['現有資產', R.holdingsMonthly, C.gold], ['定期投資', R.portfolioMonthly, '#7FA3CC'], [esc(state.spouse.name), R.spouseTotal, '#C79BB8'],
+    ['保底', R.floor, C.greenL], ['現有資產', R.holdingsMonthly, C.gold], ['定期投資', R.portfolioMonthly, '#7FA3CC'], [esc(state.spouse.name), R.spouseTotal, '#C9795F'],
   ].filter((p) => p[1] > 0);
   const cov = R.coverage;
   const covColor = cov >= 1 ? C.green : cov >= 0.7 ? C.gold2 : C.red;
@@ -1368,7 +1368,7 @@ function renderAside() {
       <div class="card-h" style="margin-bottom:14px"><h3>月領 vs 生活費</h3><span class="hint">退休當年</span></div>
       ${R.expenseToday <= 0 ? '<p class="note" style="margin:0">尚未設定生活費。</p>' : `
       <div class="cover">
-        <div class="ring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15.915" fill="none" stroke="#EFE7D8" stroke-width="3.4"/>
+        <div class="ring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15.915" fill="none" stroke="#EFDFBE" stroke-width="3.4"/>
           <circle cx="18" cy="18" r="15.915" fill="none" stroke="${covColor}" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="${Math.min(cov, 1) * 100} 100"/></svg>
           <b style="color:${covColor}"><span>${Math.round(cov * 100)}%<small>覆蓋率</small></span></b></div>
         <div class="cover-t">
@@ -1804,13 +1804,13 @@ function drawCard() {
   const x = cv.getContext('2d');
   x.scale(D, D);
   const F = "'Outfit','Noto Sans TC',sans-serif";
-  x.fillStyle = '#1E2D42'; x.fillRect(0, 0, W, H);
-  x.fillStyle = '#E8B84B'; x.fillRect(0, 0, W, 5);
+  x.fillStyle = '#25303F'; x.fillRect(0, 0, W, H);
+  x.fillStyle = '#E2A423'; x.fillRect(0, 0, W, 5);
   x.fillStyle = '#FEFEFE'; x.font = `800 30px ${F}`; x.fillText('早謀遠算', 48, 70);
   x.fillStyle = '#8A8E96'; x.font = `14px ${F}`; x.fillText('SunDown Studio · 台灣退休規劃試算', 48, 96);
-  x.fillStyle = '#E8B84B'; x.font = `700 14px ${F}`; x.fillText(`${state.self.retireAge} 歲退休 · 每月可用（以今天的購買力計）`, 48, 150);
+  x.fillStyle = '#E2A423'; x.font = `700 14px ${F}`; x.fillText(`${state.self.retireAge} 歲退休 · 每月可用（以今天的購買力計）`, 48, 150);
   x.fillStyle = '#FFFFFF'; x.font = `800 64px ${F}`; x.fillText(money(R.totalPV), 48, 222);
-  x.fillStyle = '#5BAD85'; x.font = `15px ${F}`; x.fillText(`退休當年實際入帳約 ${money(R.total)}／月`, 48, 254);
+  x.fillStyle = '#7D9A5E'; x.font = `15px ${F}`; x.fillText(`退休當年實際入帳約 ${money(R.total)}／月`, 48, 254);
   x.strokeStyle = 'rgba(255,255,255,.12)'; x.beginPath(); x.moveTo(48, 284); x.lineTo(W - 48, 284); x.stroke();
   [['保底收入（今日幣值）', money((R.floor + R.spouseTotal) * R.pvFactor)], ['投資月領（今日幣值）', money(R.investMonthly * R.pvFactor)], ['生活費覆蓋率', `${Math.round(R.coverage * 100)}%`]].forEach(([l, v], i) => {
     const px = 48 + 240 * i;
