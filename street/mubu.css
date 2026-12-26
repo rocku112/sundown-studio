@@ -1,0 +1,107 @@
+/* 暮卜先知：命相館 */
+@font-face { font-family:'SD Sign More'; font-display:swap; src:url(sign-mubu.woff2) format('woff2'); }
+:root {
+  --cream:var(--st-paper); --cream2:var(--st-paper2); --warm-white:var(--st-card); --panel:var(--st-card); --panel-border:var(--st-line);
+  --gold-deep:#7d4a08; --gold-bright:#835c04; --navy:var(--st-ink); --ink:var(--st-text); --ink-dim:var(--st-text2); --ink-faint:var(--st-text3);
+  --bg1:var(--st-card); --bg2:var(--st-paper); --shadow:none; --radius:var(--st-r);
+}
+html { overflow-x:clip; }
+body { font-family:var(--st-body); background:var(--st-paper); overflow-x:clip; line-height:1.7; }
+.stars { display:none; }
+.wrap { padding-top:0; padding-bottom:0; min-height:100vh; display:flex; flex-direction:column; }
+
+/* ── 首頁：天空底下的命相館 ── */
+header.site { --st-sun-x:55%; --st-sun-y:24%; position:relative; margin:0 calc(50% - 50vw) 28px; min-height:480px; padding:48px max(20px,calc(50vw - 520px)) 60px; text-align:left; display:flex; flex-direction:column; align-items:flex-start; justify-content:center; }
+header.site::after { content:''; position:absolute; right:max(20px,calc(50vw - 520px)); bottom:9px; height:440px; aspect-ratio:360/564; background:var(--st-shop) 50% 100% / contain no-repeat; }
+header.site .taiji { filter:none; display:inline-flex; padding:8px; border-radius:50%; background:var(--st-cream); font-size:44px; line-height:0; }
+header.site h1 { font:400 clamp(64px,10vw,128px)/1 var(--st-sign); letter-spacing:.02em; text-indent:0; margin:16px 0 10px; background:none; color:var(--st-on-sky); -webkit-text-fill-color:currentColor; }
+header.site .sub { color:var(--st-on-sky); letter-spacing:.04em; text-indent:0; font-size:20px; font-weight:500; }
+header.site .free-badge { border:0; border-radius:0; background:none; padding:0; margin-top:6px; color:var(--st-on-sky); font-size:15px; font-weight:700; letter-spacing:0; }
+.menu-grid { grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:14px; }
+.menu-card { padding:18px 18px 16px; border-color:var(--st-line); }
+.menu-card { display:flex; flex-direction:column; align-items:flex-start; justify-content:flex-start; } .menu-card.wide { align-items:center; }
+.menu-card:hover { transform:none; box-shadow:none; background:#fff; border-color:var(--st-c); }
+.menu-card .icon, .topbar h2 svg { background:var(--st-tint); }
+.menu-card .icon { display:inline-flex; padding:9px; border-radius:50%; line-height:0; background:#fbe7c0; }
+.menu-card h3 { font:400 27px/1.15 var(--st-sign); letter-spacing:.02em; margin:12px 0 6px; }
+.menu-card.wide h3 { font-size:32px; }
+.menu-card p { font-size:14.5px; line-height:1.65; }
+.menu-card .free-tag { border-radius:var(--st-btn-r); font-size:12px; letter-spacing:0; font-weight:700; }
+
+/* ── 每一種排盤：藍色招牌＋雨遮 ── */
+.module-view { animation:none; flex:1; }
+.topbar { position:relative; margin:0 calc(50% - 50vw) 36px; padding:12px max(20px,calc(50vw - 520px)); min-height:68px; gap:18px; }
+.topbar h2 { color:var(--st-sgx); font:400 32px/1.1 var(--st-sign); letter-spacing:.02em; display:flex; align-items:center; gap:10px; }
+.topbar h2 > * { flex-shrink:0; }
+.topbar h2 svg { padding:5px; border-radius:50%; background:var(--st-cream); width:38px; height:38px; box-sizing:border-box; }
+.btn-back { border:2px solid var(--st-sgx); color:var(--st-sgx); border-radius:var(--st-btn-r); font-weight:700; padding:0 14px; }
+.btn-back:hover { background:var(--st-sgx); color:var(--st-sg); border-color:var(--st-sgx); }
+.topbar :focus-visible { outline-color:#ffd27a; }
+
+.panel { padding:22px; }
+.panel h3 { letter-spacing:0; font-weight:700; font-size:19px; }
+.panel h4 { letter-spacing:0; font-weight:700; }
+.field label, .aspect b, table.chart th, .zw-palace .pname, .tarot-card .face .cname { letter-spacing:0; }
+.field label { font-weight:700; font-size:14px; }
+.field input, .field select, .field textarea { border-color:var(--st-line2); border-radius:var(--st-btn-r); min-height:44px; }
+.field input:focus, .field select:focus, .field textarea:focus { border-color:var(--st-focus); box-shadow:0 0 0 3px #2f548233; }
+.btn { letter-spacing:.04em; padding:10px 26px; }
+.btn:not(.ghost) svg { filter:brightness(0) invert(1); }
+.field input[type=checkbox], .field input[type=radio] { min-height:0; width:20px; height:20px; }
+.btn.small { min-height:40px; padding:6px 16px; }
+.btn.ghost { border:2px solid var(--st-c); color:var(--st-c2); font-weight:700; }
+.btn.ghost:hover { background:var(--st-c); color:#fff; }
+.tag, .fortune-level, .aspect, .zw-palace, .zw-center, .qm-cell, .ai-box, .tarot-card, .modal { border-radius:var(--st-r); }
+.fortune-level { letter-spacing:.08em; }
+.tarot-card { border:3px solid var(--st-cream); outline:1px solid var(--st-line2); background:repeating-linear-gradient(45deg,#2f5482,#2f5482 8px,#3d6596 8px,#3d6596 16px); }
+.tarot-card.revealed { background:#fffaf0; border-color:var(--st-sg); box-shadow:none; }
+/* 塔羅牌上的位置字 */
+.tarot-card .slot-label { background:#7d4a08; font-size:12px; border-radius:var(--st-btn-r); }
+.poem { letter-spacing:.08em; font-weight:500; }
+.ai-box { border:2px dashed var(--st-line2); background:var(--st-paper2); }
+.settings-fab { background:var(--st-road); color:var(--st-cream); border:2px solid var(--st-cream); }
+.settings-fab:hover { background:var(--st-pave); color:#fff; border-color:#fff; }
+
+footer.site { margin:56px calc(50% - 50vw) 0; padding:26px max(20px,calc(50vw - 520px)) 76px; letter-spacing:0; font-size:14px; color:#d3d6dc; }
+footer.site a { color:#fff1d6; }
+#main:has(.module-view) { padding-bottom:80px; }
+
+@media (max-width:900px) { header.site::after { height:340px; } header.site { min-height:400px; } }
+@media (max-width:720px) {
+  .wrap { padding:0 14px; }
+  header.site { --st-sun-x:88%; --st-sun-y:20px; --st-sun-w:150px; min-height:0; padding:26px 18px 282px; margin-bottom:18px; }
+  header.site::after { height:270px; right:50%; transform:translateX(50%); }
+  header.site .taiji { font-size:34px; }
+  header.site h1 { font-size:clamp(58px,19vw,84px); margin:12px 0 8px; }
+  header.site .sub { font-size:17px; } header.site .free-badge { font-size:14px; padding:0; }
+  .menu-grid { gap:10px; grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .menu-card { padding:14px 12px; } .menu-card .icon { padding:7px; }
+  .menu-card h3 { font-size:22px; } .menu-card.wide h3 { font-size:27px; } .menu-card p { font-size:13.5px; }
+  .topbar { padding:10px 14px; min-height:60px; gap:12px; margin-bottom:28px; }
+  .topbar h2 { font-size:25px; letter-spacing:0; }
+  .topbar h2 svg { width:32px; height:32px; }
+  .panel { padding:16px 14px; border-radius:var(--st-r); overflow-x:auto; }
+  .qm-grid { grid-template-columns:repeat(3,minmax(0,1fr)); width:100%; } .qm-cell { min-width:0; padding-inline:4px; }
+}
+
+/* 標題用墨色和店的藍，不再用咖啡金 */
+.panel h3 { color:var(--st-ink); }
+.panel h4, table.chart th, .aspect b, .zw-palace .pname { color:var(--st-c2); }
+.fortune-level { color:var(--st-ink); letter-spacing:.02em; }
+.big-glyph, .panel [style*="font-size:56px"], .panel [style*="font-size:52px"] { font-weight:700; }
+/* 星座符號別變成紫色表情圖案 */
+#module-body svg text, #module-body { font-variant-emoji:text; }
+#module-body svg text { font-family:'Segoe UI Symbol','Apple Symbols','Noto Sans Symbols 2',var(--st-body); }
+.field label:has(> input[type=checkbox]), label:has(> input[type=checkbox]) { display:flex; flex-direction:row; align-items:center; justify-content:flex-start; gap:8px; text-align:left; } .field input[type=checkbox] { flex:none; }
+
+/* 內頁標題用招牌字 */
+.panel h3, .modal h3, .modal h2, .zw-center h3, .fortune-level { font-family:var(--st-sign); font-weight:400; letter-spacing:.02em; }
+.panel h3 { font-size:27px; line-height:1.2; } .panel h4 { font-family:var(--st-sign); font-weight:400; font-size:21px; letter-spacing:.02em; }
+.fortune-level { font-size:26px; }
+.panel h4 > span, .panel h4 .badge, .panel h4 .tag { font-family:'Noto Sans TC',sans-serif; font-size:14px; }
+/* 沒給尺寸的小圖示會被撐滿整格（每日運勢的星星），固定成跟字一樣大 */
+#module-body svg[viewBox="0 0 24 24"]:not([width]):not([style*="width"]) { width:1.15em; height:1.15em; display:inline-block; }
+label.field:has(> input[type=checkbox]) > input { padding:0; margin:0; width:20px !important; }
+.zw-center > div:first-child { font-family:var(--st-sign); font-size:27px !important; letter-spacing:.04em !important; }
+@media (max-width:600px) { .zw-center > div:first-child { font-size:22px !important; } }
+#module-body .aspect[style*="opacity"] { opacity:.88 !important; }

@@ -1,0 +1,100 @@
+/* 落霞千頁：影印店 */
+@font-face { font-family:'SD Sign More'; font-display:swap; src:url(sign-luoxia.woff2) format('woff2'); }
+:root {
+  --cream:var(--st-paper); --cream2:var(--st-paper2); --cream3:#e3cfa6; --warm-white:var(--st-card);
+  --gold:#7f4b05; --gold-mid:#e2a423; --gold-light:#f3c97a; --gold-pale:#fdeecb; --gold-tint:#fbe9c4;
+  --navy:var(--st-ink); --navy-mid:#2c3f5c; --navy-light:#2c4a72;
+  --text:var(--st-text); --text2:var(--st-text2); --text3:var(--st-text3);
+  --border:var(--st-line2); --border2:var(--st-line);
+  --shadow-md:none; --r:var(--st-r); --rs:var(--st-btn-r); --sans:var(--st-body);
+}
+
+/* ── 首頁 ── */
+#lp-wrap { background:var(--st-paper); }
+.lp-hero { --st-sun-x:58%; --st-sun-y:40%; height:clamp(440px,56vh,520px); }
+.lp-scene > :not(use) { display:none; }           /* 天空和山改用街景的，飛過的書頁留著 */
+.lp-hero::after { content:''; position:absolute; right:max(24px,calc(50vw - 570px)); bottom:9px; height:min(430px,88%); aspect-ratio:360/564; background:var(--st-shop) 50% 100% / contain no-repeat; }
+.lp-scene { left:46%; width:54%; }
+.lp-brand-name { font:400 27px/1 var(--st-sign); letter-spacing:.02em; }
+.lp-lang { border-radius:var(--st-btn-r); }
+.lp-lang:hover { background:#ffffff66; }
+.lp-h1 { font:400 clamp(58px,8vw,108px)/1.04 var(--st-sign); letter-spacing:.02em; }
+:lang(en) .lp-h1 { font-size:clamp(50px,6.4vw,84px); }
+.lp-sub { font-size:19px; color:var(--st-on-sky); }
+.lp-tools h2 { font:400 34px/1.1 var(--st-sign); }
+.tc { border-radius:0; } .tc::after { border-radius:0; background:#e9c98f; }
+.tc .ic { color:var(--st-c); }
+.tc:hover::after { background:var(--st-sg); }
+.lp-footer { padding:24px; } #lp-wrap .lp-footer a, #lp-wrap .lp-footer a:hover { color:#fff1d6; }
+
+/* ── 工具畫面：頂列是招牌，選到的工具是亮著燈的窗 ── */
+#app-header { background:var(--st-sg); color:var(--st-sgx); box-shadow:inset 0 4px 0 #ffffff40; }
+.header-back { color:var(--st-sgx); border-radius:var(--st-btn-r); } .header-back .ic { opacity:.9; }
+.brand-nm { font:400 24px/1 var(--st-sign); letter-spacing:.02em; }
+.header-back:hover, .menu-btn, .sb-toggle-btn, .sd-lang { background:#00000026; border-radius:var(--st-btn-r); }
+.menu-btn:hover, .sb-toggle-btn:hover, .sd-lang:hover { background:#00000045; }
+#app-header :focus-visible { outline-color:#ffd894; }
+.tool-nav { background:var(--st-wall); box-shadow:none; }
+.nav-t { color:var(--st-lamp); }
+.tab-btn { color:#fff6e4; border-radius:var(--st-btn-r); font-weight:700; } .tab-btn .ic { opacity:1; }
+.tab-btn:hover { background:#0000002b; }
+.tab-btn.active { background:var(--st-lamp); color:#14233a; }
+.header-top { position:relative; }
+.header-top::after { content:''; position:absolute; z-index:1; left:0; right:0; top:100%; height:16px; background:var(--st-awning) 0 0 / 48px 16px repeat-x; pointer-events:none; }
+.tool-nav { padding-top:20px; }
+@media (min-width:1100px) {
+  #app-header { background:var(--st-wall) repeating-linear-gradient(#0000 0 21px,#ffffff10 21px 22.5px); box-shadow:none; }
+  .header-top { background:var(--st-sg); box-shadow:inset 0 4px 0 #ffffff40; padding:14px 10px 10px; }
+  .tool-nav { background:none; padding-top:22px; }
+  .sd-lang { opacity:1; background:none; }
+  .sb-toggle-btn { background:none; }
+  .sb-toggle-btn.sb-closed { background:var(--st-c); }
+}
+.tool-h { font:400 36px/1.15 var(--st-sign); letter-spacing:.02em; }
+@media (max-width:1099px) { .drop-area { padding-top:34px; } }
+
+.drop-zone, .add-bar, .fb, .fc, .chain-banner, .finfo, .pm-tile, .of-card, .of-note, .wm-prevwrap, .ann-toolbar, .ann-stage-wrap, .rd-note, .rd-done, #toast, .mini, .rd-open, .of-src button, .chain-btn, .fidx, .frow, .mx-item, .pdfo-item, .ann-tool, .ann-navbtn, .pm-bar button, .fb-list { border-radius:var(--st-r); }
+.drop-zone:hover, .drop-zone.dragover { border-color:var(--st-c); }
+.sbadge, .pgc, .pm-badge, .pm-rot { border-radius:var(--st-btn-r); }
+.drop-btn { border-radius:var(--st-btn-r); min-height:50px; }
+.cs:focus, .ti:focus, .rtarea:focus { border-color:var(--st-focus); box-shadow:0 0 0 3px #bf3b2830; }
+input[type=range]::-webkit-slider-thumb { background:var(--st-c); } input[type=range]::-moz-range-thumb { background:var(--st-c); }
+.tg input:checked + .tg-t, .ann-tool.active, .wm-posgrid button.active { background:var(--st-c); border-color:var(--st-c); }
+.sd-seo { background:var(--st-paper2); } .sd-seo h2 { font:400 26px/1.25 var(--st-body); font-weight:700; font-size:19px; }
+.sidebar.sb-open { border-radius:0; }
+
+@media (max-width:960px) { .lp-hero::after { height:360px; } }
+@media (max-width:720px) {
+  .lp-hero { --st-sun-x:92%; --st-sun-y:64px; --st-sun-w:150px; height:540px; }
+  .lp-hero::after { height:292px; right:50%; transform:translateX(50%); }
+  .lp-h1 { font-size:clamp(50px,16vw,72px); }
+  :lang(en) .lp-h1 { font-size:clamp(38px,11.4vw,52px); }
+  .lp-sub { margin-top:8px; font-size:16px; }
+  .lp-scene { left:0; width:100%; top:180px; bottom:auto; height:200px; }
+  .lp-tools h2 { font-size:29px; }
+  .tool-h { font-size:30px; }
+}
+
+/* 切換鈕和提示改方角、平的，選到的和其他三款一樣用店的顏色 */
+.radio-g, .subbar, .wm-seg { border-radius:var(--st-r); background:var(--st-paper2); }
+.radio-g label, .subbtn, .wm-seg button { border-radius:var(--st-btn-r); }
+.radio-g label.r-active, .subbtn.active, .wm-seg button.active { background:var(--st-c); color:#fff; box-shadow:none; }
+#toast { border-radius:var(--st-r); box-shadow:none; }
+
+/* 電腦寬度：招牌和雨遮橫跨整個畫面，工具名稱寫在招牌上，和其他三款一樣 */
+@media (min-width:1100px) {
+  #app-wrap:not(.hidden)::before { content:''; position:fixed; z-index:50; top:0; left:216px; right:0; height:64px; background:var(--st-sg); box-shadow:inset 0 4px 0 #ffffff40, inset 0 -4px 0 #00000026; }
+  #app-wrap:not(.hidden)::after { content:''; position:fixed; z-index:50; top:64px; left:216px; right:0; height:16px; background:var(--st-awning) 0 0 / 48px 16px repeat-x; pointer-events:none; }
+  .header-top { box-sizing:border-box; height:64px; padding:0 10px; box-shadow:inset 0 4px 0 #ffffff40, inset 0 -4px 0 #00000026; }
+  .tool-layout { box-sizing:border-box; padding-top:64px; }
+  .tool-h { position:fixed; z-index:55; top:0; left:244px; height:64px; display:flex; align-items:center; color:var(--st-sgx); font-size:32px; }
+  .drop-area { padding-top:36px; }
+  .sidebar { top:64px; height:calc(100vh - 64px); padding-top:16px; }
+  .drop-zone { max-height:calc(100vh - 64px - 64px); }
+  .sb-toggle-btn { top:14px; color:var(--st-sgx); } .sb-toggle-btn:hover { background:#00000033; color:var(--st-sgx); }
+  .sb-toggle-btn.sb-closed { background:#00000033; }
+}
+
+/* 內頁標題用招牌字 */
+.drop-zone h2 { font:400 30px/1.25 var(--st-sign); letter-spacing:.02em; }
+.ss h3, .bgc h3 { font:400 21px/1.2 var(--st-sign); letter-spacing:.02em; color:var(--st-ink); }

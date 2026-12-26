@@ -1,0 +1,114 @@
+/* 永續知幾：書店 */
+@font-face { font-family:'SD Sign More'; font-display:swap; src:url(sign-esg.woff2) format('woff2'); }
+:root {
+  --green:#4d7038; --gl:#527a3b; --gp:#e9efd8; --gll:#a9c088;
+  --gray:#5a5f66; --lgray:#f4e8cf; --border:var(--st-line); --bg:var(--st-paper); --card:var(--st-card); --sidebar:var(--st-wall);
+  --shadow:none; --shadow-lg:0 6px 0 #14233a22; --radius:var(--st-r); --radius-sm:var(--st-btn-r); --font:var(--st-body); --mono:var(--st-body);
+  --header-h:60px;
+}
+body { font-family:var(--st-body); background:var(--st-paper); color:var(--st-text); }
+
+/* ── 側欄：招牌、雨遮、外牆，選到的那頁亮著燈 ── */
+#sidebar { background:var(--st-wall) repeating-linear-gradient(#0000 0 21px,#ffffff10 21px 22.5px); border:0; color:#fff6e4; }
+#sidebar-header { position:relative; padding:14px 14px 12px; }
+#sidebar-header [style*="font-size:14px"], #topbar [style*="font-size:11px"] { font:400 23px/1 var(--st-sign) !important; color:var(--st-sgx) !important; letter-spacing:.02em !important; }
+#sidebar-header [style*="font-size:9px"], #topbar [style*="font-size:8px"] { font-size:12px !important; color:var(--st-sgx) !important; letter-spacing:0 !important; }
+#sidebar-header a, #topbar a { opacity:1 !important; }
+#sidebar nav { padding:26px 10px 10px; }
+.nav-item { color:#fff6e4; border:0; border-radius:var(--st-btn-r); font-weight:700; font-size:15px; padding:11px 12px; }
+.nav-item:hover { background:#0000002b; color:#fff; }
+.nav-item.active { background:var(--st-lamp); color:#14233a; }
+.nav-section-label { color:var(--st-lamp) !important; opacity:1 !important; font-size:13px !important; font-weight:700 !important; letter-spacing:0 !important; }
+#sidebar-nav > [style*="height:1px"] { background:#fff6e4 !important; opacity:.22 !important; }
+#sidebar-footer { border-color:#ffffff30 !important; } #sidebar-footer div { color:#fff1d6 !important; opacity:1 !important; } #sidebar-footer svg { opacity:1 !important; }
+#sidebar-reading-ctx { color:#fff1d6 !important; border-color:#ffffff30 !important; }
+#sidebar :focus-visible { outline-color:var(--st-lamp); }
+
+/* ── 上面那條 ── */
+#topbar { box-shadow:inset 0 4px 0 #ffffff40; border:0; }
+#topbar > div:first-child > div:first-child { border-color:#ffffff55 !important; }
+#topbar h1 { color:var(--st-sgx); font:400 27px/1.1 var(--st-sign); letter-spacing:.02em; }
+#menu-btn { color:var(--st-sgx); } #topbar-stats { color:var(--st-sgx) !important; }
+#tb-login-btn { border-radius:var(--st-btn-r); min-height:36px; border-color:#fff; color:#14233a; }
+#tb-user { color:var(--st-sgx); }
+#content { padding-top:40px; }
+@media (min-width:1200px) { #topbar > div:first-child > div:first-child { display:none !important; } }
+
+/* ── 首頁 ── */
+.hm-hero { --st-sun-x:47%; --st-sun-y:6%; --st-sun-w:200px; border-radius:0; box-shadow:none; overflow:hidden; grid-template-columns:1.35fr minmax(320px,1fr); grid-template-rows:auto 1fr 24px; grid-template-areas:"main art" "main facts" ". ."; column-gap:10px; }
+.hm-hero::before, .hm-hero::after { display:none; }
+.hm-hero-main { padding:38px 24px 120px 38px; }
+.hm-title { font:400 clamp(3rem,5vw,4.9rem)/1.08 var(--st-sign); letter-spacing:.02em; }
+.hm-sub { color:var(--st-on-sky); font-weight:500; font-size:1.02rem; }
+.hm-eyebrow { background:none; border:0; padding:0; color:var(--st-on-sky); font-size:.92rem; font-weight:700; } .hm-dot { display:none; }
+.hm-btn { padding:0 20px; font-size:.98rem; }
+.hm-btn-ghost, .hm-btn-ghost:hover { background:#fff8e8; color:var(--st-c2); border:2px solid var(--st-c); }
+.hm-btn-ghost:hover { background:#fff; }
+/* 右邊那間書店：招牌、櫥窗裡的地球、外牆上的題數 */
+.hm-hero-art { position:relative; margin:104px 26px 0 0; padding:26px 20px 6px; border:0; background:linear-gradient(#ffe2a0,#f0a95a); box-shadow:inset 14px 0 0 var(--st-wall), inset -14px 0 0 var(--st-wall); }
+.hm-hero-art::before { content:''; position:absolute; left:-10px; right:-10px; bottom:calc(100% - 15px); aspect-ratio:720/166; background:var(--st-front) 50% 100% / 100% auto no-repeat; }
+.hm-hero-facts { margin-right:26px; border:0; background:var(--st-wall); padding:16px 28px; gap:11px; color:#fff6e4; }
+.hm-fact { display:grid; grid-template-columns:minmax(7.2em,auto) 1fr; align-items:baseline; gap:10px; }
+.hm-fact + .hm-fact { padding-top:11px; border-color:#ffffff40; }
+.hm-fact-num { font-size:1.5rem; } .hm-fact-num small { opacity:1; } .hm-fact-label { color:#fff1d6; margin:0; font-size:.88rem; }
+.hm-card, .hm-phase, .hm-step, .hm-step-icon, .hm-mini, .hm-pills span { border-radius:var(--st-r); box-shadow:none; }
+.hm-step:hover { transform:none; box-shadow:none; border-color:var(--st-c); }
+.hm-guide h3 { font-size:1.35rem; }
+.hm-prog-title, .hm-guide-sub { font-size:.92rem; }
+
+/* ── 做題目、筆記、卡片：平的、方角 ── */
+.stat-card, .quiz-card, .question-card, .result-panel, .chart-card, .tb-header, .opt, .tb-opt, .tl-step, .tl-step-icon, .notes-ctx, .pod-ep, .exam-card, .welcome-banner { border-radius:var(--st-r) !important; box-shadow:none; }
+.chip, .cf-btn, .tb-filter { border-radius:var(--st-btn-r); }
+.chip.active, .cf-btn.active { background:var(--st-c); border-color:var(--st-c); color:#fff; }
+.opt { border-color:var(--st-line2); }
+#bottom-nav { background:var(--st-wall); border:0; } .bnav-item { color:#fff1d6; border-radius:var(--st-btn-r); font-size:.72rem; } .bnav-item.active { background:var(--st-lamp); color:#14233a; }
+.bnav-more-btn.drawer-open { color:var(--st-lamp); }
+#bnav-more-drawer { background:var(--st-paper); border-color:var(--st-line2); } .bnav-drawer-item { background:var(--st-card); border-radius:var(--st-r); color:var(--st-text); font-size:.8rem; } .bnav-drawer-item.active { background:var(--st-lamp); color:#14233a; border-color:var(--st-lamp); }
+
+#sd-brand-footer { margin:0 -24px -24px; } #sd-brand-footer span, #sd-brand-footer div { color:#e9e2d3 !important; }
+#sd-brand-footer [style*="font-size:10px"] { font-size:12px !important; } #sd-brand-footer [style*="font-size:12px"] { font-size:13px !important; }
+
+@media (max-width:860px) {
+  .hm-hero { grid-template-columns:minmax(0,1fr); grid-template-rows:auto auto 24px; grid-template-areas:"main" "facts" "."; }
+  .hm-hero { --st-sun-w:0px; }
+  .hm-hero-main { padding:26px 20px 30px; }
+  .hm-hero-art { position:absolute; top:12px; right:10px; width:min(150px,31vw); margin:0; padding:0; background:none; box-shadow:none; z-index:0; } .hm-hero-art::before { display:none; }
+  .hm-title { font-size:clamp(2.7rem,13vw,4rem); }
+  .hm-hero-facts { position:relative; margin:86px 22px 0; }
+  .hm-hero-facts::before { content:''; position:absolute; left:-10px; right:-10px; bottom:calc(100% - 15px); aspect-ratio:720/166; background:var(--st-front) 50% 100% / 100% auto no-repeat; }
+  .hm-hero-facts { padding-top:26px; }
+  .hm-fact { display:block; } .hm-hero-facts { padding-inline:12px; } .hm-fact-label { margin-top:4px; } .hm-fact-num { font-size:1.15rem; white-space:nowrap; } .hm-fact-num small { font-size:.72rem; margin-right:2px; }
+}
+@media (max-width:820px) { #sd-brand-footer, .hm-hero { margin-inline:-14px; } }
+@media (max-width:640px) { #sd-brand-footer, .hm-hero { margin-inline:-12px; }
+  .hm-btn { padding:0 10px; font-size:.9rem; } .hm-fact + .hm-fact { padding-top:0; }
+  #topbar [style*="font-size:11px"] { font-size:18px !important; white-space:nowrap; } #topbar [style*="font-size:8px"] { display:none; }
+  #topbar h1 { font-size:21px; min-width:0; flex:0 1 auto; white-space:nowrap; } #page-title-icon { display:none !important; } #topbar > div:first-child { min-width:0; gap:4px; } #topbar-right { flex-shrink:0; } #topbar > div:first-child > div:first-child { padding-right:8px !important; } #content { padding-top:30px; } }
+@media (max-width:390px) { #sd-brand-footer, .hm-hero { margin-inline:-10px; } }
+
+/* 頁內標題條和開始鍵：原本淺藍底白字看不清楚，換成書店的綠 */
+:root { --blue:#2f6187; --bl:#2f6187; }
+.tb-header { background:var(--st-tint); color:var(--st-text); border:1px solid #cfdcb4; padding:16px 20px; }
+.tb-header p { opacity:1; color:var(--st-text2); font-size:.9rem; }
+.tb-btn-start, .tb-btn-start:hover { background:var(--st-c); color:#fff; border-radius:var(--st-btn-r); min-height:40px; font-weight:700; } .tb-btn-start svg { fill:#fff; } .tb-btn-start svg[stroke=currentColor] { fill:none; }
+.tb-btn-start:hover { background:var(--st-c2); }
+.tb-score-circle { background:var(--st-c); box-shadow:none; }
+.hm-phase-num { color:#14233a; } .tag-blue, .kc-compare-head.info { color:#2f6187; }
+body.tx2-mode #topbar::after { display:none; } /* 課文頁的章節列緊貼上緣，不掛雨遮才不會擋到 */
+
+/* 頁尾永遠在最下面，內容少的頁不會懸在中間 */
+#content > #sd-brand-footer { margin-top:auto; } #content > .page.active { margin-bottom:36px; }
+/* 篩選鈕、課文頁底 */
+.tx-content, #page-textbook, .tx-main { background:var(--st-paper); }
+#sd-brand-footer span, #sd-brand-footer div { font-family:var(--st-body) !important; letter-spacing:0 !important; }
+.tx-toc { box-shadow:none; border-right:1px solid var(--st-line); }
+#year-dist-hdr { border-radius:var(--st-r) !important; }
+
+/* 內頁標題用招牌字 */
+.prog-card h3, .tb-header h2, .charts-header h2, .tx-h2, .tx-h3, .tx-chapter-title, .hm-guide h3, .hm-phase-title, .pod-list-title, .search-group-head, .chart-card h3, .chart-card-header h3, .reader-title, .exam-title { font-family:var(--st-sign) !important; font-weight:400 !important; letter-spacing:.02em !important; }
+.prog-card h3 { font-size:22px; color:var(--st-ink); } .tb-header h2, .charts-header h2 { font-size:30px; } .tx-chapter-title { font-size:40px; } .tx-h2 { font-size:26px !important; } .tx-h3 { font-size:22px !important; } .hm-guide h3 { font-size:27px; } .hm-phase-title { font-size:21px; }
+#content:has(> #page-home.active), body.tx2-mode #content { background-image:none; }
+#content { --st-band:260px; }
+.chart-card-header h3 { font-size:20px !important; line-height:1.25; }
+.charts-header h2, .charts-header p, .charts-header h2 span { color:var(--st-on-sky) !important; }
+.pod-list-title { font-size:21px !important; color:var(--st-ink) !important; }

@@ -1,0 +1,76 @@
+/* 日落工作室 · 街上四間店共用的樣子
+   顏色、字體、按鈕、招牌、天空都在這一份，改這裡四款工具一起變。
+   每款工具自己的差異在同資料夾的 zaomou.css、esg.css、luoxia.css、mubu.css。
+   圖檔由 make-assets.py 從首頁取出。招牌字 WDXL Lubrifont TC（SIL OFL）。 */
+@font-face { font-family:'SD Sign'; font-weight:400 900; font-display:swap; src:url(sign.woff2) format('woff2'); }
+
+:root {
+  /* 街景的顏色 */
+  --st-ink:#14233a; --st-road:#25303f; --st-pave:#39465a; --st-cream:#fff1d6; --st-lamp:#ffd894;
+  /* 頁面 */
+  --st-paper:#fbf1de; --st-paper2:#f4e4c6; --st-card:#fffaf0; --st-field:#fff;
+  --st-line:#e6d2ad; --st-line2:#c9ae80;
+  --st-text:#14233a; --st-text2:#4d5566; --st-text3:#5e6573;
+  --st-focus:#b0561c;
+  /* 字 */
+  --st-sign:'SD Sign','SD Sign More','Noto Sans TC','Microsoft JhengHei',sans-serif;
+  --st-body:'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif;
+  /* 形狀：平的、方角 */
+  --st-r:4px; --st-btn-r:3px; --st-btn-h:44px;
+  /* 天空 */
+  --st-sky:url(sky.svg); --st-sun:url(sun.svg); --st-ridge:url(ridge.svg); --st-ridge-in:url(ridge-plain.svg); --st-dusk:#c9795f;
+  --st-on-sky:#14233a; --st-band:300px;
+  color-scheme:light;
+}
+/* 四間店：招牌底色、招牌字、按鈕色、滑過、外牆 */
+[data-shop=zaomou] { --st-sg:#e2a423; --st-sgx:#3a2400; --st-c:#946005; --st-c2:#7a4f04; --st-wall:#7a5a5a; --st-tint:#fbe7b8; --st-awning:url(awning-zaomou.svg); --st-shop:url(shop-zaomou.svg); --st-front:url(front-zaomou.svg); }
+[data-shop=esg]    { --st-sg:#527a3b; --st-sgx:#fff6e4; --st-c:#4d7038; --st-c2:#3c592b; --st-wall:#4f6669; --st-tint:#e4ecd2; --st-awning:url(awning-esg.svg); --st-shop:url(shop-esg.svg); --st-front:url(front-esg.svg); }
+[data-shop=luoxia] { --st-sg:#bf3b28; --st-sgx:#fff6e4; --st-c:#b03020; --st-c2:#8f2417; --st-wall:#79523f; --st-tint:#fbe0d0; --st-awning:url(awning-luoxia.svg); --st-shop:url(shop-luoxia.svg); --st-front:url(front-luoxia.svg); }
+[data-shop=mubu]   { --st-sg:#2f5482; --st-sgx:#fff6e4; --st-c:#3a6599; --st-c2:#2b4f7c; --st-wall:#4d5474; --st-tint:#dfe5e4; --st-awning:url(awning-mubu.svg); --st-shop:url(shop-mubu.svg); --st-front:url(front-mubu.svg); }
+
+body { font-family:var(--st-body); background:var(--st-paper); color:var(--st-text); }
+:focus-visible { outline:3px solid var(--st-focus); outline-offset:2px; }
+button, input, select, textarea { font-family:inherit; }
+h1, h2, h3 { text-wrap:balance; }
+[tabindex="-1"]:focus-visible { outline:none; }
+
+/* ── 招牌：工作畫面最上面那一條，下緣掛雨遮 ── */
+.top, .ez-top, .zn, .topbar, #topbar, #app-header, #sidebar-header {
+  background:var(--st-sg); color:var(--st-sgx); border:0; box-shadow:inset 0 4px 0 #ffffff40, inset 0 -4px 0 #00000026; backdrop-filter:none;
+}
+.top::after, .ez-top::after, .zn::after, .topbar::after, #topbar::after, #sidebar-header::after, .st-awn::after {
+  content:''; position:absolute; left:0; right:0; top:100%; height:16px; background:var(--st-awning) 0 0 / 48px 16px repeat-x; pointer-events:none;
+}
+
+/* ── 傍晚的天空：介紹頁第一個畫面 ── */
+section.hero, header > .hero, .lp-hero, header.site, .hm-hero {
+  background-color:var(--st-dusk);
+  background-image:linear-gradient(#f3c47e,#f3c47e), linear-gradient(#6c7484,#6c7484), var(--st-ridge-in), var(--st-sun), var(--st-sky);
+  background-repeat:no-repeat;
+  background-position:0 calc(100% - 12px), 0 100%, 50% calc(100% - 24px), var(--st-sun-x,56%) var(--st-sun-y,44%), 0 0;
+  background-size:100% 12px, 100% 12px, max(1440px,100%) 170px, var(--st-sun-w,250px) auto, 100% 100%;
+  color:var(--st-on-sky);
+}
+
+/* ── 內頁最上面也有一段傍晚的天空和馬路，卡片疊在前面 ── */
+[data-shop=zaomou] body:has(.layout), [data-shop=mubu] body:has(.module-view), #content, .tool-layout, [data-shop=zaomou] body:has(.ez-top) {
+  background-color:var(--st-paper);
+  background-image:linear-gradient(#f3c47e,#f3c47e), linear-gradient(#6c7484,#6c7484), var(--st-ridge-in), var(--st-sun), var(--st-sky);
+  background-repeat:no-repeat;
+  background-position:0 calc(var(--st-band) - 16px), 0 calc(var(--st-band) - 8px), 50% calc(var(--st-band) - 126px), var(--st-band-sun,94%) calc(var(--st-band) - 190px), 0 0;
+  background-size:100% 8px, 100% 8px, max(1440px,100%) 110px, 150px auto, 100% var(--st-band);
+}
+
+/* ── 按鈕 ── */
+.btn, .ez-btn, .cta-btn, .hm-btn, .drop-btn, .fb-btn, .chain-btn, .zn-cta, .settings-fab, .btn-back {
+  border-radius:var(--st-btn-r); min-height:var(--st-btn-h); font-family:var(--st-body); font-weight:700; letter-spacing:0; box-shadow:none; transform:none; transition:background .15s,border-color .15s,color .15s,filter .15s;
+}
+.btn:hover, .ez-btn:hover, .hm-btn:hover, .settings-fab:hover { transform:none; box-shadow:none; }
+.btn-ink, .btn.primary, .btn-p, .drop-btn, .hm-btn-primary, .chain-btn:not(.x), [data-shop=mubu] .btn:not(.ghost) { background:var(--st-c); color:#fff; border-color:var(--st-c); }
+.btn-ink:hover, .btn.primary:hover, .btn-p:hover, .drop-btn:hover, .hm-btn-primary:hover, .chain-btn:not(.x):hover, [data-shop=mubu] .btn:not(.ghost):hover { background:var(--st-c2); border-color:var(--st-c2); color:#fff; filter:none; }
+
+/* ── 頁尾：馬路 ── */
+.foot, .lp-footer, footer.site, #sd-brand-footer { background:var(--st-road); color:#d3d6dc; border:0; }
+
+@media (prefers-reduced-motion:reduce) { *, *::before, *::after { transition:none !important; } }
+@media print { body { background:#fff; } .topbar::after, #topbar::after, .top::after { display:none; } }
