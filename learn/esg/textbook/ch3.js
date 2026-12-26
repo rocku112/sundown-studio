@@ -1010,7 +1010,7 @@ _textbookCache[2] = `
 
 </div>
 
-id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
+<h3 class="tx-h3" id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 
 <p class="tx-p">企業和金融機構在識別與評估氣候變遷風險後，須進一步建立有效的治理架構與因應策略，以管理氣候變遷對財務面的衝擊。氣候變遷財務風險之治理涵蓋兩大面向：首先是在組織結構上建立氣候變遷風險治理架構，明確劃分董事會、永續委員會、風險管理委員會及各專責工作小組的權責分工；其次是擬定氣候變遷風險的減緩與調適策略，透過減少溫室氣體排放(減緩)及調整自然或人類系統以因應氣候衝擊(調適)，降低氣候變遷風險對企業與金融機構的財務影響。</p>
 
@@ -1527,7 +1527,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 </div>
 
-id="ch3-s2-other">(四) 其他環境風險</h3>
+<h3 class="tx-h3" id="ch3-s2-other">(四) 其他環境風險</h3>
 
 <div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
 <div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 其他重要環境風險（除氣候變遷外）</div>

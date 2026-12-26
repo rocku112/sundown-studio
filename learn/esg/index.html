@@ -2,6 +2,12 @@
 <html lang="zh-TW" data-shop="esg">
 <head>
 <meta charset="UTF-8">
+<script>
+/* 瀏覽器不准存檔時（封鎖 Cookie、部分無痕模式）改放記憶體，頁面照樣能練習，只是關掉就不會留 */
+(function(){ try{ window.localStorage.getItem('_'); }catch(e){ var m={}; try{ Object.defineProperty(window,'localStorage',{configurable:true,value:{
+  getItem:function(k){ return k in m ? m[k] : null; }, setItem:function(k,v){ m[k]=String(v); }, removeItem:function(k){ delete m[k]; }, clear:function(){ m={}; }, key:function(i){ return Object.keys(m)[i]||null; }, get length(){ return Object.keys(m).length; }
+}}); }catch(_){} } })();
+</script>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -288,7 +294,7 @@ body{font-family:var(--font);background:var(--bg);color:#14233a;overflow-x:hidde
 .wb-stat{display:flex;flex-direction:column;padding:10px 0;}
 .wb-stat+.wb-stat{border-top:1px solid #a9bf8a;}
 .wb-num{font-size:1.55rem;font-weight:800;color:#3c592b;line-height:1.1;}
-.wb-label{font-size:.72rem;color:#527a3b;margin-top:3px;}
+.wb-label{font-size:.72rem;color:#456632;margin-top:3px;}
 /* welcome-banner mobile: handled in ≤640px block below */
 .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:20px;}
 .stat-card{background:var(--card);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);text-align:center;}
@@ -482,7 +488,7 @@ body{font-family:var(--font);background:var(--bg);color:#14233a;overflow-x:hidde
 .toc-sec.active{background:var(--gp);color:var(--green);border-left-color:var(--gl);font-weight:600;}
 .reader-body{flex:1;background:var(--card);border-radius:var(--radius);overflow-y:auto;padding:28px 32px;box-shadow:var(--shadow);margin-left:14px;max-width:860px;}
 .reader-body h3{font-size:1.15rem;color:var(--green);margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid var(--gp);}
-.topic-head{font-size:.95rem;font-weight:700;color:#527a3b;margin:18px 0 8px;padding:8px 12px;background:var(--gp);border-radius:4px;border-left:3px solid var(--gl);}
+.topic-head{font-size:.95rem;font-weight:700;color:#456632;margin:18px 0 8px;padding:8px 12px;background:var(--gp);border-radius:4px;border-left:3px solid var(--gl);}
 .note-p{font-size:.88rem;line-height:1.8;color:#14233a;margin-bottom:8px;}
 .key-term{font-size:.88rem;line-height:1.7;margin-bottom:6px;}
 .key-term .term{font-weight:700;color:var(--green);}
@@ -567,15 +573,15 @@ body{font-family:var(--font);background:var(--bg);color:#14233a;overflow-x:hidde
 
 /* ── kc-extra 課文補充折疊區 ── */
 .kc-extra{margin-top:8px;border-top:1px dashed #cfdcb4;}
-.kc-extra-head{cursor:pointer;font-size:.78rem;color:#527a3b;padding:5px 0 2px;user-select:none;display:flex;align-items:center;gap:4px;font-weight:600;}
-.kc-extra-head:hover{color:#527a3b;}
+.kc-extra-head{cursor:pointer;font-size:.78rem;color:#456632;padding:5px 0 2px;user-select:none;display:flex;align-items:center;gap:4px;font-weight:600;}
+.kc-extra-head:hover{color:#456632;}
 .kx-arrow{font-size:.7rem;transition:transform .2s;}
 .kc-extra.kx-open .kx-arrow{transform:rotate(90deg);}
 .kc-extra-body{display:none;padding:6px 0 2px;font-size:.79rem;line-height:1.65;color:#14233a;}
 .kc-extra.kx-open .kc-extra-body{display:block;}
-.kc-extra-body b{color:#527a3b;}
+.kc-extra-body b{color:#456632;}
 .kc-extra-body .xr{display:flex;gap:5px;margin-bottom:3px;}
-.kc-extra-body .xl{background:#eef2dc;color:#527a3b;border-radius:4px;padding:1px 5px;font-size:.7rem;font-weight:700;white-space:nowrap;align-self:flex-start;margin-top:2px;}
+.kc-extra-body .xl{background:#eef2dc;color:#456632;border-radius:4px;padding:1px 5px;font-size:.7rem;font-weight:700;white-space:nowrap;align-self:flex-start;margin-top:2px;}
 
 /* ══ 永續課文頁面：全螢幕閱讀模式 ══ */
 /* 當 textbook active，隱藏 sidebar 與 topbar */
@@ -661,8 +667,8 @@ body.tx2-mode #content {padding:0!important;max-width:unset!important;display:fl
   cursor:pointer;transition:all .12s;line-height:1.5;
   border-left:3px solid transparent;
 }
-.tx-toc-sub:hover{background:#eef2dc;color:#527a3b;border-left-color:#cfdcb4;}
-.tx-toc-sub.tx-active{background:#eef2dc;color:#527a3b;font-weight:600;border-left-color:#7d9a5e;}
+.tx-toc-sub:hover{background:#eef2dc;color:#456632;border-left-color:#cfdcb4;}
+.tx-toc-sub.tx-active{background:#eef2dc;color:#456632;font-weight:600;border-left-color:#7d9a5e;}
 
 /* TOC 章節分隔 */
 .tx-toc-ch-label{
@@ -755,7 +761,7 @@ body.tx2-mode #content {padding:0!important;max-width:unset!important;display:fl
 
 /* 小節標題 h3 */
 .tx-h3{
-  font-size:.95rem;font-weight:700;color:#527a3b;
+  font-size:.95rem;font-weight:700;color:#456632;
   margin:24px 0 10px;padding:7px 0 7px 14px;
   border-left:3px solid #7d9a5e;
   display:flex;align-items:center;gap:6px;
@@ -763,7 +769,7 @@ body.tx2-mode #content {padding:0!important;max-width:unset!important;display:fl
 
 /* 子標題 h4 */
 .tx-h4{
-  font-size:.9rem;font-weight:700;color:#527a3b;margin:16px 0 6px;
+  font-size:.9rem;font-weight:700;color:#456632;margin:16px 0 6px;
   padding:0 0 0 10px;border-left:2px solid #cfdcb4;
 }
 
@@ -832,7 +838,7 @@ body.tx2-mode #content {padding:0!important;max-width:unset!important;display:fl
 .tx-scope-name{font-size:.78rem;font-weight:700;margin-bottom:4px;}
 .tx-scope-desc{font-size:.71rem;color:#4d5566;line-height:1.5;}
 .tx-scope-items{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px;}
-.tx-scope-tag{font-size:.7rem;background:#fffaf0;border:1px solid #7d9a5e;border-radius:4px;padding:2px 8px;color:#527a3b;}
+.tx-scope-tag{font-size:.7rem;background:#fffaf0;border:1px solid #7d9a5e;border-radius:4px;padding:2px 8px;color:#456632;}
 .s3-full{display:block;}
 
 /* 流程圖 */
@@ -840,7 +846,7 @@ body.tx2-mode #content {padding:0!important;max-width:unset!important;display:fl
 .tx-flow-item{display:flex;align-items:flex-start;gap:10px;background:#f8ecd4;border-radius:4px;padding:10px 14px;width:100%;box-sizing:border-box;}
 .tx-flow-num{background:#527a3b;color:#fff;border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:800;flex-shrink:0;}
 .tx-flow-text{font-size:.78rem;color:#14233a;line-height:1.6;}
-.tx-flow-arrow{color:#527a3b;font-size:1rem;margin:2px 0;}
+.tx-flow-arrow{color:#456632;font-size:1rem;margin:2px 0;}
 
 /* 描述框 */
 .tx-desc-box{display:flex;gap:12px;align-items:flex-start;padding:12px;background:#fffaf0;}
@@ -868,7 +874,7 @@ body.tx2-mode #content {padding:0!important;max-width:unset!important;display:fl
 /* JS清理後保留的有意義段落標籤（pill 樣式） */
 .tx-p-label{
   display:inline-block;
-  background:#e4ecd2;color:#527a3b;
+  background:#e4ecd2;color:#456632;
   font-weight:700;font-size:.74rem;
   padding:0 8px;border-radius:4px;
   margin-right:6px;vertical-align:baseline;
@@ -883,7 +889,7 @@ body.tx2-mode #content {padding:0!important;max-width:unset!important;display:fl
   position:relative;border-radius:4px;background:#f7f6e6;
 }
 .tx-ul li::before{
-  content:'▸';position:absolute;left:11px;color:#7d9a5e;font-size:.76rem;top:6px;
+  content:'▸';position:absolute;left:11px;color:#557038;font-size:.76rem;top:6px;
 }
 .tx-ul li b{color:#3c592b;}
 
@@ -964,7 +970,7 @@ body.tx2-mode #content {padding:0!important;max-width:unset!important;display:fl
 }
 .nest-ring::before{
   content:'▸';position:absolute;left:-2px;top:50%;transform:translateY(-50%);
-  font-size:.7rem;color:#7d9a5e;opacity:0;
+  font-size:.7rem;color:#557038;opacity:0;
 }
 .nr4{background:#3c592b;color:#fff;}
 .nr3{background:#527a3b;color:#fff;}
@@ -1138,11 +1144,11 @@ body.tx2-mode #content {padding:0!important;max-width:unset!important;display:fl
 .gfa-theme{font-size:.73rem;font-weight:700;margin-bottom:4px;}
 .gfa-desc{font-size:.62rem;color:#4a5a66;line-height:1.5;}
 .gfa1{border-color:#7d9a5e;background:#f3f4e2;}
-.gfa1 .gfa-ver{color:#527a3b;}
+.gfa1 .gfa-ver{color:#456632;}
 .gfa2{border-color:#3a6599;background:#f4e8cf;}
 .gfa2 .gfa-ver{color:#3a6599;}
 .gfa3{border-color:#4f6669;background:#dfe6e2;}
-.gfa3 .gfa-ver{color:#527a3b;}
+.gfa3 .gfa-ver{color:#456632;}
 .gfa4{border-color:#b8402c;background:#fbe9c8;}
 .gfa4 .gfa-ver{color:#9c4a2a;}
 
@@ -1169,7 +1175,7 @@ body.tx2-mode #content {padding:0!important;max-width:unset!important;display:fl
 /* 章節 pill 按鈕 */
 .tx-ch-pill{
   padding:4px 14px; border-radius:3px; border:1.5px solid #cfdcb4;
-  font-size:.76rem; font-weight:600; color:#527a3b;
+  font-size:.76rem; font-weight:600; color:#456632;
   cursor:pointer; background:#fffaf0;
   transition:all .15s; white-space:nowrap; flex-shrink:0;
 }
@@ -1922,18 +1928,18 @@ ul.s-list > li::before{
 /* 錯題間隔複習 */
 .wl-srs-tag{font-size:.68rem;padding:1px 8px;border-radius:3px;background:#f4e8cf;color:#565c69;border:1px solid #e6d2ad;}
 .wl-srs-tag.due{background:#fbe9d8;color:#a8502f;border-color:#c9795f;font-weight:700;}
-.wl-srs-msg{font-size:.8rem;font-weight:700;color:#527a3b;background:#eef2dc;border-radius:4px;padding:6px 10px;margin-bottom:8px;}
+.wl-srs-msg{font-size:.8rem;font-weight:700;color:#456632;background:#eef2dc;border-radius:4px;padding:6px 10px;margin-bottom:8px;}
 .wl-srs-msg.bad{color:#a8502f;background:#fbe9d8;}
 .wk-row{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--border);}
 .wk-row:last-child{border-bottom:none;}
 .wk-rank{width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Jost','Outfit',sans-serif;font-weight:900;font-size:.8rem;background:#f4e8cf;color:#565c69;}
-.wk-row.top .wk-rank{background:#a8502f;color:#fff;}
+.wk-row.wk-first .wk-rank{background:#a8502f;color:#fff;}
 .wk-name{font-size:.82rem;font-weight:700;color:#14233a;}
 .wk-sub{font-size:.72rem;color:#565c69;margin-top:2px;}
 .wk-loss{text-align:right;font-family:'Jost','Outfit',sans-serif;font-weight:900;font-size:1.05rem;color:#a8502f;line-height:1.1;}
 .wk-loss small{display:block;font-family:var(--font);font-weight:500;font-size:.66rem;color:#6a675f;}
 .wk-go{font-size:.7rem;padding:2px 10px;border-radius:3px;border:1.5px solid #e6d2ad;background:#fffaf0;color:#565c69;cursor:pointer;margin-top:4px;}
-.wk-go:hover{border-color:#527a3b;color:#527a3b;}
+.wk-go:hover{border-color:#527a3b;color:#456632;}
 /* bookmark page cards */
 .bm-card{
   background:#fffaf0;border-radius:4px;border:1.5px solid var(--border);
@@ -1968,7 +1974,7 @@ ul.s-list > li::before{
 .chart-card-header{display:flex;align-items:center;gap:10px;}
 .chart-card-header h3{font-size:.9rem;font-weight:700;color:#22331c;margin:0;}
 .chart-tag{padding:3px 8px;border-radius:4px;font-size:.7rem;font-weight:700;white-space:nowrap;}
-.ch1-tag{background:#eef2dc;color:#527a3b;}
+.ch1-tag{background:#eef2dc;color:#456632;}
 .ch2-tag{background:#dfe5e4;color:#3a6599;}
 .ch3-tag{background:#fbe9c8;color:#a8502f;}
 .ch4-tag{background:#e6e2e0;color:#4d5474;}
@@ -2017,7 +2023,7 @@ ul.s-list > li::before{
 .gb-scan{background:#7d9a5e;}
 .gb-conf{background:#3a6599;}
 .gantt-legend{display:flex;gap:10px;margin-top:6px;font-size:.7rem;}
-.gl-scan{color:#7d9a5e;font-weight:700;}
+.gl-scan{color:#557038;font-weight:700;}
 .gl-conf{color:#3a6599;font-weight:700;}
 /* 框架比較 */
 .fw-compare{display:flex;gap:6px;}
@@ -2034,7 +2040,7 @@ ul.s-list > li::before{
 .sb2{background:#dfe5e4;border:2px solid #3a6599;}
 .sb3{background:#eef2dc;border:2px solid #cfdcb4;}
 .sb-num{font-weight:800;font-size:.78rem;}
-.sb1 .sb-num{color:#b03020;}.sb2 .sb-num{color:#3a6599;}.sb3 .sb-num{color:#527a3b;}
+.sb1 .sb-num{color:#b03020;}.sb2 .sb-num{color:#3a6599;}.sb3 .sb-num{color:#456632;}
 .sb-name{font-weight:700;font-size:.75rem;}
 .sb-emoji{font-size:1.3rem;}
 .sb-items{font-size:.68rem;color:#4a5a66;line-height:1.4;}
@@ -2062,7 +2068,7 @@ ul.s-list > li::before{
 .eq-b{background:#fbe9c8;border-left:4px solid #946005;}
 .eq-c{background:#eef2dc;border-left:4px solid #7d9a5e;}
 .eq-g{font-weight:900;font-size:1.2rem;width:24px;flex-shrink:0;}
-.eq-a .eq-g{color:#b8402c;}.eq-b .eq-g{color:#946005;}.eq-c .eq-g{color:#7d9a5e;}
+.eq-a .eq-g{color:#b8402c;}.eq-b .eq-g{color:#946005;}.eq-c .eq-g{color:#557038;}
 .eq-info{font-size:.74rem;line-height:1.5;}
 .eq-req{font-size:.66rem;color:var(--gray);}
 /* 倡議原則 */
@@ -2141,11 +2147,11 @@ ul.s-list > li::before{
 .fin-tier-name{font-weight:800;font-size:.88rem;}
 .fin-tier-desc{font-size:.72rem;text-align:right;}
 .ft1{background:#eef2dc;border:2px solid #cfdcb4;}
-.ft1 .fin-tier-name{color:#527a3b;}
+.ft1 .fin-tier-name{color:#456632;}
 .ft1 .fin-tier-desc{color:#3c592b;}
 .ft2{background:#cfdcb4;border:2px solid #7d9a5e;}
 .ft2 .fin-tier-name{color:#3c592b;}
-.ft2 .fin-tier-desc{color:#527a3b;}
+.ft2 .fin-tier-desc{color:#456632;}
 .ft3{background:#527a3b;border:2px solid #527a3b;}
 .ft3 .fin-tier-name{color:#fff;}
 .ft3 .fin-tier-desc{color:#cfdcb4;}
@@ -2906,10 +2912,11 @@ ul.s-list > li::before{
     window._fbUser = null;
 
     // ── 匿名訪客 ID（localStorage 持久化，跨頁面追蹤）──
-    if (!localStorage.getItem('_anon_id')) {
-      localStorage.setItem('_anon_id', crypto.randomUUID());
-    }
-    window._anonId = localStorage.getItem('_anon_id');
+    try {
+      if (!localStorage.getItem('_anon_id')) localStorage.setItem('_anon_id', crypto.randomUUID());
+      window._anonId = localStorage.getItem('_anon_id');
+    } catch(e) {}
+    if (!window._anonId) window._anonId = 'x' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 
     // ── Analytics 埋點核心函數 ──────────────────────────
     window._logEvent = function(eventName, params) {
@@ -2923,7 +2930,7 @@ ul.s-list > li::before{
           ...(params || {})
         };
         push(ref(db, 'analytics/events'), payload).catch(()=>{});
-        window._ga4 && window._ga4(eventName, { uid, ...(params || {}) });
+        window._ga4 && window._ga4(eventName, { uid, ...(params || {}), email: undefined, displayName: undefined });
       } catch(e) {}
     };
 
@@ -3040,8 +3047,8 @@ ul.s-list > li::before{
 <aside id="sidebar">
   <div id="sidebar-header">
     <div style="display:flex;align-items:center;gap:8px;padding:2px 0;">
-      <!-- 嫩芽 icon + 產品名稱（純識別，不是連結） -->
-      <svg style="width:34px;height:34px;flex-shrink:0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- 嫩芽 icon + 產品名稱（按了回首頁） -->
+      <span class="brand-home" onclick="goPage(PAGES.HOME)" title="回首頁"><svg style="width:34px;height:34px;flex-shrink:0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
         <circle cx="32" cy="32" r="32" fill="#F5F0E8"/>
         <circle cx="32" cy="32" r="28" fill="none" stroke="#1E3554" stroke-width="2.5"/>
         <line x1="32" y1="50" x2="32" y2="22" stroke="#1E3554" stroke-width="2.2" stroke-linecap="round"/>
@@ -3052,7 +3059,7 @@ ul.s-list > li::before{
       <div style="line-height:1.25;flex:1;min-width:0;">
         <div style="font-family:'Noto Sans TC',sans-serif;font-size:14px;font-weight:700;color:#1E3554;letter-spacing:.02em;">永續知幾</div>
         <div style="font-size:9px;color:#5e6573;letter-spacing:.03em;margin-top:1px;">by SunDown Studio</div>
-      </div>
+      </div></span>
       <!-- SunDown Studio icon → 回品牌頁的入口 -->
       <a href="../../index.html" title="回 SunDown Studio 品牌頁" style="display:flex;align-items:center;justify-content:center;flex-shrink:0;width:28px;height:28px;border-radius:4px;text-decoration:none;opacity:.45;transition:opacity .2s,background .2s;" onmouseover="this.style.opacity='.9';this.style.background='rgba(45,74,110,.08)';" onmouseout="this.style.opacity='.45';this.style.background='transparent';">
         <svg style="width:22px;height:22px;" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -3074,7 +3081,7 @@ ul.s-list > li::before{
     <div class="nav-item" data-page="textbook"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg></span>永續課文</div>
     <div class="nav-item" data-page="keypoints"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>考點卡片</div>
     <div class="nav-item" data-page="charts"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/><line x1="2" y1="20" x2="22" y2="20"/></svg></span>圖表總覽</div>
-        <div class="nav-item" data-page="podcast" onclick="goPage('podcast')"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="11" r="4"/><path d="M8 11a4 4 0 008 0"/><path d="M5 11a7 7 0 0014 0"/><line x1="12" y1="15" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg></span><span class="nav-label">Podcast 聆聽</span></div>
+        <div class="nav-item" data-page="podcast"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="11" r="4"/><path d="M8 11a4 4 0 008 0"/><path d="M5 11a7 7 0 0014 0"/><line x1="12" y1="15" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg></span><span class="nav-label">Podcast 聆聽</span></div>
     <div style="height:1px;background:var(--border);margin:8px 12px;opacity:.5;"></div>
     <div class="nav-section-label">練習測驗</div>
     <div class="nav-item" data-page="textbookq"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="9" y1="12" x2="13" y2="12"/></svg></span>永續題庫</div>
@@ -3111,11 +3118,11 @@ ul.s-list > li::before{
   <div id="topbar">
     <div style="display:flex;align-items:center;gap:10px;">
       <div style="display:flex;align-items:center;gap:6px;padding-right:12px;border-right:1px solid #e6d2ad;margin-right:2px;flex-shrink:0;">
-        <svg style="width:26px;height:26px;flex-shrink:0;" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="32" r="32" fill="#F5F0E8"/><circle cx="32" cy="32" r="28" fill="none" stroke="#1E3554" stroke-width="2.5"/><line x1="32" y1="50" x2="32" y2="22" stroke="#1E3554" stroke-width="2.2" stroke-linecap="round"/><path d="M32 22 C28 14 17 16 19 25 C21 34 32 31 32 31Z" fill="#1E3554"/><path d="M32 30 C36 22 47 24 45 33 C43 40 32 37 32 37Z" fill="#E8B84B"/><line x1="24" y1="50" x2="40" y2="50" stroke="#1E3554" stroke-width="1.8" stroke-linecap="round" opacity=".4"/></svg>
-        <div style="line-height:1.2;"><div style="font-size:11px;font-weight:700;color:#1E3554;letter-spacing:.02em;">永續知幾</div><div style="font-size:8px;color:#5e6573;letter-spacing:.03em;">by SunDown Studio</div></div>
+        <span class="brand-home" onclick="goPage(PAGES.HOME)" title="回首頁"><svg style="width:26px;height:26px;flex-shrink:0;" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="32" r="32" fill="#F5F0E8"/><circle cx="32" cy="32" r="28" fill="none" stroke="#1E3554" stroke-width="2.5"/><line x1="32" y1="50" x2="32" y2="22" stroke="#1E3554" stroke-width="2.2" stroke-linecap="round"/><path d="M32 22 C28 14 17 16 19 25 C21 34 32 31 32 31Z" fill="#1E3554"/><path d="M32 30 C36 22 47 24 45 33 C43 40 32 37 32 37Z" fill="#E8B84B"/><line x1="24" y1="50" x2="40" y2="50" stroke="#1E3554" stroke-width="1.8" stroke-linecap="round" opacity=".4"/></svg>
+        <div style="line-height:1.2;"><div style="font-size:11px;font-weight:700;color:#1E3554;letter-spacing:.02em;">永續知幾</div><div style="font-size:8px;color:#5e6573;letter-spacing:.03em;">by SunDown Studio</div></div></span>
         <a href="../../index.html" title="回 SunDown Studio 品牌頁" style="display:flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;text-decoration:none;opacity:.4;transition:opacity .2s,background .2s;margin-left:2px;" onmouseover="this.style.opacity='.9';this.style.background='rgba(45,74,110,.08)';" onmouseout="this.style.opacity='.4';this.style.background='transparent';"><svg style="width:16px;height:16px;" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="sd-tb2-clip"><circle cx="256" cy="256" r="240"/></clipPath></defs><circle cx="256" cy="256" r="256" fill="#1E3554"/><path d="M16 256 A240 240 0 0 1 496 256" fill="#e2a423" clip-path="url(#sd-tb2-clip)"/><line x1="62" y1="295" x2="450" y2="295" stroke="#fff" stroke-width="26" stroke-linecap="round" opacity=".85"/><line x1="96" y1="338" x2="416" y2="338" stroke="#fff" stroke-width="22" stroke-linecap="round" opacity=".65"/><line x1="138" y1="378" x2="374" y2="378" stroke="#fff" stroke-width="18" stroke-linecap="round" opacity=".45"/></svg></a>
       </div>
-      <button id="menu-btn" onclick="toggleSidebar()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      <button id="menu-btn" onclick="toggleSidebar()" title="選單" aria-label="選單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
       <h1 id="page-title"><span id="page-title-icon" style="display:inline-flex;width:22px;height:22px;flex-shrink:0;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 01-1 1H5a1 1 0 01-1-1V9.5z"/><polyline points="9 21 9 12 15 12 15 21"/></svg></span> <span id="page-title-text">首頁</span></h1>
     </div>
     <div id="topbar-right">
@@ -3239,14 +3246,14 @@ ul.s-list > li::before{
       </div>
       <div id="reader-practice-view" style="display:none;">
         <div class="quiz-controls">
-          <label>章節：</label>
+          <span class="ctl"><label>章節：</label>
           <select id="rq-chapter-filter" onchange="updateRqSections()">
             <option value="all">全部章節</option>
-          </select>
-          <label>小節：</label>
+          </select></span>
+          <span class="ctl"><label>小節：</label>
           <select id="rq-section-filter">
             <option value="all">全部小節</option>
-          </select>
+          </select></span>
           <button class="btn-go" onclick="startReaderQuiz()"><span class='btn-icon'><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3" fill="currentColor" stroke="none" opacity=".9"/></svg> 開始練習</span></button>
           <button class="btn-reset" onclick="resetReaderQuiz()"><span class='btn-icon'><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/></svg> 重置</span></button>
           <span id="rq-stat" style="font-size:.8rem;color:var(--gray);margin-left:auto;"></span>
@@ -3272,7 +3279,7 @@ ul.s-list > li::before{
     <!-- ══ QUIZ PAGE ═════════════════════════ -->
     <div id="page-pastexam" class="page">
       <div class="quiz-controls">
-        <label>年次篩選：</label>
+        <span class="ctl"><label>年次篩選：</label>
         <select id="quiz-exam-filter">
           <option value="all">全部年次</option>
           <option value="113-1">113-1</option><option value="113-2">113-2</option>
@@ -3283,19 +3290,19 @@ ul.s-list > li::before{
           <option value="114-4高雄">114-4高雄</option>
           <option value="114-5">114-5</option><option value="114-6">114-6</option>
           <option value="115-1">115-1</option><option value="115-2">115-2</option><option value="115-3">115-3</option><option value="115-4">115-4</option><option value="115-5">115-5</option><option value="115-6">115-6</option>
-        </select>
-        <label>題數：</label>
+        </select></span>
+        <span class="ctl"><label>題數：</label>
         <select id="quiz-count">
           <option value="20">20 題</option>
           <option value="40">40 題</option>
           <option value="80">80 題</option>
           <option value="999">全部</option>
-        </select>
-        <label>順序：</label>
+        </select></span>
+        <span class="ctl"><label>順序：</label>
         <select id="quiz-order">
           <option value="rand">隨機</option>
           <option value="seq">依序</option>
-        </select>
+        </select></span>
         <div class="wrong-filter-group">
           <button type="button" class="wrong-filter-btn active" id="quiz-all-filter" onclick="document.getElementById('quiz-all-filter').classList.add('active');document.getElementById('quiz-wrong-filter').classList.remove('active');">全部</button>
           <button type="button" class="wrong-filter-btn" id="quiz-wrong-filter" onclick="document.getElementById('quiz-wrong-filter').classList.add('active');document.getElementById('quiz-all-filter').classList.remove('active');">錯題</button>
@@ -3318,16 +3325,16 @@ ul.s-list > li::before{
       <div id="exam-setup">
         <div class="quiz-controls">
           <span style="font-weight:700;color:var(--green);display:inline-flex;align-items:center;gap:5px;"><span style="display:inline-flex;width:18px;height:18px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="4" rx="1"/><path d="M5 4h-1a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V6a2 2 0 00-2-2h-1"/><polyline points="9 12 11 14 15 10"/></svg></span> 模擬考試</span>
-          <label>題數：</label>
-          <select id="exam-count">
+          <span class="ctl"><label>題數：</label>
+          <select id="exam-count" onchange="_examInfo()">
             <option value="80">80 題（正式考試）</option>
             <option value="40">40 題（半場）</option>
             <option value="20">20 題（快速）</option>
-          </select>
+          </select></span>
           <button class="btn-go" onclick="startExam()"><span class='btn-icon'><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3" fill="currentColor" stroke="none" opacity=".9"/></svg> 開始計時考試</span></button>
         </div>
         <div style="background:var(--op);border-radius:var(--radius);padding:16px 20px;margin-top:12px;font-size:.88rem;line-height:1.8;color:#4a2f24;">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 考試時間：<strong>90 分鐘</strong> · 每題 1.25 分 · 滿分 100 分 · <strong>70 分</strong>合格<br>出題來源：歷屆題庫 + 永續題庫（依永續題庫頁所選年度）+ 隨堂練習，去重後出題 · 依官方比例 第一章27% · 第二章33% · 第三章14% · 第四章26%<br>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span id="exam-info-time">考試時間：<strong>90 分鐘</strong> · 每題 1.25 分 · 滿分 100 分 · <strong>70 分</strong>合格</span><br>出題來源：歷屆題庫 + 永續題庫（依永續題庫頁所選年度）+ 隨堂練習，去重後出題 · 依官方比例 第一章27% · 第二章33% · 第三章14% · 第四章26%<br>
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> 考試期間不顯示答案，交卷後才顯示完整成績單與解析
         </div>
         <div id="exam-history-summary" style="margin-top:12px;"></div>
@@ -3398,7 +3405,7 @@ ul.s-list > li::before{
       <!-- 歷屆考題章節占比分析 -->
       <div class="prog-card" style="margin-bottom:16px;padding:0;overflow:hidden;">
         <div id="exam-analysis-header"
-          onclick="(()=>{window._examAnalysisOpen=window._examAnalysisOpen===false?true:!window._examAnalysisOpen;const b=document.getElementById('exam-analysis-body');const ico=document.getElementById('exam-analysis-chevron');const lbl=document.getElementById('exam-analysis-lbl');const open=window._examAnalysisOpen!==false;b.style.display=open?'block':'none';ico.style.transform=open?'rotate(0deg)':'rotate(-90deg)';lbl.textContent=open?'收合':'展開';})()"
+          onclick="(()=>{window._examAnalysisOpen=window._examAnalysisOpen===false;const b=document.getElementById('exam-analysis-body');const ico=document.getElementById('exam-analysis-chevron');const lbl=document.getElementById('exam-analysis-lbl');const open=window._examAnalysisOpen!==false;b.style.display=open?'block':'none';ico.style.transform=open?'rotate(0deg)':'rotate(-90deg)';lbl.textContent=open?'收合':'展開';})()"
           style="display:flex;align-items:center;justify-content:space-between;cursor:pointer;padding:16px 20px;user-select:none;-webkit-user-select:none;border-bottom:1.5px solid var(--border);transition:background .15s;">
           <div style="display:flex;align-items:center;gap:8px;">
             <span style="display:inline-flex;width:18px;height:18px;flex-shrink:0;">
@@ -3429,8 +3436,8 @@ ul.s-list > li::before{
       </div>
 
       <div style="text-align:center;margin-top:16px;padding-top:16px;border-top:1px solid var(--border);">
-        <p style="font-size:.78rem;color:var(--gray);margin-bottom:8px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 清除後無法復原，所有練習紀錄將永久刪除</p>
-        <button onclick="clearProgress()" style="padding:6px 16px;border-radius:4px;border:1px solid #e6d2ad;background:#fffaf0;color:var(--gray);cursor:pointer;font-size:.78rem;">清除所有進度</button>
+        <p style="font-size:.78rem;color:var(--gray);margin-bottom:8px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 清除後無法復原。會清掉所有練習紀錄，錯題本和收藏會留著</p>
+        <button onclick="clearProgress()" style="padding:6px 16px;border-radius:4px;border:1px solid #e6d2ad;background:#fffaf0;color:var(--gray);cursor:pointer;font-size:.78rem;">清除練習紀錄</button>
       </div>
     </div>
 
@@ -3524,24 +3531,24 @@ ul.s-list > li::before{
       </div>
 
       <div class="tb-controls">
-        <label>年度：</label>
+        <span class="ctl"><label>年度：</label>
         <select id="tb-year" onchange="setTbYear(this.value)">
           <option value="115">115 年度</option>
           <option value="114">114 年度</option>
-        </select>
-        <label style="margin-left:8px">章節：</label>
+        </select></span>
+        <span class="ctl"><label>章節：</label>
         <select id="tb-chapter-filter" onchange="initTextbook()">
           <option value="all">全部章節</option>
           <option value="官方第一章">第一章 永續基本概念</option>
           <option value="官方第二章">第二章 永續資訊揭露</option>
           <option value="官方第三章">第三章 永續風險管理與治理</option>
           <option value="官方第四章">第四章 永續金融</option>
-        </select>
-        <label style="margin-left:8px">順序：</label>
+        </select></span>
+        <span class="ctl"><label>順序：</label>
         <select id="tb-order">
           <option value="seq">依序</option>
           <option value="rand">隨機</option>
-        </select>
+        </select></span>
         <div class="wrong-filter-group">
           <button type="button" class="wrong-filter-btn active" id="tb-all-filter" onclick="document.getElementById('tb-all-filter').classList.add('active');document.getElementById('tb-wrong-filter').classList.remove('active');initTextbook();">全部</button>
           <button type="button" class="wrong-filter-btn" id="tb-wrong-filter" onclick="document.getElementById('tb-wrong-filter').classList.add('active');document.getElementById('tb-all-filter').classList.remove('active');initTextbook();">錯題</button>
@@ -3586,6 +3593,7 @@ ul.s-list > li::before{
           <div class="tb-stat"><div class="n" id="tb-stat-skip" style="color:var(--gray)"></div><div class="l">未作答</div></div>
           <div class="tb-stat"><div class="n" id="tb-stat-total" style="color:var(--gray)"></div><div class="l">總題數</div></div>
         </div>
+        <p id="tb-dep-note" style="display:none;font-size:.8rem;color:var(--gray);margin-bottom:12px;"></p>
         <button onclick="startTextbook()" style="background:var(--blue);color:#fff;border:none;padding:10px 28px;border-radius:4px;font-family:var(--font);font-weight:700;cursor:pointer;font-size:.9rem;">再練一次</button>
       </div>
     </div>
@@ -3597,14 +3605,14 @@ ul.s-list > li::before{
         <p>你收藏的重點題目，方便複習</p>
       </div>
       <div class="tb-controls">
-        <label>來源：</label>
+        <span class="ctl"><label>來源：</label>
         <select id="bm-source-filter" onchange="renderBookmarksPage()">
           <option value="all">全部來源</option>
           <option value="textbookq">永續題庫</option>
           <option value="pastexam">歷屆題庫</option>
           <option value="practice">隨堂練習</option>
           <option value="exam">模擬考試</option>
-        </select>
+        </select></span>
         <span id="bm-count-label" style="font-size:.8rem;color:var(--gray);margin-left:auto;"></span>
       </div>
       <div id="bm-list"></div>
@@ -3619,26 +3627,26 @@ ul.s-list > li::before{
       <div id="wl-review"></div>
       <div id="wl-quiz-area" style="display:none;"></div>
       <div class="tb-controls" id="wl-controls">
-        <label>章節：</label>
+        <span class="ctl"><label>章節：</label>
         <select id="wl-chapter-filter" onchange="renderWrongListPage()">
           <option value="all">全部章節</option>
           <option value="官方第一章">第一章</option>
           <option value="官方第二章">第二章</option>
           <option value="官方第三章">第三章</option>
           <option value="官方第四章">第四章</option>
-        </select>
-        <label style="margin-left:8px;">排序：</label>
+        </select></span>
+        <span class="ctl"><label>排序：</label>
         <select id="wl-sort" onchange="renderWrongListPage()">
           <option value="count">錯最多次優先</option>
           <option value="recent">最近答錯優先</option>
           <option value="chapter">依章節題號</option>
           <option value="due">到期日優先</option>
-        </select>
-        <label style="margin-left:8px;">顯示：</label>
+        </select></span>
+        <span class="ctl"><label>顯示：</label>
         <select id="wl-due-filter" onchange="renderWrongListPage()">
           <option value="all">全部錯題</option>
           <option value="due">只看今天要複習</option>
-        </select>
+        </select></span>
         <span id="wl-count-label" style="font-size:.8rem;color:var(--gray);margin-left:auto;"></span>
       </div>
       <div id="wl-list"></div>
@@ -4162,7 +4170,7 @@ ul.s-list > li::before{
 <div class="issb-tl">
   <div class="issb-item">
     <div class="issb-dot-col"><div class="issb-dot" style="background:#7d9a5e;"></div><div class="issb-line"></div></div>
-    <div class="issb-body"><div class="issb-year">2021.6 <span class="issb-tag" style="background:#eef2dc;color:#527a3b;">SASB + IIRC 合併</span></div><div class="issb-desc">成立<b>價值報告基金會（VRF）</b>，整合 SASB 準則、&lt;IR&gt; 整合報告架構、整合性思維原則</div></div>
+    <div class="issb-body"><div class="issb-year">2021.6 <span class="issb-tag" style="background:#eef2dc;color:#456632;">SASB + IIRC 合併</span></div><div class="issb-desc">成立<b>價值報告基金會（VRF）</b>，整合 SASB 準則、&lt;IR&gt; 整合報告架構、整合性思維原則</div></div>
   </div>
   <div class="issb-item">
     <div class="issb-dot-col"><div class="issb-dot" style="background:#7d9a5e;"></div><div class="issb-line"></div></div>
@@ -4477,7 +4485,7 @@ ul.s-list > li::before{
 </table>
 <div class="bond-note"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#a8721a" stroke="none" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> <b>SLB 核心邏輯</b>：資金用途自由，但須設定永續目標（KPI/SPT）；未達標則 <b>↑ 加息</b>，達標則降息或維持——以利率作為ESG誘因</div>
 </div><div class="chart-note"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> SLB核心是「KPI達標」資金用途不限 ｜ 全球及台灣發行量最大均為綠色債券</div></div>
-      <div class="chart-card" data-ch="ch4"><div class="chart-card-header"><span class="chart-tag ch4-tag">第四章</span><h3>赤道原則 A / B / C 分級</h3></div><div class="chart-body"><div style="text-align:center;font-size:.8rem;background:#eef2dc;padding:8px 12px;border-radius:4px;margin-bottom:12px;">適用門檻：專案融資金額 ≥ <b style="font-size:1rem;color:#527a3b">1,000 萬美元</b></div><div class="eq-levels"><div class="eq-lv eq-a"><div class="eq-g">A</div><div class="eq-info"><b>高風險</b> 重大不利、多樣、不可逆<br><span class="eq-req">需環評 + TCFD實體風險</span></div></div><div class="eq-lv eq-b"><div class="eq-g">B</div><div class="eq-info"><b>中風險</b> 影響有限，可減緩<br><span class="eq-req">部分需考慮TCFD實體風險</span></div></div><div class="eq-lv eq-c"><div class="eq-g">C</div><div class="eq-info"><b>低風險</b> 影響輕微或無<br><span class="eq-req">不需環境社會評估</span></div></div></div></div><div class="chart-note"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><line x1="9" y1="18" x2="15" y2="18"/><line x1="10" y1="22" x2="14" y2="22"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg> 報告書原則10只針對A類和部分B類，無C類</div></div>
+      <div class="chart-card" data-ch="ch4"><div class="chart-card-header"><span class="chart-tag ch4-tag">第四章</span><h3>赤道原則 A / B / C 分級</h3></div><div class="chart-body"><div style="text-align:center;font-size:.8rem;background:#eef2dc;padding:8px 12px;border-radius:4px;margin-bottom:12px;">適用門檻：專案融資金額 ≥ <b style="font-size:1rem;color:#456632">1,000 萬美元</b></div><div class="eq-levels"><div class="eq-lv eq-a"><div class="eq-g">A</div><div class="eq-info"><b>高風險</b> 重大不利、多樣、不可逆<br><span class="eq-req">需環評 + TCFD實體風險</span></div></div><div class="eq-lv eq-b"><div class="eq-g">B</div><div class="eq-info"><b>中風險</b> 影響有限，可減緩<br><span class="eq-req">部分需考慮TCFD實體風險</span></div></div><div class="eq-lv eq-c"><div class="eq-g">C</div><div class="eq-info"><b>低風險</b> 影響輕微或無<br><span class="eq-req">不需環境社會評估</span></div></div></div></div><div class="chart-note"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><line x1="9" y1="18" x2="15" y2="18"/><line x1="10" y1="22" x2="14" y2="22"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg> 報告書原則10只針對A類和部分B類，無C類</div></div>
       <div class="chart-card" data-ch="ch4"><div class="chart-card-header"><span class="chart-tag ch4-tag">第四章</span><h3>永續金融四大倡議原則</h3></div><div class="chart-body"><div class="im-grid"><div class="im-item im-pri"><div class="im-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg></div><div class="im-n">PRI</div><div class="im-f">責任投資原則</div><div class="im-t">投資人</div><div class="im-d">ESG納入投資分析</div></div><div class="im-item im-prb"><div class="im-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg></div><div class="im-n">PRB</div><div class="im-f">責任銀行原則</div><div class="im-t">銀行業</div><div class="im-d">策略與巴黎協定一致</div></div><div class="im-item im-psi"><div class="im-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div class="im-n">PSI</div><div class="im-f">永續保險原則</div><div class="im-t">保險業</div><div class="im-d">ESG納入核保決策</div></div><div class="im-item im-ep"><div class="im-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="2" y="6" width="20" height="8" rx="1"/><path d="M17 14v7"/><path d="M7 14v7"/><path d="M17 3h.01"/><path d="M7 3h.01"/></svg></div><div class="im-n">EPs</div><div class="im-f">赤道原則</div><div class="im-t">大型專案融資</div><div class="im-d">≥1000萬美元 A/B/C</div></div></div></div><div class="chart-note"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> PRI→投資人，PRB→銀行，PSI→保險，EPs→專案融資</div></div>
       <div class="chart-card" data-ch="ch4"><div class="chart-card-header"><span class="chart-tag ch4-tag">第四章</span><h3>ESG 七大投資策略</h3></div><div class="chart-body">
 <style>
@@ -4711,6 +4719,7 @@ ul.s-list > li::before{
 </div>
 <div class="tx-row">
 <div id="tx-toc" class="tx-toc">
+  <button type="button" class="tx-toc-home" onclick="goPage(PAGES.HOME)">← 回首頁</button>
   <div class="tx-toc-scroll"><span class="tx-toc-toggle-btn" onclick="toggleTxToc()" title="展開/收合導覽">≡ 章節導覽</span>
 
   <!-- ── 第一章 ── -->
@@ -4788,24 +4797,24 @@ ul.s-list > li::before{
   <span class="tx-toc-item" onclick="txScrollTo('ch4-intro')">導論</span>
   <div class="tx-toc-divider"></div>
   <span class="tx-toc-item" onclick="txScrollTo('ch4-s1')">一、永續評比與永續指數</span>
-  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s1')">ESG 評比機構</span>
-  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s1')">永續指數整合</span>
+  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s1-1')">ESG 評比機構</span>
+  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s1-2')">永續指數整合</span>
   <div class="tx-toc-divider"></div>
   <span class="tx-toc-item" onclick="txScrollTo('ch4-s2')">二、永續投資</span>
-  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s2')">七大投資策略</span>
-  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s2')">PRI / 盡職治理</span>
-  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s2')">ESG 基金規範</span>
+  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s2-3')">七大投資策略</span>
+  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s2-4')">PRI / 盡職治理</span>
+  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s2-5')">ESG 基金規範</span>
   <div class="tx-toc-divider"></div>
   <span class="tx-toc-item" onclick="txScrollTo('ch4-s3')">三、永續融資</span>
-  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s3')">四大永續債券</span>
+  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s3-1')">四大永續債券</span>
   <div class="tx-toc-divider"></div>
   <span class="tx-toc-item" onclick="txScrollTo('ch4-s4')">四、永續授信</span>
-  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s4')">赤道原則 / PRB</span>
-  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s4')">綠色貸款 / SLL</span>
+  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s4-1')">赤道原則 / PRB</span>
+  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s4-3')">綠色貸款 / SLL</span>
   <div class="tx-toc-divider"></div>
   <span class="tx-toc-item" onclick="txScrollTo('ch4-s5')">五、永續保險</span>
-  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s5')">PSI 四大原則</span>
-  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s5')">綠色保險商品</span>
+  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s5-1')">PSI 四大原則</span>
+  <span class="tx-toc-sub" onclick="txScrollTo('ch4-s5-2')">綠色保險商品</span>
   <div class="tx-toc-divider"></div>
   <span class="tx-toc-item" onclick="txScrollTo('ch4-s6')">六、漂綠問題</span>
   <span class="tx-toc-sub" onclick="txScrollTo('ch4-s6')">定義與五大原則</span>
@@ -4941,15 +4950,24 @@ const SYNC_SLOW_MS   = 20000;                // 錯題、續做進度等頻繁�
 const RESUME_TYPES   = ['pastexam', 'exam', 'textbookq'];
 const _sync = { user:null, ready:false, timer:null, due:0, inflight:false, again:false, unsub:null, state:'off', lastOk:0 };
 
+const _isObj = x => !!x && typeof x === 'object' && !Array.isArray(x);
+/** 讀「題幹 → 紀錄」這種存檔；格式不對的項目略過 */
+function _lsItems(key){
+  const o = _lsJSON(key), out = {};
+  if(_isObj(o)) Object.keys(o).forEach(k => { if(_isObj(o[k])) out[k] = o[k]; });
+  return out;
+}
+/** 看過的考點卡片 */
+function _loadViewed(){ const v = _lsJSON(KEYPOINTS_VIEWED_KEY); return Array.isArray(v) ? v.filter(x => typeof x === 'string') : []; }
 function _lsJSON(key){ try{ return JSON.parse(localStorage.getItem(key)); }catch{ return null; } }
 function _syncMeta(){
   let m = _lsJSON(SYNC_META_KEY);
-  if(!m || typeof m !== 'object') m = {};
+  if(!_isObj(m)) m = {};
   if(!m.devId){
     m.devId = 'd' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
     try{ localStorage.setItem(SYNC_META_KEY, JSON.stringify(m)); }catch{}
   }
-  m.wrongDel = m.wrongDel || {}; m.bmDel = m.bmDel || {}; m.resumeTs = m.resumeTs || {};
+  ['wrongDel','bmDel','resumeTs'].forEach(k => { if(!_isObj(m[k])) m[k] = {}; });
   return m;
 }
 function _syncSaveMeta(m){ try{ localStorage.setItem(SYNC_META_KEY, JSON.stringify(m)); }catch{} }
@@ -4971,8 +4989,8 @@ function _syncStamp(field, sub){
 function _syncBuildLocal(){
   const m = _syncMeta();
   const d = SusSync.normalizeProgress(_lsJSON(STORE_KEY));
-  d.wrong = { items: _lsJSON(WRONG_ANS_KEY) || {}, del: m.wrongDel };
-  d.bm    = { items: _lsJSON(BOOKMARKS_KEY) || {}, del: m.bmDel };
+  d.wrong = { items: _lsItems(WRONG_ANS_KEY), del: m.wrongDel };
+  d.bm    = { items: _lsItems(BOOKMARKS_KEY), del: m.bmDel };
   d.resume = {};
   new Set([...RESUME_TYPES, ...Object.keys(m.resumeTs)]).forEach(t => {
     const st = _lsJSON(RESUME_PREFIX + t), ts = +m.resumeTs[t] || 0;
@@ -5018,9 +5036,14 @@ function _resumePool(year){
 function _resumePack(st){
   if(!st || !Array.isArray(st.questions) || !st.year) return st;
   const pool = _resumePool(st.year); if(!pool) return st;
-  const qi = st.questions.map(k => pool.idx[k]);
+  const pre = 't' + st.year + ':', refs = Array.isArray(st.refs) ? st.refs : [];
+  const qi = st.questions.map((k, i) => {
+    const r = refs[i];
+    if(typeof r === 'string' && r.startsWith(pre)){ const n = +r.slice(pre.length); if(pool.data[n] && _qKey(pool.data[n]) === k) return n; }
+    return pool.idx[k];
+  });
   if(qi.some(i => i === undefined)) return st;   // 有對不到的題目就保留原文
-  const out = Object.assign({}, st); delete out.questions; out.qi = qi;
+  const out = Object.assign({}, st); delete out.questions; delete out.refs; out.qi = qi;
   return out;
 }
 function _resumeUnpack(st){
@@ -5028,6 +5051,7 @@ function _resumeUnpack(st){
   const pool = _resumePool(st.year); if(!pool) return st;
   const out = Object.assign({}, st); delete out.qi;
   out.questions = st.qi.map(i => pool.data[i] ? _qKey(pool.data[i]) : '');
+  out.refs = st.qi.map(i => 't' + st.year + ':' + i);
   return out;
 }
 
@@ -5219,11 +5243,73 @@ function saveProgress(p){
 //  WRONG ANSWER TRACKING
 // ════════════════════════════════════════════════
 function _qKey(q){ return (q.s||'').trim(); }
-
-function loadWrongAnswers(){
-  try{ return JSON.parse(localStorage.getItem(WRONG_ANS_KEY)) || {}; }
-  catch{ return {}; }
+/** 題目代號：p12＝歷屆第 12 筆、t115:3＝115 年永續題庫、r8＝隨堂練習 */
+const _QREF = new Map();
+function _qRef(q){
+  if(!q) return '';
+  if(q._ref) return q._ref;
+  if(!_QREF.size){
+    PASTEXAM_Q.forEach((x, i) => _QREF.set(x, 'p' + i));
+    PRACTICE_Q.forEach((x, i) => _QREF.set(x, 'r' + i));
+    Object.keys(TEXTBOOKQ_BY_YEAR).forEach(y => TEXTBOOKQ_BY_YEAR[y].forEach((x, i) => _QREF.set(x, 't' + y + ':' + i)));
+  }
+  return _QREF.get(q) || '';
 }
+/** 代號 → 題目；題庫改版後題幹對不上就回 null */
+function _qFromRef(ref, key){
+  const m = /^(?:(p|r)(\d+)|t(\d+):(\d+))$/.exec(ref || '');
+  if(!m) return null;
+  const q = m[1] ? (m[1] === 'p' ? PASTEXAM_Q : PRACTICE_Q)[+m[2]] : (TEXTBOOKQ_BY_YEAR[m[3]] || [])[+m[4]];
+  return q && _qKey(q) === key ? q : null;
+}
+/** 續做：照原本的順序還原題目；題庫裡已經沒有的題目拿掉，後面的作答跟著往前移 */
+function _qRestore(rs, answers, pool){
+  const keys = Array.isArray(rs.questions) ? rs.questions : [], refs = Array.isArray(rs.refs) ? rs.refs : [];
+  const byKey = new Map(), inPool = new Set(pool), used = new Set();
+  pool.forEach(q => { const k = _qKey(q); byKey.has(k) ? byKey.get(k).push(q) : byKey.set(k, [q]); });
+  // 先照代號對；代號重複或不在這個範圍的（舊版存的）當作沒有代號
+  const found = keys.map((k, i) => {
+    const q = _qFromRef(refs[i], k);
+    if(!q || used.has(q) || (!inPool.has(q) && byKey.has(k))) return null;
+    used.add(q); return q;
+  });
+  const qs = [], ans = {}; let idx = 0;
+  const at = +(rs.idx ?? rs.cur) || 0;
+  keys.forEach((k, i) => {
+    let q = found[i];
+    if(!q){ const c = byKey.get(k) || []; q = c.find(x => !used.has(x)) || c[0]; if(q) used.add(q); }
+    if(!q) return;
+    const a = (answers || {})[i];
+    if(Number.isInteger(a) && a >= 0 && a < q.o.length) ans[qs.length] = a;
+    if(i <= at) idx = qs.length;
+    qs.push(q);
+  });
+  return { qs, ans, idx };
+}
+/** 錯題本、收藏用：同題幹有好幾版時，拿當初存的那一版 */
+let _bankCache = null, _bankCacheYear = '';
+function _bankByKey(){
+  const y = _tbYear();
+  if(_bankCache && _bankCacheYear === y) return _bankCache;
+  const m = {};
+  const put = (q, src) => { const k = _qKey(q); const e = m[k] || (m[k] = {}); if(!e[src]) e[src] = Object.assign({ _src: src, _ref: _qRef(q) }, q); };
+  _tbData().forEach(q => put(q, 'textbookq'));
+  _tbLookupPool().forEach(q => put(q, 'textbookq'));
+  PASTEXAM_Q.forEach(q => put(q, 'pastexam'));
+  PRACTICE_Q.forEach(q => put(q, 'practice'));
+  _bankCacheYear = y;
+  return (_bankCache = m);
+}
+const _SRC_OF_REF = { p: 'pastexam', r: 'practice', t: 'textbookq' };
+function _qLookup(key, info){
+  const ref = info && info.ref, q = _qFromRef(ref, key);
+  if(q) return Object.assign({ _src: _SRC_OF_REF[ref[0]], _ref: ref }, q);
+  const e = _bankByKey()[key];
+  if(!e) return null;
+  return e[info && info.source] || e.textbookq || e.pastexam || e.practice;
+}
+
+function loadWrongAnswers(){ return _lsItems(WRONG_ANS_KEY); }
 function saveWrongAnswers(data){
   _syncMarkDeleted('wrongDel', loadWrongAnswers(), data);
   try{ localStorage.setItem(WRONG_ANS_KEY, JSON.stringify(data)); }catch{}
@@ -5240,6 +5326,7 @@ function recordWrongAnswer(q, source){
   } else {
     wa[key] = { count:1, source: source||'', e: q.e||q.chapter||'', ch: _qCh(q), section: q.section||'', lastDate: new Date(now).toISOString(), since: now };
   }
+  const ref = _qRef(q); if(ref) wa[key].ref = ref;
   // 答錯（不論在哪個模式）→ 回到第 1 輪，明天再考
   wa[key].st = 0;
   wa[key].due = _srsAddDays(now, SRS_STEPS[0]);
@@ -5331,10 +5418,7 @@ function getWrongCount(q){
 // ════════════════════════════════════════════════
 //  BOOKMARKS
 // ════════════════════════════════════════════════
-function loadBookmarks(){
-  try{ return JSON.parse(localStorage.getItem(BOOKMARKS_KEY)) || {}; }
-  catch{ return {}; }
-}
+function loadBookmarks(){ return _lsItems(BOOKMARKS_KEY); }
 function saveBookmarks(data){
   _syncMarkDeleted('bmDel', loadBookmarks(), data);
   try{ localStorage.setItem(BOOKMARKS_KEY, JSON.stringify(data)); }catch{}
@@ -5348,7 +5432,7 @@ function toggleBookmark(q, source){
     delete bm[key];
     showToast('已取消收藏');
   } else {
-    bm[key] = { source: source||'', e: q.e||q.chapter||'', section: q.section||'', date: new Date().toISOString() };
+    bm[key] = { source: source||'', e: q.e||q.chapter||'', section: q.section||'', ref: _qRef(q), date: new Date().toISOString() };
     showToast('已加入收藏');
   }
   saveBookmarks(bm);
@@ -5369,11 +5453,12 @@ function saveResumeState(type, state){
   _syncTouch(SYNC_SLOW_MS);
 }
 function loadResumeState(type){
-  try{ return JSON.parse(localStorage.getItem(RESUME_PREFIX+type)); }catch{ return null; }
+  const st = _lsJSON(RESUME_PREFIX+type);
+  return _isObj(st) ? st : null;
 }
 function clearResumeState(type){
-  const had = localStorage.getItem(RESUME_PREFIX+type) !== null;
-  try{ localStorage.removeItem(RESUME_PREFIX+type); }catch{}
+  let had = false;
+  try{ had = localStorage.getItem(RESUME_PREFIX+type) !== null; localStorage.removeItem(RESUME_PREFIX+type); }catch{}
   if(had){ _syncStamp('resumeTs', type); _syncTouch(SYNC_SLOW_MS); }
 }
 
@@ -5527,17 +5612,11 @@ function _setReturnState(page, label, restoreFn) {
 
 function _makeRestoreFn(pageId) {
   // 根據頁面記住當前狀態
+  var y = window.scrollY;
+  var back = function(){ window.scrollTo(0, y); };
   if(pageId === 'pastexam') {
-    var savedCurrent = qCurrent;
-    var savedAnswers = JSON.parse(JSON.stringify(qAnswers));
-    var savedPending = qPending;
-    return function() {
-      qCurrent = savedCurrent;
-      qAnswers = savedAnswers;
-      qPending = savedPending;
-      if(typeof renderQuizQ === 'function') renderQuizQ();
-      window.scrollTo(0,0);
-    };
+    var snap = _qSnap();
+    return function() { _qLoad(snap); if(_qSingle) _showReturnBar(); back(); };
   }
   if(pageId === 'exam') {
     var savedExamCur = examCur;
@@ -5545,16 +5624,16 @@ function _makeRestoreFn(pageId) {
     return function() {
       examCur = savedExamCur;
       if(typeof _examPending !== 'undefined') _examPending = savedExamPending;
-      if(typeof renderExamQ === 'function') renderExamQ();
-      window.scrollTo(0,0);
+      if(_examRunning()) renderExamQ();
+      back();
     };
   }
-  if(pageId === 'keypoints') {
+  if(pageId === 'textbookq') {
     var savedTbIdx = tbIdx;
     return function() {
-      tbIdx = savedTbIdx;
-      if(typeof renderTbQ === 'function') renderTbQ();
-      window.scrollTo(0,0);
+      if(savedTbIdx < tbQuestions.length) tbIdx = savedTbIdx;
+      renderTbQ();
+      back();
     };
   }
   if(pageId === 'notes') {
@@ -5562,21 +5641,22 @@ function _makeRestoreFn(pageId) {
     var savedRqCur = typeof rqCurrent !== 'undefined' ? rqCurrent : 0;
     return function() {
       switchReaderTab('practice');
-      if(typeof rqCurrent !== 'undefined') rqCurrent = savedRqCur;
-      window.scrollTo(0,0);
+      if(savedRqCur < rqFiltered.length){ rqCurrent = savedRqCur; renderRq(); }
+      back();
     };
   }
-  return function(){ window.scrollTo(0,0); };
+  return back;
 }
 
 
 function _captureAndGo(fn) {
   var rawId = ((document.querySelector('.page.active')||{}).id || '');
   var pageId = rawId.replace(/^page-/, '');
-  _setReturnState(pageId, null, _makeRestoreFn(pageId));
+  var restore = _makeRestoreFn(pageId);
   // ── 功能跳轉埋點 ──
   window._logEvent && window._logEvent('feature_click', { from_page: pageId, action: 'view_reference' });
   fn();
+  _setReturnState(pageId, null, restore);
 }
 
 function _rcBtnClick(btn) {
@@ -5606,7 +5686,8 @@ function showToast(msg){
   const t = document.getElementById('toast');
   t.innerHTML = msg;
   t.classList.add('show');
-  setTimeout(() => t.classList.remove('show'), 2500);
+  clearTimeout(t._timer);
+  t._timer = setTimeout(() => t.classList.remove('show'), 2500);
 }
 
 // ════════════════════════════════════════════════
@@ -5619,7 +5700,6 @@ const PAGE_TITLES = {
   [PAGES.PASTEXAM]:       '歷屆題庫',
   [PAGES.EXAM]:       '模擬考試',
   [PAGES.PROGRESS]:   '學習進度',
-  [PAGES.CHEATSHEET]: '考前速覽',
   [PAGES.TEXTBOOKQ]:   '永續題庫',
   [PAGES.PODCAST]:   'Podcast 聆聽',
   [PAGES.CHARTS]:     '圖表總覽',
@@ -5629,32 +5709,14 @@ const PAGE_TITLES = {
   [PAGES.WRONGLIST]: '錯題本'
 };
 
-// ── Page title SVG icons ──
-const PAGE_ICONS = {
-  home:      `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 01-1 1H5a1 1 0 01-1-1V9.5z"/><polyline points="9 21 9 12 15 12 15 21"/></svg>`,
-  reader:    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>`,
-  notes:     `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>`,
-  quiz:      `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>`,
-  exam:      `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="4" rx="1"/><path d="M5 4h-1a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V6a2 2 0 00-2-2h-1"/><polyline points="9 12 11 14 15 10"/></svg>`,
-  progress:  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>`,
-  textbook:  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="9" y1="12" x2="13" y2="12"/></svg>`,
-  podcast:   `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="11" r="4"/><path d="M8 11a4 4 0 008 0"/><path d="M5 11a7 7 0 0014 0"/><line x1="12" y1="15" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg>`,
-  charts:    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/><line x1="2" y1="20" x2="22" y2="20"/></svg>`,
-  textbook: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>`,
-  bookmarks: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`,
-  search: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>`,
-  wronglist: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>`,
-};
 
 
 function goPage(id){
   // 離開考試頁面時暫停計時器
-  if(id !== PAGES.EXAM && examTimer) clearInterval(examTimer);
-  if(id !== 'pastexam') _clearReturnBar?.();
-  // 離開課文頁時清除返回條（如果有定義）
-  if(id !== 'textbook' && typeof _clearReturnState === 'function') {
-    // 保持返回按鈕：只有離開課文頁時才需要清除（由 returnToQuestion 負責）
-  }
+  if(id !== PAGES.EXAM && examTimer){ stopTimer(); _saveExamState(true); }
+  if(id !== 'pastexam'){ _clearReturnBar?.(); if(_qSingle) _qLoad(_qSingle); }
+  // 自己走回原本的題目頁，「回到題目」鈕就不用留著
+  if(_returnState && id === _returnState.page) _clearReturnState();
 
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
   document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
@@ -5672,7 +5734,7 @@ function goPage(id){
     const _iconEl = document.getElementById('page-title-icon');
     const _textEl = document.getElementById('page-title-text');
     if(_iconEl && _textEl){
-      _iconEl.innerHTML = PAGE_ICONS[id] || '';
+      _iconEl.innerHTML = document.querySelector(`.nav-item[data-page="${id}"] svg`)?.outerHTML || '';   // 跟側欄同一個圖示
       _textEl.textContent = PAGE_TITLES[id] || id;
     } else {
       _titleEl.textContent = PAGE_TITLES[id] || id;
@@ -5706,7 +5768,7 @@ function goPage(id){
       }); });
     }); });
   },
-    [PAGES.EXAM]:      renderExamHistory,
+    [PAGES.EXAM]:      initExamPage,
     [PAGES.PODCAST]:   initPodcast,
     [PAGES.CHARTS]:    _initChartsPage,
   };
@@ -5715,15 +5777,33 @@ function goPage(id){
   const sCtx = document.getElementById('sidebar-reading-ctx');
   if(sCtx) sCtx.style.display = (id === PAGES.NOTES ? 'block' : 'none');
   window.scrollTo(0, 0);
+  _navRemember(id);
 
   // ── 頁面切換埋點 ──
   const _pageNames = {
     home:'首頁', notes:'精華筆記', textbook:'永續課文',
     keypoints:'考點卡片', charts:'圖表總覽', podcast:'Podcast 聆聽',
-    textbookq:'永續題庫', pastexam:'歷屆題庫', exam:'模擬考試', progress:'學習進度', bookmarks:'收藏題目'
+    textbookq:'永續題庫', pastexam:'歷屆題庫', exam:'模擬考試', progress:'學習進度', bookmarks:'收藏題目', wronglist:'錯題本', search:'題目搜尋'
   };
   window._logEvent && window._logEvent('page_view', { page: id, page_name: _pageNames[id] || id });
 }
+
+/* 瀏覽器上一頁／下一頁在站內頁面間移動，重新整理留在同一頁 */
+let _navSilent = false;
+function _navRemember(id){
+  if(_navSilent) return;
+  try{ if((history.state?.esgPage || 'home') !== id) history.pushState({ esgPage: id }, ''); }catch(e){}
+}
+function _navGo(id){
+  if(!document.getElementById('page-' + id)) id = 'home';
+  _navSilent = true;
+  try{ goPage(id); } finally { _navSilent = false; }
+}
+window.addEventListener('popstate', e => {
+  ['_resume-modal', '_ask-modal'].forEach(x => document.getElementById(x)?.remove());
+  closeBnavDrawer();
+  _navGo(e.state?.esgPage || 'home');
+});
 
 document.querySelectorAll('.nav-item').forEach(el =>
   el.addEventListener('click', () => goPage(el.dataset.page)));
@@ -5815,17 +5895,39 @@ const _SEC_MAP = {
   '第五節 永續保險':                 {ci:3,si:4},
   '第六節 永續金融應注意的漂綠問題': {ci:3,si:5},
 };
+/* 歷屆題庫和 115 年題庫的第一章，節名跟筆記不一樣，對到同一節 */
+const _SEC_ALIAS = {
+  '第二節 永續發展目標':     '第一節 永續介紹與發展目標',
+  '第三節 國內永續發展政策': '第二節 國內永續發展政策',
+  '第四節 國際永續發展政策': '第三節 國際永續發展政策',
+  '第二節 我國永續相關規範': '第二節 國內永續發展政策',
+};
+function _secCanon(name){ return _SEC_ALIAS[name] || name; }
+/* 114 年題庫第四章每一題都標成「永續授信」，實際上涵蓋整章，不能拿來定位 */
+const _BAD_SEC = new WeakSet(TEXTBOOKQ_DATA.filter(q => q.e === '官方第四章'));
+/** 這一題屬於哪一節（用筆記的節名）；沒有標、標錯、或跟所屬章對不上就回空字串 */
+function _secOf(q){
+  if(!q || !q.section || _BAD_SEC.has(q) || (q._ref && _BAD_SEC.has(_qFromRef(q._ref, _qKey(q))))) return '';
+  const n = _secCanon(q.section), loc = _SEC_MAP[n];
+  return loc && 'ch' + (loc.ci + 1) === _qCh(q) ? n : '';
+}
+/** 各節統計：把不同名字的同一節加在一起 */
+function _secMerge(ss){
+  const out = {};
+  Object.entries(ss || {}).forEach(([k, v]) => {
+    if(!v || k === 'other') return;
+    const n = _secCanon(k), o = out[n] || (out[n] = { correct:0, total:0, ch: _SEC_MAP[n] ? 'ch' + (_SEC_MAP[n].ci + 1) : v.ch });
+    o.correct += +v.correct || 0; o.total += +v.total || 0;
+  });
+  return out;
+}
 const _CH_TO_CI = {'ch1':0,'ch2':1,'ch3':2,'ch4':3};
 
 function _getLocation(q){
   if(!q) return null;
-  if(q.section && _SEC_MAP[q.section]) return _SEC_MAP[q.section];
-  let chKey = null;
-  if(q.ch)           chKey = q.ch;
-  else if(q.e)       chKey = _E_TO_CH[q.e] || null;
-  else if(q.chapter) chKey = _E_TO_CH[q.chapter] || null;
-  if(!chKey) return null;
-  const ci = _CH_TO_CI[chKey];
+  const sec = _secOf(q);
+  if(sec) return _SEC_MAP[sec];
+  const ci = _CH_TO_CI[_qCh(q)];
   return (ci !== undefined) ? {ci, si:0} : null;
 }
 
@@ -5863,12 +5965,12 @@ function _relatedCourseBtn(q){
     var chLabel  = chLabels[loc.ci] || '';
     var secArr   = ((NOTES_DATA[loc.ci]||{}).sections||[]);
     var secTitle = secArr[loc.si] ? secArr[loc.si].title : '';
-    var secLabel = (loc.si > 0 || q.section) ? ' › ' + secTitle : '';
+    var secLabel = _secOf(q) ? ' › ' + secTitle : '';
     // 用 data 屬性儲存 JSON，避免引號嵌套問題
     var locB64 = btoa(unescape(encodeURIComponent(JSON.stringify(loc))));
     return '<button type="button" class="related-course-btn" data-loc="' + locB64 + '" onclick="_rcBtnClick(this)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> ' + chLabel + secLabel + ' 精華筆記復習</button>';
   }
-  return '<button type="button" class="related-course-btn" onclick="_captureAndGo(function(){openRelatedCourse(null);})"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> 精菪筆記復習</button>';
+  return '<button type="button" class="related-course-btn" onclick="_captureAndGo(function(){goPage(\'notes\');})"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> 精華筆記復習</button>';
 }
 
 
@@ -5931,6 +6033,7 @@ let _podBg      = true;     // 背景播放（切頁繼續播）
 let _podInited  = false;
 let _podMuted   = false;
 let _podVolume  = 1;
+let _podSpeed   = 1;
 let _podShuffleOrder = [];   // 隨機順序緩存
 
 function _podNormalizeUrl(url){
@@ -5941,7 +6044,7 @@ function _podNormalizeUrl(url){
   return url;
 }
 function _podLoadState(){
-  try{ return JSON.parse(localStorage.getItem(POD_KEY)||'{}'); }catch(e){ return {}; }
+  const s = _lsJSON(POD_KEY); return _isObj(s) ? s : {};
 }
 function _podSaveState(p){
   try{
@@ -5960,19 +6063,21 @@ function initPodcast(){
   _podAudio.addEventListener('loadedmetadata', _podOnMeta);
   _podAudio.addEventListener('ended', _podOnEnd);
   _podAudio.addEventListener('play',  ()=>_podSyncUI(true));
-  _podAudio.addEventListener('pause', ()=>_podSyncUI(false));
+  _podAudio.addEventListener('pause', ()=>{ _podSyncUI(false); _podSavePos(); });
+  _podAudio.addEventListener('seeked', _podSavePos);
+  _podAudio.addEventListener('error', ()=>{ _podSyncUI(false); if(document.getElementById('page-podcast').classList.contains('active')) showToast('音檔載不到，請確認網路後再試'); });
+  window.addEventListener('pagehide', _podSavePos);
   // 恢復設定
   const st = _podLoadState();
-  if(typeof st.mode === 'number') _podModeI = st.mode;
+  if(POD_MODES[st.mode]) _podModeI = st.mode;
   if(typeof st.bg   === 'boolean') _podBg   = st.bg;
-  if(typeof st.vol  === 'number') _podVolume = st.vol;
+  if(st.vol >= 0 && st.vol <= 1) _podVolume = st.vol;
   _podApplyMode();
   _podApplyBg();
   if(_podVolume !== 1){ _podAudio.volume=_podVolume; const el=document.getElementById('pod-vol'); if(el) el.value=_podVolume; }
   // 恢復上次集數
   if(st.idx >= 0 && st.idx < PODCAST_DATA.length){
-    _podLoadEp(st.idx, false);
-    if(st.time > 0) _podAudio.currentTime = st.time;
+    _podLoadEp(st.idx, false, st.time);
   }
 }
 
@@ -6008,7 +6113,12 @@ function podEpClick(idx){
   _podLoadEp(idx, true);
 }
 
-function _podLoadEp(idx, autoplay){
+/** 記住播到哪；音檔還沒載好時不寫，免得把上次的位置洗成 0 */
+function _podSavePos(){
+  if(_podAudio && _podCurIdx >= 0 && _podAudio.readyState > 0) _podSaveState({ idx: _podCurIdx, time: _podAudio.ended ? 0 : _podAudio.currentTime });
+}
+function _podLoadEp(idx, autoplay, startAt){
+  startAt = startAt > 0 ? +startAt : 0;
   const ep = PODCAST_DATA[idx];
   if(!ep) return;
   if(!_podAudio) _podAudio = document.getElementById('pod-audio');
@@ -6016,6 +6126,8 @@ function _podLoadEp(idx, autoplay){
   _podCurIdx = idx;
   _podAudio.src = _podNormalizeUrl(ep.url);
   _podAudio.load();
+  _podAudio.defaultPlaybackRate = _podAudio.playbackRate = _podSpeed;   // 換集後瀏覽器會回到 1 倍，補回來
+  if(startAt) _podAudio.currentTime = startAt;
   _podAudio.volume = _podVolume;
   _podAudio.muted  = _podMuted;
   // 更新頂部資訊
@@ -6027,9 +6139,9 @@ function _podLoadEp(idx, autoplay){
   _podSetEl('pod-top-title', ep.title);
   _podSetEl('pod-top-sub',   ep.desc||'');
   document.getElementById('pod-top')?.classList.add('has-ep');
-  if(autoplay) _podAudio.play().catch(()=>showToast('音訊無法播放，請確認連結有效'));
+  if(autoplay) _podPlay();
   renderPodList();
-  _podSaveState({idx, time:0});
+  _podSaveState({idx, time:startAt});
 }
 
 function _podSetEl(id, txt, asText=false){
@@ -6041,13 +6153,19 @@ function _podSetEl(id, txt, asText=false){
 
 // ── 播放控制 ──
 function podToggle(){
-  if(!_podAudio||_podCurIdx<0) return;
+  if(!_podAudio) return;
+  if(_podCurIdx<0){ _podLoadEp(0, true); return; }   // 還沒選集數就從第一集開始
   if(_podPlaying) _podAudio.pause();
-  else _podAudio.play().catch(()=>showToast('音訊無法播放，請確認連結有效'));
+  else _podPlay();
+}
+function _podPlay(){
+  if(_podAudio.error) _podAudio.load();
+  _podAudio.play().catch(e=>{ if(e.name !== 'AbortError') showToast('音檔載不到，請確認網路後再試'); });
 }
 function podSkip(sec){
-  if(!_podAudio) return;
-  _podAudio.currentTime = Math.max(0, Math.min(_podAudio.duration||0, _podAudio.currentTime+sec));
+  if(!_podAudio||_podCurIdx<0) return;
+  const end = isFinite(_podAudio.duration) ? _podAudio.duration : Infinity;
+  _podAudio.currentTime = Math.max(0, Math.min(end, _podAudio.currentTime+sec));
 }
 function podSeekBar(e){
   if(!_podAudio||!_podAudio.duration) return;
@@ -6077,7 +6195,8 @@ function _podNextEp(){
   if(mode === 'loop')   return (_podCurIdx+1) % n;
   if(mode === 'shuffle'){
     // 產生不重複隨機序列
-    if(!_podShuffleOrder.length || _podShuffleOrder[_podShuffleOrder.length-1]===_podCurIdx){
+    _podShuffleOrder = _podShuffleOrder.filter(i=>i!==_podCurIdx);
+    if(!_podShuffleOrder.length){
       _podShuffleOrder = [...Array(n).keys()].filter(i=>i!==_podCurIdx).sort(()=>Math.random()-.5);
     }
     return _podShuffleOrder.shift();
@@ -6092,7 +6211,8 @@ function podToggleSpeed(){
   document.getElementById('pod-spm')?.classList.toggle('open');
 }
 function podSetSpeed(speed){
-  if(_podAudio) _podAudio.playbackRate = speed;
+  _podSpeed = speed;
+  if(_podAudio) _podAudio.defaultPlaybackRate = _podAudio.playbackRate = speed;
   const btn = document.getElementById('pod-spd');
   if(btn) btn.textContent = speed+'x';
   document.querySelectorAll('.pod-speed-opt').forEach(el=>{
@@ -6109,8 +6229,8 @@ document.addEventListener('click', e=>{
 // ── 音量 ──
 function podSetVol(v){
   _podVolume = parseFloat(v);
-  if(_podAudio) _podAudio.volume = _podVolume;
   _podMuted = (_podVolume === 0);
+  if(_podAudio){ _podAudio.volume = _podVolume; _podAudio.muted = _podMuted; }   // 靜音後拉音量＝取消靜音
   const icon = document.getElementById('pod-vol-icon');
   if(icon) icon.innerHTML = _podVolume===0 ? `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>` : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 010 7.07"/><path d="M19.07 4.93a10 10 0 010 14.14"/></svg>`;
   _podSaveState({vol:_podVolume});
@@ -6160,8 +6280,7 @@ function _podOnTime(){
   const fill = document.getElementById('pod-fill');
   if(fill) fill.style.width = pct.toFixed(2)+'%';
   _podSetEl('pod-cur', _podFmt(_podAudio.currentTime));
-  if(Math.floor(_podAudio.currentTime)%5===0)
-    _podSaveState({idx:_podCurIdx, time:_podAudio.currentTime});
+  if(Math.floor(_podAudio.currentTime)%5===0) _podSavePos();
 }
 function _podOnMeta(){
   if(_podAudio) _podSetEl('pod-dur', _podFmt(_podAudio.duration));
@@ -6244,7 +6363,7 @@ function renderHome(){
       ? `<button type="button" class="hm-btn hm-btn-primary" onclick="_homeResume('${resume.type}')">${IC_PLAY}<span>接著做<span class="hm-l-full">${resume.name}・</span>第 ${resume.n} 題</span></button>`
       : sessions === 0
         ? `<button type="button" class="hm-btn hm-btn-primary" onclick="goPage('${PAGES.NOTES}')">${IC_BOOK}從精華筆記開始</button>`
-        : `<button type="button" class="hm-btn hm-btn-primary" onclick="goPage('${TYPE_PAGE[last.type] || PAGES.TEXTBOOKQ}')">${IC_PLAY}再練一回</button>`;
+        : `<button type="button" class="hm-btn hm-btn-primary" onclick="goPage('${TYPE_PAGE[last.type] || PAGES.TEXTBOOKQ}')${last.type === '隨堂' ? ";switchReaderTab('practice')" : ''}">${IC_PLAY}再練一回</button>`;
     const secondary = sessions === 0 && !resume
       ? `<button type="button" class="hm-btn hm-btn-ghost" onclick="goPage('${PAGES.TEXTBOOKQ}')">直接做題</button>`
       : `<button type="button" class="hm-btn hm-btn-ghost" onclick="goPage('${PAGES.EXAM}')">${IC_CLOCK}來一回模擬考</button>`;
@@ -6343,6 +6462,7 @@ let _readerInit = false;
 function initNotesPage(){
   if(_readerInit) return;
   _readerInit = true;
+  document.getElementById('rq-badge').textContent = PRACTICE_Q.length + '題';
   const tocHtml = NOTES_DATA.flatMap((ch, ci) => [
     `<div class="toc-ch">${_safeText(ch.title)}</div>`,
     ...ch.sections.map((sec, si) =>
@@ -6365,13 +6485,18 @@ function goToQuestion(examCode, qText) {
   }
 
   // 找到對應題目
-  const target = PASTEXAM_Q.find(q => q.e === examCode && q.s.startsWith(qText.substring(0, 20)));
+  // 同一次考試有好幾題開頭一樣（例如 TCFD 那幾題），挑跟連結文字重疊最長的
+  const _nz = t => String(t || '').replace(/[…\s]+/g, '');
+  const want = _nz(qText), _same = t => { let i = 0; while(i < want.length && t[i] === want[i]) i++; return i; };
+  const target = PASTEXAM_Q.filter(q => q.e === examCode && q.s.startsWith(qText.substring(0, 20)))
+    .map(q => ({ q, n: _same(_nz(q.s)) })).sort((a, b) => b.n - a.n)[0]?.q;
   if(!target) { showToast('找不到對應題目'); return; }
   // 切換到歷屆題庫
   goPage('pastexam');
   // 設定 qFiltered 為單題
+  _qSingle = _qSnap();
   qFiltered = [target];
-  qCurrent = 0; qAnswers = {}; qCorrect = 0; qWrong = 0;
+  qCurrent = 0; qAnswers = {}; qCorrect = 0; qWrong = 0; qPending = null; _qDone = false;
   document.getElementById('quiz-prog-wrap').style.display = 'block';
   updateQuizStat();
   renderQuizQ();
@@ -6432,15 +6557,23 @@ function _clearReturnBar() {
 // ── 章節 HTML 懶載入快取 ──
 const _notesCache = {};
 function _loadChapterHtml(ci) {
-  return new Promise((resolve) => {
-    if (_notesCache[ci]) { resolve(_notesCache[ci]); return; }
+  if (_notesCache[ci]) return Promise.resolve(_notesCache[ci]);
+  return (_loading['n' + ci] ??= _loadScript(`notes/ch${ci + 1}.js`).then(() => _notesCache[ci]).finally(() => { delete _loading['n' + ci]; }));
+}
+const _loading = {};
+function _loadScript(src) {
+  return new Promise((resolve, reject) => {
     const s = document.createElement('script');
-    s.src = `notes/ch${ci + 1}.js`;
-    s.onload = () => resolve(_notesCache[ci]);
-    s.onerror = () => { console.error('Failed to load ch' + (ci+1) + '.js'); resolve([]); };
+    s.src = src;
+    s.onload = resolve;
+    s.onerror = () => { s.remove(); reject(new Error(src)); };
     document.head.appendChild(s);
   });
 }
+function _loadFailHtml(retry) {
+  return `<div style="text-align:center;padding:48px 16px;color:var(--gray);">這一段載入失敗，請確認網路後再試。<br><button type="button" class="tb-btn-start" style="margin-top:14px;" onclick="${retry}">重新載入</button></div>`;
+}
+let _secReq = 0;
 
 async function showSection(ci, si){
   const sec = NOTES_DATA[ci].sections[si];
@@ -6449,8 +6582,11 @@ async function showSection(ci, si){
   const readerBody = document.getElementById('reader-body');
   readerBody.innerHTML = '<div style="text-align:center;padding:60px 0;color:#6a675f;">載入中…</div>';
 
-  const htmlArr = await _loadChapterHtml(ci);
-  const secHtml = htmlArr[si] || '';
+  const req = ++_secReq;
+  let secHtml = '';
+  try{ secHtml = (await _loadChapterHtml(ci))[si] || ''; }
+  catch(e){ secHtml = _loadFailHtml(`showSection(${ci},${si})`); }
+  if(req !== _secReq) return;   // 這段時間又點了別節，以最後點的為準
 
   // 建立線性索引（展平所有節）
   const linearMap = [];
@@ -6496,6 +6632,7 @@ function _initSectionCharts(){
   const gfCtx = document.getElementById('chart-gf');
   if(gfCtx && !gfCtx._chartInited){
     gfCtx._chartInited = true;
+    if(typeof Chart === 'undefined') _chartText(gfCtx);
     if(typeof Chart !== 'undefined'){
       new Chart(gfCtx, {
         type: 'bar',
@@ -6646,7 +6783,7 @@ function showRqResult(){
   const _rqChStats = {}, _rqSecStats = {};
   rqFiltered.forEach((q, i) => {
     const ch  = _E_TO_CH[q.chapter] || _E_TO_CH[q.e] || 'other';
-    const sec = q.section || 'other';
+    const sec = _secOf(q) || 'other';
     const hit = rqAnswers[i] === q.a;
     if(!_rqChStats[ch])  _rqChStats[ch]  = {correct:0, total:0};
     if(!_rqSecStats[sec]) _rqSecStats[sec] = {correct:0, total:0, ch};
@@ -6700,14 +6837,6 @@ function initKeypoints(){
   fHtml += '<span class="chip" data-ch="必考" onclick="filterBadge(this)" style="border-color:#a8721a;color:#5c3d04"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#a8721a" stroke="none" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> 必考</span>';
   document.getElementById('notes-filters').innerHTML = fHtml;
   renderNoteCards(FILTER_ALL);
-  // 初始化考點頁內嵌圖表
-  if(typeof Chart !== 'undefined'){
-    _initChartsPage('chart-gfa-concept');
-  } else {
-    const _waitChartCo = setInterval(() => {
-      if(typeof Chart !== 'undefined'){ clearInterval(_waitChartCo); _initChartsPage('chart-gfa-concept'); }
-    }, 100);
-  }
 }
 
 function _conceptCardHtml(c){
@@ -6718,19 +6847,15 @@ function _conceptCardHtml(c){
     return txt.slice(0,60) + (txt.length>60?'…':'');
   })();
   // 讀取瀏覽狀態
-  let _isViewed = false;
-  try{
-    const _viewed = JSON.parse(localStorage.getItem(KEYPOINTS_VIEWED_KEY) || '[]');
-    _isViewed = _viewed.includes(c.topic);
-  }catch{}
-  return `<div class="concept-card" onclick="toggleCard(this)">
+  const _isViewed = _loadViewed().includes(c.topic);
+  return `<div class="concept-card" onclick="cardClick(event,this)">
     <div class="cc-stripe"></div>
     <div class="cc-main">
       <div class="concept-card-head">
         <span class="ch-tag">${_safeText(c.chapter)}</span>
         ${c.badge ? `<span class="badge badge-${c.badge}">${_safeText(c.badge)}</span>` : ''}
         <h4>${_safeText(c.topic)}</h4>
-        <span class="cc-viewed-check" style="display:${_isViewed?'inline-flex':'none'};align-items:center;margin-left:4px;flex-shrink:0;color:#527a3b;" title="已瀏覽"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+        <span class="cc-viewed-check" style="display:${_isViewed?'inline-flex':'none'};align-items:center;margin-left:4px;flex-shrink:0;color:#456632;" title="已瀏覽"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
         <span class="expand-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;transition:transform .2s;"><polyline points="9 18 15 12 9 6"/></svg></span>
       </div>
       ${preview ? `<div class="cc-preview">${preview}</div>` : ''}
@@ -6744,6 +6869,7 @@ function filterBadge(el){
   el.classList.add('active');
   document.getElementById('notes-cards').innerHTML =
     KEYPOINTS_DATA.filter(c => c.badge === '必考').map(_conceptCardHtml).join('');
+  _initChartsPage('chart-gfa-concept');
 }
 
 function filterNotes(el){
@@ -6755,8 +6881,11 @@ function filterNotes(el){
 function renderNoteCards(ch){
   document.getElementById('notes-cards').innerHTML =
     _getConceptsPool(ch).map(_conceptCardHtml).join('');
+  _initChartsPage('chart-gfa-concept');   // 卡片重畫後，裡面的長條圖要重新產生
 }
 
+/** 展開後點內文不收起（可以選字、看表格），點標題列才收 */
+function cardClick(e, el){ if(el.classList.contains('expanded') && e.target.closest('.concept-card-body')) return; toggleCard(el); }
 function toggleCard(el){
   el.classList.toggle('expanded');
   // 記錄已瀏覽（以 topic 為 key）
@@ -6764,7 +6893,7 @@ function toggleCard(el){
     const topic = el.querySelector('h4')?.textContent?.trim();
     if(topic){
       try{
-        const viewed = JSON.parse(localStorage.getItem(KEYPOINTS_VIEWED_KEY) || '[]');
+        const viewed = _loadViewed();
         if(!viewed.includes(topic)){ viewed.push(topic); localStorage.setItem(KEYPOINTS_VIEWED_KEY, JSON.stringify(viewed)); _syncTouch(SYNC_SLOW_MS); }
         // 更新勾勾顯示
         const ckEl = el.querySelector('.cc-viewed-check');
@@ -6778,6 +6907,17 @@ function toggleCard(el){
 //  QUIZ
 // ════════════════════════════════════════════════
 let qFiltered=[], qCurrent=0, qAnswers={}, qCorrect=0, qWrong=0;
+let qMeta = { filter:'all', count:'20', order:'rand' };  // 這一回是用什麼條件開始的（中途改選單不影響續做）
+/* 從精華筆記點考題進來：只看那一題，原本做到一半的先收著，離開時還原 */
+let _qSingle = null;
+let _qDone = false;   // 這一回已經看過成績
+function _qSnap(){ return { _qDone, qFiltered, qCurrent, qAnswers, qCorrect, qWrong, qPending, qMeta, _qSingle }; }
+function _qLoad(o){
+  ({ _qDone, qFiltered, qCurrent, qAnswers, qCorrect, qWrong, qPending, qMeta, _qSingle } = o);
+  if(_qDone){ showQuizResult(); return; }
+  if(qFiltered.length){ document.getElementById('quiz-prog-wrap').style.display = 'block'; updateQuizStat(); renderQuizQ(); }
+  else resetQuiz();
+}
 
 function startQuiz(forceNew){
   const ef  = document.getElementById('quiz-exam-filter').value;
@@ -6790,12 +6930,13 @@ function startQuiz(forceNew){
     const rs = loadResumeState('pastexam');
     if(rs && rs.idx > 0 && rs.filter === ef){
       const fullPool = ef === FILTER_ALL ? PASTEXAM_Q : PASTEXAM_Q.filter(q => q.e === ef);
-      const keySet = new Set(rs.questions||[]);
-      const matched = fullPool.filter(q => keySet.has(_qKey(q)));
-      if(matched.length > 0 && rs.idx < matched.length){
-        _showResumePrompt('pastexam', rs.idx+1, matched.length, function(){
-          qFiltered = matched;
-          qCurrent = rs.idx; qAnswers = rs.answers||{}; qCorrect = rs.correct||0; qWrong = rs.wrong||0;
+      const R = _qRestore(rs, rs.answers, fullPool);
+      if(R.qs.length > 0 && Object.keys(R.ans).length > 0){
+        _showResumePrompt('pastexam', R.idx+1, R.qs.length, function(){
+          _qSingle = null; _qDone = false; qPending = null; qMeta = { filter: rs.filter, count: rs.count, order: rs.order };
+          qFiltered = R.qs; qCurrent = R.idx; qAnswers = R.ans;
+          qCorrect = Object.keys(qAnswers).filter(i => qFiltered[i].a === qAnswers[i]).length;
+          qWrong = Object.keys(qAnswers).length - qCorrect;
           document.getElementById('quiz-prog-wrap').style.display = 'block';
           updateQuizStat(); renderQuizQ();
         }, function(){ startQuiz(true); });
@@ -6815,14 +6956,15 @@ function startQuiz(forceNew){
   }
   if(ord === 'rand') pool = shuffle(pool);
   qFiltered = pool.slice(0, Math.min(cnt, pool.length));
-  qCurrent = 0; qAnswers = {}; qCorrect = 0; qWrong = 0;
+  _qSingle = null; qMeta = { filter: ef, count: String(cnt), order: ord };
+  qCurrent = 0; qAnswers = {}; qCorrect = 0; qWrong = 0; qPending = null; _qDone = false;
   document.getElementById('quiz-prog-wrap').style.display = 'block';
   updateQuizStat();
   renderQuizQ();
 }
 
 function resetQuiz(){
-  qFiltered=[]; qCurrent=0; qAnswers={}; qCorrect=0; qWrong=0;
+  qFiltered=[]; qCurrent=0; qAnswers={}; qCorrect=0; qWrong=0; qPending=null; _qSingle=null; _qDone=false;
   document.getElementById('quiz-prog-wrap').style.display = 'none';
   document.getElementById('quiz-area').innerHTML = '<p style="text-align:center;color:var(--gray);padding:40px;font-size:.9rem;">選擇設定後按「開始練習」</p>';
   document.getElementById('quiz-stat').textContent = '';
@@ -6867,7 +7009,7 @@ function quizConfirm(){
   else { qWrong++; recordWrongAnswer(q, 'pastexam'); }
   qPending = null;
   // save resume state
-  saveResumeState('pastexam', { idx: qCurrent, answers: qAnswers, correct: qCorrect, wrong: qWrong, filter: document.getElementById('quiz-exam-filter').value, count: document.getElementById('quiz-count').value, order: document.getElementById('quiz-order').value, questions: qFiltered.map(_qKey) });
+  if(!_qSingle) saveResumeState('pastexam', { idx: qCurrent, answers: qAnswers, correct: qCorrect, wrong: qWrong, filter: qMeta.filter, count: qMeta.count, order: qMeta.order, questions: qFiltered.map(_qKey), refs: qFiltered.map(_qRef) });
   updateQuizStat();
   renderQuizQ();
 }
@@ -6878,20 +7020,22 @@ function quizJump(){
   document.getElementById('quiz-jump-input').value = '';
   renderQuizQ(); window.scrollTo(0,0);
 }
-function quizNext(){ if(qAnswers[qCurrent]===undefined){showToast('請先選擇答案');return;} if(qCurrent<qFiltered.length-1){qCurrent++;renderQuizQ();} }
-function quizPrev(){ if(qCurrent>0){qCurrent--;renderQuizQ();} }
+function quizNext(){ if(qAnswers[qCurrent]===undefined){showToast('請先選擇答案');return;} if(qCurrent<qFiltered.length-1){qCurrent++;qPending=null;renderQuizQ();} }
+function quizPrev(){ if(qCurrent>0){qCurrent--;qPending=null;renderQuizQ();} }
 
 function showQuizResult(){
-  clearResumeState('pastexam');
+  const again = _qDone; _qDone = true;
+  if(!_qSingle && !again) clearResumeState('pastexam');
   const total = qFiltered.length;
   const done  = Object.keys(qAnswers).length;
   const pct   = total ? Math.round(qCorrect / total * 100) : 0;
+  if(!again){
   const p = loadProgress();
   // 各章節答題統計
   const _chStats = {}, _secStats = {};
   qFiltered.forEach((q,i) => {
     const ch  = _qCh(q);
-    const sec = q.section || 'other';
+    const sec = _secOf(q) || 'other';
     const hit = qAnswers[i] === q.a;
     if(!_chStats[ch])  _chStats[ch]  = {correct:0, total:0};
     if(!_secStats[sec]) _secStats[sec] = {correct:0, total:0, ch};
@@ -6913,6 +7057,7 @@ function showQuizResult(){
     p.secStats[sec].total   += s.total;
   });
   saveProgress(p);
+  }
   document.getElementById('quiz-area').innerHTML = _resultPanelHtml({
     pct, correct: qCorrect, wrong: qWrong, skipped: total-done,
     title: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 成績報告',
@@ -6925,7 +7070,7 @@ function showQuizResult(){
 function reviewWrongQ(){
   const wq = qFiltered.filter((_, i) => qAnswers[i]!==undefined && qAnswers[i]!==qFiltered[i].a);
   if(!wq.length){ showToast('沒有答錯的題目！<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M5.8 11.3L2 22l10.7-3.79"/><path d="M4 3h.01"/><path d="M22 8h.01"/><path d="M15 2h.01"/><path d="M22 20h.01"/><path d="m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12v0c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10"/><path d="m22 13-.82-.33c-.86-.34-1.82.2-1.98 1.11v0c-.19 1.07-1.1 1.86-2.2 1.86H17"/><path d="m11 2 1.27 2.89A2 2 0 0 0 14.12 6M5 6l-1 4"/></svg>'); return; }
-  qFiltered=wq; qCurrent=0; qAnswers={}; qCorrect=0; qWrong=0;
+  qFiltered=wq; qCurrent=0; qAnswers={}; qCorrect=0; qWrong=0; qPending=null; _qDone=false;
   document.getElementById('quiz-prog-wrap').style.display = 'block';
   updateQuizStat();
   renderQuizQ();
@@ -6934,7 +7079,7 @@ function reviewWrongQ(){
 // ════════════════════════════════════════════════
 //  EXAM
 // ════════════════════════════════════════════════
-let examQ=[], examCur=0, examAns={}, examTimer=null, examSecs=0;
+let examQ=[], examCur=0, examAns={}, examTimer=null, examSecs=0, _examSubmitted=true;
 
 /* ── 解析題目所屬章節 (相容 PASTEXAM_Q 和 RQ 兩種欄位格式) ── */
 function _qCh(q){
@@ -7014,7 +7159,7 @@ function renderWeakRankHtml(chStats){
   const rows = R.ranked.map((r, i) => {
     const pct = Math.round(r.acc * 100);
     const gainTxt = r.gain > 0.05 ? `；拉到 ${Math.round(WK_TARGET*100)}% 約可多拿 ${_wkFmt(r.gain)} 分` : '';
-    return `<div class="wk-row${i === 0 ? ' top' : ''}" data-ch="${r.ch}">
+    return `<div class="wk-row${i === 0 ? ' wk-first' : ''}" data-ch="${r.ch}">
       <span class="wk-rank">${i + 1}</span>
       <div>
         <div class="wk-name">${WK_CH_NAME[r.ch]}</div>
@@ -7045,14 +7190,11 @@ function startExam(forceNew){
   if(!forceNew){
     const rs = loadResumeState('exam');
     if(rs && rs.cur >= 0 && Object.keys(rs.ans||{}).length > 0){
-      const allPool = [...PASTEXAM_Q, ..._tbLookupPool(), ...PRACTICE_Q];
-      const keyMap = {};
-      allPool.forEach(q => { keyMap[_qKey(q)] = q; });
-      const matched = (rs.questions||[]).map(k => keyMap[k]).filter(Boolean);
-      if(matched.length > 0){
-        _showResumePrompt('exam', rs.cur+1, matched.length, function(){
-          examQ = matched; examCur = rs.cur; examAns = rs.ans||{};
-          examSecs = rs.secs||0; _examSubmitted = false;
+      const R = _qRestore(rs, rs.ans, [...PASTEXAM_Q, ..._tbData(), ...PRACTICE_Q, ..._tbLookupPool()]);
+      if(R.qs.length > 0 && Object.keys(R.ans).length > 0){
+        _showResumePrompt('exam', R.idx+1, R.qs.length, function(){
+          examQ = R.qs; examCur = R.idx; examAns = R.ans; _examMine = _examSig(rs);
+          examSecs = rs.secs > 0 ? rs.secs : 1; _examSubmitted = false;
           document.getElementById('exam-setup').style.display   = 'none';
           document.getElementById('exam-running').style.display = 'block';
           document.getElementById('exam-result').style.display  = 'none';
@@ -7083,19 +7225,13 @@ function startExam(forceNew){
     }
   });
 
-  /* ── 依官方比例計算各章出題數 ── */
+  /* ── 依官方比例計算各章出題數：先取整數，剩下的題數依小數點大小補給各章，總數一定等於 cnt ── */
   const chs = ['ch1','ch2','ch3','ch4'];
   const targets = {};
-  let assigned = 0;
-  chs.forEach((ch, i) => {
-    targets[ch] = (i < chs.length - 1)
-      ? Math.round(cnt * OFFICIAL_DIST[ch])
-      : cnt - assigned;
-    assigned += targets[ch];
-  });
-  /* 微調：確保總數等於 cnt */
-  const diff = cnt - chs.reduce((s,c) => s + targets[c], 0);
-  if(diff !== 0) targets['ch2'] += diff;
+  chs.forEach(ch => { targets[ch] = Math.floor(cnt * OFFICIAL_DIST[ch] + 1e-9); });
+  const _frac = ch => cnt * OFFICIAL_DIST[ch] - targets[ch];
+  [...chs].sort((a,b) => (_frac(b) - _frac(a)).toFixed(6) * 1 || OFFICIAL_DIST[b] - OFFICIAL_DIST[a])
+    .slice(0, cnt - chs.reduce((t,c) => t + targets[c], 0)).forEach(ch => { targets[ch]++; });
 
   /* ── 依章節分桶並隨機取樣 ── */
   const pool = {};
@@ -7122,17 +7258,58 @@ function startExam(forceNew){
   window._logEvent && window._logEvent('exam_start', { question_count: examQ.length });
 }
 
+let _examTick = 0;
+const EXAM_SLEEP_MS = 5 * 60 * 1000;   // 兩次計時隔超過 5 分鐘＝電腦睡眠或手機鎖定，這段不扣時間
+function _drawExamTimer(){
+  const el = document.getElementById('exam-timer');
+  if(!el) return;
+  const t = Math.max(0, Math.ceil(examSecs)), m = Math.floor(t / 60), s = t % 60;
+  el.textContent = m + ':' + (s < 10 ? '0' : '') + s;
+  el.className   = 'timer-display' + (t < 300 ? ' warn' : '') + (t < 60 ? ' critical' : '');
+}
+/* 用時鐘算經過幾秒，分頁在背景被瀏覽器放慢時也不會少算 */
 function startTimer(){
   if(examTimer) clearInterval(examTimer);
+  _examTick = Date.now();
+  _drawExamTimer();
   examTimer = setInterval(() => {
-    examSecs--;
-    const el = document.getElementById('exam-timer');
-    if(!el){ clearInterval(examTimer); return; }
-    const m = Math.floor(examSecs / 60), s = examSecs % 60;
-    el.textContent  = m + ':' + (s < 10 ? '0' : '') + s;
-    el.className    = 'timer-display' + (examSecs < 300 ? ' warn' : '') + (examSecs < 60 ? ' critical' : '');
-    if(examSecs <= 0){ clearInterval(examTimer); submitExam(); }
+    const now = Date.now(), gap = now - _examTick;
+    _examTick = now;
+    if(gap > 0 && gap < EXAM_SLEEP_MS) examSecs -= gap / 1000;
+    _drawExamTimer();
+    if(examSecs <= 0){ stopTimer(); submitExam(true); }
   }, 1000);
+}
+function stopTimer(){ clearInterval(examTimer); examTimer = null; }
+function _examRunning(){ return examQ.length > 0 && !_examSubmitted; }
+let _examMine = '';   // 這個分頁最後一次存的作答
+function _examSig(st){
+  if(!st || !_isObj(st.ans)) return '';
+  return JSON.stringify([Object.keys(st.ans).sort((a, b) => a - b).map(i => [i, st.ans[i]]), st.questions]);
+}
+function _saveExamState(passive){
+  if(!_examRunning() || !Object.keys(examAns).length) return;
+  const st = { cur: examCur, ans: examAns, secs: Math.ceil(examSecs), questions: examQ.map(_qKey), refs: examQ.map(_qRef), count: examQ.length };
+  if(passive === true){
+    if(!_examMine || _examSig(loadResumeState('exam')) !== _examMine) return;
+    try{ localStorage.setItem(RESUME_PREFIX+'exam', JSON.stringify(st)); }catch{}
+    const m = _syncMeta(); m.resumeTs.exam = (+m.resumeTs.exam || 0) + 1; _syncSaveMeta(m); _syncTouch(SYNC_SLOW_MS);
+    _examMine = _examSig(st); return;
+  }
+  saveResumeState('exam', st);
+  _examMine = _examSig(st);
+}
+window.addEventListener('pagehide', () => _saveExamState(true));
+function initExamPage(){
+  renderExamHistory();
+  _examInfo();
+  if(_examRunning() && !examTimer) startTimer();   // 離開考試頁時暫停，回來接著計時
+}
+/** 考試說明跟著題數變 */
+function _examInfo(){
+  const n = parseInt(document.getElementById('exam-count').value, 10) || 80;
+  const el = document.getElementById('exam-info-time');
+  if(el) el.innerHTML = `考試時間：<strong>${Math.round(n * EXAM_SECS_PER_Q / 6) / 10} 分鐘</strong> · 每題 ${100 / n} 分 · 滿分 100 分 · <strong>${PASS_PCT} 分</strong>合格`;
 }
 
 function renderExamQ(){
@@ -7164,7 +7341,7 @@ function renderExamQ(){
         }).join('')}
       </div>
     </div>
-    <div style="text-align:center;padding:8px 0 2px;font-size:.78rem;color:#c9ae80;">
+    <div style="text-align:center;padding:8px 0 2px;font-size:.78rem;color:#2b2f38;">
       解析將於交卷後顯示
     </div>`;
 }
@@ -7175,17 +7352,23 @@ function examSelect(idx){
   if(_examSubmitted) return;
   examAns[examCur] = idx;
   _examPending = null;
-  // save resume state
-  saveResumeState('exam', { cur: examCur, ans: examAns, secs: examSecs, questions: examQ.map(_qKey), count: examQ.length });
+  _saveExamState();
   renderExamQ();
 }
 function examConfirm(){ /* 保留空函數避免殘留 onclick 報錯 */ }
 function examNext(){ if(examCur<examQ.length-1){examCur++;renderExamQ();} }
 function examPrev(){ if(examCur>0){examCur--;renderExamQ();} }
 
-function submitExam(){
-  if(_examSubmitted) return; _examSubmitted=true;
-  clearInterval(examTimer);
+function submitExam(force){
+  if(_examSubmitted) return;
+  const left = examQ.length - Object.keys(examAns).length;
+  if(left > 0 && force !== true){
+    _askModal({ title: `還有 ${left} 題沒寫`, text: '交卷後就不能再改，沒寫的算答錯。', ok: '交卷', no: '繼續作答', onOk: () => submitExam(true) });
+    return;
+  }
+  document.getElementById('_ask-modal')?.remove();
+  _examSubmitted=true;
+  stopTimer();
   clearResumeState('exam');
   // record wrong answers from exam
   examQ.forEach((q,i) => { if(examAns[i] !== undefined && examAns[i] !== q.a) recordWrongAnswer(q, 'exam'); });
@@ -7201,7 +7384,7 @@ function submitExam(){
   const _eChStats = {}, _eSecStats = {};
   examQ.forEach((q,i) => {
     const ch  = _qCh(q);
-    const sec = q.section || 'other';
+    const sec = _secOf(q) || 'other';
     const hit = examAns[i] === q.a;
     if(!_eChStats[ch])   _eChStats[ch]   = {correct:0, total:0};
     if(!_eSecStats[sec]) _eSecStats[sec] = {correct:0, total:0, ch};
@@ -7234,7 +7417,7 @@ function submitExam(){
     const statusIcon = isCorrect ? '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#527a3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>' : (ua !== undefined ? '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#b03020" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>' : '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#e6d2ad" stroke="none" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="2" y="2" width="20" height="20" rx="2" fill="#e6d2ad" stroke="none"/></svg>');
     const statusColor = isCorrect ? 'var(--color-success)' : 'var(--color-danger)';
     return `<div style="border:1px solid ${isCorrect?'#cfdcb4':'var(--border)'};border-radius:4px;padding:12px 14px;margin-bottom:8px;font-size:.83rem;background:${isCorrect?'#eef2dc':'#fff'}">
-      <div style="font-weight:600;margin-bottom:6px;color:${statusColor};">${statusIcon} 第 ${i+1} 題　${_safeText(q.s.slice(0, 80))}…</div>
+      <div style="font-weight:600;margin-bottom:6px;color:${statusColor};">${statusIcon} 第 ${i+1} 題　${_safeText(q.s)}</div>
       ${ua !== undefined
         ? `<div style="color:${statusColor};">${isCorrect?'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#527a3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polyline points="20 6 9 17 4 12"/></svg>':'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#b03020" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>'} 你的答案：${L[ua]}. ${_safeText(q.o[ua])}</div>`
         : '<div style="color:var(--gray)">（未作答）</div>'}
@@ -7268,7 +7451,7 @@ function submitExam(){
 }
 
 function restartExam(){
-  clearInterval(examTimer);
+  stopTimer();
   document.getElementById('exam-result').style.display = 'none';
   document.getElementById('exam-setup').style.display  = 'block';
   renderExamHistory();
@@ -7328,10 +7511,10 @@ function renderProgress(){
     <svg viewBox="0 0 100 100" style="width:140px;height:140px;transform:rotate(-90deg)">
       <circle fill="none" stroke="var(--lgray)" stroke-width="12" cx="50" cy="50" r="${SVG_RADIUS}" stroke-dasharray="${SVG_CIRCUMFERENCE}"/>
       <circle fill="none" stroke="${pct>=PASS_PCT?'var(--gl)':'#b8402c'}" stroke-width="12" cx="50" cy="50" r="${SVG_RADIUS}"
-        stroke-dasharray="${SVG_CIRCUMFERENCE}" stroke-dashoffset="${offset.toFixed(1)}" stroke-linecap="round"/>
+        stroke-dasharray="${SVG_CIRCUMFERENCE}" stroke-dashoffset="${offset.toFixed(1)}" stroke-linecap="${pct ? 'round' : 'butt'}"/>
     </svg>
     <div class="donut-label" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;">
-      <span style="font-size:1.5rem;font-weight:900;color:${pct>=PASS_PCT?'var(--color-success)':'#b8402c'}">${pct}%</span>
+      <span style="font-size:1.5rem;font-weight:900;color:${!total?'var(--gray)':pct>=PASS_PCT?'var(--color-success)':'#b8402c'}">${total ? pct + '%' : '—'}</span>
       <span style="font-size:.72rem;color:var(--gray);margin-top:2px;">${correct}/${total} 題</span>
     </div>`;
   document.getElementById('overall-desc').textContent =
@@ -7403,7 +7586,7 @@ function renderProgress(){
   if(!window._histExpanded) window._histExpanded = {};
 
   const _renderHistoryDetail = (h) => {
-    const cs = h.chStats || {}, ss = h.secStats || {};
+    const cs = h.chStats || {}, ss = _secMerge(h.secStats);
     const hasDetail = Object.keys(cs).length > 0;
     if(!hasDetail) return '<p style="color:var(--gray);font-size:.78rem;padding:8px 0;">此筆無章節明細</p>';
 
@@ -7451,7 +7634,7 @@ function renderProgress(){
   _histListEl.innerHTML = p.history.length
     ? p.history.slice(0, _histLimit).map((h, i) => {
         const tc      = _TYPE_COLOR[h.type] || {bg:'#f8ecd4',color:'#6a675f'};
-        const _hKey   = `${h.date}_${h.type}_${h.total}`;
+        const _hKey   = String(h.id || i).replace(/\W/g, '');   // 每筆自己的編號，同一天同題數的不會一起打開
         const isOpen  = !!window._histExpanded[_hKey];
         const hasDetail = h.chStats && Object.keys(h.chStats).length > 0;
         return `
@@ -7540,6 +7723,8 @@ function renderProgress(){
     const typeLabel = _activeTrendType === 'all' ? '全部來源' : _activeTrendType === '永續題庫' ? '官方題庫' : _activeTrendType === '隨堂' ? '隨堂練習' : _activeTrendType;
 
     if(pts.length < 2){
+      trendEl.style.height = '140px';
+      if(trendNote) trendNote.textContent = '';
       trendEl.innerHTML = '<p style="color:var(--gray);text-align:center;padding:40px 0;font-size:.85rem;">至少需要 2 次練習才能顯示趨勢</p>';
     } else if(_activeTrendType === '模擬考試') {
       // ── 模擬考試：章節分拆多條折線 ──
@@ -7654,8 +7839,7 @@ function renderProgress(){
   // ══ ★ 考點卡片進度 ══
   const conProgEl = document.getElementById('prog-concepts');
   if(conProgEl){
-    let _viewed = [];
-    try{ _viewed = JSON.parse(localStorage.getItem(KEYPOINTS_VIEWED_KEY) || '[]'); }catch{}
+    const _viewed = _loadViewed();
     const total_c = KEYPOINTS_DATA.length;
     const viewed_c = KEYPOINTS_DATA.filter(c => _viewed.includes(c.topic)).length;
     const pct_c = Math.round(viewed_c / total_c * 100);
@@ -7717,8 +7901,7 @@ function renderProgress(){
     p.history.forEach(h => {
       if(typeFilter !== 'all' && h.type !== typeFilter) return;
       if(!h.secStats) return;
-      Object.entries(h.secStats).forEach(([sec, s]) => {
-        if(sec === 'other') return; // 排除無法識別的節次
+      Object.entries(_secMerge(h.secStats)).forEach(([sec, s]) => {
         if(!result[sec]) result[sec] = {correct:0, total:0, ch: s.ch};
         result[sec].correct += s.correct;
         result[sec].total   += s.total;
@@ -7788,7 +7971,7 @@ function renderProgress(){
           p.history.forEach(h => {
             if(typeFilter !== 'all' && h.type !== typeFilter) return;
             if(!h.secStats) return;
-            Object.entries(h.secStats).forEach(([sec, sv]) => {
+            Object.entries(_secMerge(h.secStats)).forEach(([sec, sv]) => {
               if((sv.ch || _SEC_TO_CH[sec]) !== ch) return;
               if(!result[sec]) result[sec] = {correct:0, total:0};
               result[sec].correct += sv.correct;
@@ -7861,8 +8044,7 @@ function renderProgress(){
       });
 
     // 考點卡片未看完（不論有無答題資料都要顯示）
-    let _viewedA = [];
-    try{ _viewedA = JSON.parse(localStorage.getItem(KEYPOINTS_VIEWED_KEY) || '[]'); }catch{}
+    const _viewedA = _loadViewed();
     const unviewedCnt = KEYPOINTS_DATA.length - KEYPOINTS_DATA.filter(c => _viewedA.includes(c.topic)).length;
 
     if(weakChs.length === 0 && weakSecs.length === 0){
@@ -7954,11 +8136,11 @@ function renderProgress(){
         padding:12px 10px;border-radius:4px;min-width:80px;text-align:center;
         background:${unlocked?'#eef2dc':'#f8ecd4'};
         border:2px solid ${unlocked?'#7d9a5e':'#e6d2ad'};
-        opacity:${unlocked?'1':'.45'};transition:all .2s;"
+        opacity:${unlocked?'1':'.75'};transition:all .2s;"
         title="${b.desc}">
         <span style="font-size:1.6rem;filter:${unlocked?'none':'grayscale(1)'};">${b.icon}</span>
         <span style="font-size:.72rem;font-weight:700;color:${unlocked?'#3c592b':'#6a675f'};">${b.name}</span>
-        <span style="font-size:.64rem;color:${unlocked?'#7d9a5e':'#c9ae80'};">${unlocked?'已解鎖':'???'}</span>
+        <span style="font-size:.64rem;color:${unlocked?'#557038':'#6a675f'};">${unlocked?'已解鎖':'???'}</span>
       </div>`;
     }).join('');
   }
@@ -8123,7 +8305,7 @@ function renderProgress(){
 }
 
 function clearProgress(){
-  if(confirm(_sync.user ? '確定要清除所有練習紀錄嗎？\n（已登入：所有裝置上的練習紀錄都會一起清除）' : '確定要清除所有練習紀錄嗎？')){
+  if(confirm('確定要清除所有練習紀錄嗎？\n成績、正確率、趨勢和徽章會歸零，不能復原。\n錯題本、收藏、考點卡片瀏覽進度會留著。' + (_sync.user ? '\n（已登入：所有裝置上的練習紀錄都會一起清除）' : ''))){
     // 記下清除時間：同步時，這個時間點以前的紀錄（包含其他裝置上的）都不會再回來
     try{ localStorage.setItem(STORE_KEY, JSON.stringify(SusSync.normalizeProgress({ v:2, history:[], dev:{}, resetAt: Date.now() }))); }catch(e){}
     _syncTouch(0);
@@ -8136,6 +8318,9 @@ function clearProgress(){
 //  TEXTBOOK QUIZ
 // ════════════════════════════════════════════════
 let tbQuestions=[], tbIdx=0, tbCorrect=0, tbAnswered=[];
+let tbMeta = { filter:'all', order:'seq', year:'' };
+/** 官方勘誤停用的題目：可以練，但不算進成績 */
+function _isDep(q){ return !!(q.d || q.deprecated); }
 
 function _getTbPool(){
   const filter = document.getElementById('tb-chapter-filter').value;
@@ -8168,16 +8353,13 @@ function startTextbook(forceNew){
   if(!forceNew){
     const rs = loadResumeState('textbookq');
     if(rs && rs.idx > 0 && rs.filter === filter && (rs.year || '114') === _tbYear()){
-      // find matching questions
-      const data = _tbData();
-      const pool = filter === FILTER_ALL ? [...data] : data.filter(q => q.e === filter);
-      const keySet = new Set(rs.questions||[]);
-      const matched = pool.filter(q => keySet.has(_qKey(q)));
-      if(matched.length > 0 && rs.idx < matched.length){
-        _showResumePrompt('textbookq', rs.idx+1, matched.length, function(){
-          tbQuestions = matched;
-          tbIdx = rs.idx; tbCorrect = rs.correct||0;
-          tbAnswered = rs.answered || new Array(matched.length).fill(null);
+      const R = _qRestore(rs, rs.answered, filter === FILTER_ALL ? _tbData() : _tbData().filter(q => q.e === filter));
+      if(R.qs.length > 0 && Object.keys(R.ans).length > 0){
+        _showResumePrompt('textbookq', R.idx+1, R.qs.length, function(){
+          tbPending = null; tbMeta = { filter: rs.filter, order: rs.order, year: _tbYear() };
+          tbQuestions = R.qs; tbIdx = R.idx;
+          tbAnswered = R.qs.map((_, i) => i in R.ans ? R.ans[i] : null);
+          tbCorrect = tbAnswered.filter((a, i) => a !== null && a === tbQuestions[i].a && !_isDep(tbQuestions[i])).length;
           document.getElementById('tb-quiz-area').style.display = 'block';
           document.getElementById('tb-result').style.display    = 'none';
           renderTbQ();
@@ -8197,18 +8379,41 @@ function startTextbook(forceNew){
     if(!pool.length){ showToast('沒有錯題記錄'); return; }
   }
   if(order === 'rand') pool = shuffle(pool);
-  tbQuestions = pool;
-  tbIdx=0; tbCorrect=0;
+  tbQuestions = pool; tbMeta = { filter, order, year: _tbYear() };
+  tbIdx=0; tbCorrect=0; tbPending=null;
   tbAnswered = new Array(pool.length).fill(null);
   document.getElementById('tb-quiz-area').style.display = 'block';
   document.getElementById('tb-result').style.display    = 'none';
   renderTbQ();
 }
 
+/** 頁內確認視窗 */
+function _askModal({ title, text, ok, no, onOk }){
+  document.getElementById('_ask-modal')?.remove();
+  const o = document.createElement('div');
+  o.id = '_ask-modal';
+  o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', title);
+  o.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:9999;display:flex;align-items:center;justify-content:center;';
+  o.innerHTML = `<div style="background:#fffaf0;border-radius:4px;padding:28px 32px;max-width:340px;width:90%;text-align:center;">
+    <div style="font-size:1.05rem;font-weight:700;color:#14233a;margin-bottom:6px;">${_safeText(title)}</div>
+    <div style="font-size:.88rem;color:#565c69;margin-bottom:18px;">${_safeText(text)}</div>
+    <div style="display:flex;gap:10px;justify-content:center;">
+      <button type="button" id="_ask-ok" style="padding:9px 20px;border-radius:4px;border:1.5px solid #e6d2ad;background:#f8ecd4;color:#4d5566;font-weight:600;cursor:pointer;font-size:.88rem;">${_safeText(ok)}</button>
+      <button type="button" id="_ask-no" style="padding:9px 20px;border-radius:4px;border:none;background:var(--green);color:#fff;font-weight:700;cursor:pointer;font-size:.88rem;">${_safeText(no)}</button>
+    </div></div>`;
+  document.body.appendChild(o);
+  o.querySelector('#_ask-ok').onclick = () => { o.remove(); onOk(); };
+  o.querySelector('#_ask-no').onclick = () => o.remove();
+  o.addEventListener('keydown', e => { if(e.key === 'Escape') o.remove(); });
+  o.querySelector('#_ask-no').focus();
+}
+
 function _showResumePrompt(type, current, total, onResume, onNew){
+  document.getElementById('_resume-modal')?.remove();
   // 從首頁「接著做」進來：使用者已經表明要繼續，不再跳確認視窗
   if(window._homeAutoResume === type){ window._homeAutoResume = null; onResume(); return; }
   const overlay = document.createElement('div');
+  overlay.id = '_resume-modal'; overlay.setAttribute('role', 'dialog'); overlay.setAttribute('aria-modal', 'true');
   overlay.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:9999;display:flex;align-items:center;justify-content:center;';
   overlay.innerHTML = `<div style="background:#fffaf0;border-radius:4px;padding:28px 32px;max-width:340px;width:90%;box-shadow:none;text-align:center;">
     <div style="font-size:2rem;margin-bottom:8px;">📋</div>
@@ -8222,6 +8427,8 @@ function _showResumePrompt(type, current, total, onResume, onNew){
   document.body.appendChild(overlay);
   overlay.querySelector('#_resume-cont').onclick = function(){ overlay.remove(); onResume(); };
   overlay.querySelector('#_resume-new').onclick = function(){ overlay.remove(); clearResumeState(type); onNew(); };
+  overlay.addEventListener('keydown', e => { if(e.key === 'Escape') overlay.remove(); });
+  overlay.querySelector('#_resume-cont').focus();
 }
 
 function renderTbQ(){
@@ -8233,7 +8440,7 @@ function renderTbQ(){
   document.getElementById('tb-score-text').textContent = `答對 ${tbCorrect} 題`;
   document.getElementById('tb-prog-bar').style.width   = pct + '%';
   const _depBanner = document.getElementById('tb-dep-banner');
-  if(_depBanner) _depBanner.style.display = (q.deprecated || q.d) ? 'flex' : 'none';
+  if(_depBanner) _depBanner.style.display = _isDep(q) ? 'flex' : 'none';
   // 題目使用 textContent 防 XSS
   document.getElementById('tb-stem').textContent = q.s;
   // bookmark & wrong count badges
@@ -8309,15 +8516,15 @@ function tbConfirm(){
   if(tbPending === null || tbAnswered[tbIdx] !== null) return;
   tbAnswered[tbIdx] = tbPending;
   const q = tbQuestions[tbIdx];
-  if(tbPending === q.a && !q.deprecated){
-    tbCorrect++;
+  if(tbPending === q.a){
+    if(!_isDep(q)) tbCorrect++;
     srsRecordCorrect(q);
-  } else if(tbPending !== q.a){
+  } else {
     recordWrongAnswer(q, 'textbookq');
   }
   tbPending = null;
   // save resume state
-  saveResumeState('textbookq', { idx: tbIdx, answered: tbAnswered, correct: tbCorrect, year: _tbYear(), filter: document.getElementById('tb-chapter-filter').value, order: document.getElementById('tb-order').value, questions: tbQuestions.map(_qKey) });
+  saveResumeState('textbookq', { idx: tbIdx, answered: tbAnswered, correct: tbCorrect, year: tbMeta.year || _tbYear(), filter: tbMeta.filter, order: tbMeta.order, questions: tbQuestions.map(_qKey), refs: tbQuestions.map(_qRef) });
   renderTbQ();
 }
 function tbClearPending(){
@@ -8333,17 +8540,17 @@ function tbJump(){
   renderTbQ();
   window.scrollTo(0,0);
 }
-function tbNext(){ if(tbIdx < tbQuestions.length-1){ tbIdx++; renderTbQ(); } else showTbResult(); }
-function tbPrev(){ if(tbIdx > 0){ tbIdx--; renderTbQ(); } }
+function tbNext(){ if(tbIdx < tbQuestions.length-1){ tbIdx++; tbPending=null; renderTbQ(); } else showTbResult(); }
+function tbPrev(){ if(tbIdx > 0){ tbIdx--; tbPending=null; renderTbQ(); } }
 
 function showTbResult(){
   clearResumeState('textbookq');
   document.getElementById('tb-quiz-area').style.display = 'none';
   document.getElementById('tb-result').style.display    = 'block';
-  const _activeQs = tbQuestions.filter(q => !q.deprecated);
+  const _activeQs = tbQuestions.filter(q => !_isDep(q));
   const total   = _activeQs.length;
   const pct     = total > 0 ? Math.round(tbCorrect / total * 100) : 0;
-  const skipped = tbAnswered.filter((a,i) => a === null && !tbQuestions[i].deprecated).length;
+  const skipped = tbAnswered.filter((a,i) => a === null && !_isDep(tbQuestions[i])).length;
   const wrong   = total - tbCorrect - skipped;
   document.getElementById('tb-final-score').textContent = pct + '%';
   document.getElementById('tb-final-title').innerHTML =
@@ -8354,14 +8561,14 @@ function showTbResult(){
   if(skipEl) skipEl.textContent = skipped;
   document.getElementById('tb-stat-total').textContent = total;
   const _depNote = document.getElementById('tb-dep-note');
-  if(_depNote){ const _d=tbQuestions.filter(q=>q.deprecated).length; _depNote.style.display=_d>0?'block':'none'; _depNote.textContent=`※ 共 ${_d} 題已停用（114年官方勘誤），已排除於統計之外。`; }
+  if(_depNote){ const _d=tbQuestions.filter(_isDep).length; _depNote.style.display=_d>0?'block':'none'; _depNote.textContent=`※ 共 ${_d} 題已停用（114年官方勘誤），已排除於統計之外。`; }
   const p = loadProgress();
   // 累計章節弱點統計
   const _tbChStats = {}, _tbSecStats = {};
   tbQuestions.forEach((q, i) => {
-    if(q.deprecated) return;
+    if(_isDep(q)) return;
     const ch  = _E_TO_CH[q.e] || _E_TO_CH[q.chapter] || 'other';
-    const sec = q.section || 'other';
+    const sec = _secOf(q) || 'other';
     const hit = tbAnswered[i] === q.a;
     if(!_tbChStats[ch])  _tbChStats[ch]  = {correct:0, total:0};
     if(!_tbSecStats[sec]) _tbSecStats[sec] = {correct:0, total:0, ch};
@@ -8391,24 +8598,19 @@ function renderBookmarksPage(){
   const bm = loadBookmarks();
   const wa = loadWrongAnswers();
   const sourceFilter = document.getElementById('bm-source-filter')?.value || 'all';
-  // build all question pools keyed by stem
-  const allQ = {};
-  _tbLookupPool().forEach(q => { allQ[_qKey(q)] = Object.assign({_src:'textbookq'}, q); });
-  PASTEXAM_Q.forEach(q => { allQ[_qKey(q)] = Object.assign({_src:'pastexam'}, q); });
-  PRACTICE_Q.forEach(q => { allQ[_qKey(q)] = Object.assign({_src:'practice'}, q); });
 
   let items = Object.keys(bm).map(key => {
-    const q = allQ[key];
+    const info = bm[key], q = _qLookup(key, info);
     if(!q) return null;
-    const info = bm[key];
     if(sourceFilter !== 'all' && info.source !== sourceFilter) return null;
-    return { q, info, wc: wa[key]?.count || 0 };
+    return { q, info, key, wc: wa[key]?.count || 0 };
   }).filter(Boolean);
+  window._bmItems = items;
 
   document.getElementById('bm-count-label').textContent = `共 ${items.length} 題`;
 
   if(!items.length){
-    document.getElementById('bm-list').innerHTML = '<p style="text-align:center;color:var(--gray);padding:40px;font-size:.9rem;">尚未收藏任何題目</p>';
+    document.getElementById('bm-list').innerHTML = '<p style="text-align:center;color:var(--gray);padding:40px;font-size:.9rem;">' + (sourceFilter === 'all' ? '尚未收藏任何題目' : '這個來源沒有收藏') + '</p>';
     return;
   }
 
@@ -8440,24 +8642,15 @@ function renderBookmarksPage(){
 
 // bookmarks page helpers
 window._bmItems = [];
+/** 連點兩下時第二下會落在補上來的下一題，略過 */
+function _isDblClick(){ return !!(window.event && window.event.detail > 1); }
 function _removeBm(idx){
+  const it = window._bmItems[idx];
+  if(!it || _isDblClick()) return;
   const bm = loadBookmarks();
-  const allQ = {};
-  _tbLookupPool().forEach(q => { allQ[_qKey(q)] = q; });
-  PASTEXAM_Q.forEach(q => { allQ[_qKey(q)] = q; });
-  PRACTICE_Q.forEach(q => { allQ[_qKey(q)] = q; });
-  const keys = Object.keys(bm);
-  const sourceFilter = document.getElementById('bm-source-filter')?.value || 'all';
-  let filteredKeys = keys.filter(k => {
-    if(!allQ[k]) return false;
-    if(sourceFilter !== 'all' && bm[k].source !== sourceFilter) return false;
-    return true;
-  });
-  if(filteredKeys[idx]){
-    delete bm[filteredKeys[idx]];
-    saveBookmarks(bm);
-    showToast('已取消收藏');
-  }
+  delete bm[it.key];
+  saveBookmarks(bm);
+  showToast('已取消收藏');
   renderBookmarksPage();
 }
 function _toggleBmDetail(idx){
@@ -8471,43 +8664,28 @@ function _toggleBmDetail(idx){
 
 /* 取得題目在原始題庫中的章節與題號（1-based），優先顯示 TEXTBOOKQ 章節題號 */
 function _getOriginalQLabel(q){
+  const m = _qLabels();
+  return m.byRef[_qRef(q)] || m.byKey[_qKey(q)] || '';
+}
+let _qLabelCache = null;
+function _qLabels(){
+  if(_qLabelCache) return _qLabelCache;
   const chNames = {'官方第一章':'第一章','官方第二章':'第二章','官方第三章':'第三章','官方第四章':'第四章'};
-  const key = _qKey(q);
-  // 1. 優先搜尋永續題庫（目前年度優先，再找其他年度；不靠 q.e，直接比對 key）
-  const cur = _tbYear();
-  const years = [cur, ...Object.keys(TEXTBOOKQ_BY_YEAR).filter(y => y !== cur)];
-  for(const y of years){
-    for(const ch of Object.keys(chNames)){
-      const chQ = TEXTBOOKQ_BY_YEAR[y].filter(t => t.e === ch);
-      const idx = chQ.findIndex(t => _qKey(t) === key);
-      if(idx >= 0) return y + '年 ' + chNames[ch] + ' 第 ' + (idx+1) + ' 題';
-    }
-  }
-  // 2. PASTEXAM_Q
-  if(typeof PASTEXAM_Q !== 'undefined'){
-    const pe = PASTEXAM_Q.find(t => _qKey(t) === key);
-    if(pe){
-      const sameExam = PASTEXAM_Q.filter(t => t.e === pe.e);
-      const num = sameExam.findIndex(t => _qKey(t) === key);
-      return (pe.e||'歷屆') + ' 第 ' + (num+1) + ' 題';
-    }
-  }
-  // 3. PRACTICE_Q
-  if(typeof PRACTICE_Q !== 'undefined'){
-    const prIdx = PRACTICE_Q.findIndex(t => _qKey(t) === key);
-    if(prIdx >= 0) return '隨堂練習 第 ' + (prIdx+1) + ' 題';
-  }
-  return '';
+  const byRef = {}, byKey = {};
+  const add = (q, label) => { byRef[_qRef(q)] = label; const k = _qKey(q); if(!(k in byKey)) byKey[k] = label; };
+  const count = {}, nth = g => (count[g] = (count[g] || 0) + 1);
+  Object.keys(TEXTBOOKQ_BY_YEAR).sort().reverse().forEach(y => TEXTBOOKQ_BY_YEAR[y].forEach(q => add(q, `${y}年 ${chNames[q.e] || ''} 第 ${nth(y + q.e)} 題`)));
+  PASTEXAM_Q.forEach(q => add(q, `${q.e || '歷屆'} 第 ${nth('p' + q.e)} 題`));
+  PRACTICE_Q.forEach((q, i) => add(q, `隨堂練習 第 ${i + 1} 題`));
+  return (_qLabelCache = { byRef, byKey });
 }
 
 const _WL_CH_OF_E = {'官方第一章':'ch1','官方第二章':'ch2','官方第三章':'ch3','官方第四章':'ch4'};
-/** 錯題本用的題庫查詢表（永續題庫優先） */
+/** 錯題本裡每一題的內容（題幹 → 題目） */
 function _wlAllQ(){
-  const allQ = {};
-  if(typeof PRACTICE_Q !== 'undefined') PRACTICE_Q.forEach(q => { allQ[_qKey(q)] = Object.assign({_src:'practice'}, q); });
-  if(typeof PASTEXAM_Q !== 'undefined') PASTEXAM_Q.forEach(q => { allQ[_qKey(q)] = Object.assign({_src:'pastexam'}, q); });
-  _tbLookupPool().forEach(q => { allQ[_qKey(q)] = Object.assign({_src:'textbookq'}, q); });
-  return allQ;
+  const out = {}, wa = loadWrongAnswers();
+  Object.keys(wa).forEach(k => { const q = _qLookup(k, wa[k]); if(q) out[k] = q; });
+  return out;
 }
 function _wlFmtDay(t){ const d = new Date(t); return (d.getMonth()+1) + '/' + d.getDate(); }
 function _wlDueText(info){
@@ -8541,9 +8719,12 @@ function _renderWlReview(wa, allQ){
   }).join('');
   const svgW = 7 * W + 6 * GAP;
   const nextDue = Object.values(live).map(i => _srsInfo(i).due).filter(t => t > Date.now()).sort((a,b) => a - b)[0];
-  const btn = sm.due > 0
-    ? `<button type="button" class="tb-btn-start" id="wl-review-start" onclick="startWlReview()"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;margin-right:4px;"><polygon points="5 3 19 12 5 21 5 3"/></svg>開始複習 ${sm.due} 題</button>`
-    : `<span style="font-size:.82rem;color:var(--gray);">今天沒有到期的錯題${nextDue ? '，下一批是 ' + _wlFmtDay(nextDue) : ''}</span>`;
+  // 選了章節時，按鈕寫的是這一章到期的題數
+  const chF = document.getElementById('wl-chapter-filter')?.value || 'all';
+  const dueN = chF === 'all' ? sm.due : Object.keys(live).filter(k => _srsIsDue(live[k]) && _qCh(allQ[k]) === _WL_CH_OF_E[chF]).length;
+  const btn = dueN > 0
+    ? `<button type="button" class="tb-btn-start" id="wl-review-start" onclick="startWlReview()"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;margin-right:4px;"><polygon points="5 3 19 12 5 21 5 3"/></svg>開始複習 ${dueN} 題</button>`
+    : `<span style="font-size:.82rem;color:var(--gray);">${sm.due ? '這一章' : ''}今天沒有到期的錯題${!sm.due && nextDue ? '，下一批是 ' + _wlFmtDay(nextDue) : ''}</span>`;
   el.innerHTML = `<div class="prog-card wl-review-card" style="margin-bottom:14px;">
     <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;">
       <div style="min-width:150px;">
@@ -8588,18 +8769,17 @@ function renderWrongListPage(){
   else if(sortMode === 'recent') items.sort((a,b) => (b.info.lastDate||'').localeCompare(a.info.lastDate||''));
   else if(sortMode === 'due') items.sort((a,b) => (_srsInfo(a.info).due - _srsInfo(b.info).due) || (b.info.count - a.info.count));
   else if(sortMode === 'chapter'){
-    const chOrder = {'官方第一章':1,'官方第二章':2,'官方第三章':3,'官方第四章':4};
-    items.sort((a,b) => {
-      const ca = chOrder[a.q.e] || 9, cb = chOrder[b.q.e] || 9;
-      if(ca !== cb) return ca - cb;
-      return (TEXTBOOKQ_DATA.indexOf(a.q) - TEXTBOOKQ_DATA.indexOf(b.q));
-    });
+    // 章 → 永續題庫（目前年度先）→ 歷屆 → 隨堂，各自照題號
+    const cy = 't' + _tbYear() + ':';
+    const rank = r => r.startsWith(cy) ? 0 : r[0] === 't' ? 1 : r[0] === 'p' ? 2 : 3;
+    const no = r => +(/(\d+)$/.exec(r) || [])[1] || 0;
+    items.sort((a,b) => _qCh(a.q).localeCompare(_qCh(b.q)) || rank(a.q._ref) - rank(b.q._ref) || no(a.q._ref) - no(b.q._ref));
   }
 
   document.getElementById('wl-count-label').textContent = '共 ' + items.length + ' 題';
 
   if(!items.length){
-    document.getElementById('wl-list').innerHTML = '<p style="text-align:center;color:var(--gray);padding:40px;font-size:.9rem;">' + (dueOnly ? '今天沒有要複習的錯題' : '目前沒有錯題紀錄') + '</p>';
+    document.getElementById('wl-list').innerHTML = '<p style="text-align:center;color:var(--gray);padding:40px;font-size:.9rem;">' + (dueOnly ? '今天沒有要複習的錯題' : chFilter !== 'all' ? '這一章沒有錯題' : '目前沒有錯題紀錄') + '</p>';
     return;
   }
 
@@ -8749,7 +8929,7 @@ function endWlReview(){
 
 function _removeWl(idx){
   const items = window._wlItems;
-  if(!items || !items[idx]) return;
+  if(!items || !items[idx] || _isDblClick()) return;
   const key = items[idx].key;
   const wa = loadWrongAnswers();
   delete wa[key];
@@ -8793,8 +8973,14 @@ function filterCharts(btn, ch){
   });
 }
 
+/** 圖表程式載不到時，用文字列出同一組數字，不留空白 */
+function _chartText(cv){
+  if(!cv || cv._txt) return;
+  cv._txt = true; cv.style.display = 'none';
+  cv.insertAdjacentHTML('afterend', '<div style="font-size:.85rem;line-height:1.9;color:#4d5566;"><b>綠色金融行動方案推動面向數</b><br>1.0 環境面向：3<br>2.0 ESG 面向：4<br>3.0 淨零轉型：5<br>4.0 轉型金融：6</div>');
+}
 function _initChartsPage(canvasId){
-  if(typeof Chart === 'undefined') return;
+  if(typeof Chart === 'undefined'){ _chartText(document.getElementById(typeof canvasId === 'string' ? canvasId : 'chart-gfa')); return; }
   const targetId = canvasId || 'chart-gfa';
   const ctx = document.getElementById(targetId);
   if(!ctx || ctx._chartsInited) return;
@@ -8831,12 +9017,7 @@ function toggleBnavDrawer(){
 function closeBnavDrawer(){
   document.getElementById('bnav-more-drawer')?.classList.remove('open');
   document.getElementById('bnav-overlay')?.classList.remove('show');
-  // 若當前頁不是抽屜頁，移除更多按鈕高亮
-  const drawerPages = ['progress','textbookq','charts','bookmarks','search'];
-  const activePage = document.querySelector('.bnav-item.active')?.dataset.page;
-  if(!drawerPages.includes(activePage)){
-    document.querySelector('.bnav-more-btn')?.classList.remove('drawer-open','active');
-  }
+  document.querySelector('.bnav-more-btn')?.classList.remove('drawer-open');
 }
 // ════════════════════════════════════════════════
 //  SEARCH – 題目關鍵字搜尋
@@ -8853,8 +9034,8 @@ function _getAllQuestionBanks(){
     PASTEXAM_Q.forEach(q => { if(!q.d) banks.push({q, source:'歷屆題庫', sourceKey:'pastexam'}); });
   }
   // 隨堂練習
-  if(typeof READER_Q !== 'undefined'){
-    READER_Q.forEach(q => { if(!q.d) banks.push({q, source:'隨堂練習', sourceKey:'practice'}); });
+  if(typeof PRACTICE_Q !== 'undefined'){
+    PRACTICE_Q.forEach(q => { if(!q.d) banks.push({q, source:'隨堂練習', sourceKey:'practice'}); });
   }
   return banks;
 }
@@ -8872,6 +9053,7 @@ function doSearch(){
   });
   const el = document.getElementById('search-results');
   document.getElementById('search-quiz-area').style.display = 'none';
+  el.style.display = 'block';
   if(!matched.length){
     el.innerHTML = `<p style="text-align:center;color:var(--gray);padding:40px;font-size:.9rem;">找不到包含「${_safeText(kw)}」的題目</p>`;
     return;
@@ -8884,7 +9066,7 @@ function doSearch(){
   });
   const escKw = kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const hlRe = new RegExp(`(${escKw})`, 'gi');
-  const hl = s => _safeText(s).replace(hlRe, '<span class="search-highlight">$1</span>');
+  const hl = s => String(s ?? '').split(hlRe).map((t, i) => i % 2 ? `<span class="search-highlight">${_safeText(t)}</span>` : _safeText(t)).join('');   // 先切字再標色，& < > 不會被切壞
   let html = `<p style="font-size:.85rem;color:var(--gray);margin:12px 0;">共找到 <strong style="color:var(--green)">${matched.length}</strong> 題包含「${_safeText(kw)}」</p>`;
   const labels = ['(1)','(2)','(3)','(4)'];
   for(const [src, items] of Object.entries(groups)){
@@ -8901,7 +9083,7 @@ function doSearch(){
       html += `<div class="search-item">
         <span class="s-stem">${hl(q.s)}</span>
         <span class="s-ans">答：${labels[q.a]} ${hl(q.o[q.a])}</span>
-        <span class="s-src">${q.e||q.section||''}</span>
+        <span class="s-src">${_safeText(q.e||[q.chapter,q.section].filter(Boolean).join('・'))}</span>
       </div>`;
     });
     if(items.length > 50) html += `<div class="search-item" style="color:var(--gray);text-align:center;">...還有 ${items.length-50} 題</div>`;
@@ -8923,13 +9105,19 @@ function startSearchQuiz(sourceName){
     <div class="prog-bar-outer"><div class="prog-bar-inner" id="sr-prog" style="width:0%"></div></div>
     <div class="prog-txt"><span id="sr-prog-txt">0 / ${pool.length} 題</span><span id="sr-score-txt"></span>
       <span class="jump-control"><input type="number" id="sr-jump-input" min="1" placeholder="題號" class="jump-input" onkeydown="if(event.key==='Enter')srJump()"><button onclick="srJump()" class="jump-btn">跳至</button></span>
+      <button type="button" class="jump-btn" onclick="_srBack()">返回搜尋結果</button>
     </div>
   </div>
   <div id="sr-area"></div>`;
   window._srPool = pool;
   renderSrQ();
+  window.scrollTo(0,0);
 }
 
+function _srBack(){
+  document.getElementById('search-quiz-area').style.display = 'none';
+  document.getElementById('search-results').style.display = 'block';
+}
 function renderSrQ(){
   const pool = window._srPool;
   if(!pool || !pool.length) return;
@@ -8991,67 +9179,50 @@ function showSrResult(){
   document.getElementById('search-quiz-area').innerHTML=`<div style="text-align:center;padding:30px;">
     <div style="font-size:2.5rem;font-weight:900;color:var(--green);">${pct}%</div>
     <div style="font-size:.9rem;color:var(--gray);margin:8px 0;">答對 ${_srCorrect} / ${total} 題</div>
-    <button onclick="document.getElementById('search-quiz-area').style.display='none';document.getElementById('search-results').style.display='block';" style="margin-top:12px;padding:10px 28px;border-radius:4px;border:none;background:var(--blue);color:#fff;font-weight:700;cursor:pointer;font-size:.9rem;">返回搜尋結果</button>
+    <button onclick="_srBack()" style="margin-top:12px;padding:10px 28px;border-radius:4px;border:none;background:var(--blue);color:#fff;font-weight:700;cursor:pointer;font-size:.9rem;">返回搜尋結果</button>
   </div>`;
 }
 
+// 登入服務載不到時（沒網路、被擋）按鈕也要有反應；載到後會換成真的
+window.fbSignIn  = window.fbSignIn  || function(){ showToast('連不到登入服務，請確認網路後再試'); };
+window.fbSignOut = window.fbSignOut || function(){ showToast('連不到登入服務，請確認網路後再試'); };
+
 renderHome();
-// renderPodList() は goPage 時才呼叫，不需要預先執行
 
 
 // -- textbook functions --
-var SECTION_ANCHOR = {
-  '第一節 永續介紹與發展目標': 'ch1-s1',
-  '第二節 永續發展目標': 'ch1-s2',
-  '第三節 國內永續發展政策': 'ch1-s3',
-  '第四節 國際永續發展政策': 'ch1-s4'
-};
+/* 課文第一章分四節，筆記分三節，其餘各章的節一樣 */
+var SECTION_ANCHOR = [['ch1-s1','ch1-s3','ch1-s4'], ['ch2-s1','ch2-s2','ch2-s3'], ['ch3-s1','ch3-s2','ch3-s3','ch3-s4'], ['ch4-s1','ch4-s2','ch4-s3','ch4-s4','ch4-s5','ch4-s6']];
+var CHAPTER_ANCHOR = ['ch1-s1','ch2-s1','ch3-s1','ch4-intro'];
 
-let _txLoaded = [false, false, false, false];
+const _txLoaded = [null, null, null, null];   // 每章一個 Promise，重複呼叫會等同一次載入
 // ── TX_NOTES_DATA 懶載入管理 ──────────────────────────────────
 const _textbookCache = {};
 function _loadTxChapter(ci) {
-  return new Promise((resolve) => {
-    if (_textbookCache[ci] !== undefined) { resolve(_textbookCache[ci]); return; }
-    const s = document.createElement('script');
-    s.src = `textbook/ch${ci + 1}.js`;
-    s.onload = () => resolve(_textbookCache[ci]);
-    s.onerror = () => { console.error('Failed to load textbook/ch' + (ci+1) + '.js'); resolve(''); };
-    document.head.appendChild(s);
+  if (_textbookCache[ci] !== undefined) return Promise.resolve(_textbookCache[ci]);
+  return _loadScript(`textbook/ch${ci + 1}.js`).then(() => _textbookCache[ci]);
+}
+
+// ── 課文段落開頭的標籤（主題、內容、風險類別…）加上標籤樣式，內容一律保留 ──
+function _cleanTxLabels(container) {
+  container.querySelectorAll('p.tx-p').forEach(p => {
+    const fc = p.firstElementChild;
+    if (!fc || fc.tagName !== 'STRONG' || p.firstChild !== fc) return;
+    const rest = p.textContent.slice(fc.textContent.length);
+    if (!/^[\uff1a:\s]/.test(rest) && !/[\uff1a:]\s*$/.test(fc.textContent)) return;
+    fc.classList.add('tx-p-label');
+    if (rest.trim().length < 35) p.classList.add('tx-p-short');
   });
 }
 
-// ── 清理課文段落標籤（主題/內容、風險類別/說明 等多餘標籤）──
-function _cleanTxLabels(container) {
-  const paras = Array.from(container.querySelectorAll('p.tx-p'));
-  for (let i = 0; i < paras.length; i++) {
-    const p = paras[i];
-    if (!p.parentNode) continue;
-    const fc = p.firstElementChild;
-    // 只處理第一個子元素是 <strong> 的段落
-    if (!fc || fc.tagName !== 'STRONG') continue;
-    // 計算 strong 標籤後冒號之後的實際內文長度
-    const fullText = p.textContent;
-    const afterColon = fullText.slice(fc.textContent.length).replace(/^[\uff1a:\s]+/, '');
-    if (afterColon.length < 35) {
-      // 獨立標籤段落（內文極短）→ 移除，並剝除下一段的標籤前綴
-      const nextP = paras[i + 1];
-      p.remove();
-      if (nextP && nextP.parentNode) {
-        nextP.innerHTML = nextP.innerHTML.replace(/^<strong[^>]*>[^<]*<\/strong>[\uff1a:]\s*/i, '');
-      }
-    } else {
-      // 有實質內文 → 將 strong 標籤加上 pill 樣式
-      fc.classList.add('tx-p-label');
-    }
-  }
-}
-
-async function _txEnsureChapter(ci) {
-  if(_txLoaded[ci]) return;
-  _txLoaded[ci] = true;
+function _txEnsureChapter(ci) { return (_txLoaded[ci] ??= _txLoadChapter(ci)); }
+function _txRetry(ci) { _txLoaded[ci] = null; _txEnsureChapter(ci); }
+async function _txLoadChapter(ci) {
   const container = document.getElementById('tx-lazy-content');
   if(!container) return;
+  // 四章的位置先排好，哪一章先載完都不會跑到前面
+  if(!container.childElementCount) for(let i = 0; i < 4; i++){ const d = document.createElement('div'); d.id = 'tx-ch-' + (i+1); container.appendChild(d); }
+  const div = document.getElementById('tx-ch-' + (ci+1));
 
   // 1. Show skeleton placeholder immediately
   const skId = 'tx-sk-' + ci;
@@ -9066,22 +9237,23 @@ async function _txEnsureChapter(ci) {
     + '<div class="tx-sk-h2"></div>'
     + '<div class="tx-sk-line" style="width:90%"></div><div class="tx-sk-line" style="width:80%"></div>'
     + '<div class="tx-sk-line" style="width:70%"></div>';
-  container.appendChild(sk);
+  div.replaceChildren(sk);
 
   // 2. Load the script (network fetch)
-  const html = await _loadTxChapter(ci);
+  let html;
+  try{ html = await _loadTxChapter(ci); }
+  catch(e){ div.innerHTML = _loadFailHtml(`_txRetry(${ci})`); return; }
 
   // 3. Yield to browser so skeleton paints, then do heavy DOM work
   await new Promise(r => setTimeout(r, 0));
-  const div = document.createElement('div');
-  div.id = 'tx-ch-' + (ci+1);
-  div.innerHTML = html || '';
-  _cleanTxLabels(div);
+  const box = document.createElement('div');
+  box.innerHTML = html || '';
+  _cleanTxLabels(box);
+  // 節裡的小標題補上錨點（ch4-s2-3＝第四章第二節第三個小標），目錄才捲得到
+  box.querySelectorAll('h2[id]').forEach(h => { let k = 0; for(let n = h.nextElementSibling; n && n.tagName !== 'H2'; n = n.nextElementSibling) (n.matches('h3') ? [n] : [...n.querySelectorAll('h3')]).forEach(x => { k++; if(!x.id) x.id = h.id + '-' + k; }); });
 
   // 4. Replace skeleton with real content
-  const oldSk = document.getElementById(skId);
-  if(oldSk) oldSk.remove();
-  container.appendChild(div);
+  div.replaceChildren(...box.childNodes);
   setTimeout(_initSectionCharts, 50);
 }
 
@@ -9091,35 +9263,34 @@ async function _txLoadAll() {
 
 // 覆寫 txScrollTo 確保目標章節已載入
 const _origTxScrollTo = null;
-function txScrollTo(anchor) {
-  // 載入對應章節（前面章節全部先載入以確保錨點佔位）
-  const ci = anchor.startsWith('ch1') ? 0
-           : anchor.startsWith('ch2') ? 1
-           : anchor.startsWith('ch3') ? 2
-           : anchor.startsWith('ch4') ? 3 : -1;
-  if(ci >= 0) {
-    for(let i=0; i<=ci; i++) _txEnsureChapter(i);
-  }
-  // 雙層 rAF：確保 browser layout 完成後再計算位置
-  requestAnimationFrame(function(){
-    requestAnimationFrame(function(){
-    const el   = document.getElementById(anchor);
-    const body = document.getElementById('tx-body');
-    if(el && body) {
-      const off = el.getBoundingClientRect().top - body.getBoundingClientRect().top + body.scrollTop;
-      body.scrollTo({top: Math.max(0, off - 16), behavior: 'smooth'});
-    } else if(el) {
-      el.scrollIntoView({behavior:'smooth', block:'start'});
-    }
-    // TOC active 狀態
-    document.querySelectorAll('.tx-toc-item,.tx-toc-sub').forEach(n => n.classList.remove('tx-active'));
-    const activeLink = document.querySelector(`.tx-toc-item[onclick*="${anchor}"],.tx-toc-sub[onclick*="${anchor}"]`);
-    if(activeLink) activeLink.classList.add('tx-active');
-    // 手機版：點擊後收起 TOC
-    if(window.innerWidth <= 768) document.getElementById('tx-toc')?.classList.remove('toc-open');
-    });
-  });
+let _txGo = 0;
+async function txScrollTo(anchor) {
+  // 載入對應章節（前面章節全部先載入以確保錨點佔位），載好才捲
+  const go = ++_txGo;
+  const ci = +(/^ch([1-4])/.exec(anchor)?.[1] || 1) - 1;
+  if(window.innerWidth <= 768) document.getElementById('tx-toc')?.classList.remove('toc-open');   // 手機版：點擊後收起 TOC
+  _txMark(anchor);
+  await Promise.all([0,1,2,3].slice(0, ci + 1).map(_txEnsureChapter));
+  const body = document.getElementById('tx-body');
+  const off = () => { const el = document.getElementById(anchor); return el ? el.getBoundingClientRect().top - body.getBoundingClientRect().top - 16 : 0; };
+  _txJump = Date.now();
+  const d = off();
+  // 近的滑過去，遠的直接到，不用等它捲完整本
+  body.scrollTo({ top: Math.max(0, body.scrollTop + d), behavior: Math.abs(d) < body.clientHeight * 1.5 ? 'smooth' : 'instant' });
+  // 圖表、字型晚到會把版面往下推，補一次
+  setTimeout(() => { if(go === _txGo && Date.now() - _txUser > 700 && Math.abs(off()) > 24) body.scrollTo({ top: Math.max(0, body.scrollTop + off()), behavior: 'instant' }); }, 700);
 }
+let _txJump = 0, _txUser = 0;
+/** 目錄標示 */
+function _txMark(anchor){
+  const links = [...document.querySelectorAll('.tx-toc-item,.tx-toc-sub')];
+  const cur = links.find(n => n.getAttribute('onclick') === `txScrollTo('${anchor}')`);
+  if(!cur || cur.classList.contains('tx-active')) return;
+  links.forEach(n => n.classList.toggle('tx-active', n === cur));
+  const box = cur.closest('.tx-toc');
+  if(window.innerWidth > 768 && box){ const sc = box.scrollHeight > box.clientHeight + 2 ? box : cur.closest('.tx-toc-scroll'); const r = cur.getBoundingClientRect(), b = sc.getBoundingClientRect(); if(r.top < b.top + 20 || r.bottom > b.bottom - 20) sc.scrollTop += r.top - b.top - sc.clientHeight / 2; }
+}
+['wheel','touchstart','keydown','mousedown'].forEach(t => document.getElementById('tx-body')?.addEventListener(t, () => { _txUser = Date.now(); }, { passive: true }));
 
 function toggleTxToc(){
   if(window.innerWidth > 768) return;
@@ -9127,13 +9298,14 @@ function toggleTxToc(){
 }
 function goTextbook(anchor){
   goPage('textbook');
-  if(anchor) setTimeout(function(){txScrollTo(anchor);}, 120);
+  if(anchor) txScrollTo(anchor);
 }
 function _textbookBtn(q){
-  if(!q||!q.section)return '';
-  var anc=(SECTION_ANCHOR[q.section])||'ch1-s1';
+  var loc=_getLocation(q);
+  if(!loc) return '';
+  var anc = q.section==='第二節 永續發展目標' && loc.ci===0 ? 'ch1-s2' : _secOf(q) ? SECTION_ANCHOR[loc.ci][loc.si] : CHAPTER_ANCHOR[loc.ci];
   return '<button type="button" class="related-course-btn" '
-    + 'style="background:#eef2dc;color:#527a3b;border-color:#cfdcb4;margin-top:4px;" '
+    + 'style="background:#eef2dc;color:#456632;border-color:#cfdcb4;margin-top:4px;" '
     + 'onclick="_captureAndGo(function(){goTextbook(\'' + anc + '\')})"'
     + '><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> 查看永續課文</button>';
 }
@@ -9158,7 +9330,8 @@ document.getElementById('tx-body') && document.getElementById('tx-body').addEven
   var prog = document.getElementById('tx-prog');
   var lbl  = document.getElementById('tx-prog-pct');
   if(!prog) return;
-  var pct = Math.min(100, el.scrollTop / (el.scrollHeight - el.clientHeight) * 100);
+  var room = el.scrollHeight - el.clientHeight;
+  var pct = room > 0 ? Math.min(100, el.scrollTop / room * 100) : 0;
   prog.style.width = pct.toFixed(1) + '%';
   if(lbl) lbl.textContent = Math.round(pct) + '%';
 
@@ -9171,6 +9344,14 @@ document.getElementById('tx-body') && document.getElementById('tx-body').addEven
   document.querySelectorAll('.tx-ch-pill').forEach(function(p, i){
     p.classList.toggle('active', i === activeIdx);
   });
+  // 左邊目錄標示跟著捲動（剛點完目錄的一秒內以點的為準）
+  if(Date.now() - _txJump < 1000) return;
+  var top = el.getBoundingClientRect().top + 90, cur = null;
+  document.querySelectorAll('.tx-toc-item,.tx-toc-sub').forEach(function(n){
+    var a = (/'([^']+)'/.exec(n.getAttribute('onclick')) || [])[1], h = a && document.getElementById(a);
+    if(h && h.getBoundingClientRect().top <= top) cur = a;
+  });
+  if(cur) _txMark(cur);
 });
 
 // 回到頂部按鈕顯示控制
@@ -9178,6 +9359,36 @@ document.getElementById('tx-body') && document.getElementById('tx-body').addEven
   var btn = document.getElementById('tx-back-top');
   if(btn) btn.classList.toggle('visible', this.scrollTop > 300);
 });
+
+// ── 鍵盤操作：原本用 div／span 做的按鈕，都能用 Tab 走到、按 Enter 或空白鍵 ──
+(function(){
+  const SEL = '.nav-item, div[onclick], span[onclick], i[onclick], td[onclick], li[onclick], a[onclick]:not([href])';
+  const SKIP = '#overlay, #bnav-overlay, #pod-bar, .opt.disabled';
+  const mark = root => {
+    const list = root.querySelectorAll ? [...root.querySelectorAll(SEL)] : [];
+    if(root.matches && root.matches(SEL)) list.push(root);
+    list.forEach(el => { if(el.matches(SKIP) || el.hasAttribute('tabindex')) return; el.tabIndex = 0; if(!el.hasAttribute('role')) el.setAttribute('role', 'button'); });
+  };
+  mark(document.body);
+  new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(n => { if(n.nodeType === 1) mark(n); }))).observe(document.body, { childList: true, subtree: true });
+  document.addEventListener('keydown', e => {
+    if(e.key === 'Escape'){ closeBnavDrawer(); closeSidebar(); closeUserDropdown(); return; }
+    if((e.key !== 'Enter' && e.key !== ' ') || !(e.target instanceof Element) || !e.target.matches(SEL)) return;
+    e.preventDefault();
+    e.target.click();
+  });
+  // 用鍵盤按了之後整塊重畫，焦點放回同一個位置，不用從頭 Tab
+  document.addEventListener('click', e => {
+    const el = e.target instanceof Element ? e.target.closest('button, [tabindex="0"]') : null, page = el && el.closest('.page');
+    if(e.detail !== 0 || !page || !el.classList.length) return;
+    const cls = el.classList[0], i = [...page.getElementsByClassName(cls)].indexOf(el);
+    setTimeout(() => {
+      if(el.isConnected || (document.activeElement && document.activeElement !== document.body)) return;
+      const next = cls === 'btn-confirm-ans' ? [...page.querySelectorAll('.btn-next, .btn-submit, #tb-next-btn')].find(x => x.offsetParent) : page.getElementsByClassName(cls)[i];
+      next?.focus();
+    }, 0);
+  }, true);
+})();
 
 // ── Firebase 登入狀態 UI 更新 ──────────────────────────────
 function _updateAuthUI(user) {
@@ -9249,6 +9460,9 @@ function togTxAcc(id){
     setTimeout(run, 3000);
   }
 })();
+
+// 重新整理、從別的網站按上一頁回來：回到剛才那一頁
+{ const p = history.state?.esgPage; if(p && p !== 'home') _navGo(p); }
 </script>
 
 <!-- 回到題目浮動按鈕 -->

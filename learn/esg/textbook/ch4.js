@@ -1447,7 +1447,7 @@ _textbookCache[3] = `
 <div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> PSI=第一個針對保險業的永續框架；2012年啟動，為自願性原則</div>
 </div>
 
-p class="tx-p"><strong>保險業角色</strong>：保險業的核心功能為風險管理，透過開發保險商品與服務，以滿足客戶在面臨不確定性之各式保險需求，更能提高消費者對於相關風險的意識，吸引並鼓勵其提前採取預防措施。隨著全球對永續發展和氣候變遷議題的關注不斷增加，保險業在推動永續發展扮演著重要的角色。</p>
+<p class="tx-p"><strong>保險業角色</strong>：保險業的核心功能為風險管理，透過開發保險商品與服務，以滿足客戶在面臨不確定性之各式保險需求，更能提高消費者對於相關風險的意識，吸引並鼓勵其提前採取預防措施。隨著全球對永續發展和氣候變遷議題的關注不斷增加，保險業在推動永續發展扮演著重要的角色。</p>
 
 <h3 class="tx-h3">(一) 國際倡議</h3>
 

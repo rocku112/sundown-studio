@@ -397,7 +397,7 @@ main{padding:24px 28px;max-width:1280px;width:100%;margin:0 auto;animation:fadeU
   .user-card{grid-template-columns:44px 1fr;gap:10px}
   .uc-ring-wrap,.uc-stat,.uc-pass{display:none}
   main{padding:14px 16px}
-  header{padding:0 16px}
+  header{padding:0 16px;gap:8px} header h1,header button{white-space:nowrap} #admin-email,.h-badge{display:none} .main-tabs{padding:0 8px} .main-tab{padding-inline:8px;white-space:nowrap}
   #drawer{width:100vw}
 }
 </style>
@@ -628,6 +628,14 @@ const auth = getAuth(app);
 const db   = getDatabase(app);
 
 // ── state ──
+// 資料庫裡的文字是別人送的，顯示前先把 < > 和引號換成全形，避免被當成程式執行。進度是整份 JSON 字串，解開後才處理
+const _cleanStr = s => s.replace(/</g,'＜').replace(/>/g,'＞').replace(/"/g,'＂').replace(/'/g,'’').replace(/`/g,'｀');
+function _clean(v, key) {
+  if (typeof v === 'string') return key === 'progress' ? v : _cleanStr(v);
+  if (!v || typeof v !== 'object') return v;
+  if (Array.isArray(v)) return v.map(x => _clean(x));
+  return Object.fromEntries(Object.entries(v).map(([k, x]) => [_cleanStr(k), _clean(x, k)]));
+}
 let allUsers = [];
 let activeUid = null;
 let activeTab = 'overview';
@@ -734,7 +742,7 @@ async function loadAnalytics() {
   document.getElementById('an-content').style.display = 'none';
   try {
     const snap = await get(query(ref(db, 'analytics/events'), orderByChild('ts'), limitToLast(500)));
-    const raw  = snap.val();
+    const raw  = _clean(snap.val());
     allEvents  = raw ? Object.values(raw).sort((a, b) => b.ts - a.ts) : [];
     renderAnalytics();
     document.getElementById('an-loading').style.display = 'none';
@@ -872,7 +880,7 @@ async function loadVisitors() {
   if(!allEvents.length) {
     try {
       const snap = await get(query(ref(db, 'analytics/events'), orderByChild('ts'), limitToLast(1000)));
-      const raw  = snap.val();
+      const raw  = _clean(snap.val());
       allEvents  = raw ? Object.values(raw).sort((a,b) => b.ts - a.ts) : [];
     } catch(err) {
       document.getElementById('vs-loading').innerHTML =
@@ -1027,12 +1035,12 @@ async function loadData() {
   $empty.style.display = 'none';
   try {
     const snap = await get(ref(db, 'users'));
-    const raw  = snap.val();
+    const raw  = _clean(snap.val());
     if (!raw) { $load.innerHTML = '<div style="color:var(--gray);font-size:.88rem">尚無學員資料</div>'; return; }
 
     allUsers = Object.entries(raw).map(([uid, data]) => {
       let p = {};
-      try { p = typeof data.progress === 'string' ? JSON.parse(data.progress) : (data.progress || {}); } catch{}
+      try { p = typeof data.progress === 'string' ? _clean(JSON.parse(data.progress)) : (data.progress || {}); } catch{}
       const history  = p.history  || [];
       const chStats  = p.chStats  || {};
       const secStats = p.secStats || {};
@@ -1041,7 +1049,7 @@ async function loadData() {
       const scores = history.map(h => h.pct || 0);
       return { uid, email, displayName, history, chStats, secStats,
         examCount : history.length,
-        lastDate  : history.length ? history[history.length-1].date : '—',
+        lastDate  : history.length ? history[0].date : '—',
         maxScore  : scores.length ? Math.max(...scores) : 0,
         avgScore  : scores.length ? scores.reduce((a,b)=>a+b,0)/scores.length : 0,
         passCount : history.filter(h=>(h.pct||0)>=70).length
@@ -1177,7 +1185,7 @@ function renderDrawerContent() {
         <div class="d-mini-card"><div class="d-mini-val" style="color:${best>=70?'var(--green)':best>=50?'var(--orange)':'var(--red)'}">${best.toFixed(1)}%</div><div class="d-mini-lbl">最高分</div></div>
       </div>
       <div class="d-section-title">最近考試紀錄</div>
-      ${[...u.history].slice(-3).reverse().map(h=>historyItem(h)).join('')||'<p style="color:var(--gray);font-size:.85rem">尚無紀錄</p>'}
+      ${u.history.slice(0,3).map(h=>historyItem(h)).join('')||'<p style="color:var(--gray);font-size:.85rem">尚無紀錄</p>'}
     `;
   } else if (activeTab === 'chapters') {
     // Group secStats by chapter
@@ -1212,7 +1220,7 @@ function renderDrawerContent() {
     }
     $c.innerHTML = html || '<p style="color:var(--gray);font-size:.85rem">尚無章節資料</p>';
   } else {
-    const items = [...u.history].reverse();
+    const items = u.history;
     $c.innerHTML = `<div class="d-section-title">全部考試紀錄（${items.length} 筆）</div>
       ${items.map(h=>historyItem(h)).join('')||'<p style="color:var(--gray);font-size:.85rem">尚無紀錄</p>'}`;
   }
@@ -1230,11 +1238,11 @@ async function loadDashboard() {
   try {
     if (!allUsers.length) {
       const snap = await get(ref(db, 'users'));
-      const raw = snap.val();
+      const raw = _clean(snap.val());
       if (raw) {
         allUsers = Object.entries(raw).map(([uid, data]) => {
           let p = {};
-          try { p = typeof data.progress === 'string' ? JSON.parse(data.progress) : (data.progress || {}); } catch{}
+          try { p = typeof data.progress === 'string' ? _clean(JSON.parse(data.progress)) : (data.progress || {}); } catch{}
           const history  = p.history  || [];
           const chStats  = p.chStats  || {};
           const secStats = p.secStats || {};
@@ -1243,7 +1251,7 @@ async function loadDashboard() {
           const scores = history.map(h => h.pct || 0);
           return { uid, email, displayName, history, chStats, secStats,
             examCount : history.length,
-            lastDate  : history.length ? history[history.length-1].date : '—',
+            lastDate  : history.length ? history[0].date : '—',
             maxScore  : scores.length ? Math.max(...scores) : 0,
             avgScore  : scores.length ? scores.reduce((a,b)=>a+b,0)/scores.length : 0,
             passCount : history.filter(h=>(h.pct||0)>=70).length
@@ -1253,7 +1261,7 @@ async function loadDashboard() {
     }
     if (!allEvents.length) {
       const snap = await get(query(ref(db, 'analytics/events'), orderByChild('ts'), limitToLast(500)));
-      const raw = snap.val();
+      const raw = _clean(snap.val());
       allEvents = raw ? Object.values(raw).sort((a, b) => b.ts - a.ts) : [];
     }
   } catch(err) {
@@ -1417,8 +1425,8 @@ document.getElementById('search-input').addEventListener('input', (e) => {
 
 function historyItem(h) {
   const pct   = (h.pct||0).toFixed(1);
-  const color = h.passed?'var(--green)':(h.pct||0)>=50?'var(--orange)':'var(--red)';
-  const bgCol = h.passed?'var(--gp)':(h.pct||0)>=50?'var(--op)':'var(--rp)';
+  const color = (h.pct||0)>=70?'var(--green)':(h.pct||0)>=50?'var(--orange)':'var(--red)';
+  const bgCol = (h.pct||0)>=70?'var(--gp)':(h.pct||0)>=50?'var(--op)':'var(--rp)';
   return `<div class="h-item">
     <div class="h-num" style="background:${bgCol};color:${color}">${pct}%</div>
     <div class="h-info">
@@ -1429,7 +1437,7 @@ function historyItem(h) {
       <div class="h-pct" style="color:${color}">${pct}%</div>
       <div class="h-frac">${h.correct} / ${h.total} 題</div>
     </div>
-    ${h.passed?`<span class="badge badge-green" style="font-size:.68rem">通過</span>`:`<span class="badge badge-gray" style="font-size:.68rem">未通過</span>`}
+    ${(h.pct||0)>=70?`<span class="badge badge-green" style="font-size:.68rem">通過</span>`:`<span class="badge badge-gray" style="font-size:.68rem">未通過</span>`}
   </div>`;
 }
 </script>

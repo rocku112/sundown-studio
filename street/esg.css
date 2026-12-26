@@ -112,3 +112,34 @@ body.tx2-mode #topbar::after { display:none; } /* 課文頁的章節列緊貼上
 .chart-card-header h3 { font-size:20px !important; line-height:1.25; }
 .charts-header h2, .charts-header p, .charts-header h2 span { color:var(--st-on-sky) !important; }
 .pod-list-title { font-size:21px !important; color:var(--st-ink) !important; }
+
+/* ── 12/26 檢查後的修正 ── */
+.ctl { display:inline-flex; align-items:center; gap:6px; max-width:100%; } .ctl label { white-space:nowrap; } .ctl select { min-width:0; }
+/* 空白提示原本直接壓在天空和馬路上，字看不清楚 */
+#quiz-area > p, #rq-area > p, #exam-history-summary > p, #bm-list > p, #wl-list > p, #search-results > p:only-child { background:var(--st-card); border:1px solid var(--st-line); border-radius:var(--st-r); }
+#mobile-toc-btn { color:#fff; }
+.concept-card.expanded { cursor:default; } .concept-card.expanded .concept-card-head { cursor:pointer; }
+/* 課文頁沒有左右留白，章節列不用往外推 */
+body.tx2-mode .tx-progress-bar { margin-inline:0; }
+@media (max-width:768px) { .tx-toc.toc-open .tx-toc-scroll { flex-direction:column; overflow:visible; } .tx-toc.toc-open .tx-toc-item, .tx-toc.toc-open .tx-toc-sub { white-space:normal; } .tx-toc.toc-open .tx-toc-ch-label { display:block; } }
+@media (max-width:820px) { .exam-timer { margin-inline:-14px; } }
+.kp-tbl th svg:first-child, .ft3 svg, .ft4 svg { filter:brightness(0) invert(1); }
+/* 看不清楚的字：倍速選單白底白字、表頭深底深字、步驟數字、壓在天空上的小字 */
+#topbar .pod-speed-opt, .pod-speed-menu-top .pod-speed-opt { color:var(--st-ink,#14233a) !important; padding:7px 9px; }
+.pod-speed-menu-top { left:0; transform:none; } .pod-speed-menu-top.open { flex-direction:row; }
+.kp-tbl th.kp-label { color:#fff; } .hm-phase-num { color:#fff6e4; }
+.q-nav > span, #exam-pos-txt, #page-progress > p, #page-progress div > p { color:#2b2f38 !important; }
+#search-results > p:first-child:not(:only-child) { color:#2b2f38 !important; background:var(--st-card); border:1px solid var(--st-line); border-radius:var(--st-r); padding:8px 14px; }
+.pod-ep-ch { opacity:1; } .pod-ep[data-ch="3"] .pod-ep-ch { color:#9a4a2c; } .pod-ep[data-ch="2"] .pod-ep-ch { color:#2f6187; }
+.pod-top-sub, .pod-top-label, .pod-prog-times, .pod-bg-label { opacity:1; color:#e4ecd2; }
+.reader-sec-nav-title small, #tx-prog-pct, #overall-desc-sub { opacity:1 !important; } .chip b, .chip > b { opacity:1; }
+.sfdr-col-9 .sfdr-badge { background:#fff6e4; color:#3c592b; } .ft3 .fin-tier-desc, .ft4 .fin-tier-desc { color:#f3f7e6; } .ft2 .fin-tier-desc { color:#3c592b; }
+/* 永續課文在電腦寬度會收起側欄：站名和選單鈕要留在上方，目錄最上面也放回首頁 */
+.brand-home { display:flex; align-items:center; gap:inherit; min-width:0; cursor:pointer; } #sidebar-header .brand-home { flex:1; gap:8px; } #topbar .brand-home { gap:6px; }
+.tx-toc-home { position:sticky; top:0; z-index:2; flex:none; padding:11px 14px; border:0; border-bottom:1px solid var(--st-line); background:var(--st-tint); color:var(--st-c2); font:700 14px var(--st-body); text-align:left; cursor:pointer; }
+.tx-toc-home:hover { background:#fff; }
+@media (max-width:768px) { .tx-toc-home { display:none; } }
+@media (min-width:1200px) { body.tx2-mode #topbar > div:first-child > div:first-child { display:flex !important; } body.tx2-mode #menu-btn { display:flex; } }
+/* 沒有自己樣式的開始鈕，不要露出瀏覽器預設的灰框 */
+:where(.tb-btn-start) { border:0; padding:9px 16px; font-family:inherit; cursor:pointer; }
+@media (max-width:640px) { .hm-mini { white-space:nowrap; gap:5px; padding:9px 8px; font-size:.76rem; } }

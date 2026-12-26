@@ -309,19 +309,19 @@ _textbookCache[1] = `
 <div style="padding:12px 14px;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
 <div style="border-radius:4px;overflow:hidden;border:1.5px solid #b8402c;">
-<div style="background:#b8402c;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#b03020" stroke="none" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="8" fill="#b03020" stroke="none"/></svg> 範疇一（Scope 1）&lt;br&gt;直接排放</div>
+<div style="background:#b8402c;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#b03020" stroke="none" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="8" fill="#b03020" stroke="none"/></svg> 範疇一（Scope 1）<br>直接排放</div>
 
 <div style="background:#fbe0d0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">公司自有設備・車輛・製程的<strong>直接</strong>碳排<br>例：工廠鍋爐・公務車燃油・冷媒逸散</div>
 </div>
 
 <div style="border-radius:4px;overflow:hidden;border:1.5px solid #946005;">
-<div style="background:#946005;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#946005" stroke="none" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="8" fill="#a8502f" stroke="none"/></svg> 範疇二（Scope 2）&lt;br&gt;能源間接排放</div>
+<div style="background:#946005;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#946005" stroke="none" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="8" fill="#a8502f" stroke="none"/></svg> 範疇二（Scope 2）<br>能源間接排放</div>
 
 <div style="background:#fbe9c8;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">購買電力・蒸汽・冷暖氣產生的<strong>間接</strong>排放<br>例：辦公室用電・廠房空調</div>
 </div>
 
 <div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d7038;">
-<div style="background:#4d7038;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#4d7038" stroke="none" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="8" fill="#4d7038" stroke="none"/></svg> 範疇三（Scope 3）&lt;br&gt;其他間接排放（價值鏈）</div>
+<div style="background:#4d7038;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#4d7038" stroke="none" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="8" fill="#4d7038" stroke="none"/></svg> 範疇三（Scope 3）<br>其他間接排放（價值鏈）</div>
 
 <div style="background:#e4ecd2;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>上游</strong>：原料採購・員工通勤・商務旅行<br><strong>下游</strong>：產品使用・廢棄物處理・投資活動<br>通常佔企業碳排的<strong>70%以上</strong></div>
 </div>
