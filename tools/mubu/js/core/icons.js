@@ -14,8 +14,8 @@ const Icons = (() => {
 
   // ---------- 色彩點綴（沿用站內水墨配色，非UI按鈕類圖示預設套用主題色，避免整站單色） ----------
   const C = {
-    gold: '#C9960A', goldDeep: '#8a5e00', cinnabar: '#B03020', sunset: '#C0622A',
-    navy: '#1E3554', navyMid: '#2D4A6E', water: '#4A76B8', green: '#2E7D4F', inkDim: '#4A5568', ink: '#1A2535'
+    gold: '#C9960A', goldDeep: '#8a5e00', cinnabar: '#B03020', sunset: '#A8502F',
+    navy: '#1E3554', navyMid: '#2D4A6E', water: '#3A6599', green: '#4D7038', inkDim: '#4A5568', ink: '#1A2535'
   };
   const TOOL_COLOR = {
     bazi: C.goldDeep, ziwei: C.navy, astrology: C.navyMid, tarot: C.cinnabar, xiaoliuren: C.sunset,

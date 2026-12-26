@@ -296,7 +296,7 @@
         const isMing = p.zhi === c.mingIdx;
         const isShen = p.zhi === c.shenIdx;
         const isLiunian = p.zhi === c.liunianZhi;
-        const liuMark = (s) => c.liuHua[s] ? `<span style="color:#4A76B8;font-size:11px">年${c.liuHua[s]}</span>` : '';
+        const liuMark = (s) => c.liuHua[s] ? `<span style="color:#3A6599;font-size:11px">年${c.liuHua[s]}</span>` : '';
         const mains = p.main.map(s => `${s}<small style="color:var(--ink-faint)">${brightOf(s, p.zhi)}</small>${c.hua[s] ? `<span class="hua">化${c.hua[s]}</span>` : ''}${liuMark(s)}`).join(' ') || '<span class="muted">（借對宮）</span>';
         const minors = p.minor.map(s => `${s}${c.hua[s] ? `<span class="hua">化${c.hua[s]}</span>` : ''}${liuMark(s)}`).join(' ');
         cells[GRID_POS[p.zhi]] = `<div class="zw-palace${isMing ? ' ming' : ''}">
@@ -317,7 +317,7 @@
             <div style="margin-top:6px"><span class="tag gold">${c.juName}</span><span class="tag">紫微在${Ganzhi.ZHI[c.ziweiIdx]}</span></div>
             <div style="margin-top:4px"><span class="tag">命主：${c.mingzhu}</span><span class="tag">身主：${c.shenzhu}</span></div>
             <div class="muted" style="margin-top:4px;font-size:12px">大限${c.daxianForward ? '順' : '逆'}行 · ${c.ju}歲起</div>
-            <div style="margin-top:4px;font-size:12px;color:#4A76B8">${c.nowYear}${c.liunianGan}年四化：${Object.entries(c.liuHua).map(([s, h]) => `${s}${h}`).join('、')}</div>
+            <div style="margin-top:4px;font-size:12px;color:#3A6599">${c.nowYear}${c.liunianGan}年四化：${Object.entries(c.liuHua).map(([s, h]) => `${s}${h}`).join('、')}</div>
           </div>`;
           continue;
         }

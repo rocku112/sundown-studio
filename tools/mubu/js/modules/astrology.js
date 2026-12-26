@@ -224,7 +224,7 @@
     s += `<circle cx="${CX}" cy="${CY}" r="${R_HOUSE}" fill="none" stroke="#DDD6C8"/>`;
     s += `<circle cx="${CX}" cy="${CY}" r="${R_INNER}" fill="#F5F0E8" stroke="#DDD6C8"/>`;
     // 星座區隔與符號
-    const ELEM_COLOR = { 火: '#C0622A', 土: '#8a5e00', 風: '#2D4A6E', 水: '#4A76B8' };
+    const ELEM_COLOR = { 火: '#A8502F', 土: '#8a5e00', 風: '#2D4A6E', 水: '#3A6599' };
     for (let i = 0; i < 12; i++) {
       const [x1, y1] = pt(i * 30, R_SIGN_IN), [x2, y2] = pt(i * 30, R_SIGN);
       s += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#DDD6C8"/>`;

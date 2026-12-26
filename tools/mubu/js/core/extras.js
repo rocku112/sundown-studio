@@ -36,7 +36,7 @@ const Extras = (() => {
     ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
     // 頂部光暈
     const glow = ctx.createRadialGradient(W * 0.8, -40, 10, W * 0.8, -40, 320);
-    glow.addColorStop(0, 'rgba(232,184,75,.35)'); glow.addColorStop(1, 'rgba(232,184,75,0)');
+    glow.addColorStop(0, 'rgba(226,164,35,.35)'); glow.addColorStop(1, 'rgba(226,164,35,0)');
     ctx.fillStyle = glow; ctx.fillRect(0, 0, W, 300);
     // 外框
     ctx.strokeStyle = '#C9960A'; ctx.lineWidth = 2;

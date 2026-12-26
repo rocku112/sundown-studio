@@ -200,7 +200,7 @@
         const mv = moving[i];
         const by = bian.yaos[i];
         const symbol = y.yang ? '▬▬▬▬▬▬▬' : '▬▬▬　▬▬▬';
-        yaoRows.push(`<tr${useGod !== '世' && y.liuqin === useGod ? ' style="background:rgba(232,184,75,.14)"' : ''}>
+        yaoRows.push(`<tr${useGod !== '世' && y.liuqin === useGod ? ' style="background:rgba(226,164,35,.14)"' : ''}>
           <td class="muted" style="font-size:12px">${ls}</td>
           <td>${y.liuqin}</td>
           <td><b>${y.gan}${y.zhi}</b><small class="muted">${y.wx}</small>${kongNow.includes(y.zhiIdx) ? '<small style="color:var(--cinnabar)"> 空</small>' : ''}</td>

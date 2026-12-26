@@ -6,17 +6,17 @@
   --panel: #FEFCF8;
   --panel-border: #DDD6C8;
   --gold: #C9960A;
-  --gold-mid: #E8B84B;
+  --gold-mid: #E2A423;
   --gold-deep: #8a5e00;
   --gold-bright: #a87a10;      /* 亮色底上的主強調字 */
   --cinnabar: #B03020;
-  --sunset: #C0622A;
+  --sunset: #A8502F;
   --navy: #1E3554;
   --navy-mid: #2D4A6E;
   --ink: #1A2535;
   --ink-dim: #4A5568;
   --ink-faint: #8A96A8;
-  --ok: #2E7D4F;
+  --ok: #4D7038;
   --bg1: #FEFCF8;              /* 模組內元件底（塔羅槽標籤等） */
   --bg2: #F5F0E8;
   --shadow: 0 10px 32px rgba(45, 74, 110, 0.08);
@@ -30,8 +30,8 @@ html { scroll-behavior: smooth; }
 body {
   font-family: "Noto Serif TC", "Songti TC", "LiSong Pro", PMingLiU, serif;
   background:
-    radial-gradient(900px 480px at 85% -6%, rgba(232, 184, 75, 0.22), transparent 62%),
-    radial-gradient(720px 420px at 8% 108%, rgba(192, 98, 42, 0.10), transparent 60%),
+    radial-gradient(900px 480px at 85% -6%, rgba(226,164,35, 0.22), transparent 62%),
+    radial-gradient(720px 420px at 8% 108%, rgba(168,80,47, 0.10), transparent 60%),
     linear-gradient(175deg, var(--cream), var(--cream2));
   background-attachment: fixed;
   color: var(--ink);
@@ -72,7 +72,7 @@ header.site .free-badge {
   display: inline-block; margin-top: 14px; font-size: 13px;
   border: 1px solid rgba(201, 150, 10, .45); border-radius: 999px;
   padding: 3px 16px; color: var(--gold-deep); letter-spacing: .2em;
-  background: rgba(232, 184, 75, .12);
+  background: rgba(226,164,35, .12);
 }
 
 /* ---------- 首頁選單 ---------- */
@@ -102,8 +102,8 @@ header.site .free-badge {
 .menu-card.wide h3 { font-size: 22px; }
 .menu-card .free-tag {
   position: absolute; top: 12px; right: 12px; font-size: 11px;
-  color: var(--ok); border: 1px solid rgba(46, 125, 79, .35);
-  background: rgba(46, 125, 79, .07);
+  color: var(--ok); border: 1px solid rgba(77,112,56, .35);
+  background: rgba(77,112,56, .07);
   border-radius: 999px; padding: 1px 9px; letter-spacing: .15em;
 }
 
@@ -164,13 +164,13 @@ header.site .free-badge {
   padding: 1px 10px; margin: 2px 4px 2px 0; font-size: 13.5px; color: var(--ink-dim);
   background: var(--cream);
 }
-.tag.gold { color: var(--gold-deep); border-color: rgba(201, 150, 10, .45); background: rgba(232, 184, 75, .14); }
+.tag.gold { color: var(--gold-deep); border-color: rgba(201, 150, 10, .45); background: rgba(226,164,35, .14); }
 .big-glyph { font-size: 64px; text-align: center; line-height: 1.2; color: var(--navy); }
 .fortune-level {
   display: inline-block; font-size: 22px; font-weight: 700; letter-spacing: .3em;
   padding: 4px 22px; border-radius: 10px; margin: 6px 0;
 }
-.fortune-level.good { color: var(--gold-deep); border: 1px solid rgba(201, 150, 10, .5); background: rgba(232, 184, 75, .14); }
+.fortune-level.good { color: var(--gold-deep); border: 1px solid rgba(201, 150, 10, .5); background: rgba(226,164,35, .14); }
 .fortune-level.mid { color: var(--ink-dim); border: 1px solid var(--panel-border); background: var(--cream); }
 .fortune-level.bad { color: var(--cinnabar); border: 1px solid rgba(176, 48, 32, .4); background: rgba(176, 48, 32, .06); }
 
@@ -195,8 +195,8 @@ table.chart .big { font-size: 22px; letter-spacing: .1em; color: var(--navy); }
 /* 五行條 */
 .wx-bar { display: flex; align-items: center; gap: 8px; margin: 4px 0; font-size: 14px; }
 .wx-bar .bar { height: 12px; border-radius: 6px; min-width: 4px; transition: width .6s ease; }
-.wx-木 { background: #5C8F4A; } .wx-火 { background: #C0453F; } .wx-土 { background: #B08A3E; }
-.wx-金 { background: #A9A296; } .wx-水 { background: #4A76B8; }
+.wx-木 { background: #6B8F4E; } .wx-火 { background: #B8402C; } .wx-土 { background: #B08A3E; }
+.wx-金 { background: #A9A296; } .wx-水 { background: #3A6599; }
 
 /* ---------- 塔羅牌 ---------- */
 .tarot-spread { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin: 18px 0; }
@@ -249,7 +249,7 @@ table.chart .big { font-size: 22px; letter-spacing: .1em; color: var(--navy); }
 .zw-palace .stars-main { color: var(--navy); font-weight: 700; font-size: 14px; margin-top: 3px; }
 .zw-palace .stars-min { color: var(--ink-dim); margin-top: 2px; }
 .zw-palace .hua { color: var(--cinnabar); }
-.zw-palace.ming { border-color: var(--gold); border-width: 2px; background: rgba(232, 184, 75, .1); }
+.zw-palace.ming { border-color: var(--gold); border-width: 2px; background: rgba(226,164,35, .1); }
 .zw-center {
   grid-column: 2 / 4; grid-row: 2 / 4;
   display: flex; flex-direction: column; align-items: center; justify-content: center;
@@ -270,7 +270,7 @@ table.chart .big { font-size: 22px; letter-spacing: .1em; color: var(--navy); }
 .qm-cell .door { color: var(--navy-mid); font-weight: 700; }
 .qm-cell .gz { color: var(--ink-dim); font-size: 14.5px; letter-spacing: .15em; font-weight: 400; }
 .qm-cell .gong { color: var(--ink-faint); font-size: 11px; }
-.qm-cell.zhifu { border-color: var(--gold); border-width: 2px; background: rgba(232, 184, 75, .1); }
+.qm-cell.zhifu { border-color: var(--gold); border-width: 2px; background: rgba(226,164,35, .1); }
 
 /* ---------- 占星 ---------- */
 .astro-table td:first-child { text-align: left; }
@@ -278,7 +278,7 @@ table.chart .big { font-size: 22px; letter-spacing: .1em; color: var(--navy); }
 /* ---------- AI 解讀區 ---------- */
 .ai-box {
   margin-top: 20px; border: 1.5px dashed rgba(201, 150, 10, .5);
-  border-radius: var(--radius); padding: 18px; background: rgba(232, 184, 75, .06);
+  border-radius: var(--radius); padding: 18px; background: rgba(226,164,35, .06);
 }
 .ai-box .ai-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .ai-box .ai-head b { color: var(--gold-deep); letter-spacing: .1em; }
