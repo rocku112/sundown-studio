@@ -4,6 +4,7 @@ const BASE='https://rocku112.github.io/sundown-studio/tools/luoxia/';
 let h=fs.readFileSync(dir+'/index.html','utf8').replace(/\r\n/g,'\n').replace(/<link rel="(?:canonical|alternate)"[^>]*>\n/g,'');   // own canonical/hreflang added below
 
 // ── translate landing only (between lp-wrap and app-wrap) with anchored replacements ──
+h=h.replace(/^.*<!--clip-->\n/gm,'');   // 介紹短片是中文旁白，英文版不放
 const a=h.indexOf('<div id="lp-wrap">'), b=h.indexOf('<div id="app-wrap"');
 let L=h.slice(a,b);
 const D=[

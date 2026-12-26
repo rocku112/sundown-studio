@@ -83,6 +83,7 @@ function gen(tool,lang){
   h=h.replace('<!--seo-->',()=>`<section class="sd-seo"><h2>${esc(c.h1)}</h2><p>${esc(c.intro)}</p></section>`);
   // 6. en path rewrites (one level deeper)
   if(lang==='en'){
+    h=h.replace(/^.*<!--clip-->\n/gm,'');   // 介紹短片只有中文，英文版不放
     h=h.replace(/href="favicon\.svg"/g,'href="../favicon.svg"');
     h=h.replace(/href="css\//g,'href="../css/');
     h=h.replace(/"\.\.\/\.\.\/street\//g,'"../../../street/');
