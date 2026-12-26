@@ -5,115 +5,115 @@ _textbookCache[3] = `
 
 <h3 class="tx-h3">(一) 永續評比</h3>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 永續評比・永續評鑑・永續指數 — 三者比較</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 永續評比・永續評鑑・永續指數 — 三者比較</div>
 
 <div style="padding:12px 14px;">
 <div style="overflow-x:auto;">
-<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">項目</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">永續評比（ESG Rating）</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">永續評鑑（ESG Assessment）</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">永續指數（ESG Index）</th></tr>
+<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">項目</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">永續評比（ESG Rating）</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">永續評鑑（ESG Assessment）</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">永續指數（ESG Index）</th></tr>
 </thead>
-<tbody><tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">執行機構</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">MSCI、Sustainalytics等第三方</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">企業自評或交易所主導</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">MSCI、FTSE、TWSE等</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">目的</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">投資人篩選投資標的</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">企業自我檢視改善</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">建構投資追蹤基準</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">台灣案例</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">MSCI ESG評比</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">證交所台灣永續評鑑</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">臺灣永續指數（TWSE）</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">主要使用者</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">機構投資人・ESG基金</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">上市公司・金融機構</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">ETF・基金管理人</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">更新頻率</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">持續更新（數月一次）</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">年度評鑑</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">季度/半年再平衡</td></tr>
+<tbody><tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">執行機構</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">MSCI、Sustainalytics等第三方</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">企業自評或交易所主導</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">MSCI、FTSE、TWSE等</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">目的</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">投資人篩選投資標的</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">企業自我檢視改善</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">建構投資追蹤基準</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">台灣案例</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">MSCI ESG評比</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">證交所台灣永續評鑑</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">臺灣永續指數（TWSE）</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">主要使用者</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">機構投資人・ESG基金</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">上市公司・金融機構</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">ETF・基金管理人</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">更新頻率</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">持續更新（數月一次）</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">年度評鑑</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">季度/半年再平衡</td></tr>
 </tbody>
 </table>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 三者互補：評比→評鑑→指數，形成企業ESG表現量化到投資應用的完整鏈條</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 三者互補：評比→評鑑→指數，形成企業ESG表現量化到投資應用的完整鏈條</div>
 </div>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 永續指數 vs 傳統大盤指數</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 永續指數 vs 傳統大盤指數</div>
 
 <div style="padding:12px 14px;">
 <div style="overflow-x:auto;">
-<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">比較項目</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">傳統指數</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">永續指數</th></tr>
+<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">比較項目</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">傳統指數</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">永續指數</th></tr>
 </thead>
-<tbody><tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">選股標準</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">財務表現</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">財務＋ESG評分篩選</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">排除機制</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">無</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">排除爭議行業（菸草/武器/煤炭）</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">常見方法</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">市值加權</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">ESG評分加權/最佳同業/主題篩選</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">代表指數</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">S&amp;P 500、台灣加權</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">MSCI ESG Leaders、DJSI、FTSE4Good</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">台灣</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">—</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">臺灣永續指數（2017）</td></tr>
+<tbody><tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">選股標準</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">財務表現</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">財務＋ESG評分篩選</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">排除機制</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">無</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">排除爭議行業（菸草/武器/煤炭）</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">常見方法</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">市值加權</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">ESG評分加權/最佳同業/主題篩選</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">代表指數</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">S&amp;P 500、台灣加權</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">MSCI ESG Leaders、DJSI、FTSE4Good</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">台灣</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">—</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">臺灣永續指數（2017）</td></tr>
 </tbody>
 </table>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> DJSI=道瓊永續指數（1999年，全球最早）</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> DJSI=道瓊永續指數（1999年，全球最早）</div>
 </div>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 六大國際 ESG 評比機構比較</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 六大國際 ESG 評比機構比較</div>
 
 <div style="padding:12px 14px;">
 <div style="overflow-x:auto;">
-<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">機構</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">評分範圍</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">特色</th></tr>
+<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">機構</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">評分範圍</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">特色</th></tr>
 </thead>
-<tbody><tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>MSCI ESG</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">AAA～CCC（7級）</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">最廣泛使用；行業調整；1,400+指標</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>Sustainalytics</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">0～100風險分（越低越好）</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">聚焦「未管理ESG風險」概念</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>S&amp;P Global ESG</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">0～100</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">DJSI評比基礎；詳細問卷調查</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>FTSE Russell ESG</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">0～5</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">14主題・300+指標；台灣上市公司納入</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>Moody&#39;s ESG</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">0～100</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">信用評等整合ESG風險</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>ISS ESG</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">D-～A+（12級）</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">專注公司治理；機構投資人常用</td></tr>
+<tbody><tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>MSCI ESG</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">AAA～CCC（7級）</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">最廣泛使用；行業調整；1,400+指標</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>Sustainalytics</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">0～100風險分（越低越好）</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">聚焦「未管理ESG風險」概念</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>S&amp;P Global ESG</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">0～100</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">DJSI評比基礎；詳細問卷調查</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>FTSE Russell ESG</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">0～5</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">14主題・300+指標；台灣上市公司納入</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>Moody&#39;s ESG</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">0～100</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">信用評等整合ESG風險</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>ISS ESG</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">D-～A+（12級）</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">專注公司治理；機構投資人常用</td></tr>
 </tbody>
 </table>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 各機構方法論不同，同一公司評比可能差異極大；建議多方比較</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 各機構方法論不同，同一公司評比可能差異極大；建議多方比較</div>
 </div>
 
 <div class="tx-fig-wrap">
-<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表4.1 常見之 ESG 考量指標</div>
+<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表4.1 常見之 ESG 考量指標</div>
 
 <div class="tx-fig-chart-body">
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;">
-<div style="border-radius:8px;overflow:hidden;border:1.5px solid #2e7a52;">
-<div style="background:#2e7a52;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> 環境面向（E）</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d7038;">
+<div style="background:#4d7038;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> 環境面向（E）</div>
 
-<div style="background:#e2f5ec;padding:10px 12px;">
-<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #b8e4d0;">氣候變遷</div>
+<div style="background:#e4ecd2;padding:10px 12px;">
+<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #cfdcb4;">氣候變遷</div>
 
-<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #b8e4d0;">溫室氣體排放</div>
+<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #cfdcb4;">溫室氣體排放</div>
 
-<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #b8e4d0;">資源耗盡與再生</div>
+<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #cfdcb4;">資源耗盡與再生</div>
 
-<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #b8e4d0;">廢棄物・環境破壞與污染</div>
+<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #cfdcb4;">廢棄物・環境破壞與污染</div>
 </div>
 </div>
 
-<div style="border-radius:8px;overflow:hidden;border:1.5px solid #89b4d4;">
-<div style="background:#89b4d4;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> 社會面向（S）</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #3a6599;">
+<div style="background:#3a6599;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> 社會面向（S）</div>
 
-<div style="background:#e8f2f9;padding:10px 12px;">
-<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #bbdefb;">工作環境（童工・性別多元）</div>
+<div style="background:#dfe5e4;padding:10px 12px;">
+<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #c5d3e2;">工作環境（童工・性別多元）</div>
 
-<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #bbdefb;">職業健康與安全</div>
+<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #c5d3e2;">職業健康與安全</div>
 
-<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #bbdefb;">人權與社區</div>
+<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #c5d3e2;">人權與社區</div>
 
-<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #bbdefb;">種族與宗教包容性</div>
+<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #c5d3e2;">種族與宗教包容性</div>
 
-<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #bbdefb;">利害關係人溝通</div>
+<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #c5d3e2;">利害關係人溝通</div>
 </div>
 </div>
 
-<div style="border-radius:8px;overflow:hidden;border:1.5px solid #7a64a8;">
-<div style="background:#7a64a8;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><line x1="12" y1="3" x2="12" y2="21"/><path d="M3 6l9-3 9 3"/><path d="M3 18l9-3 9 3"/><line x1="3" y1="12" x2="21" y2="12"/></svg> 治理面向（G）</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d5474;">
+<div style="background:#4d5474;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><line x1="12" y1="3" x2="12" y2="21"/><path d="M3 6l9-3 9 3"/><path d="M3 18l9-3 9 3"/><line x1="3" y1="12" x2="21" y2="12"/></svg> 治理面向（G）</div>
 
-<div style="background:#ede8f7;padding:10px 12px;">
-<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #e1bee7;">員工薪資酬勞與福利</div>
+<div style="background:#e6e2e0;padding:10px 12px;">
+<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #d3d5e2;">員工薪資酬勞與福利</div>
 
-<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #e1bee7;">公司治理</div>
+<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #d3d5e2;">公司治理</div>
 
-<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #e1bee7;">風險管理</div>
+<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #d3d5e2;">風險管理</div>
 
-<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #e1bee7;">租稅資訊透明度</div>
+<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #d3d5e2;">租稅資訊透明度</div>
 
-<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #e1bee7;">反貪腐</div>
+<div style="font-size:.73rem;color:#333;padding:4px 0;border-bottom:1px solid #d3d5e2;">反貪腐</div>
 </div>
 </div>
 </div>
@@ -127,18 +127,18 @@ _textbookCache[3] = `
 <p class="tx-p"><strong>ESG評比的功能</strong>：如同信評公司提供企業的信用評等，可以幫助投資者評估企業的違約風險；評估ESG評比表現可以幫助投資者辨別投資標的是否符合ESG標準或永續目標，同時能提供投資人辨別該企業在非財務面向活動上是否存在潛在風險。</p>
 
 <div class="tx-fig-wrap">
-<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表4.3 國際 ESG 評比商評分方式簡介</div>
+<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表4.3 國際 ESG 評比商評分方式簡介</div>
 
 <div class="tx-fig-chart-body">
 <div style="overflow-x:auto;">
-<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;width:16%;">評比機構</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;width:24%;">評分支柱方式</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;width:16%;">指標數</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;width:22%;">評分範圍</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;width:22%;">更新頻率</th></tr>
+<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;width:16%;">評比機構</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;width:24%;">評分支柱方式</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;width:16%;">指標數</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;width:22%;">評分範圍</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;width:22%;">更新頻率</th></tr>
 </thead>
-<tbody><tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>MSCI</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">環境(4項)・社會(3項)・治理(3項)</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">33項關鍵議題</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">AAA～CCC（7級）</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">資料每週；分數每年</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>FTSE Russell</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">環境(5)・社會(5)・治理(4)，共14主題</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">300+指標</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">0～5分</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">年度</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>S&amp;P Global</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">E・S・G各別評分</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">詳細問卷調查</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">0～100</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">年度（DJSI基礎）</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>Sustainalytics</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">未管理風險概念</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">20個主要指標群</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">0～100（越低越好）</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">持續更新</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>Refinitiv</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">10個主題・ESG爭議</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">450+指標</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">0～100</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">年度</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>ISS ESG</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">公司治理・ESG評比</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">産業別客製化</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">D-～A+（12級）</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">年度</td></tr>
+<tbody><tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>MSCI</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">環境(4項)・社會(3項)・治理(3項)</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">33項關鍵議題</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">AAA～CCC（7級）</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">資料每週；分數每年</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>FTSE Russell</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">環境(5)・社會(5)・治理(4)，共14主題</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">300+指標</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">0～5分</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">年度</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>S&amp;P Global</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">E・S・G各別評分</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">詳細問卷調查</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">0～100</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">年度（DJSI基礎）</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>Sustainalytics</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">未管理風險概念</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">20個主要指標群</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">0～100（越低越好）</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">持續更新</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>Refinitiv</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">10個主題・ESG爭議</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">450+指標</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">0～100</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">年度</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>ISS ESG</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">公司治理・ESG評比</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">産業別客製化</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">D-～A+（12級）</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">年度</td></tr>
 </tbody>
 </table>
 </div>
@@ -350,43 +350,43 @@ _textbookCache[3] = `
 
 <p class="tx-p"><strong>永續指數特徵</strong>：永續指數與傳統大盤指數的區別在於選擇標的時加入具有特定ESG特徵做為投資策略的篩選，其特徵可包含國際永續遵循、ESG評比或永續主題等方式。</p>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> ESG 指數開發整合流程（ESG Integration）</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> ESG 指數開發整合流程（ESG Integration）</div>
 
 <div style="padding:12px 14px;"><div>
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#1b5c42;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3c592b;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#1b5c42;">母指數選定</strong>：選擇基礎市場指數（如台灣加權指數、MSCI AC World）</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3c592b;">母指數選定</strong>：選擇基礎市場指數（如台灣加權指數、MSCI AC World）</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#89b4d4;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3a6599;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#89b4d4;">ESG 剔除篩選</strong>：排除菸草・武器・煤炭等爭議行業（負向篩選）</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3a6599;">ESG 剔除篩選</strong>：排除菸草・武器・煤炭等爭議行業（負向篩選）</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#c87848;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#a8502f;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#c87848;">ESG 評級篩選</strong>：依ESG評比分數篩選（如選前50%）或主題篩選</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#a8502f;">ESG 評級篩選</strong>：依ESG評比分數篩選（如選前50%）或主題篩選</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#8872b8;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#4d5474;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#8872b8;">權重設計</strong>：ESG分數加權、等權重、或碳足跡調整權重</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#4d5474;">權重設計</strong>：ESG分數加權、等權重、或碳足跡調整權重</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#c62828;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#b03020;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#c62828;">指數管理與維護</strong>：定期再平衡（季度/半年）・成分股更新</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#b03020;">指數管理與維護</strong>：定期再平衡（季度/半年）・成分股更新</div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> ESG整合是目前全球最普遍的永續指數建構方式</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> ESG整合是目前全球最普遍的永續指數建構方式</div>
 </div>
 
 <p class="tx-p"><strong>ESG整合流程</strong>：ESG開發過程一般稱作ESG整合(ESG Integration)，流程包括：母指數→ESG剔除標準→ESG評級或永續主題篩選→權重設計→指數管理與維護。</p>
@@ -407,25 +407,25 @@ _textbookCache[3] = `
 
 <p class="tx-p"><strong>2020</strong>：臺灣上櫃永續、臺灣上市上櫃中小型企業社會責任指數</p>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 台灣主要永續指數一覽（2017–2023）</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 台灣主要永續指數一覽（2017–2023）</div>
 
 <div style="padding:12px 14px;">
 <div style="overflow-x:auto;">
-<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">年份</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">指數名稱</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">主要特色</th></tr>
+<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">年份</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">指數名稱</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">主要特色</th></tr>
 </thead>
-<tbody><tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">2017</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">臺灣永續指數（TWSE ESG）</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">台灣首檔；以DJSI評比為基礎</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">2019</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">MSCI臺灣ESG領袖指數</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">MSCI ESG評比AA級以上</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">2021</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">特選ESG高股息報酬指數</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">ESG＋高股息雙重篩選</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">2021</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">臺灣友善環境指數</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">聚焦E環境面向</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">2022</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">臺灣ESG低碳50</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">低碳足跡＋ESG評比</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">2023</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">特選臺灣ESG低碳高息40</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">低碳＋ESG＋高息三重篩選</td></tr>
+<tbody><tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">2017</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">臺灣永續指數（TWSE ESG）</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">台灣首檔；以DJSI評比為基礎</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">2019</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">MSCI臺灣ESG領袖指數</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">MSCI ESG評比AA級以上</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">2021</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">特選ESG高股息報酬指數</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">ESG＋高股息雙重篩選</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">2021</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">臺灣友善環境指數</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">聚焦E環境面向</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">2022</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">臺灣ESG低碳50</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">低碳足跡＋ESG評比</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">2023</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">特選臺灣ESG低碳高息40</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">低碳＋ESG＋高息三重篩選</td></tr>
 </tbody>
 </table>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 台灣永續指數成分股須通過ESG評比且無重大爭議；為ETF產品主要追蹤標的</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 台灣永續指數成分股須通過ESG評比且無重大爭議；為ETF產品主要追蹤標的</div>
 </div>
 
 <p class="tx-p"><strong>2021</strong>：特選ESG高股息報酬指數、特選上櫃ESG成長報酬指數、特選上櫃ESG電子菁英報酬指數、特選臺灣綠能及電動車指數、臺灣友善環境指數</p>
@@ -456,68 +456,68 @@ _textbookCache[3] = `
 
 <h3 class="tx-h3">(一) 永續投資之概念</h3>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> ESG 七大永續投資策略（GSIA分類）</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> ESG 七大永續投資策略（GSIA分類）</div>
 
 <div style="padding:12px 14px;"><div>
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#1b5c42;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3c592b;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#1b5c42;">負向/排除篩選</strong>：排除特定負面行業（菸草・武器・博弈）</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3c592b;">負向/排除篩選</strong>：排除特定負面行業（菸草・武器・博弈）</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#89b4d4;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3a6599;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#89b4d4;">正向/最佳篩選</strong>：選擇同業中ESG表現最佳者（Best-in-class）</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3a6599;">正向/最佳篩選</strong>：選擇同業中ESG表現最佳者（Best-in-class）</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#c87848;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#a8502f;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#c87848;">規範篩選</strong>：依UNGC・OECD等國際標準篩選</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#a8502f;">規範篩選</strong>：依UNGC・OECD等國際標準篩選</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#8872b8;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#4d5474;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#8872b8;">ESG整合</strong>：將ESG因素融入傳統財務分析</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#4d5474;">ESG整合</strong>：將ESG因素融入傳統財務分析</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#c62828;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#b03020;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#c62828;">永續主題投資</strong>：聚焦特定主題（潔淨能源・水資源）</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#b03020;">永續主題投資</strong>：聚焦特定主題（潔淨能源・水資源）</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#4a9480;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">6</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#4f6669;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">6</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#4a9480;">影響力投資</strong>：以投資解決社會/環境問題，同時獲取財務報酬</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#4f6669;">影響力投資</strong>：以投資解決社會/環境問題，同時獲取財務報酬</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#37474f;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">7</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#39465a;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">7</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#37474f;">企業參與及股東行動</strong>：透過投票・議合影響企業ESG行為</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#39465a;">企業參與及股東行動</strong>：透過投票・議合影響企業ESG行為</div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 影響力投資≠慈善（需有財務回報）；高股息不屬於永續主題投資</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 影響力投資≠慈善（需有財務回報）；高股息不屬於永續主題投資</div>
 </div>
 
 <div class="tx-fig-wrap">
-<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表4.4 永續投資相關概念之定義</div>
+<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表4.4 永續投資相關概念之定義</div>
 
 <div class="tx-fig-chart-body">
 <div style="overflow-x:auto;">
-<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;">投資類型</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;">投資重點</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;">利益追求</th></tr>
+<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;">投資類型</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;">投資重點</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;">利益追求</th></tr>
 </thead>
-<tbody><tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#546e7a;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4e342e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg> 傳統慈善</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">以捐助方式解決社會問題</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>僅</strong>注重社會效益</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#2e7a52;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#2e7a52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M2 16s3-1 6-3c3.5-2.3 4.5-5 4.5-5S10 13 8 15c-2.1 2.1-6 3-6 3z"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg> 影響力投資</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">以投資解決社會及環境議題，並期待獲得合理報酬</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>並重</strong>社會效益及投資回報</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#89b4d4;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#546e7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> 社會責任投資（SRI）</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">以企業社會責任標準選擇投資標的</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">重視CSR基礎上，追求<strong>市場報酬</strong></td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#8872b8;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> ESG/永續投資</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">以ESG及永續標準選擇標的，減少破壞・增進價值</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">在ESG基礎上，追求<strong>市場報酬</strong></td></tr>
+<tbody><tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#4a5a66;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a2f24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg> 傳統慈善</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">以捐助方式解決社會問題</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>僅</strong>注重社會效益</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#4d7038;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4d7038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M2 16s3-1 6-3c3.5-2.3 4.5-5 4.5-5S10 13 8 15c-2.1 2.1-6 3-6 3z"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg> 影響力投資</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">以投資解決社會及環境議題，並期待獲得合理報酬</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>並重</strong>社會效益及投資回報</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#3a6599;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a5a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> 社會責任投資（SRI）</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">以企業社會責任標準選擇投資標的</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">重視CSR基礎上，追求<strong>市場報酬</strong></td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#4d5474;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> ESG/永續投資</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">以ESG及永續標準選擇標的，減少破壞・增進價值</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">在ESG基礎上，追求<strong>市場報酬</strong></td></tr>
 </tbody>
 </table>
 </div>
@@ -528,49 +528,49 @@ _textbookCache[3] = `
 
 <p class="tx-p"><strong>定義</strong>：永續投資係指將環境、社會和公司治理(ESG)因素納入選擇投資標的策略中，藉由ESG多面向的考量來評估企業的環境、社會和公司治理標準，例如排除ESG做不好或是高碳排的企業，使永續投資可同時產生財務性及永續性的利益。因此，有別於傳統投資，永續投資是可以影響公司的永續作為，進而藉由投資促進全球永續發展。</p>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 聯合國責任投資原則（PRI）六大原則</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 聯合國責任投資原則（PRI）六大原則</div>
 
 <div style="padding:12px 14px;"><div>
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#1b5c42;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3c592b;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#1b5c42;">將ESG納入投資分析與決策過程</strong>：投資分析時考量環境・社會・治理因素</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3c592b;">將ESG納入投資分析與決策過程</strong>：投資分析時考量環境・社會・治理因素</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#89b4d4;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3a6599;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#89b4d4;">成為積極的所有人</strong>：將ESG原則整合至股東政策，積極議合被投資公司</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3a6599;">成為積極的所有人</strong>：將ESG原則整合至股東政策，積極議合被投資公司</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#c87848;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#a8502f;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#c87848;">尋求被投資實體適當揭露ESG資訊</strong>：促進投資標的對ESG議題透明揭露</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#a8502f;">尋求被投資實體適當揭露ESG資訊</strong>：促進投資標的對ESG議題透明揭露</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#8872b8;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#4d5474;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#8872b8;">推廣責任投資原則</strong>：在投資業界推廣和採納PRI六大原則</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#4d5474;">推廣責任投資原則</strong>：在投資業界推廣和採納PRI六大原則</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#c62828;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#b03020;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#c62828;">共同合作提升實施效益</strong>：與其他投資人合作，共同提高ESG標準</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#b03020;">共同合作提升實施效益</strong>：與其他投資人合作，共同提高ESG標準</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#4a9480;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">6</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#4f6669;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">6</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#4a9480;">報告實施本原則的活動與進展</strong>：定期公開揭露責任投資執行情況</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#4f6669;">報告實施本原則的活動與進展</strong>：定期公開揭露責任投資執行情況</div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> PRI 2006年由聯合國發布；2024年全球簽署機構超過5,000家，AUM逾121兆美元</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> PRI 2006年由聯合國發布；2024年全球簽署機構超過5,000家，AUM逾121兆美元</div>
 </div>
 
 <p class="tx-p"><strong>投資概念演進</strong>：近年永續投資的觀念也是有許多演進，如從早期的「社會責任投資」到「影響力投資」，其中「社會責任投資」通常將企業社會責任做為投資篩選標準，「ESG/永續投資」則考慮企業ESG於投資流程中，而影響力投資則側重於通過有針對性的投資解決特定的社會或環境議題，同時，「ESG永續投資」並不是在做慈善不管投資回報。</p>
@@ -581,44 +581,44 @@ _textbookCache[3] = `
 
 <p class="tx-p"><strong>投資重點</strong>：以投資來解決社會及環境議題，
 <div class="tx-fig-wrap">
-<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表4.5 責任投資原則（PRI）六大原則</div>
+<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表4.5 責任投資原則（PRI）六大原則</div>
 
 <div class="tx-fig-chart-body">
 <div style="display:flex;flex-direction:column;gap:6px;">
-<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#1b5c4212;border-radius:8px;border-left:4px solid #1b5c42;">
-<div style="background:#1b5c42;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
+<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#1b5c4212;border-radius:4px;border-left:4px solid #3c592b;">
+<div style="background:#3c592b;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
 
-<div style="font-size:.76rem;color:#333;"><strong style="color:#1b5c42;">原則1</strong>：將ESG議題納入投資分析和決策過程</div>
+<div style="font-size:.76rem;color:#333;"><strong style="color:#3c592b;">原則1</strong>：將ESG議題納入投資分析和決策過程</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#89b4d412;border-radius:8px;border-left:4px solid #89b4d4;">
-<div style="background:#89b4d4;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
+<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#89b4d412;border-radius:4px;border-left:4px solid #3a6599;">
+<div style="background:#3a6599;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
 
-<div style="font-size:.76rem;color:#333;"><strong style="color:#89b4d4;">原則2</strong>：積極行使股東所有權</div>
+<div style="font-size:.76rem;color:#333;"><strong style="color:#3a6599;">原則2</strong>：積極行使股東所有權</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#c8784812;border-radius:8px;border-left:4px solid #c87848;">
-<div style="background:#c87848;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
+<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#c8784812;border-radius:4px;border-left:4px solid #a8502f;">
+<div style="background:#a8502f;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
 
-<div style="font-size:.76rem;color:#333;"><strong style="color:#c87848;">原則3</strong>：要求所投資的企業適當揭露ESG資訊</div>
+<div style="font-size:.76rem;color:#333;"><strong style="color:#a8502f;">原則3</strong>：要求所投資的企業適當揭露ESG資訊</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#8872b812;border-radius:8px;border-left:4px solid #8872b8;">
-<div style="background:#8872b8;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
+<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#8872b812;border-radius:4px;border-left:4px solid #4d5474;">
+<div style="background:#4d5474;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
 
-<div style="font-size:.76rem;color:#333;"><strong style="color:#8872b8;">原則4</strong>：推動投資產業廣泛採納並徹底落實PRI</div>
+<div style="font-size:.76rem;color:#333;"><strong style="color:#4d5474;">原則4</strong>：推動投資產業廣泛採納並徹底落實PRI</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#c6282812;border-radius:8px;border-left:4px solid #c62828;">
-<div style="background:#c62828;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
+<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#c6282812;border-radius:4px;border-left:4px solid #b03020;">
+<div style="background:#b03020;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
 
-<div style="font-size:.76rem;color:#333;"><strong style="color:#c62828;">原則5</strong>：透過合作來提升與強化PRI的執行成效</div>
+<div style="font-size:.76rem;color:#333;"><strong style="color:#b03020;">原則5</strong>：透過合作來提升與強化PRI的執行成效</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#4a948012;border-radius:8px;border-left:4px solid #4a9480;">
-<div style="background:#4a9480;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">6</div>
+<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#4a948012;border-radius:4px;border-left:4px solid #4f6669;">
+<div style="background:#4f6669;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">6</div>
 
-<div style="font-size:.76rem;color:#333;"><strong style="color:#4a9480;">原則6</strong>：出具個別報告執行PRI進度</div>
+<div style="font-size:.76rem;color:#333;"><strong style="color:#4f6669;">原則6</strong>：出具個別報告執行PRI進度</div>
 </div>
 </div>
 </div>
@@ -668,38 +668,38 @@ _textbookCache[3] = `
 
 <p class="tx-p"><strong>說明</strong>：出具個別報告執行PRI進度</p>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> PRI 十年目標藍圖（2017–2027）三大目標</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> PRI 十年目標藍圖（2017–2027）三大目標</div>
 
 <div style="padding:12px 14px;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #2e7a52;">
-<div style="background:#2e7a52;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> 全球共同繁榮</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d7038;">
+<div style="background:#4d7038;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> 全球共同繁榮</div>
 
-<div style="background:#e2f5ec;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">推動解決環境・社會問題<br>實現SDGs 17項永續發展目標</div>
+<div style="background:#e4ecd2;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">推動解決環境・社會問題<br>實現SDGs 17項永續發展目標</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #89b4d4;">
-<div style="background:#89b4d4;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#546e7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> 責任投資者</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #3a6599;">
+<div style="background:#3a6599;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a5a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> 責任投資者</div>
 
-<div style="background:#e8f2f9;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">PRI簽署機構落實責任投資<br>ESG融入投資全流程</div>
+<div style="background:#dfe5e4;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">PRI簽署機構落實責任投資<br>ESG融入投資全流程</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #c8906a;">
-<div style="background:#c8906a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#2e7a52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg> 永續市場</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #a8613a;">
+<div style="background:#a8613a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4d7038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg> 永續市場</div>
 
-<div style="background:#fdf0e0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">推動金融市場系統性改革<br>健全ESG資訊生態</div>
+<div style="background:#fbe9c8;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">推動金融市場系統性改革<br>健全ESG資訊生態</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #7a64a8;">
-<div style="background:#7a64a8;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 2024現況</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d5474;">
+<div style="background:#4d5474;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 2024現況</div>
 
-<div style="background:#ede8f7;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">簽署機構超過<strong>5,000家</strong><br>AUM超過<strong>121兆美元</strong></div>
+<div style="background:#e6e2e0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">簽署機構超過<strong>5,000家</strong><br>AUM超過<strong>121兆美元</strong></div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> PRI六大原則＋十年藍圖；簽署PRI是機構投資人責任投資承諾的重要宣示</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> PRI六大原則＋十年藍圖；簽署PRI是機構投資人責任投資承諾的重要宣示</div>
 </div>
 
 <p class="tx-p"><strong>十年目標藍圖</strong>：PRI也於2017年提出了十年目標藍圖(2017年至2027年)，主要有三個目標：全球共同繁榮(A prosperous world for all)、責任投資者(Responsible investors)、永續市場(Sustainable market)。</p>
@@ -710,24 +710,24 @@ _textbookCache[3] = `
 
 <p class="tx-p"><strong>英文</strong>：Negative/Exclusionary screening</p>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 永續投資策略比較 — 常見排除與篩選標準</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 永續投資策略比較 — 常見排除與篩選標準</div>
 
 <div style="padding:12px 14px;">
 <div style="overflow-x:auto;">
-<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;">策略</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;">排除/篩選標準</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;">範例</th></tr>
+<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;">策略</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;">排除/篩選標準</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;">範例</th></tr>
 </thead>
-<tbody><tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">負向/排除篩選</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">菸草・武器・博弈・色情・高污染行業</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">挪威主權基金排除菸草、核武製造商</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">正向/最佳篩選</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">ESG評比前X%・入選DJSI・MSCI ESG AA以上</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">選同業ESG最佳者，不完全排除行業</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">規範篩選</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">違反UNGC十大原則・OECD準則的公司</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">排除使用童工・嚴重違反人權的供應商</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">ESG整合</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">ESG因素納入財務模型・估值・風險評估</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">將碳價風險納入DCF估值調整折現率</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">永續主題</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">清潔能源・水資源・綠建築・ESG ETF</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">全球清潔能源基金、水資源主題ETF</td></tr>
+<tbody><tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">負向/排除篩選</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">菸草・武器・博弈・色情・高污染行業</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">挪威主權基金排除菸草、核武製造商</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">正向/最佳篩選</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">ESG評比前X%・入選DJSI・MSCI ESG AA以上</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">選同業ESG最佳者，不完全排除行業</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">規範篩選</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">違反UNGC十大原則・OECD準則的公司</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">排除使用童工・嚴重違反人權的供應商</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">ESG整合</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">ESG因素納入財務模型・估值・風險評估</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">將碳價風險納入DCF估值調整折現率</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">永續主題</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">清潔能源・水資源・綠建築・ESG ETF</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">全球清潔能源基金、水資源主題ETF</td></tr>
 </tbody>
 </table>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 多數機構投資人同時使用2~3種策略；ESG整合是最普遍的入門策略</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 多數機構投資人同時使用2~3種策略；ESG整合是最普遍的入門策略</div>
 </div>
 
 <p class="tx-p"><strong>說明</strong>：先設定ESG排除標準，常見的排除標準如產品類別(例如武器商、菸草商)，公司作為(例如動物實驗、侵犯人權、腐敗行為)或其他爭議性議題，依據排除標準在選取的投資標的中排除。</p>
@@ -758,74 +758,74 @@ _textbookCache[3] = `
 
 <h3 class="tx-h3">(四) 機構投資人盡職治理及議合</h3>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 機構投資人盡職治理核心概念</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 機構投資人盡職治理核心概念</div>
 
 <div style="padding:12px 14px;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #2e7a52;">
-<div style="background:#2e7a52;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#546e7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> 盡職治理（Stewardship）</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d7038;">
+<div style="background:#4d7038;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a5a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> 盡職治理（Stewardship）</div>
 
-<div style="background:#e2f5ec;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>定義</strong>：對他人資產負照顧管理責任<br><strong>實踐</strong>：定期議合・行使投票・監督ESG<br><strong>依據</strong>：盡職治理守則</div>
+<div style="background:#e4ecd2;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>定義</strong>：對他人資產負照顧管理責任<br><strong>實踐</strong>：定期議合・行使投票・監督ESG<br><strong>依據</strong>：盡職治理守則</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #89b4d4;">
-<div style="background:#89b4d4;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><line x1="12" y1="3" x2="12" y2="21"/><path d="M3 6l9-3 9 3"/><path d="M3 18l9-3 9 3"/><line x1="3" y1="12" x2="21" y2="12"/></svg> 受託人責任（Fiduciary Duty）</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #3a6599;">
+<div style="background:#3a6599;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><line x1="12" y1="3" x2="12" y2="21"/><path d="M3 6l9-3 9 3"/><path d="M3 18l9-3 9 3"/><line x1="3" y1="12" x2="21" y2="12"/></svg> 受託人責任（Fiduciary Duty）</div>
 
-<div style="background:#e8f2f9;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>核心</strong>：基於資金提供者的長期最佳利益<br><strong>要求</strong>：納入ESG=盡責，非違義<br><strong>風險</strong>：忽略ESG可能違反受託義務</div>
+<div style="background:#dfe5e4;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>核心</strong>：基於資金提供者的長期最佳利益<br><strong>要求</strong>：納入ESG=盡責，非違義<br><strong>風險</strong>：忽略ESG可能違反受託義務</div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> PRI六大原則：ESG整合是受託人責任的一部分</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> PRI六大原則：ESG整合是受託人責任的一部分</div>
 </div>
 
 <p class="tx-p"><strong>
 <div class="tx-fig-wrap">
-<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表4.6 台灣盡職治理守則七項原則</div>
+<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表4.6 台灣盡職治理守則七項原則</div>
 
 <div class="tx-fig-chart-body">
 <div style="display:flex;flex-direction:column;gap:6px;">
-<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#1b5c4212;border-radius:8px;border-left:4px solid #1b5c42;">
-<div style="background:#1b5c42;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
+<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#1b5c4212;border-radius:4px;border-left:4px solid #3c592b;">
+<div style="background:#3c592b;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
 
-<div style="font-size:.76rem;color:#333;"><strong style="color:#1b5c42;">原則一</strong>：制定並揭露盡職治理政策</div>
+<div style="font-size:.76rem;color:#333;"><strong style="color:#3c592b;">原則一</strong>：制定並揭露盡職治理政策</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#89b4d412;border-radius:8px;border-left:4px solid #89b4d4;">
-<div style="background:#89b4d4;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
+<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#89b4d412;border-radius:4px;border-left:4px solid #3a6599;">
+<div style="background:#3a6599;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
 
-<div style="font-size:.76rem;color:#333;"><strong style="color:#89b4d4;">原則二</strong>：制定並揭露利益衝突管理政策</div>
+<div style="font-size:.76rem;color:#333;"><strong style="color:#3a6599;">原則二</strong>：制定並揭露利益衝突管理政策</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#c8784812;border-radius:8px;border-left:4px solid #c87848;">
-<div style="background:#c87848;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
+<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#c8784812;border-radius:4px;border-left:4px solid #a8502f;">
+<div style="background:#a8502f;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
 
-<div style="font-size:.76rem;color:#333;"><strong style="color:#c87848;">原則三</strong>：持續關注被投資公司</div>
+<div style="font-size:.76rem;color:#333;"><strong style="color:#a8502f;">原則三</strong>：持續關注被投資公司</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#8872b812;border-radius:8px;border-left:4px solid #8872b8;">
-<div style="background:#8872b8;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
+<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#8872b812;border-radius:4px;border-left:4px solid #4d5474;">
+<div style="background:#4d5474;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
 
-<div style="font-size:.76rem;color:#333;"><strong style="color:#8872b8;">原則四</strong>：適當與被投資公司對話及互動</div>
+<div style="font-size:.76rem;color:#333;"><strong style="color:#4d5474;">原則四</strong>：適當與被投資公司對話及互動</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#c6282812;border-radius:8px;border-left:4px solid #c62828;">
-<div style="background:#c62828;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
+<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#c6282812;border-radius:4px;border-left:4px solid #b03020;">
+<div style="background:#b03020;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
 
-<div style="font-size:.76rem;color:#333;"><strong style="color:#c62828;">原則五</strong>：建立並揭露明確投票政策與揭露投票情形</div>
+<div style="font-size:.76rem;color:#333;"><strong style="color:#b03020;">原則五</strong>：建立並揭露明確投票政策與揭露投票情形</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#4a948012;border-radius:8px;border-left:4px solid #4a9480;">
-<div style="background:#4a9480;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">6</div>
+<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#4a948012;border-radius:4px;border-left:4px solid #4f6669;">
+<div style="background:#4f6669;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">6</div>
 
-<div style="font-size:.76rem;color:#333;"><strong style="color:#4a9480;">原則六</strong>：定期揭露履行盡職治理之情形</div>
+<div style="font-size:.76rem;color:#333;"><strong style="color:#4f6669;">原則六</strong>：定期揭露履行盡職治理之情形</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#37474f12;border-radius:8px;border-left:4px solid #37474f;">
-<div style="background:#37474f;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">7</div>
+<div style="display:flex;gap:10px;align-items:center;padding:8px 12px;background:#37474f12;border-radius:4px;border-left:4px solid #39465a;">
+<div style="background:#39465a;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">7</div>
 
-<div style="font-size:.76rem;color:#333;"><strong style="color:#37474f;">原則七</strong>：服務提供者應提供可協助機構投資人履行盡職治理責任之服務</div>
+<div style="font-size:.76rem;color:#333;"><strong style="color:#39465a;">原則七</strong>：服務提供者應提供可協助機構投資人履行盡職治理責任之服務</div>
 </div>
 </div>
 </div>
@@ -904,104 +904,104 @@ _textbookCache[3] = `
 
 <h3 class="tx-h3">(一) 永續融資的概念</h3>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 永續融資 vs 一般融資 — 核心差異</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 永續融資 vs 一般融資 — 核心差異</div>
 
 <div style="padding:12px 14px;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #546e7a;">
-<div style="background:#546e7a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4e342e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg> 一般融資/債券</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4a5a66;">
+<div style="background:#4a5a66;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a2f24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg> 一般融資/債券</div>
 
-<div style="background:#eceff1;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>資金用途</strong>：不限定，一般營運或投資<br><strong>利率</strong>：按信用評等決定，不與ESG掛鉤<br><strong>揭露要求</strong>：僅財務資訊<br><strong>發行規模</strong>：佔債券市場絕大部分</div>
+<div style="background:#efe6d4;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>資金用途</strong>：不限定，一般營運或投資<br><strong>利率</strong>：按信用評等決定，不與ESG掛鉤<br><strong>揭露要求</strong>：僅財務資訊<br><strong>發行規模</strong>：佔債券市場絕大部分</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #2e7a52;">
-<div style="background:#2e7a52;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#2e7a52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M2 16s3-1 6-3c3.5-2.3 4.5-5 4.5-5S10 13 8 15c-2.1 2.1-6 3-6 3z"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg> 永續融資/永續債券</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d7038;">
+<div style="background:#4d7038;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4d7038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M2 16s3-1 6-3c3.5-2.3 4.5-5 4.5-5S10 13 8 15c-2.1 2.1-6 3-6 3z"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg> 永續融資/永續債券</div>
 
-<div style="background:#e2f5ec;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>資金用途</strong>：限定綠色/社會專案，或利率與ESG KPI掛鉤<br><strong>利率</strong>：可能享有「綠色溢價（Greenium）」<br><strong>揭露要求</strong>：資金使用報告・環境效益量化<br><strong>發行規模</strong>：2021年突破<strong>1.6兆美元</strong></div>
+<div style="background:#e4ecd2;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>資金用途</strong>：限定綠色/社會專案，或利率與ESG KPI掛鉤<br><strong>利率</strong>：可能享有「綠色溢價（Greenium）」<br><strong>揭露要求</strong>：資金使用報告・環境效益量化<br><strong>發行規模</strong>：2021年突破<strong>1.6兆美元</strong></div>
 </div>
 </div>
-</div>
-
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 永續融資需要第三方認證（如氣候債券倡議組織CBI認證），防止漂綠</div>
 </div>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 四大永續債券比較（ICMA 國際資本市場協會）</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 永續融資需要第三方認證（如氣候債券倡議組織CBI認證），防止漂綠</div>
+</div>
+
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 四大永續債券比較（ICMA 國際資本市場協會）</div>
 
 <div style="padding:12px 14px;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #2e7a52;">
-<div style="background:#2e7a52;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#2e7a52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M2 16s3-1 6-3c3.5-2.3 4.5-5 4.5-5S10 13 8 15c-2.1 2.1-6 3-6 3z"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg> 綠色債券</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d7038;">
+<div style="background:#4d7038;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4d7038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M2 16s3-1 6-3c3.5-2.3 4.5-5 4.5-5S10 13 8 15c-2.1 2.1-6 3-6 3z"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg> 綠色債券</div>
 
-<div style="background:#e2f5ec;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">資金：限定綠色環保專案<br>準則：GBP（綠色債券原則）</div>
+<div style="background:#e4ecd2;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">資金：限定綠色環保專案<br>準則：GBP（綠色債券原則）</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #89b4d4;">
-<div style="background:#89b4d4;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> 社會責任債券</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #3a6599;">
+<div style="background:#3a6599;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> 社會責任債券</div>
 
-<div style="background:#e8f2f9;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">資金：限定社會公益專案<br>準則：SBP（社會責任債券原則）</div>
+<div style="background:#dfe5e4;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">資金：限定社會公益專案<br>準則：SBP（社會責任債券原則）</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #7a64a8;">
-<div style="background:#7a64a8;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> 永續發展債券</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d5474;">
+<div style="background:#4d5474;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> 永續發展債券</div>
 
-<div style="background:#ede8f7;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">資金：綠色＋社會並行<br>準則：SBG（永續發展債券指引）</div>
+<div style="background:#e6e2e0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">資金：綠色＋社會並行<br>準則：SBG（永續發展債券指引）</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #c8906a;">
-<div style="background:#c8906a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> 永續連結債券<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="14" height="14" fill="#d4a56a" stroke="none" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #a8613a;">
+<div style="background:#a8613a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> 永續連結債券<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="14" height="14" fill="#a8721a" stroke="none" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
 
-<div style="background:#fdf0e0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">資金：<u>不限定</u>，利率與KPI掛鉤<br>未達標→利率Step-up</div>
+<div style="background:#fbe9c8;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">資金：<u>不限定</u>，利率與KPI掛鉤<br>未達標→利率Step-up</div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> SLB核心：資金用途自由，但須設SPT；未達標則利率步升</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> SLB核心：資金用途自由，但須設SPT；未達標則利率步升</div>
 </div>
 
 <div class="tx-fig-wrap">
-<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表4.8 符合綠色債券及社會債券標準之項目</div>
+<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表4.8 符合綠色債券及社會債券標準之項目</div>
 
 <div class="tx-fig-chart-body">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;"><div>
-<div style="background:#2e7a52;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;border-radius:8px 8px 0 0;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#2e7a52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M2 16s3-1 6-3c3.5-2.3 4.5-5 4.5-5S10 13 8 15c-2.1 2.1-6 3-6 3z"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg> 綠色債券 資金用途</div>
+<div style="background:#4d7038;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;border-radius:4px 4px 0 0;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4d7038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M2 16s3-1 6-3c3.5-2.3 4.5-5 4.5-5S10 13 8 15c-2.1 2.1-6 3-6 3z"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg> 綠色債券 資金用途</div>
 
-<div style="border:1.5px solid #2e7a52;border-top:none;border-radius:0 0 8px 8px;">
-<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e2f5ec;align-items:flex-start;"><span style="background:#2e7a52;color:#fff;border-radius:10px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">可再生能源</span><span style="font-size:.71rem;color:#444;">生產・傳輸・相關器械</span></div>
+<div style="border:1.5px solid #4d7038;border-top:none;border-radius:0 0 4px 4px;">
+<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e4ecd2;align-items:flex-start;"><span style="background:#4d7038;color:#fff;border-radius:4px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">可再生能源</span><span style="font-size:.71rem;color:#2c3a50;">生產・傳輸・相關器械</span></div>
 
-<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e2f5ec;align-items:flex-start;"><span style="background:#2e7a52;color:#fff;border-radius:10px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">能源效率提升</span><span style="font-size:.71rem;color:#444;">節能建築・儲能・智能電網</span></div>
+<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e4ecd2;align-items:flex-start;"><span style="background:#4d7038;color:#fff;border-radius:4px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">能源效率提升</span><span style="font-size:.71rem;color:#2c3a50;">節能建築・儲能・智能電網</span></div>
 
-<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e2f5ec;align-items:flex-start;"><span style="background:#2e7a52;color:#fff;border-radius:10px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">污染預防及控管</span><span style="font-size:.71rem;color:#444;">廢水處理・廢氣・廢棄物循環利用</span></div>
+<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e4ecd2;align-items:flex-start;"><span style="background:#4d7038;color:#fff;border-radius:4px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">污染預防及控管</span><span style="font-size:.71rem;color:#2c3a50;">廢水處理・廢氣・廢棄物循環利用</span></div>
 
-<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e2f5ec;align-items:flex-start;"><span style="background:#2e7a52;color:#fff;border-radius:10px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">生物和土地資源管理</span><span style="font-size:.71rem;color:#444;">永續農業・林業・漁業</span></div>
+<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e4ecd2;align-items:flex-start;"><span style="background:#4d7038;color:#fff;border-radius:4px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">生物和土地資源管理</span><span style="font-size:.71rem;color:#2c3a50;">永續農業・林業・漁業</span></div>
 
-<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e2f5ec;align-items:flex-start;"><span style="background:#2e7a52;color:#fff;border-radius:10px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">陸域與水域生態保護</span><span style="font-size:.71rem;color:#444;">海洋・沿海及河流流域保護</span></div>
+<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e4ecd2;align-items:flex-start;"><span style="background:#4d7038;color:#fff;border-radius:4px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">陸域與水域生態保護</span><span style="font-size:.71rem;color:#2c3a50;">海洋・沿海及河流流域保護</span></div>
 
-<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e2f5ec;align-items:flex-start;"><span style="background:#2e7a52;color:#fff;border-radius:10px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">乾淨交通</span><span style="font-size:.71rem;color:#444;">電動・混合能源・軌道</span></div>
+<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e4ecd2;align-items:flex-start;"><span style="background:#4d7038;color:#fff;border-radius:4px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">乾淨交通</span><span style="font-size:.71rem;color:#2c3a50;">電動・混合能源・軌道</span></div>
 
-<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e2f5ec;align-items:flex-start;"><span style="background:#2e7a52;color:#fff;border-radius:10px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">永續水資源管理</span><span style="font-size:.71rem;color:#444;">潔淨水基礎設施・汙水處理</span></div>
+<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e4ecd2;align-items:flex-start;"><span style="background:#4d7038;color:#fff;border-radius:4px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">永續水資源管理</span><span style="font-size:.71rem;color:#2c3a50;">潔淨水基礎設施・汙水處理</span></div>
 
-<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e2f5ec;align-items:flex-start;"><span style="background:#2e7a52;color:#fff;border-radius:10px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">氣候變遷調適</span><span style="font-size:.71rem;color:#444;">氣候觀測和預警系統</span></div>
+<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e4ecd2;align-items:flex-start;"><span style="background:#4d7038;color:#fff;border-radius:4px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">氣候變遷調適</span><span style="font-size:.71rem;color:#2c3a50;">氣候觀測和預警系統</span></div>
 
-<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e2f5ec;align-items:flex-start;"><span style="background:#2e7a52;color:#fff;border-radius:10px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">循環經濟產品</span><span style="font-size:.71rem;color:#444;">生態標籤認證・資源高效包裝</span></div>
+<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e4ecd2;align-items:flex-start;"><span style="background:#4d7038;color:#fff;border-radius:4px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">循環經濟產品</span><span style="font-size:.71rem;color:#2c3a50;">生態標籤認證・資源高效包裝</span></div>
 </div>
 </div>
 <div>
-<div style="background:#89b4d4;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;border-radius:8px 8px 0 0;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> 社會責任債券 資金用途</div>
+<div style="background:#3a6599;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;border-radius:4px 4px 0 0;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> 社會責任債券 資金用途</div>
 
-<div style="border:1.5px solid #89b4d4;border-top:none;border-radius:0 0 8px 8px;">
-<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e8f2f9;align-items:flex-start;"><span style="background:#89b4d4;color:#fff;border-radius:10px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">基本需求基礎設施</span><span style="font-size:.71rem;color:#444;">潔淨飲用水・衛生設施・交通</span></div>
+<div style="border:1.5px solid #3a6599;border-top:none;border-radius:0 0 4px 4px;">
+<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #dfe5e4;align-items:flex-start;"><span style="background:#3a6599;color:#fff;border-radius:4px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">基本需求基礎設施</span><span style="font-size:.71rem;color:#2c3a50;">潔淨飲用水・衛生設施・交通</span></div>
 
-<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e8f2f9;align-items:flex-start;"><span style="background:#89b4d4;color:#fff;border-radius:10px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">基本服務</span><span style="font-size:.71rem;color:#444;">醫療・教育・金融・培訓</span></div>
+<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #dfe5e4;align-items:flex-start;"><span style="background:#3a6599;color:#fff;border-radius:4px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">基本服務</span><span style="font-size:.71rem;color:#2c3a50;">醫療・教育・金融・培訓</span></div>
 
-<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e8f2f9;align-items:flex-start;"><span style="background:#89b4d4;color:#fff;border-radius:10px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">可負擔住房</span><span style="font-size:.71rem;color:#444;">低收入族群住宅計畫</span></div>
+<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #dfe5e4;align-items:flex-start;"><span style="background:#3a6599;color:#fff;border-radius:4px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">可負擔住房</span><span style="font-size:.71rem;color:#2c3a50;">低收入族群住宅計畫</span></div>
 
-<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e8f2f9;align-items:flex-start;"><span style="background:#89b4d4;color:#fff;border-radius:10px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">就業創造</span><span style="font-size:.71rem;color:#444;">微型金融・中小企業融資</span></div>
+<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #dfe5e4;align-items:flex-start;"><span style="background:#3a6599;color:#fff;border-radius:4px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">就業創造</span><span style="font-size:.71rem;color:#2c3a50;">微型金融・中小企業融資</span></div>
 
-<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e8f2f9;align-items:flex-start;"><span style="background:#89b4d4;color:#fff;border-radius:10px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">糧食安全</span><span style="font-size:.71rem;color:#444;">永續農業・減少糧食損失</span></div>
+<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #dfe5e4;align-items:flex-start;"><span style="background:#3a6599;color:#fff;border-radius:4px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">糧食安全</span><span style="font-size:.71rem;color:#2c3a50;">永續農業・減少糧食損失</span></div>
 
-<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #e8f2f9;align-items:flex-start;"><span style="background:#89b4d4;color:#fff;border-radius:10px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">社經進步</span><span style="font-size:.71rem;color:#444;">數位資訊接觸・文化傳承</span></div>
+<div style="display:flex;gap:8px;padding:5px 10px;border-bottom:1px solid #dfe5e4;align-items:flex-start;"><span style="background:#3a6599;color:#fff;border-radius:4px;padding:1px 7px;font-size:.69rem;white-space:nowrap;">社經進步</span><span style="font-size:.71rem;color:#2c3a50;">數位資訊接觸・文化傳承</span></div>
 </div>
 </div>
 </div>
@@ -1020,7 +1020,7 @@ _textbookCache[3] = `
 
 <div class="tx-acc-wrap">
 <div class="tx-acc-item" id="txac-bond-0">
-<div class="tx-acc-header" onclick="togTxAcc('txac-bond-0')"><span class="tx-acc-tag t-bond"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>債券標準</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">由國際資本市場協會(ICMA)之綠色債券原則(GBP)、社會</b>　<span style="font-weight:400;color:#888">責任債券原則(SBP)、可持續發展債券指引(SBG)以及可持續發展連結債券原則(SL</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-bond-0')"><span class="tx-acc-tag t-bond"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>債券標準</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">由國際資本市場協會(ICMA)之綠色債券原則(GBP)、社會</b>　<span style="font-weight:400;color:#626059">責任債券原則(SBP)、可持續發展債券指引(SBG)以及可持續發展連結債券原則(SL</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1030,7 +1030,7 @@ _textbookCache[3] = `
 </div>
 
 <div class="tx-acc-item" id="txac-bond-1">
-<div class="tx-acc-header" onclick="togTxAcc('txac-bond-1')"><span class="tx-acc-tag t-bond"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>債券標準</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">由氣候債券倡議組織所提出之「氣候債券標準」(Climate</b>　<span style="font-weight:400;color:#888">Bonds Standard, CBS)</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-bond-1')"><span class="tx-acc-tag t-bond"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>債券標準</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">由氣候債券倡議組織所提出之「氣候債券標準」(Climate</b>　<span style="font-weight:400;color:#626059">Bonds Standard, CBS)</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1040,7 +1040,7 @@ _textbookCache[3] = `
 </div>
 
 <div class="tx-acc-item" id="txac-bond-2">
-<div class="tx-acc-header" onclick="togTxAcc('txac-bond-2')"><span class="tx-acc-tag t-bond"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>債券標準</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">由歐盟所提出的「歐盟綠色債券標準」(EU Green Bon</b>　<span style="font-weight:400;color:#888">d Standard, EUGBS)</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-bond-2')"><span class="tx-acc-tag t-bond"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>債券標準</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">由歐盟所提出的「歐盟綠色債券標準」(EU Green Bon</b>　<span style="font-weight:400;color:#626059">d Standard, EUGBS)</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1052,43 +1052,43 @@ _textbookCache[3] = `
 
 <p class="tx-p"><strong>背景</strong>：國際資本市場協會是制定國際債券市場原則標準重要機構，目標為促進國際債券市場之良好運作與韌性，ICMA在全球66個地區擁有超過600名會員。</p>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> ICMA 永續債券四大準則發展歷程</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> ICMA 永續債券四大準則發展歷程</div>
 
 <div style="padding:12px 14px;"><div>
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#1b5c42;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3c592b;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#1b5c42;">2014年</strong>：發布《綠色債券原則（GBP）》— 永續債市場正式啟動</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3c592b;">2014年</strong>：發布《綠色債券原則（GBP）》— 永續債市場正式啟動</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#89b4d4;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3a6599;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#89b4d4;">2017年</strong>：發布《社會責任債券原則（SBP）》・《永續發展債券指引（SBG）》</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3a6599;">2017年</strong>：發布《社會責任債券原則（SBP）》・《永續發展債券指引（SBG）》</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#c87848;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#a8502f;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#c87848;">2020年</strong>：發布《永續連結債券原則（SLBP）》— SLB市場興起</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#a8502f;">2020年</strong>：發布《永續連結債券原則（SLBP）》— SLB市場興起</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#8872b8;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#4d5474;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#8872b8;">2021年</strong>：發布《氣候轉型融資手冊》— 因應高碳行業轉型需求</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#4d5474;">2021年</strong>：發布《氣候轉型融資手冊》— 因應高碳行業轉型需求</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#c62828;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#b03020;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#c62828;">持續更新</strong>：每年修訂各準則，強化資訊揭露・防漂綠要求</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#b03020;">持續更新</strong>：每年修訂各準則，強化資訊揭露・防漂綠要求</div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> ICMA四大準則為自律性指引（非強制），但已成全球永續債市場事實標準</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> ICMA四大準則為自律性指引（非強制），但已成全球永續債市場事實標準</div>
 </div>
 
 <p class="tx-p"><strong>發展歷程</strong>：ICMA於2014年發布綠色債券原則(GBP)，並不斷修訂完善，而社會責任債券原則(SBP)、永續發展債券指引(SBG)於2017年推出，並於2020年推出可持續發展連結債券原則(SLBP)。</p>
@@ -1156,33 +1156,33 @@ _textbookCache[3] = `
 
 <h3 class="tx-h3">(三) 永續授信商品介紹</h3>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 永續授信三大工具比較</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 永續授信三大工具比較</div>
 
 <div style="padding:12px 14px;">
 <div style="overflow-x:auto;">
-<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">類型</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">特色</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">機制</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">準則</th></tr>
+<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">類型</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">特色</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">機制</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">準則</th></tr>
 </thead>
-<tbody><tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#2e7a52" stroke="none" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="8" fill="#2e7a52" stroke="none"/></svg> 綠色貸款</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">限定用於綠色環保專案</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">資金用途限定</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">GLP</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#89b4d4" stroke="none" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="8" fill="#89b4d4" stroke="none"/></svg> 永續發展貸款</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">兼具環境與社會效益</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">雙重效益目標</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">SLBP</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#d4a56a" stroke="none" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="8" fill="#d4a56a" stroke="none"/></svg> 永續連結貸款（SLL）</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>資金用途不限</strong>，利率與ESG KPI掛鉤</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">達標優惠・未達標升息</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">SLLP</td></tr>
+<tbody><tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#4d7038" stroke="none" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="8" fill="#4d7038" stroke="none"/></svg> 綠色貸款</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">限定用於綠色環保專案</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">資金用途限定</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">GLP</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#3a6599" stroke="none" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="8" fill="#3a6599" stroke="none"/></svg> 永續發展貸款</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">兼具環境與社會效益</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">雙重效益目標</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">SLBP</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#a8721a" stroke="none" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="8" fill="#a8721a" stroke="none"/></svg> 永續連結貸款（SLL）</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>資金用途不限</strong>，利率與ESG KPI掛鉤</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">達標優惠・未達標升息</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">SLLP</td></tr>
 </tbody>
 </table>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> SLL核心：資金自由但需設定SPT；未達標=利率Step-up</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> SLL核心：資金自由但需設定SPT；未達標=利率Step-up</div>
 </div>
 
 <div class="tx-fig-wrap">
-<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表4.22 再生能源產業所面臨的風險</div>
+<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表4.22 再生能源產業所面臨的風險</div>
 
 <div class="tx-fig-chart-body">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-<div style="border-radius:8px;overflow:hidden;border:1.5px solid #2e7a52;">
-<div style="background:#2e7a52;color:#fff;padding:7px 12px;font-weight:800;font-size:.76rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a9480" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/></svg> 陸上風機</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d7038;">
+<div style="background:#4d7038;color:#fff;padding:7px 12px;font-weight:800;font-size:.76rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4f6669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/></svg> 陸上風機</div>
 
-<div style="background:#e2f5ec;padding:8px 12px;">
+<div style="background:#e4ecd2;padding:8px 12px;">
 <div style="font-size:.73rem;color:#333;padding:3px 0;border-bottom:1px solid rgba(0,0,0,.06);">• 暴雨或雷擊對葉片損失</div>
 
 <div style="font-size:.73rem;color:#333;padding:3px 0;border-bottom:1px solid rgba(0,0,0,.06);">• 變速箱或發電機故障</div>
@@ -1193,10 +1193,10 @@ _textbookCache[3] = `
 </div>
 </div>
 
-<div style="border-radius:8px;overflow:hidden;border:1.5px solid #89b4d4;">
-<div style="background:#89b4d4;color:#fff;padding:7px 12px;font-weight:800;font-size:.76rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg> 離岸風電</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #3a6599;">
+<div style="background:#3a6599;color:#fff;padding:7px 12px;font-weight:800;font-size:.76rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg> 離岸風電</div>
 
-<div style="background:#e8f2f9;padding:8px 12px;">
+<div style="background:#dfe5e4;padding:8px 12px;">
 <div style="font-size:.73rem;color:#333;padding:3px 0;border-bottom:1px solid rgba(0,0,0,.06);">• 建造與安裝風險</div>
 
 <div style="font-size:.73rem;color:#333;padding:3px 0;border-bottom:1px solid rgba(0,0,0,.06);">• 運輸風險</div>
@@ -1211,10 +1211,10 @@ _textbookCache[3] = `
 </div>
 </div>
 
-<div style="border-radius:8px;overflow:hidden;border:1.5px solid #c8906a;">
-<div style="background:#c8906a;color:#fff;padding:7px 12px;font-weight:800;font-size:.76rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#d4a56a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 18a5 5 0 0 0-10 0"/><line x1="12" y1="2" x2="12" y2="9"/><line x1="4.22" y1="10.22" x2="5.64" y2="11.64"/><line x1="1" y1="18" x2="3" y2="18"/><line x1="21" y1="18" x2="23" y2="18"/><line x1="18.36" y1="11.64" x2="19.78" y2="10.22"/><line x1="23" y1="22" x2="1" y2="22"/><polyline points="8 6 12 2 16 6"/></svg>️ 太陽能</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #a8613a;">
+<div style="background:#a8613a;color:#fff;padding:7px 12px;font-weight:800;font-size:.76rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#a8721a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 18a5 5 0 0 0-10 0"/><line x1="12" y1="2" x2="12" y2="9"/><line x1="4.22" y1="10.22" x2="5.64" y2="11.64"/><line x1="1" y1="18" x2="3" y2="18"/><line x1="21" y1="18" x2="23" y2="18"/><line x1="18.36" y1="11.64" x2="19.78" y2="10.22"/><line x1="23" y1="22" x2="1" y2="22"/><polyline points="8 6 12 2 16 6"/></svg>️ 太陽能</div>
 
-<div style="background:#fdf0e0;padding:8px 12px;">
+<div style="background:#fbe9c8;padding:8px 12px;">
 <div style="font-size:.73rem;color:#333;padding:3px 0;border-bottom:1px solid rgba(0,0,0,.06);">• 太陽能板遭竊</div>
 
 <div style="font-size:.73rem;color:#333;padding:3px 0;border-bottom:1px solid rgba(0,0,0,.06);">• 氣候所造成的損害</div>
@@ -1227,10 +1227,10 @@ _textbookCache[3] = `
 </div>
 </div>
 
-<div style="border-radius:8px;overflow:hidden;border:1.5px solid #8872b8;">
-<div style="background:#8872b8;color:#fff;padding:7px 12px;font-weight:800;font-size:.76rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#2e7a52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M2 16s3-1 6-3c3.5-2.3 4.5-5 4.5-5S10 13 8 15c-2.1 2.1-6 3-6 3z"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg> 生物質能</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d5474;">
+<div style="background:#4d5474;color:#fff;padding:7px 12px;font-weight:800;font-size:.76rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4d7038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M2 16s3-1 6-3c3.5-2.3 4.5-5 4.5-5S10 13 8 15c-2.1 2.1-6 3-6 3z"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg> 生物質能</div>
 
-<div style="background:#ede8f7;padding:8px 12px;">
+<div style="background:#e6e2e0;padding:8px 12px;">
 <div style="font-size:.73rem;color:#333;padding:3px 0;border-bottom:1px solid rgba(0,0,0,.06);">• 火災</div>
 
 <div style="font-size:.73rem;color:#333;padding:3px 0;border-bottom:1px solid rgba(0,0,0,.06);">• 鍋爐或壓力容器爆炸</div>
@@ -1241,10 +1241,10 @@ _textbookCache[3] = `
 </div>
 </div>
 
-<div style="border-radius:8px;overflow:hidden;border:1.5px solid #4a9480;">
-<div style="background:#4a9480;color:#fff;padding:7px 12px;font-weight:800;font-size:.76rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#89b4d4" stroke="#89b4d4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg> 水力發電</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4f6669;">
+<div style="background:#4f6669;color:#fff;padding:7px 12px;font-weight:800;font-size:.76rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#3a6599" stroke="#3a6599" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg> 水力發電</div>
 
-<div style="background:#e0f7fa;padding:8px 12px;">
+<div style="background:#dfe6e2;padding:8px 12px;">
 <div style="font-size:.73rem;color:#333;padding:3px 0;border-bottom:1px solid rgba(0,0,0,.06);">• 水渦輪機故障</div>
 
 <div style="font-size:.73rem;color:#333;padding:3px 0;border-bottom:1px solid rgba(0,0,0,.06);">• 水量過多之損壞</div>
@@ -1262,59 +1262,59 @@ _textbookCache[3] = `
 
 <p class="tx-p"><strong>資金用途</strong>：綠色貸款的資金用途也很廣泛，常見的類別包括再生能源、效率能源、污染防治、生物多樣性保護、綠色建築、廢棄物管理等等。</p>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 綠色貸款四大核心構成要件（GLP）</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 綠色貸款四大核心構成要件（GLP）</div>
 
 <div style="padding:12px 14px;"><div>
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#1b5c42;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3c592b;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#1b5c42;">資金用途（Use of Proceeds）</strong>：限用於符合綠色標準的專案（再生能源・節能・綠建築等）</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3c592b;">資金用途（Use of Proceeds）</strong>：限用於符合綠色標準的專案（再生能源・節能・綠建築等）</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#89b4d4;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3a6599;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#89b4d4;">專案評估與選擇</strong>：借款人說明環境目標・評估流程・適用綠色標準</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3a6599;">專案評估與選擇</strong>：借款人說明環境目標・評估流程・適用綠色標準</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#c87848;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#a8502f;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#c87848;">資金管理</strong>：設立獨立帳戶或追蹤機制，確保資金專款專用</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#a8502f;">資金管理</strong>：設立獨立帳戶或追蹤機制，確保資金專款專用</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#8872b8;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#4d5474;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#8872b8;">報告（Reporting）</strong>：定期揭露資金使用情況及量化環境效益指標</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#4d5474;">報告（Reporting）</strong>：定期揭露資金使用情況及量化環境效益指標</div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 綠色貸款≠永續連結貸款（SLL）：SLL資金用途自由，但利率與ESG KPI掛鉤</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 綠色貸款≠永續連結貸款（SLL）：SLL資金用途自由，但利率與ESG KPI掛鉤</div>
 </div>
 
 <p class="tx-p"><strong>四項核心構成要件</strong>：資金用途、綠色專案適用類別的評估與選擇、資金管理及執行情況回報。</p>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 永續連結貸款（SLL）vs 綠色貸款 — 詳細比較</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 永續連結貸款（SLL）vs 綠色貸款 — 詳細比較</div>
 
 <div style="padding:12px 14px;">
 <div style="overflow-x:auto;">
-<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">項目</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">綠色貸款</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">永續連結貸款（SLL）</th></tr>
+<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">項目</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">綠色貸款</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">永續連結貸款（SLL）</th></tr>
 </thead>
-<tbody><tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">資金用途</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>限定</strong>綠色專案</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>不限定</strong>，一般營運亦可</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">利率機制</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">固定利率</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">達標→調降；未達標→調升</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">KPI設定</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">無需</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">需設定SPT（永續績效目標）</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">適用對象</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">有明確綠色計畫的企業</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">所有企業（含非綠色行業）</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">準則</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">GLP</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">SLLP</td></tr>
+<tbody><tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">資金用途</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>限定</strong>綠色專案</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>不限定</strong>，一般營運亦可</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">利率機制</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">固定利率</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">達標→調降；未達標→調升</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">KPI設定</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">無需</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">需設定SPT（永續績效目標）</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">適用對象</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">有明確綠色計畫的企業</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">所有企業（含非綠色行業）</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">準則</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">GLP</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">SLLP</td></tr>
 </tbody>
 </table>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> SLL的SPT需有野心性・可衡量・外部驗證；SPT造假=漂綠</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> SLL的SPT需有野心性・可衡量・外部驗證；SPT造假=漂綠</div>
 </div>
 
 <p class="tx-p"><strong>說明</strong>：永續連結貸款是針對授信企業客戶所提出之環境改善或永續策略目標設計融資條件，評估申貸企業在經濟發展、環境保護、社會影響等各面向的績效表現，並根據所屬產業特質訂定客製化指標或連結ESG外部評比，追蹤監督最終執行結果是否確實為環境永續帶來實質改善。</p>
@@ -1331,7 +1331,7 @@ _textbookCache[3] = `
 
 <div class="tx-acc-wrap">
 <div class="tx-acc-item" id="txac-gcard-0">
-<div class="tx-acc-header" onclick="togTxAcc('txac-gcard-0')"><span class="tx-acc-tag t-card"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>綠色信用卡</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">碳抵消</b>　<span style="font-weight:400;color:#888">許多綠色信用卡通過捐款或參與碳補償計劃來幫助抵消消費者因消費活動產生的碳足跡</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-gcard-0')"><span class="tx-acc-tag t-card"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>綠色信用卡</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">碳抵消</b>　<span style="font-weight:400;color:#626059">許多綠色信用卡通過捐款或參與碳補償計劃來幫助抵消消費者因消費活動產生的碳足跡</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1341,7 +1341,7 @@ _textbookCache[3] = `
 </div>
 
 <div class="tx-acc-item" id="txac-gcard-1">
-<div class="tx-acc-header" onclick="togTxAcc('txac-gcard-1')"><span class="tx-acc-tag t-card"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>綠色信用卡</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">綠色獎勵</b>　<span style="font-weight:400;color:#888">提供與環保相關的獎勵計劃，如在購買可持續產品、使用公共交通、或支持綠色零售商時獲得額…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-gcard-1')"><span class="tx-acc-tag t-card"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>綠色信用卡</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">綠色獎勵</b>　<span style="font-weight:400;color:#626059">提供與環保相關的獎勵計劃，如在購買可持續產品、使用公共交通、或支持綠色零售商時獲得額…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1351,7 +1351,7 @@ _textbookCache[3] = `
 </div>
 
 <div class="tx-acc-item" id="txac-gcard-2">
-<div class="tx-acc-header" onclick="togTxAcc('txac-gcard-2')"><span class="tx-acc-tag t-card"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>綠色信用卡</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">材質與製造</b>　<span style="font-weight:400;color:#888">一些綠色信用卡的製造過程中使用可回收或生物可降解材料</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-gcard-2')"><span class="tx-acc-tag t-card"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>綠色信用卡</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">材質與製造</b>　<span style="font-weight:400;color:#626059">一些綠色信用卡的製造過程中使用可回收或生物可降解材料</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1361,7 +1361,7 @@ _textbookCache[3] = `
 </div>
 
 <div class="tx-acc-item" id="txac-gcard-3">
-<div class="tx-acc-header" onclick="togTxAcc('txac-gcard-3')"><span class="tx-acc-tag t-card"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>綠色信用卡</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">與環保組織合作</b>　<span style="font-weight:400;color:#888">許多發行綠色信用卡的銀行與非政府組織(NGO)或環保基金會合作，將部分收益或每筆交易…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-gcard-3')"><span class="tx-acc-tag t-card"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>綠色信用卡</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">與環保組織合作</b>　<span style="font-weight:400;color:#626059">許多發行綠色信用卡的銀行與非政府組織(NGO)或環保基金會合作，將部分收益或每筆交易…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1379,72 +1379,72 @@ _textbookCache[3] = `
 
 <p class="tx-p">保險業的核心功能為風險管理，透過開發保險商品與服務，以滿足客戶在面臨不確定性之各式保險需求，更能提高消費者對於相關風險的意識，吸引並鼓勵其提前採取預防措施。隨著全球對永續發展和氣候變遷議題的關注不斷增加，保險業在推動永續發展扮演著重要的角色，因為它不僅能幫助企業和個人因應環境、社會和治理(ESG)風險，開發創新綠色、永續保險商品，推出對應的解決方案，還可以通過資金流向促進永續發展，以達成全球永續發展的目標。因此，保險業需要更加積極地將 ESG 原則融入其業務模式中，並加強對氣候風險之評估。</p>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 永續保險商品四大類型</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 永續保險商品四大類型</div>
 
 <div style="padding:12px 14px;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #2e7a52;">
-<div style="background:#2e7a52;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#2e7a52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="1" y="6" width="18" height="12" rx="2" ry="2"/><line x1="23" y1="13" x2="23" y2="11"/><line x1="5" y1="10" x2="5" y2="14"/><line x1="10" y1="10" x2="10" y2="14"/></svg> 再生能源保險</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d7038;">
+<div style="background:#4d7038;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4d7038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="1" y="6" width="18" height="12" rx="2" ry="2"/><line x1="23" y1="13" x2="23" y2="11"/><line x1="5" y1="10" x2="5" y2="14"/><line x1="10" y1="10" x2="10" y2="14"/></svg> 再生能源保險</div>
 
-<div style="background:#e2f5ec;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">承保設備建造及營運損失<br>風電・太陽能・水力</div>
+<div style="background:#e4ecd2;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">承保設備建造及營運損失<br>風電・太陽能・水力</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #89b4d4;">
-<div style="background:#89b4d4;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4e342e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg> 綠建築保險</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #3a6599;">
+<div style="background:#3a6599;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a2f24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg> 綠建築保險</div>
 
-<div style="background:#e8f2f9;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">損失後可升級為綠色建材<br>含重置成本・中斷保障</div>
+<div style="background:#dfe5e4;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">損失後可升級為綠色建材<br>含重置成本・中斷保障</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #c8906a;">
-<div style="background:#c8906a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="16" y1="13" x2="16" y2="21"/><line x1="8" y1="13" x2="8" y2="21"/><line x1="12" y1="15" x2="12" y2="23"/><path d="M20 16.58A5 5 0 0 0 18 7h-1.26A8 8 0 1 0 4 15.25"/></svg> 參數型天氣保險</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #a8613a;">
+<div style="background:#a8613a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="16" y1="13" x2="16" y2="21"/><line x1="8" y1="13" x2="8" y2="21"/><line x1="12" y1="15" x2="12" y2="23"/><path d="M20 16.58A5 5 0 0 0 18 7h-1.26A8 8 0 1 0 4 15.25"/></svg> 參數型天氣保險</div>
 
-<div style="background:#fdf0e0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">以<strong>客觀氣象指標</strong>觸發理賠<br>快速理賠・道德風險低</div>
+<div style="background:#fbe9c8;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">以<strong>客觀氣象指標</strong>觸發理賠<br>快速理賠・道德風險低</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #7a64a8;">
-<div style="background:#7a64a8;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg> 節能/綠色汽車保險</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d5474;">
+<div style="background:#4d5474;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg> 節能/綠色汽車保險</div>
 
-<div style="background:#ede8f7;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">UBI以<strong>里程計算保費</strong><br>電動車/油電車享折扣</div>
+<div style="background:#e6e2e0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">UBI以<strong>里程計算保費</strong><br>電動車/油電車享折扣</div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 地震保險不屬於永續保險；參數型=指標觸發（非損失觸發）</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 地震保險不屬於永續保險；參數型=指標觸發（非損失觸發）</div>
 </div>
 
 <
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> PSI 永續保險原則（UNEP FI，2012）</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> PSI 永續保險原則（UNEP FI，2012）</div>
 
 <div style="padding:12px 14px;"><div>
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#1b5c42;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3c592b;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#1b5c42;">原則一</strong>：在業務決策中納入ESG議題</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3c592b;">原則一</strong>：在業務決策中納入ESG議題</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#89b4d4;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3a6599;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#89b4d4;">原則二</strong>：與客戶和商業夥伴共同提升ESG意識與管理能力</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3a6599;">原則二</strong>：與客戶和商業夥伴共同提升ESG意識與管理能力</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#c87848;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#a8502f;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#c87848;">原則三</strong>：與政府・監管機關及其他利害關係人合作</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#a8502f;">原則三</strong>：與政府・監管機關及其他利害關係人合作</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#8872b8;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#4d5474;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#8872b8;">原則四</strong>：定期公開說明PSI原則的執行進度</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#4d5474;">原則四</strong>：定期公開說明PSI原則的執行進度</div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> PSI=第一個針對保險業的永續框架；2012年啟動，為自願性原則</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> PSI=第一個針對保險業的永續框架；2012年啟動，為自願性原則</div>
 </div>
 
 p class="tx-p"><strong>保險業角色</strong>：保險業的核心功能為風險管理，透過開發保險商品與服務，以滿足客戶在面臨不確定性之各式保險需求，更能提高消費者對於相關風險的意識，吸引並鼓勵其提前採取預防措施。隨著全球對永續發展和氣候變遷議題的關注不斷增加，保險業在推動永續發展扮演著重要的角色。</p>
@@ -1452,32 +1452,32 @@ p class="tx-p"><strong>保險業角色</strong>：保險業的核心功能為風
 <h3 class="tx-h3">(一) 國際倡議</h3>
 
 <div class="tx-fig-wrap">
-<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表4.18 PSI 永續保險原則四大原則</div>
+<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表4.18 PSI 永續保險原則四大原則</div>
 
 <div class="tx-fig-chart-body">
 <div style="display:flex;flex-direction:column;gap:6px;">
-<div style="display:flex;gap:10px;align-items:flex-start;padding:9px 12px;background:#1b5c4212;border-radius:8px;border-left:4px solid #1b5c42;">
-<div style="background:#1b5c42;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:9px 12px;background:#1b5c4212;border-radius:4px;border-left:4px solid #3c592b;">
+<div style="background:#3c592b;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
 
-<div style="font-size:.76rem;color:#333;"><strong style="color:#1b5c42;">原則1</strong>：將與保險業相關的ESG議題融入公司決策，包括公司策略・風險管理與核保・商品與服務・理賠管理・銷售與推廣・投資管理。</div>
+<div style="font-size:.76rem;color:#333;"><strong style="color:#3c592b;">原則1</strong>：將與保險業相關的ESG議題融入公司決策，包括公司策略・風險管理與核保・商品與服務・理賠管理・銷售與推廣・投資管理。</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:9px 12px;background:#89b4d412;border-radius:8px;border-left:4px solid #89b4d4;">
-<div style="background:#89b4d4;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:9px 12px;background:#89b4d412;border-radius:4px;border-left:4px solid #3a6599;">
+<div style="background:#3a6599;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
 
-<div style="font-size:.76rem;color:#333;"><strong style="color:#89b4d4;">原則2</strong>：與客戶和業務合作夥伴合作，提高對ESG議題的意識，並一同管理風險及制定解決方案。</div>
+<div style="font-size:.76rem;color:#333;"><strong style="color:#3a6599;">原則2</strong>：與客戶和業務合作夥伴合作，提高對ESG議題的意識，並一同管理風險及制定解決方案。</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:9px 12px;background:#c8784812;border-radius:8px;border-left:4px solid #c87848;">
-<div style="background:#c87848;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:9px 12px;background:#c8784812;border-radius:4px;border-left:4px solid #a8502f;">
+<div style="background:#a8502f;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
 
-<div style="font-size:.76rem;color:#333;"><strong style="color:#c87848;">原則3</strong>：與各國政府・監管機構和其他主要利益攸關方合作，推動全社會為ESG議題採取廣泛行動。</div>
+<div style="font-size:.76rem;color:#333;"><strong style="color:#a8502f;">原則3</strong>：與各國政府・監管機構和其他主要利益攸關方合作，推動全社會為ESG議題採取廣泛行動。</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:9px 12px;background:#8872b812;border-radius:8px;border-left:4px solid #8872b8;">
-<div style="background:#8872b8;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:9px 12px;background:#8872b812;border-radius:4px;border-left:4px solid #4d5474;">
+<div style="background:#4d5474;color:#fff;border-radius:50%;width:28px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
 
-<div style="font-size:.76rem;color:#333;"><strong style="color:#8872b8;">原則4</strong>：透明揭露永續保險原則實行狀況，並將定期揭露視為責任。</div>
+<div style="font-size:.76rem;color:#333;"><strong style="color:#4d5474;">原則4</strong>：透明揭露永續保險原則實行狀況，並將定期揭露視為責任。</div>
 </div>
 </div>
 </div>
@@ -1489,27 +1489,27 @@ p class="tx-p"><strong>保險業角色</strong>：保險業的核心功能為風
 
 <p class="tx-p"><strong>背景</strong>：2012年聯合國環境規劃署的金融倡議機構(UNEP Finance Initiative)啟動PSI，是第一個針對保險業的永續架構，該架構將ESG相關議題整合到保險業務中，提供了保險公司與其客戶、商業合作夥伴間具體的可行作法之建議。</p>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> PSI 四大原則核心行動</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> PSI 四大原則核心行動</div>
 
 <div style="padding:12px 14px;">
 <div style="overflow-x:auto;">
-<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">原則</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">核心行動</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">具體案例</th></tr>
+<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">原則</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">核心行動</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">具體案例</th></tr>
 </thead>
-<tbody><tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">原則一
-納入ESG</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">將ESG融入核保・理賠・投資決策</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">拒保高污染產業・提供低碳車輛保費折扣</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">原則二
-客戶教育</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">提升客戶ESG意識，共同管理風險</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">提供氣候風險防護指引</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">原則三
-政策合作</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">與政府・監管機關・NGO合作</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">參與碳市場設計・支持綠色基礎設施</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">原則四
-透明揭露</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">定期揭露PSI實施進度</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">發布永續報告書・加入TCFD</td></tr>
+<tbody><tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">原則一
+納入ESG</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">將ESG融入核保・理賠・投資決策</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">拒保高污染產業・提供低碳車輛保費折扣</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">原則二
+客戶教育</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">提升客戶ESG意識，共同管理風險</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">提供氣候風險防護指引</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">原則三
+政策合作</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">與政府・監管機關・NGO合作</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">參與碳市場設計・支持綠色基礎設施</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">原則四
+透明揭露</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">定期揭露PSI實施進度</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">發布永續報告書・加入TCFD</td></tr>
 </tbody>
 </table>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> PSI採用：140+機構，涵蓋全球25%保費；台灣壽險・產險業積極響應</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> PSI採用：140+機構，涵蓋全球25%保費；台灣壽險・產險業積極響應</div>
 </div>
 
 <p class="tx-p"><strong>採用情況</strong>：目前全球有140多個組織機構採用了PSI，其中包括占全球保費總額25%以上的保險公司和擁有14兆美元資產的保險公司。</p>
@@ -1536,7 +1536,7 @@ p class="tx-p"><strong>保險業角色</strong>：保險業的核心功能為風
 
 <div class="tx-acc-wrap">
 <div class="tx-acc-item" id="txac-risk-0">
-<div class="tx-acc-header" onclick="togTxAcc('txac-risk-0')"><span class="tx-acc-tag t-risk"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>風險管理</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">風險管理</b>　<span style="font-weight:400;color:#888">保險業可透過創新風險評估模式來減少氣候變遷、自然災害、健康危機等全球性風險的影響。i…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-risk-0')"><span class="tx-acc-tag t-risk"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>風險管理</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">風險管理</b>　<span style="font-weight:400;color:#626059">保險業可透過創新風險評估模式來減少氣候變遷、自然災害、健康危機等全球性風險的影響。i…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1546,7 +1546,7 @@ p class="tx-p"><strong>保險業角色</strong>：保險業的核心功能為風
 </div>
 
 <div class="tx-acc-item" id="txac-risk-1">
-<div class="tx-acc-header" onclick="togTxAcc('txac-risk-1')"><span class="tx-acc-tag t-risk"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>風險管理</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">氣候變遷之應對</b>　<span style="font-weight:400;color:#888">保險業在應對氣候變遷扮演著關鍵角色。iSDG鼓勵保險業者採取更具有韌性的保險方案，並…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-risk-1')"><span class="tx-acc-tag t-risk"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>風險管理</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">氣候變遷之應對</b>　<span style="font-weight:400;color:#626059">保險業在應對氣候變遷扮演著關鍵角色。iSDG鼓勵保險業者採取更具有韌性的保險方案，並…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1556,7 +1556,7 @@ p class="tx-p"><strong>保險業角色</strong>：保險業的核心功能為風
 </div>
 
 <div class="tx-acc-item" id="txac-risk-2">
-<div class="tx-acc-header" onclick="togTxAcc('txac-risk-2')"><span class="tx-acc-tag t-risk"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>風險管理</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">責任投資</b>　<span style="font-weight:400;color:#888">保險公司為因應未來理賠給付，會將大量資金配置在金融市場中，保險公司可利用這些資金進行…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-risk-2')"><span class="tx-acc-tag t-risk"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>風險管理</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">責任投資</b>　<span style="font-weight:400;color:#626059">保險公司為因應未來理賠給付，會將大量資金配置在金融市場中，保險公司可利用這些資金進行…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1566,7 +1566,7 @@ p class="tx-p"><strong>保險業角色</strong>：保險業的核心功能為風
 </div>
 
 <div class="tx-acc-item" id="txac-risk-3">
-<div class="tx-acc-header" onclick="togTxAcc('txac-risk-3')"><span class="tx-acc-tag t-risk"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>風險管理</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">強化合作與政策支持</b>　<span style="font-weight:400;color:#888">iSDG強調保險業與各國政府、非政府組織(NGO)及國際組織之間的合作，以共同制定政…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-risk-3')"><span class="tx-acc-tag t-risk"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>風險管理</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">強化合作與政策支持</b>　<span style="font-weight:400;color:#626059">iSDG強調保險業與各國政府、非政府組織(NGO)及國際組織之間的合作，以共同制定政…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1576,7 +1576,7 @@ p class="tx-p"><strong>保險業角色</strong>：保險業的核心功能為風
 </div>
 
 <div class="tx-acc-item" id="txac-risk-4">
-<div class="tx-acc-header" onclick="togTxAcc('txac-risk-4')"><span class="tx-acc-tag t-risk"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>風險管理</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">社會包容性</b>　<span style="font-weight:400;color:#888">iSDG呼籲保險業為低收入戶和弱勢族群提供保險解決方案，確保這些群體在面對風險時也能…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-risk-4')"><span class="tx-acc-tag t-risk"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>風險管理</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">社會包容性</b>　<span style="font-weight:400;color:#626059">iSDG呼籲保險業為低收入戶和弱勢族群提供保險解決方案，確保這些群體在面對風險時也能…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1586,7 +1586,7 @@ p class="tx-p"><strong>保險業角色</strong>：保險業的核心功能為風
 </div>
 
 <div class="tx-acc-item" id="txac-risk-5">
-<div class="tx-acc-header" onclick="togTxAcc('txac-risk-5')"><span class="tx-acc-tag t-risk"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>風險管理</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">責任理賠</b>　<span style="font-weight:400;color:#888">iSDG鼓勵保險公司在處理理賠時應遵循永續原則，確保賠償方式有助於長期的環境和社會利…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-risk-5')"><span class="tx-acc-tag t-risk"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>風險管理</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">責任理賠</b>　<span style="font-weight:400;color:#626059">iSDG鼓勵保險公司在處理理賠時應遵循永續原則，確保賠償方式有助於長期的環境和社會利…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1624,7 +1624,7 @@ p class="tx-p"><strong>保險業角色</strong>：保險業的核心功能為風
 
 <div class="tx-acc-wrap">
 <div class="tx-acc-item" id="txac-eco-0">
-<div class="tx-acc-header" onclick="togTxAcc('txac-eco-0')"><span class="tx-acc-tag t-eco"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22a8 8 0 0 1 8-8h12"/><path d="M22 6c-6.5 0-10.9 3.1-13 9 0 0 2-2 5-2s5 2 5 2c0-3 2-7 3-9z"/></svg>節能保險</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">積極性節能減碳保險</b>　<span style="font-weight:400;color:#888">承保既有風險，有助於減緩或消除氣候及環境變遷可能的威脅之行為或設備，如UBI車險及綠…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-eco-0')"><span class="tx-acc-tag t-eco"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22a8 8 0 0 1 8-8h12"/><path d="M22 6c-6.5 0-10.9 3.1-13 9 0 0 2-2 5-2s5 2 5 2c0-3 2-7 3-9z"/></svg>節能保險</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">積極性節能減碳保險</b>　<span style="font-weight:400;color:#626059">承保既有風險，有助於減緩或消除氣候及環境變遷可能的威脅之行為或設備，如UBI車險及綠…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1634,7 +1634,7 @@ p class="tx-p"><strong>保險業角色</strong>：保險業的核心功能為風
 </div>
 
 <div class="tx-acc-item" id="txac-eco-1">
-<div class="tx-acc-header" onclick="togTxAcc('txac-eco-1')"><span class="tx-acc-tag t-eco"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22a8 8 0 0 1 8-8h12"/><path d="M22 6c-6.5 0-10.9 3.1-13 9 0 0 2-2 5-2s5 2 5 2c0-3 2-7 3-9z"/></svg>節能保險</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">消極性風險移轉保險</b>　<span style="font-weight:400;color:#888">承保既有風險，性因氣候或環境變遷而有擴大損失趨勢，如農業保險、氣候保險。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-eco-1')"><span class="tx-acc-tag t-eco"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22a8 8 0 0 1 8-8h12"/><path d="M22 6c-6.5 0-10.9 3.1-13 9 0 0 2-2 5-2s5 2 5 2c0-3 2-7 3-9z"/></svg>節能保險</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">消極性風險移轉保險</b>　<span style="font-weight:400;color:#626059">承保既有風險，性因氣候或環境變遷而有擴大損失趨勢，如農業保險、氣候保險。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1644,7 +1644,7 @@ p class="tx-p"><strong>保險業角色</strong>：保險業的核心功能為風
 </div>
 
 <div class="tx-acc-item" id="txac-eco-2">
-<div class="tx-acc-header" onclick="togTxAcc('txac-eco-2')"><span class="tx-acc-tag t-eco"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22a8 8 0 0 1 8-8h12"/><path d="M22 6c-6.5 0-10.9 3.1-13 9 0 0 2-2 5-2s5 2 5 2c0-3 2-7 3-9z"/></svg>節能保險</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">再生能源產業保險</b>　<span style="font-weight:400;color:#888">承保因氣候或環境變化，或為減緩氣候或環境變遷新增的技術、設備或經營風險之保險商品，如…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-eco-2')"><span class="tx-acc-tag t-eco"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22a8 8 0 0 1 8-8h12"/><path d="M22 6c-6.5 0-10.9 3.1-13 9 0 0 2-2 5-2s5 2 5 2c0-3 2-7 3-9z"/></svg>節能保險</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">再生能源產業保險</b>　<span style="font-weight:400;color:#626059">承保因氣候或環境變化，或為減緩氣候或環境變遷新增的技術、設備或經營風險之保險商品，如…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1654,7 +1654,7 @@ p class="tx-p"><strong>保險業角色</strong>：保險業的核心功能為風
 </div>
 
 <div class="tx-acc-item" id="txac-eco-3">
-<div class="tx-acc-header" onclick="togTxAcc('txac-eco-3')"><span class="tx-acc-tag t-eco"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22a8 8 0 0 1 8-8h12"/><path d="M22 6c-6.5 0-10.9 3.1-13 9 0 0 2-2 5-2s5 2 5 2c0-3 2-7 3-9z"/></svg>節能保險</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">創新服務與流程</b>　<span style="font-weight:400;color:#888">為使用、管理或建造綠能財產之消費者或企業主提供保費折減優惠之保險商品，常以提供附加費…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-eco-3')"><span class="tx-acc-tag t-eco"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22a8 8 0 0 1 8-8h12"/><path d="M22 6c-6.5 0-10.9 3.1-13 9 0 0 2-2 5-2s5 2 5 2c0-3 2-7 3-9z"/></svg>節能保險</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">創新服務與流程</b>　<span style="font-weight:400;color:#626059">為使用、管理或建造綠能財產之消費者或企業主提供保費折減優惠之保險商品，常以提供附加費…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1724,117 +1724,117 @@ p class="tx-p"><strong>保險業角色</strong>：保險業的核心功能為風
 
 <h2 id="ch4-s6" class="tx-h2"><span class="tx-sec-num">六</span>永續金融應注意的漂綠問題</h2>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 漂綠（Greenwashing）— 定義與常見樣態</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 漂綠（Greenwashing）— 定義與常見樣態</div>
 
 <div style="padding:12px 14px;"><div>
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#1b5c42;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3c592b;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#1b5c42;">聲明誇大</strong>：宣稱環保效益遠超實際，無數據支持（DWS事件）</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3c592b;">聲明誇大</strong>：宣稱環保效益遠超實際，無數據支持（DWS事件）</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#89b4d4;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3a6599;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#89b4d4;">資訊不透明</strong>：刻意隱藏負面環境影響，只揭露正面資訊</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3a6599;">資訊不透明</strong>：刻意隱藏負面環境影響，只揭露正面資訊</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#c87848;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#a8502f;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#c87848;">比較基準模糊</strong>：「比同業更環保」但未說明比較基礎</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#a8502f;">比較基準模糊</strong>：「比同業更環保」但未說明比較基礎</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#8872b8;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#4d5474;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#8872b8;">漂綠金融商品</strong>：基金名稱含ESG/綠色但持倉與聲稱不符</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#4d5474;">漂綠金融商品</strong>：基金名稱含ESG/綠色但持倉與聲稱不符</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#c62828;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#b03020;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#c62828;">虛假認證</strong>：使用偽造或不具公信力的永續認證標誌</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#b03020;">虛假認證</strong>：使用偽造或不具公信力的永續認證標誌</div>
 </div>
 </div>
-</div>
-
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 防漂綠五原則：真實有據・直接易懂・完整不遺漏・比較公平・符合規範</div>
 </div>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 台灣「金融機構防漂綠參考指引」（2024.5.30）重點</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 防漂綠五原則：真實有據・直接易懂・完整不遺漏・比較公平・符合規範</div>
+</div>
+
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 台灣「金融機構防漂綠參考指引」（2024.5.30）重點</div>
 
 <div style="padding:12px 14px;"><div>
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#1b5c42;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3c592b;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#1b5c42;">適用範圍</strong>：適用於銀行・保險・證券・投信等金融機構</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3c592b;">適用範圍</strong>：適用於銀行・保險・證券・投信等金融機構</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#89b4d4;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3a6599;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#89b4d4;">漂綠定義</strong>：提供無法讓人清楚理解或過於誇大的永續訊息，或選擇性揭露正面影響</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3a6599;">漂綠定義</strong>：提供無法讓人清楚理解或過於誇大的永續訊息，或選擇性揭露正面影響</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#c87848;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#a8502f;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#c87848;">五大原則</strong>：真實有據・直接易懂・完整不遺漏・比較公平・符合規範</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#a8502f;">五大原則</strong>：真實有據・直接易懂・完整不遺漏・比較公平・符合規範</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#8872b8;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#4d5474;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#8872b8;">內部管控</strong>：應建立防漂綠內部管控機制，由高階主管監督</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#4d5474;">內部管控</strong>：應建立防漂綠內部管控機制，由高階主管監督</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#c62828;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#b03020;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#c62828;">外部確信</strong>：對永續相關聲明宜取得第三方確信或評估</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#b03020;">外部確信</strong>：對永續相關聲明宜取得第三方確信或評估</div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 考點：「聲明應模糊不清以廣泛使用」= 違反「直接易懂」原則；2024年5月金管會發布</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 考點：「聲明應模糊不清以廣泛使用」= 違反「直接易懂」原則；2024年5月金管會發布</div>
 </div>
 
 <div class="tx-fig-wrap">
-<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表4.23 永續相關聲明宜符合之原則</div>
+<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表4.23 永續相關聲明宜符合之原則</div>
 
 <div class="tx-fig-chart-body">
 <div style="display:flex;flex-direction:column;gap:6px;">
-<div style="border-radius:8px;overflow:hidden;border:1.5px solid #2e7a52;">
-<div style="background:#2e7a52;color:#fff;padding:7px 12px;font-weight:800;font-size:.75rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#2e7a52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> 聲明宜真實正確且有證據支持</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d7038;">
+<div style="background:#4d7038;color:#fff;padding:7px 12px;font-weight:800;font-size:.75rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4d7038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> 聲明宜真實正確且有證據支持</div>
 
-<div style="background:#e2f5ec;padding:8px 12px;display:flex;flex-wrap:wrap;gap:5px;"><span style="background:#fff;border:1px solid #2e7a52;border-radius:12px;padding:2px 9px;font-size:.71rem;color:#333;">真實與正確性</span><span style="background:#fff;border:1px solid #2e7a52;border-radius:12px;padding:2px 9px;font-size:.71rem;color:#333;">強而有力之證據支持</span><span style="background:#fff;border:1px solid #2e7a52;border-radius:12px;padding:2px 9px;font-size:.71rem;color:#333;">定期審查與更新</span></div>
+<div style="background:#e4ecd2;padding:8px 12px;display:flex;flex-wrap:wrap;gap:5px;"><span style="background:#fffaf0;border:1px solid #4d7038;border-radius:4px;padding:2px 9px;font-size:.71rem;color:#333;">真實與正確性</span><span style="background:#fffaf0;border:1px solid #4d7038;border-radius:4px;padding:2px 9px;font-size:.71rem;color:#333;">強而有力之證據支持</span><span style="background:#fffaf0;border:1px solid #4d7038;border-radius:4px;padding:2px 9px;font-size:.71rem;color:#333;">定期審查與更新</span></div>
 </div>
 
-<div style="border-radius:8px;overflow:hidden;border:1.5px solid #89b4d4;">
-<div style="background:#89b4d4;color:#fff;padding:7px 12px;font-weight:800;font-size:.75rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> 聲明宜直接並易於理解</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #3a6599;">
+<div style="background:#3a6599;color:#fff;padding:7px 12px;font-weight:800;font-size:.75rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> 聲明宜直接並易於理解</div>
 
-<div style="background:#e8f2f9;padding:8px 12px;display:flex;flex-wrap:wrap;gap:5px;"><span style="background:#fff;border:1px solid #89b4d4;border-radius:12px;padding:2px 9px;font-size:.71rem;color:#333;">陳述方式宜直接且易於理解</span><span style="background:#fff;border:1px solid #89b4d4;border-radius:12px;padding:2px 9px;font-size:.71rem;color:#333;">避免使用難以理解之術語</span><span style="background:#fff;border:1px solid #89b4d4;border-radius:12px;padding:2px 9px;font-size:.71rem;color:#333;">避免使用模糊或籠統之語言</span><span style="background:#fff;border:1px solid #89b4d4;border-radius:12px;padding:2px 9px;font-size:.71rem;color:#333;">確保視覺元素與聲明一致</span></div>
+<div style="background:#dfe5e4;padding:8px 12px;display:flex;flex-wrap:wrap;gap:5px;"><span style="background:#fffaf0;border:1px solid #3a6599;border-radius:4px;padding:2px 9px;font-size:.71rem;color:#333;">陳述方式宜直接且易於理解</span><span style="background:#fffaf0;border:1px solid #3a6599;border-radius:4px;padding:2px 9px;font-size:.71rem;color:#333;">避免使用難以理解之術語</span><span style="background:#fffaf0;border:1px solid #3a6599;border-radius:4px;padding:2px 9px;font-size:.71rem;color:#333;">避免使用模糊或籠統之語言</span><span style="background:#fffaf0;border:1px solid #3a6599;border-radius:4px;padding:2px 9px;font-size:.71rem;color:#333;">確保視覺元素與聲明一致</span></div>
 </div>
 
-<div style="border-radius:8px;overflow:hidden;border:1.5px solid #c87848;">
-<div style="background:#c87848;color:#fff;padding:7px 12px;font-weight:800;font-size:.75rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#546e7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> 聲明宜完整不遺漏重要訊息</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #a8502f;">
+<div style="background:#a8502f;color:#fff;padding:7px 12px;font-weight:800;font-size:.75rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a5a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> 聲明宜完整不遺漏重要訊息</div>
 
-<div style="background:#fdf0e0;padding:8px 12px;display:flex;flex-wrap:wrap;gap:5px;"><span style="background:#fff;border:1px solid #c87848;border-radius:12px;padding:2px 9px;font-size:.71rem;color:#333;">不宜僅象徵性揭露</span><span style="background:#fff;border:1px solid #c87848;border-radius:12px;padding:2px 9px;font-size:.71rem;color:#333;">不宜選擇性揭露</span><span style="background:#fff;border:1px solid #c87848;border-radius:12px;padding:2px 9px;font-size:.71rem;color:#333;">清楚說明限制</span><span style="background:#fff;border:1px solid #c87848;border-radius:12px;padding:2px 9px;font-size:.71rem;color:#333;">不宜僅以碳抵換方式宣稱永續</span></div>
+<div style="background:#fbe9c8;padding:8px 12px;display:flex;flex-wrap:wrap;gap:5px;"><span style="background:#fffaf0;border:1px solid #a8502f;border-radius:4px;padding:2px 9px;font-size:.71rem;color:#333;">不宜僅象徵性揭露</span><span style="background:#fffaf0;border:1px solid #a8502f;border-radius:4px;padding:2px 9px;font-size:.71rem;color:#333;">不宜選擇性揭露</span><span style="background:#fffaf0;border:1px solid #a8502f;border-radius:4px;padding:2px 9px;font-size:.71rem;color:#333;">清楚說明限制</span><span style="background:#fffaf0;border:1px solid #a8502f;border-radius:4px;padding:2px 9px;font-size:.71rem;color:#333;">不宜僅以碳抵換方式宣稱永續</span></div>
 </div>
 
-<div style="border-radius:8px;overflow:hidden;border:1.5px solid #8872b8;">
-<div style="background:#8872b8;color:#fff;padding:7px 12px;font-weight:800;font-size:.75rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><line x1="12" y1="3" x2="12" y2="21"/><path d="M3 6l9-3 9 3"/><path d="M3 18l9-3 9 3"/><line x1="3" y1="12" x2="21" y2="12"/></svg> 聲明涉及比較時宜公平且具可比性</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d5474;">
+<div style="background:#4d5474;color:#fff;padding:7px 12px;font-weight:800;font-size:.75rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><line x1="12" y1="3" x2="12" y2="21"/><path d="M3 6l9-3 9 3"/><path d="M3 18l9-3 9 3"/><line x1="3" y1="12" x2="21" y2="12"/></svg> 聲明涉及比較時宜公平且具可比性</div>
 
-<div style="background:#ede8f7;padding:8px 12px;display:flex;flex-wrap:wrap;gap:5px;"><span style="background:#fff;border:1px solid #8872b8;border-radius:12px;padding:2px 9px;font-size:.71rem;color:#333;">比較基礎宜公平</span><span style="background:#fff;border:1px solid #8872b8;border-radius:12px;padding:2px 9px;font-size:.71rem;color:#333;">敘明比較方法</span><span style="background:#fff;border:1px solid #8872b8;border-radius:12px;padding:2px 9px;font-size:.71rem;color:#333;">不宜有誤導性</span></div>
+<div style="background:#e6e2e0;padding:8px 12px;display:flex;flex-wrap:wrap;gap:5px;"><span style="background:#fffaf0;border:1px solid #4d5474;border-radius:4px;padding:2px 9px;font-size:.71rem;color:#333;">比較基礎宜公平</span><span style="background:#fffaf0;border:1px solid #4d5474;border-radius:4px;padding:2px 9px;font-size:.71rem;color:#333;">敘明比較方法</span><span style="background:#fffaf0;border:1px solid #4d5474;border-radius:4px;padding:2px 9px;font-size:.71rem;color:#333;">不宜有誤導性</span></div>
 </div>
 
-<div style="border-radius:8px;overflow:hidden;border:1.5px solid #c62828;">
-<div style="background:#c62828;color:#fff;padding:7px 12px;font-weight:800;font-size:.75rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4e342e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg> 聲明宜確保符合永續相關規範</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #b03020;">
+<div style="background:#b03020;color:#fff;padding:7px 12px;font-weight:800;font-size:.75rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a2f24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg> 聲明宜確保符合永續相關規範</div>
 
-<div style="background:#ffebee;padding:8px 12px;display:flex;flex-wrap:wrap;gap:5px;"><span style="background:#fff;border:1px solid #c62828;border-radius:12px;padding:2px 9px;font-size:.71rem;color:#333;">確保符合永續金融商品揭露規範</span><span style="background:#fff;border:1px solid #c62828;border-radius:12px;padding:2px 9px;font-size:.71rem;color:#333;">清楚說明具永續特徵的範圍</span><span style="background:#fff;border:1px solid #c62828;border-radius:12px;padding:2px 9px;font-size:.71rem;color:#333;">確保外部數據・評比・標籤可信</span></div>
+<div style="background:#fbe0d0;padding:8px 12px;display:flex;flex-wrap:wrap;gap:5px;"><span style="background:#fffaf0;border:1px solid #b03020;border-radius:4px;padding:2px 9px;font-size:.71rem;color:#333;">確保符合永續金融商品揭露規範</span><span style="background:#fffaf0;border:1px solid #b03020;border-radius:4px;padding:2px 9px;font-size:.71rem;color:#333;">清楚說明具永續特徵的範圍</span><span style="background:#fffaf0;border:1px solid #b03020;border-radius:4px;padding:2px 9px;font-size:.71rem;color:#333;">確保外部數據・評比・標籤可信</span></div>
 </div>
 </div>
 </div>
@@ -1846,52 +1846,52 @@ p class="tx-p"><strong>保險業角色</strong>：保險業的核心功能為風
 
 <h3 class="tx-h3">企業漂綠案例</h3>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 知名漂綠案例</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 知名漂綠案例</div>
 
 <div style="padding:12px 14px;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #c62828;">
-<div style="background:#c62828;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg> Volkswagen排放門（2015）</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #b03020;">
+<div style="background:#b03020;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg> Volkswagen排放門（2015）</div>
 
-<div style="background:#ffebee;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>事件</strong>：宣傳柴油車低排放環保，實際安裝作弊軟體<br><strong>手法</strong>：測試時低估排放量，路上行駛遠超標準<br><strong>結果</strong>：全球信任危機，罰款超過<strong>300億美元</strong></div>
+<div style="background:#fbe0d0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>事件</strong>：宣傳柴油車低排放環保，實際安裝作弊軟體<br><strong>手法</strong>：測試時低估排放量，路上行駛遠超標準<br><strong>結果</strong>：全球信任危機，罰款超過<strong>300億美元</strong></div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #c87848;">
-<div style="background:#c87848;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg> DWS漂綠事件（2021）</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #a8502f;">
+<div style="background:#a8502f;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg> DWS漂綠事件（2021）</div>
 
-<div style="background:#fdf0e0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>事件</strong>：宣稱基金大量考量ESG，實際未嚴格執行<br><strong>手法</strong>：誇大ESG承諾，名實不符<br><strong>結果</strong>：SEC和德國監管調查，罰款<strong>1,900萬美元</strong></div>
+<div style="background:#fbe9c8;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>事件</strong>：宣稱基金大量考量ESG，實際未嚴格執行<br><strong>手法</strong>：誇大ESG承諾，名實不符<br><strong>結果</strong>：SEC和德國監管調查，罰款<strong>1,900萬美元</strong></div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 兩者均違反防漂綠「真實有據」原則；DWS案是金融機構漂綠的標誌性案例</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 兩者均違反防漂綠「真實有據」原則；DWS案是金融機構漂綠的標誌性案例</div>
 </div>
 
-<p class="tx-p"><strong>Volkswagen排放門</strong>：2015年，德國汽車製造商Volkswagen(福斯汽車)爆發了所謂的「排放門」醜聞。Volkswagen當時大力宣傳其柴油車具有低排放和環保的特點，並且在廣告中強調這些車型符合嚴格的環保標準。然而，隨著調查的進行，事實揭露出Volkswagen在其車輛中安裝了專門的作弊軟體，用來在測試時低估實際排放量，實際情況是這些車輛在路上行駛時排放的有害氣體遠高於測試結果。這一事件Volkswagen在全球範圍內遭遇了巨大的信任危機，並被處以<strong style="color:#c62828;">數百億美元</strong>的罰款。</p>
+<p class="tx-p"><strong>Volkswagen排放門</strong>：2015年，德國汽車製造商Volkswagen(福斯汽車)爆發了所謂的「排放門」醜聞。Volkswagen當時大力宣傳其柴油車具有低排放和環保的特點，並且在廣告中強調這些車型符合嚴格的環保標準。然而，隨著調查的進行，事實揭露出Volkswagen在其車輛中安裝了專門的作弊軟體，用來在測試時低估實際排放量，實際情況是這些車輛在路上行駛時排放的有害氣體遠高於測試結果。這一事件Volkswagen在全球範圍內遭遇了巨大的信任危機，並被處以<strong style="color:#b03020;">數百億美元</strong>的罰款。</p>
 
-<p class="tx-p"><strong>DWS漂綠事件</strong>：2021年德意志銀行的漂綠事件，其旗下的資產管理公司DWS被指控誇大其投資產品的ESG承諾，根據內部舉報者的揭露，DWS雖然在公眾面前宣稱其管理的基金大量考量ESG因素，但實際上許多產品並未嚴格遵循這些標準。這引發了美國證券交易委員會(SEC)和德國監管機構的調查。最終，DWS被處以<strong style="color:#c62828;">1,900萬美元</strong>的罰款。</p>
+<p class="tx-p"><strong>DWS漂綠事件</strong>：2021年德意志銀行的漂綠事件，其旗下的資產管理公司DWS被指控誇大其投資產品的ESG承諾，根據內部舉報者的揭露，DWS雖然在公眾面前宣稱其管理的基金大量考量ESG因素，但實際上許多產品並未嚴格遵循這些標準。這引發了美國證券交易委員會(SEC)和德國監管機構的調查。最終，DWS被處以<strong style="color:#b03020;">1,900萬美元</strong>的罰款。</p>
 
 <h3 class="tx-h3">金融機構防漂綠</h3>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 全球主要防漂綠監管措施</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 全球主要防漂綠監管措施</div>
 
 <div style="padding:12px 14px;">
 <div style="overflow-x:auto;">
-<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">地區</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">法規/措施</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">核心規定</th></tr>
+<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">地區</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">法規/措施</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">核心規定</th></tr>
 </thead>
-<tbody><tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg width="22" height="15" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg" style="display:inline-block;vertical-align:middle;flex-shrink:0;border-radius:2px;"><rect width="60" height="40" fill="#003399"/><g fill="#FFCC00" transform="translate(30,20)"><g transform="rotate(0) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(30) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(60) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(90) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(120) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(150) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(180) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(210) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(240) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(270) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(300) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(330) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g></g></svg> 歐盟</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">SFDR＋Green Claims Directive</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">基金ESG聲明強制披露・綠色宣稱需科學依據</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg width="22" height="15" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg" style="display:inline-block;vertical-align:middle;flex-shrink:0;border-radius:2px;"><rect width="60" height="40" fill="#012169"/><line x1="0" y1="0" x2="60" y2="40" stroke="white" stroke-width="8"/><line x1="60" y1="0" x2="0" y2="40" stroke="white" stroke-width="8"/><line x1="0" y1="0" x2="60" y2="40" stroke="#C8102E" stroke-width="4"/><line x1="60" y1="0" x2="0" y2="40" stroke="#C8102E" stroke-width="4"/><rect x="25" y="0" width="10" height="40" fill="white"/><rect x="0" y="15" width="60" height="10" fill="white"/><rect x="27" y="0" width="6" height="40" fill="#C8102E"/><rect x="0" y="17" width="60" height="6" fill="#C8102E"/></svg> 英國</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">FCA可持續披露要求（SDR）</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">基金可持續標籤四類分級・禁止誤導ESG聲明</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg width="22" height="15" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg" style="display:inline-block;vertical-align:middle;flex-shrink:0;border-radius:2px;"><rect width="60" height="40" fill="#B22234"/><rect y="3.08" width="60" height="3.08" fill="white"/><rect y="9.23" width="60" height="3.08" fill="white"/><rect y="15.38" width="60" height="3.08" fill="white"/><rect y="21.54" width="60" height="3.08" fill="white"/><rect y="27.69" width="60" height="3.08" fill="white"/><rect y="33.85" width="60" height="3.08" fill="white"/><rect width="26" height="21.54" fill="#3C3B6E"/><g fill="white"><circle cx="2.6" cy="2.15" r="1.1"/><circle cx="7.8" cy="2.15" r="1.1"/><circle cx="13" cy="2.15" r="1.1"/><circle cx="18.2" cy="2.15" r="1.1"/><circle cx="23.4" cy="2.15" r="1.1"/><circle cx="5.2" cy="4.31" r="1.1"/><circle cx="10.4" cy="4.31" r="1.1"/><circle cx="15.6" cy="4.31" r="1.1"/><circle cx="20.8" cy="4.31" r="1.1"/><circle cx="2.6" cy="6.46" r="1.1"/><circle cx="7.8" cy="6.46" r="1.1"/><circle cx="13" cy="6.46" r="1.1"/><circle cx="18.2" cy="6.46" r="1.1"/><circle cx="23.4" cy="6.46" r="1.1"/><circle cx="5.2" cy="8.62" r="1.1"/><circle cx="10.4" cy="8.62" r="1.1"/><circle cx="15.6" cy="8.62" r="1.1"/><circle cx="20.8" cy="8.62" r="1.1"/><circle cx="2.6" cy="10.77" r="1.1"/><circle cx="7.8" cy="10.77" r="1.1"/><circle cx="13" cy="10.77" r="1.1"/><circle cx="18.2" cy="10.77" r="1.1"/><circle cx="23.4" cy="10.77" r="1.1"/><circle cx="5.2" cy="12.92" r="1.1"/><circle cx="10.4" cy="12.92" r="1.1"/><circle cx="15.6" cy="12.92" r="1.1"/><circle cx="20.8" cy="12.92" r="1.1"/><circle cx="2.6" cy="15.08" r="1.1"/><circle cx="7.8" cy="15.08" r="1.1"/><circle cx="13" cy="15.08" r="1.1"/><circle cx="18.2" cy="15.08" r="1.1"/><circle cx="23.4" cy="15.08" r="1.1"/><circle cx="5.2" cy="17.23" r="1.1"/><circle cx="10.4" cy="17.23" r="1.1"/><circle cx="15.6" cy="17.23" r="1.1"/><circle cx="20.8" cy="17.23" r="1.1"/><circle cx="2.6" cy="19.38" r="1.1"/><circle cx="7.8" cy="19.38" r="1.1"/><circle cx="13" cy="19.38" r="1.1"/><circle cx="18.2" cy="19.38" r="1.1"/><circle cx="23.4" cy="19.38" r="1.1"/></g></svg> 美國</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">SEC Names Rule修訂</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">基金名稱含ESG/綠色須≥80%資產符合</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg width="22" height="15" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg" style="display:inline-block;vertical-align:middle;flex-shrink:0;border-radius:2px;"><rect width="60" height="40" fill="white"/><rect width="15" height="40" fill="#FF0000"/><rect x="45" width="15" height="40" fill="#FF0000"/><g transform="translate(30,20) scale(1.1)" fill="#FF0000"><path d="M0,-10 L1.5,-5 L6,-6 L4,-2 L9,1 L5,1.5 L5.5,6 L0,4 L-5.5,6 L-5,1.5 L-9,1 L-4,-2 L-6,-6 L-1.5,-5 Z"/><rect x="-1.5" y="4" width="3" height="5"/></g></svg> 加拿大</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">CEPA修訂（2024）</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">環境聲明需科學依據，否則罰款</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg width="22" height="15" viewBox="0 0 270 180" xmlns="http://www.w3.org/2000/svg" style="display:inline-block;vertical-align:middle;flex-shrink:0;border-radius:2px;"><rect width="270" height="180" fill="#FE0000"/><rect width="135" height="90" fill="#000095"/><g transform="translate(67.5,45)"><g fill="white"><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(0)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(30)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(60)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(90)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(120)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(150)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(180)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(210)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(240)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(270)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(300)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(330)"/><circle r="17" fill="white"/></g><circle r="17" fill="none" stroke="#000095" stroke-width="2"/></g></svg> 台灣</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">防漂綠參考指引（2024）</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">永續聲明須符合五大原則</td></tr>
+<tbody><tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg width="22" height="15" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg" style="display:inline-block;vertical-align:middle;flex-shrink:0;border-radius:2px;"><rect width="60" height="40" fill="#003399"/><g fill="#FFCC00" transform="translate(30,20)"><g transform="rotate(0) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(30) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(60) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(90) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(120) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(150) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(180) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(210) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(240) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(270) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(300) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g><g transform="rotate(330) translate(0,-13)"><polygon points="0,-2.5 0.73,0.95 -1.9,-0.69 1.9,-0.69 -0.73,0.95"/></g></g></svg> 歐盟</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">SFDR＋Green Claims Directive</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">基金ESG聲明強制披露・綠色宣稱需科學依據</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg width="22" height="15" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg" style="display:inline-block;vertical-align:middle;flex-shrink:0;border-radius:2px;"><rect width="60" height="40" fill="#012169"/><line x1="0" y1="0" x2="60" y2="40" stroke="white" stroke-width="8"/><line x1="60" y1="0" x2="0" y2="40" stroke="white" stroke-width="8"/><line x1="0" y1="0" x2="60" y2="40" stroke="#C8102E" stroke-width="4"/><line x1="60" y1="0" x2="0" y2="40" stroke="#C8102E" stroke-width="4"/><rect x="25" y="0" width="10" height="40" fill="white"/><rect x="0" y="15" width="60" height="10" fill="white"/><rect x="27" y="0" width="6" height="40" fill="#C8102E"/><rect x="0" y="17" width="60" height="6" fill="#C8102E"/></svg> 英國</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">FCA可持續披露要求（SDR）</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">基金可持續標籤四類分級・禁止誤導ESG聲明</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg width="22" height="15" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg" style="display:inline-block;vertical-align:middle;flex-shrink:0;border-radius:2px;"><rect width="60" height="40" fill="#B22234"/><rect y="3.08" width="60" height="3.08" fill="white"/><rect y="9.23" width="60" height="3.08" fill="white"/><rect y="15.38" width="60" height="3.08" fill="white"/><rect y="21.54" width="60" height="3.08" fill="white"/><rect y="27.69" width="60" height="3.08" fill="white"/><rect y="33.85" width="60" height="3.08" fill="white"/><rect width="26" height="21.54" fill="#3C3B6E"/><g fill="white"><circle cx="2.6" cy="2.15" r="1.1"/><circle cx="7.8" cy="2.15" r="1.1"/><circle cx="13" cy="2.15" r="1.1"/><circle cx="18.2" cy="2.15" r="1.1"/><circle cx="23.4" cy="2.15" r="1.1"/><circle cx="5.2" cy="4.31" r="1.1"/><circle cx="10.4" cy="4.31" r="1.1"/><circle cx="15.6" cy="4.31" r="1.1"/><circle cx="20.8" cy="4.31" r="1.1"/><circle cx="2.6" cy="6.46" r="1.1"/><circle cx="7.8" cy="6.46" r="1.1"/><circle cx="13" cy="6.46" r="1.1"/><circle cx="18.2" cy="6.46" r="1.1"/><circle cx="23.4" cy="6.46" r="1.1"/><circle cx="5.2" cy="8.62" r="1.1"/><circle cx="10.4" cy="8.62" r="1.1"/><circle cx="15.6" cy="8.62" r="1.1"/><circle cx="20.8" cy="8.62" r="1.1"/><circle cx="2.6" cy="10.77" r="1.1"/><circle cx="7.8" cy="10.77" r="1.1"/><circle cx="13" cy="10.77" r="1.1"/><circle cx="18.2" cy="10.77" r="1.1"/><circle cx="23.4" cy="10.77" r="1.1"/><circle cx="5.2" cy="12.92" r="1.1"/><circle cx="10.4" cy="12.92" r="1.1"/><circle cx="15.6" cy="12.92" r="1.1"/><circle cx="20.8" cy="12.92" r="1.1"/><circle cx="2.6" cy="15.08" r="1.1"/><circle cx="7.8" cy="15.08" r="1.1"/><circle cx="13" cy="15.08" r="1.1"/><circle cx="18.2" cy="15.08" r="1.1"/><circle cx="23.4" cy="15.08" r="1.1"/><circle cx="5.2" cy="17.23" r="1.1"/><circle cx="10.4" cy="17.23" r="1.1"/><circle cx="15.6" cy="17.23" r="1.1"/><circle cx="20.8" cy="17.23" r="1.1"/><circle cx="2.6" cy="19.38" r="1.1"/><circle cx="7.8" cy="19.38" r="1.1"/><circle cx="13" cy="19.38" r="1.1"/><circle cx="18.2" cy="19.38" r="1.1"/><circle cx="23.4" cy="19.38" r="1.1"/></g></svg> 美國</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">SEC Names Rule修訂</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">基金名稱含ESG/綠色須≥80%資產符合</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg width="22" height="15" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg" style="display:inline-block;vertical-align:middle;flex-shrink:0;border-radius:2px;"><rect width="60" height="40" fill="white"/><rect width="15" height="40" fill="#FF0000"/><rect x="45" width="15" height="40" fill="#FF0000"/><g transform="translate(30,20) scale(1.1)" fill="#FF0000"><path d="M0,-10 L1.5,-5 L6,-6 L4,-2 L9,1 L5,1.5 L5.5,6 L0,4 L-5.5,6 L-5,1.5 L-9,1 L-4,-2 L-6,-6 L-1.5,-5 Z"/><rect x="-1.5" y="4" width="3" height="5"/></g></svg> 加拿大</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">CEPA修訂（2024）</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">環境聲明需科學依據，否則罰款</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg width="22" height="15" viewBox="0 0 270 180" xmlns="http://www.w3.org/2000/svg" style="display:inline-block;vertical-align:middle;flex-shrink:0;border-radius:2px;"><rect width="270" height="180" fill="#FE0000"/><rect width="135" height="90" fill="#000095"/><g transform="translate(67.5,45)"><g fill="white"><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(0)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(30)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(60)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(90)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(120)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(150)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(180)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(210)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(240)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(270)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(300)"/><polygon points="0,-33 3.5,-17 -3.5,-17" transform="rotate(330)"/><circle r="17" fill="white"/></g><circle r="17" fill="none" stroke="#000095" stroke-width="2"/></g></svg> 台灣</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">防漂綠參考指引（2024）</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">永續聲明須符合五大原則</td></tr>
 </tbody>
 </table>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 全球防漂綠監管加速；ESG聲明真實性面臨更嚴格審查</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 全球防漂綠監管加速；ESG聲明真實性面臨更嚴格審查</div>
 </div>
 
 <p class="tx-p"><strong>各國監管措施</strong>：各國政府已開始採取監管措施，例如加拿大政府於2024年修訂加拿大環境保護法(Canadian Environmental Protection Act)，對企業漂綠行為制定相關的裁罰。</p>

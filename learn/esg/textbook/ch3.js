@@ -1,33 +1,33 @@
 _textbookCache[2] = `
 <h2 id="ch3-s1" class="tx-h2"><span class="tx-sec-num">一</span>整體 ESG 風險概述</h2>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> ESG 三大風險類型概述</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> ESG 三大風險類型概述</div>
 
 <div style="padding:12px 14px;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #2e7a52;">
-<div style="background:#2e7a52;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> E — 環境風險</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d7038;">
+<div style="background:#4d7038;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> E — 環境風險</div>
 
-<div style="background:#e2f5ec;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">氣候變遷・資源枯竭・污染・生物多樣性<br>→ 轉型風險＋實體風險</div>
+<div style="background:#e4ecd2;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">氣候變遷・資源枯竭・污染・生物多樣性<br>→ 轉型風險＋實體風險</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #89b4d4;">
-<div style="background:#89b4d4;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> S — 社會風險</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #3a6599;">
+<div style="background:#3a6599;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> S — 社會風險</div>
 
-<div style="background:#e8f2f9;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">勞工權益・供應鏈人權・消費者保護<br>→ SDGs社會目標相關</div>
+<div style="background:#dfe5e4;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">勞工權益・供應鏈人權・消費者保護<br>→ SDGs社會目標相關</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #7a64a8;">
-<div style="background:#7a64a8;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><line x1="12" y1="3" x2="12" y2="21"/><path d="M3 6l9-3 9 3"/><path d="M3 18l9-3 9 3"/><line x1="3" y1="12" x2="21" y2="12"/></svg> G — 治理風險</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d5474;">
+<div style="background:#4d5474;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><line x1="12" y1="3" x2="12" y2="21"/><path d="M3 6l9-3 9 3"/><path d="M3 18l9-3 9 3"/><line x1="3" y1="12" x2="21" y2="12"/></svg> G — 治理風險</div>
 
-<div style="background:#ede8f7;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">董事結構・薪酬透明・反貪腐・資訊揭露<br>→ 最直接影響財務的面向</div>
+<div style="background:#e6e2e0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">董事結構・薪酬透明・反貪腐・資訊揭露<br>→ 最直接影響財務的面向</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #c8906a;">
-<div style="background:#c8906a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> WEF 2024</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #a8613a;">
+<div style="background:#a8613a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> WEF 2024</div>
 
-<div style="background:#fdf0e0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">前十大風險中有5項為環境風險<br>氣候已成全球最大系統性威脅</div>
+<div style="background:#fbe9c8;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">前十大風險中有5項為環境風險<br>氣候已成全球最大系統性威脅</div>
 </div>
 </div>
 </div>
@@ -37,49 +37,49 @@ _textbookCache[2] = `
 
 <h3 class="tx-h3" id="ch3-s1-env">(一) 環境風險概論</h3>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> WEF《2024全球風險報告》— 未來十年前六大環境風險</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> WEF《2024全球風險報告》— 未來十年前六大環境風險</div>
 
 <div style="padding:12px 14px;"><div>
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#1b5c42;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3c592b;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#1b5c42;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#546e7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M21 4H3"/><path d="M18 8H6"/><path d="M19 12H9"/><path d="M16 16h-6"/><path d="M11 20H9"/></svg>️ 第1名：極端氣候事件</strong>：乾旱・洪水・熱浪・野火等極端天氣持續加劇</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3c592b;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a5a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M21 4H3"/><path d="M18 8H6"/><path d="M19 12H9"/><path d="M16 16h-6"/><path d="M11 20H9"/></svg>️ 第1名：極端氣候事件</strong>：乾旱・洪水・熱浪・野火等極端天氣持續加劇</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#89b4d4;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3a6599;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#89b4d4;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> 第2名：地球系統臨界點</strong>：永凍土融化・珊瑚礁白化等不可逆的系統崩潰</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3a6599;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> 第2名：地球系統臨界點</strong>：永凍土融化・珊瑚礁白化等不可逆的系統崩潰</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#c87848;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#a8502f;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#c87848;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a9480" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M6.5 12c0-1.38 1.12-2.5 2.5-2.5h6c1.38 0 2.5 1.12 2.5 2.5s-1.12 2.5-2.5 2.5H9c-1.38 0-2.5-1.12-2.5-2.5z"/><path d="M18 12l3-3v6l-3-3z"/><path d="M6.5 12l-3-3v6l3-3z"/></svg> 第3名：生物多樣性喪失</strong>：物種滅絕速率為自然速率的1,000倍</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#a8502f;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4f6669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M6.5 12c0-1.38 1.12-2.5 2.5-2.5h6c1.38 0 2.5 1.12 2.5 2.5s-1.12 2.5-2.5 2.5H9c-1.38 0-2.5-1.12-2.5-2.5z"/><path d="M18 12l3-3v6l-3-3z"/><path d="M6.5 12l-3-3v6l3-3z"/></svg> 第3名：生物多樣性喪失</strong>：物種滅絕速率為自然速率的1,000倍</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#8872b8;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#4d5474;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#8872b8;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#89b4d4" stroke="#89b4d4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg> 第4名：自然資源危機</strong>：水・土地・礦物等關鍵資源短缺加劇</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#4d5474;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#3a6599" stroke="#3a6599" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg> 第4名：自然資源危機</strong>：水・土地・礦物等關鍵資源短缺加劇</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#c62828;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#b03020;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#c62828;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="11.9" r="2"/><path d="M6.7 3.4c-.9 2.5.4 5.2 2.9 6.1"/><path d="M10.6 19.3c2.6-.1 4.7-2.3 4.6-4.9"/><path d="M17.3 3.4c.9 2.5-.4 5.2-2.9 6.1"/><path d="M13.4 19.3c-2.6-.1-4.7-2.3-4.6-4.9"/><path d="M3.5 14.5A9 9 0 0 0 12 21"/><path d="M20.5 14.5A9 9 0 0 1 12 21"/><path d="M12 3a9 9 0 0 0-8.5 6"/><path d="M12 3a9 9 0 0 1 8.5 6"/></svg> 第5名：環境污染</strong>：全球每年逾900萬人因污染提早死亡</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#b03020;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="11.9" r="2"/><path d="M6.7 3.4c-.9 2.5.4 5.2 2.9 6.1"/><path d="M10.6 19.3c2.6-.1 4.7-2.3 4.6-4.9"/><path d="M17.3 3.4c.9 2.5-.4 5.2-2.9 6.1"/><path d="M13.4 19.3c-2.6-.1-4.7-2.3-4.6-4.9"/><path d="M3.5 14.5A9 9 0 0 0 12 21"/><path d="M20.5 14.5A9 9 0 0 1 12 21"/><path d="M12 3a9 9 0 0 0-8.5 6"/><path d="M12 3a9 9 0 0 1 8.5 6"/></svg> 第5名：環境污染</strong>：全球每年逾900萬人因污染提早死亡</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#4a9480;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">6</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#4f6669;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">6</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#4a9480;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c62828" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polyline points="23 18 13.5 8.5 8.5 13.5 1 6"/><polyline points="17 18 23 18 23 12"/></svg> 第6名：氣候行動失敗</strong>：全球減排進度遠落後1.5°C目標所需速度</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#4f6669;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#b03020" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polyline points="23 18 13.5 8.5 8.5 13.5 1 6"/><polyline points="17 18 23 18 23 12"/></svg> 第6名：氣候行動失敗</strong>：全球減排進度遠落後1.5°C目標所需速度</div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 前十大風險中有5項為環境風險；氣候/自然已成全球最大系統性威脅</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 前十大風險中有5項為環境風險；氣候/自然已成全球最大系統性威脅</div>
 </div>
 
 <p class="tx-p">環境風險的層面包含廣泛，企業在衡量環境風險因子應該納入的項目時，可以從聯合國「2030 永續發展」的 17 項目標著手，例如：潔淨水資源與衛生、可負擔的潔淨能源、永續城市與社區、氣候行動、水下生活、陸域生活等。這些永續發展目標是跨國組織(例如聯合國)及各國政府所關心和設定的目標，因此會透過國際公約(或規範)、政府法規和政策的制定，影響企業經營和永續發展所面臨的風險，例如：在水資源的永續細項目標之一為：「在西元 2030 年以前，改善水質，減少污染，消除垃圾傾倒，減少有毒物化學物質與危險材料的釋出，將未經處理的廢水比例減少一半」。為達成此目標，各國政府逐步對高污染產業(例如電鍍業、石化業和水泥業等)制定更嚴格的管制標準(例如：有毒物化學物質釋出標準)，同時要求企業在污水處理做更多的投資和管理。</p>
@@ -100,43 +100,43 @@ _textbookCache[2] = `
 
 <h3 class="tx-h3" id="ch3-s1-soc">(二) 社會風險概論</h3>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 台灣前五大社會風險（KPMG 2022）</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 台灣前五大社會風險（KPMG 2022）</div>
 
 <div style="padding:12px 14px;"><div>
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#1b5c42;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3c592b;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#1b5c42;">超高齡化（第1）</strong>：65歲以上人口佔比攀升，照護與勞動力雙重壓力</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3c592b;">超高齡化（第1）</strong>：65歲以上人口佔比攀升，照護與勞動力雙重壓力</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#89b4d4;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3a6599;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#89b4d4;">少子化（第2）</strong>：出生率全球最低，長期衝擊勞動力與內需</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3a6599;">少子化（第2）</strong>：出生率全球最低，長期衝擊勞動力與內需</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#c87848;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#a8502f;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#c87848;">通貨膨脹（第7）</strong>：俄烏戰爭、供應鏈斷鏈導致生活成本急升</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#a8502f;">通貨膨脹（第7）</strong>：俄烏戰爭、供應鏈斷鏈導致生活成本急升</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#8872b8;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#4d5474;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#8872b8;">人才流失</strong>：薪資相對低，外流海外人才比例高</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#4d5474;">人才流失</strong>：薪資相對低，外流海外人才比例高</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#c62828;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#b03020;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">5</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#c62828;">網路安全</strong>：台灣每天遭數百萬次攻擊，地緣政治高風險</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#b03020;">網路安全</strong>：台灣每天遭數百萬次攻擊，地緣政治高風險</div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 台灣前20大永續風險中，社會風險佔12項</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 台灣前20大永續風險中，社會風險佔12項</div>
 </div>
 
 <p class="tx-p">社會風險對國家、企業和金融機構的永續發展影響也非常的大，社會風險因子包含的項目非常的多，同樣地我們也可以從聯合國「2030 永續發展」的 17 項目標中，列出和社會風險有關的永續目標，包含消除貧窮、消除飢餓、良好健康和福祉、優質教育、性別平等、尊嚴就業與經濟發展、減少不平等、和平正義與有力的制度等，這些永續目標都和社會風險息息相關。</p>
@@ -149,33 +149,33 @@ _textbookCache[2] = `
 
 <h3 class="tx-h3" id="ch3-s1-gov">(三) 治理風險概論</h3>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 企業治理風險四大核心面向</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 企業治理風險四大核心面向</div>
 
 <div style="padding:12px 14px;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #2e7a52;">
-<div style="background:#2e7a52;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#546e7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>️ 董事會結構</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d7038;">
+<div style="background:#4d7038;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a5a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>️ 董事會結構</div>
 
-<div style="background:#e2f5ec;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">成員多樣性・獨立性・審計/薪酬委員會<br>台灣：永續委員會2024年強制</div>
+<div style="background:#e4ecd2;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">成員多樣性・獨立性・審計/薪酬委員會<br>台灣：永續委員會2024年強制</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #89b4d4;">
-<div style="background:#89b4d4;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#d4a56a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M9.5 4h5L17 8H7l2.5-4z"/><path d="M7 8a5 5 0 0 0 10 0"/><path d="M12 8v4"/><path d="M7 13h10l1 9H6l1-9z"/></svg> 薪酬制度</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #3a6599;">
+<div style="background:#3a6599;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#a8721a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M9.5 4h5L17 8H7l2.5-4z"/><path d="M7 8a5 5 0 0 0 10 0"/><path d="M12 8v4"/><path d="M7 13h10l1 9H6l1-9z"/></svg> 薪酬制度</div>
 
-<div style="background:#e8f2f9;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">高管薪酬與ESG指標連結<br>薪酬透明度・性別薪資差距</div>
+<div style="background:#dfe5e4;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">高管薪酬與ESG指標連結<br>薪酬透明度・性別薪資差距</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #c8906a;">
-<div style="background:#c8906a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#546e7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg> 資訊透明度</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #a8613a;">
+<div style="background:#a8613a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a5a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg> 資訊透明度</div>
 
-<div style="background:#fdf0e0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">財務與非財務完整揭露<br>永續報告書・碳排・防漂綠</div>
+<div style="background:#fbe9c8;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">財務與非財務完整揭露<br>永續報告書・碳排・防漂綠</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #7a64a8;">
-<div style="background:#7a64a8;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><line x1="12" y1="3" x2="12" y2="21"/><path d="M3 6l9-3 9 3"/><path d="M3 18l9-3 9 3"/><line x1="3" y1="12" x2="21" y2="12"/></svg> 反貪腐</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d5474;">
+<div style="background:#4d5474;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><line x1="12" y1="3" x2="12" y2="21"/><path d="M3 6l9-3 9 3"/><path d="M3 18l9-3 9 3"/><line x1="3" y1="12" x2="21" y2="12"/></svg> 反貪腐</div>
 
-<div style="background:#ede8f7;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">反賄賂・吹哨者保護<br>UNGC原則10：企業應對抗貪腐</div>
+<div style="background:#e6e2e0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">反賄賂・吹哨者保護<br>UNGC原則10：企業應對抗貪腐</div>
 </div>
 </div>
 </div>
@@ -191,64 +191,64 @@ _textbookCache[2] = `
 
 <h3 class="tx-h3" id="ch3-s2-climate">(一) 氣候變遷風險之議題與政策</h3>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 天氣 vs 氣候 — 核心概念辨別</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 天氣 vs 氣候 — 核心概念辨別</div>
 
 <div style="padding:12px 14px;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #89b4d4;">
-<div style="background:#89b4d4;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#546e7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M12 2v2M4.93 4.93l1.41 1.41M2 12h2M19.07 4.93l-1.41 1.41M22 12h-2"/><path d="M16 11.5A4.5 4.5 0 0 0 8 12a4.5 4.5 0 0 0 1 2.8A5 5 0 1 0 16 11.5z"/></svg> 天氣（Weather）</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #3a6599;">
+<div style="background:#3a6599;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a5a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M12 2v2M4.93 4.93l1.41 1.41M2 12h2M19.07 4.93l-1.41 1.41M22 12h-2"/><path d="M16 11.5A4.5 4.5 0 0 0 8 12a4.5 4.5 0 0 0 1 2.8A5 5 0 1 0 16 11.5z"/></svg> 天氣（Weather）</div>
 
-<div style="background:#e8f2f9;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>時間</strong>：短期（幾小時到幾天）<br><strong>要素</strong>：溫度・氣壓・濕度・風速<br><strong>特性</strong>：變化快速、可短期預報</div>
+<div style="background:#dfe5e4;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>時間</strong>：短期（幾小時到幾天）<br><strong>要素</strong>：溫度・氣壓・濕度・風速<br><strong>特性</strong>：變化快速、可短期預報</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #c8906a;">
-<div style="background:#c8906a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c62828" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg> 氣候（Climate）</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #a8613a;">
+<div style="background:#a8613a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#b03020" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg> 氣候（Climate）</div>
 
-<div style="background:#fdf0e0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>時間</strong>：長期（≥30年平均，WMO定義）<br><strong>要素</strong>：長期溫度・降水趨勢<br><strong>特性</strong>：穩定基準值，緩慢變化</div>
+<div style="background:#fbe9c8;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>時間</strong>：長期（≥30年平均，WMO定義）<br><strong>要素</strong>：長期溫度・降水趨勢<br><strong>特性</strong>：穩定基準值，緩慢變化</div>
 </div>
 </div>
-</div>
-
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> IPCC：氣候變遷=氣候平均狀態在10年以上具統計意義的顯著變化</div>
 </div>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> TCFD 氣候相關風險分類</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> IPCC：氣候變遷=氣候平均狀態在10年以上具統計意義的顯著變化</div>
+</div>
+
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> TCFD 氣候相關風險分類</div>
 
 <div style="padding:12px 14px;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #c8906a;">
-<div style="background:#c8906a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg> 轉型風險（Transition）</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #a8613a;">
+<div style="background:#a8613a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg> 轉型風險（Transition）</div>
 
-<div style="background:#fdf0e0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">
+<div style="background:#fbe9c8;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">
 <div style="display:flex;flex-direction:column;gap:4px;">
-<div style="background:#fff;border-radius:4px;padding:4px 8px;border-left:3px solid #c8906a;font-size:.73rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#546e7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> 政策和法規：碳費・碳稅・禁令</div>
+<div style="background:#fffaf0;border-radius:4px;padding:4px 8px;border-left:3px solid #a8613a;font-size:.73rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a5a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> 政策和法規：碳費・碳稅・禁令</div>
 
-<div style="background:#fff;border-radius:4px;padding:4px 8px;border-left:3px solid #c8906a;font-size:.73rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="2" y1="20" x2="22" y2="20"/></svg> 技術：低碳技術成本上升</div>
+<div style="background:#fffaf0;border-radius:4px;padding:4px 8px;border-left:3px solid #a8613a;font-size:.73rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="2" y1="20" x2="22" y2="20"/></svg> 技術：低碳技術成本上升</div>
 
-<div style="background:#fff;border-radius:4px;padding:4px 8px;border-left:3px solid #c8906a;font-size:.73rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg> 市場：消費偏好轉向</div>
+<div style="background:#fffaf0;border-radius:4px;padding:4px 8px;border-left:3px solid #a8613a;font-size:.73rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg> 市場：消費偏好轉向</div>
 
-<div style="background:#fff;border-radius:4px;padding:4px 8px;border-left:3px solid #c8906a;font-size:.73rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg> 名譽：漂綠爭議</div>
+<div style="background:#fffaf0;border-radius:4px;padding:4px 8px;border-left:3px solid #a8613a;font-size:.73rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg> 名譽：漂綠爭議</div>
 </div>
 </div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #89b4d4;">
-<div style="background:#89b4d4;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg> 實體風險（Physical）</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #3a6599;">
+<div style="background:#3a6599;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg> 實體風險（Physical）</div>
 
-<div style="background:#e8f2f9;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">
+<div style="background:#dfe5e4;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">
 <div style="display:flex;flex-direction:column;gap:4px;">
-<div style="background:#fff;border-radius:4px;padding:4px 8px;border-left:3px solid #89b4d4;font-size:.73rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#d4a56a" stroke="#d4a56a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg> <strong>立即性（Acute）</strong><br>颱風・洪水・乾旱等單一事件</div>
+<div style="background:#fffaf0;border-radius:4px;padding:4px 8px;border-left:3px solid #3a6599;font-size:.73rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#a8721a" stroke="#a8721a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg> <strong>立即性（Acute）</strong><br>颱風・洪水・乾旱等單一事件</div>
 
-<div style="background:#fff;border-radius:4px;padding:4px 8px;border-left:3px solid #89b4d4;font-size:.73rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#2e7a52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg> <strong>長期性（Chronic）</strong><br>海平面上升・氣溫持續升高</div>
+<div style="background:#fffaf0;border-radius:4px;padding:4px 8px;border-left:3px solid #3a6599;font-size:.73rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4d7038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg> <strong>長期性（Chronic）</strong><br>海平面上升・氣溫持續升高</div>
 </div>
 </div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 碳費開徵=轉型風險 ｜ 颱風損壞廠房=立即性實體 ｜ 海平面上升=長期性實體</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 碳費開徵=轉型風險 ｜ 颱風損壞廠房=立即性實體 ｜ 海平面上升=長期性實體</div>
 </div>
 
 <p class="tx-p">我們首先探討氣候變遷風險之議題與政策，首先定義並區分天氣(weather)和氣候(climate)的差別。</p>
@@ -262,199 +262,199 @@ _textbookCache[2] = `
 <p class="tx-p"><strong>臺北氣溫數據</strong>：舉例而言，【圖 3.1】中的平均氣溫距平值係指當年的平均氣溫與平均值的差，此處之平均值採用 1901 至 2000 年的平均氣溫，高於或低於平均值以直條表示。資料顯示從 1898 年至 2020 年，平均氣溫距平值呈現上升趨勢(黑色虛線)，推估每 10 年上升 0.178°C，反應臺北地區氣候暖化的現象。</p>
 
 <div class="tx-fig-wrap">
-<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 圖3.1 臺北地區平均氣溫距平值（1898–2020）</div>
+<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 圖3.1 臺北地區平均氣溫距平值（1898–2020）</div>
 
 <div class="tx-fig-chart-body">
-<div style="background:#e8f2f9;border-radius:8px;padding:10px 14px;margin-bottom:10px;">
-<div style="font-size:.76rem;color:#5a8ab8;line-height:1.7;"><strong>資料說明</strong>：平均氣溫距平值 = 當年平均氣溫 − 1901~2000年基準平均氣溫<br>觀測範圍：1898–2020年（122年）｜趨勢線：<strong style="color:#c62828;">每10年上升 0.178°C</strong></div>
+<div style="background:#dfe5e4;border-radius:4px;padding:10px 14px;margin-bottom:10px;">
+<div style="font-size:.76rem;color:#3a6599;line-height:1.7;"><strong>資料說明</strong>：平均氣溫距平值 = 當年平均氣溫 − 1901~2000年基準平均氣溫<br>觀測範圍：1898–2020年（122年）｜趨勢線：<strong style="color:#b03020;">每10年上升 0.178°C</strong></div>
 </div>
 
-<div style="background:#fafafa;border:1px solid #e0e0e0;border-radius:8px;padding:12px 14px;">
-<div style="font-size:.72rem;font-weight:700;color:#37474f;margin-bottom:8px;">臺北地區氣溫距平值示意（藍=偏冷・紅=偏暖，虛線=上升趨勢）</div>
+<div style="background:#fdf5e4;border:1px solid #dcc79e;border-radius:4px;padding:12px 14px;">
+<div style="font-size:.72rem;font-weight:700;color:#39465a;margin-bottom:8px;">臺北地區氣溫距平值示意（藍=偏冷・紅=偏暖，虛線=上升趨勢）</div>
 
 <div style="position:relative;height:90px;">
-<div style="position:absolute;bottom:45px;left:0;right:0;border-bottom:1px dashed #9e9e9e;"></div>
+<div style="position:absolute;bottom:45px;left:0;right:0;border-bottom:1px dashed #6a675f;"></div>
 
 <div style="display:flex;align-items:center;height:90px;gap:1.5px;">
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:14.3px;border-radius:0 0 2px 2px;opacity:0.55;margin-top:45px;"></div>
+<div style="background:#3a6599;height:14.3px;border-radius:0 0 2px 2px;opacity:0.55;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:12.100000000000001px;border-radius:0 0 2px 2px;opacity:0.559;margin-top:45px;"></div>
+<div style="background:#3a6599;height:12.100000000000001px;border-radius:0 0 2px 2px;opacity:0.559;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:13.2px;border-radius:0 0 2px 2px;opacity:0.5680000000000001;margin-top:45px;"></div>
+<div style="background:#3a6599;height:13.2px;border-radius:0 0 2px 2px;opacity:0.5680000000000001;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:11.0px;border-radius:0 0 2px 2px;opacity:0.5770000000000001;margin-top:45px;"></div>
+<div style="background:#3a6599;height:11.0px;border-radius:0 0 2px 2px;opacity:0.5770000000000001;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:9.9px;border-radius:0 0 2px 2px;opacity:0.5860000000000001;margin-top:45px;"></div>
+<div style="background:#3a6599;height:9.9px;border-radius:0 0 2px 2px;opacity:0.5860000000000001;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:8.8px;border-radius:0 0 2px 2px;opacity:0.5950000000000001;margin-top:45px;"></div>
+<div style="background:#3a6599;height:8.8px;border-radius:0 0 2px 2px;opacity:0.5950000000000001;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:11.0px;border-radius:0 0 2px 2px;opacity:0.6040000000000001;margin-top:45px;"></div>
+<div style="background:#3a6599;height:11.0px;border-radius:0 0 2px 2px;opacity:0.6040000000000001;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:8.8px;border-radius:0 0 2px 2px;opacity:0.613;margin-top:45px;"></div>
+<div style="background:#3a6599;height:8.8px;border-radius:0 0 2px 2px;opacity:0.613;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:7.699999999999999px;border-radius:0 0 2px 2px;opacity:0.622;margin-top:45px;"></div>
+<div style="background:#3a6599;height:7.699999999999999px;border-radius:0 0 2px 2px;opacity:0.622;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:6.6px;border-radius:0 0 2px 2px;opacity:0.631;margin-top:45px;"></div>
+<div style="background:#3a6599;height:6.6px;border-radius:0 0 2px 2px;opacity:0.631;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:7.699999999999999px;border-radius:0 0 2px 2px;opacity:0.64;margin-top:45px;"></div>
+<div style="background:#3a6599;height:7.699999999999999px;border-radius:0 0 2px 2px;opacity:0.64;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:5.5px;border-radius:0 0 2px 2px;opacity:0.649;margin-top:45px;"></div>
+<div style="background:#3a6599;height:5.5px;border-radius:0 0 2px 2px;opacity:0.649;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:6.6px;border-radius:0 0 2px 2px;opacity:0.658;margin-top:45px;"></div>
+<div style="background:#3a6599;height:6.6px;border-radius:0 0 2px 2px;opacity:0.658;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:4.4px;border-radius:0 0 2px 2px;opacity:0.667;margin-top:45px;"></div>
+<div style="background:#3a6599;height:4.4px;border-radius:0 0 2px 2px;opacity:0.667;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:4px;border-radius:0 0 2px 2px;opacity:0.676;margin-top:45px;"></div>
+<div style="background:#3a6599;height:4px;border-radius:0 0 2px 2px;opacity:0.676;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:5.5px;border-radius:0 0 2px 2px;opacity:0.685;margin-top:45px;"></div>
+<div style="background:#3a6599;height:5.5px;border-radius:0 0 2px 2px;opacity:0.685;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:4px;border-radius:0 0 2px 2px;opacity:0.6940000000000001;margin-top:45px;"></div>
+<div style="background:#3a6599;height:4px;border-radius:0 0 2px 2px;opacity:0.6940000000000001;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:4px;border-radius:0 0 2px 2px;opacity:0.7030000000000001;margin-top:45px;"></div>
+<div style="background:#3a6599;height:4px;border-radius:0 0 2px 2px;opacity:0.7030000000000001;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:4px;border-radius:0 0 2px 2px;opacity:0.712;margin-top:45px;"></div>
+<div style="background:#3a6599;height:4px;border-radius:0 0 2px 2px;opacity:0.712;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:4px;border-radius:0 0 2px 2px;opacity:0.7210000000000001;margin-top:45px;"></div>
+<div style="background:#3a6599;height:4px;border-radius:0 0 2px 2px;opacity:0.7210000000000001;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:4px;border-radius:0 0 2px 2px;opacity:0.73;margin-bottom:45px;"></div>
+<div style="background:#3a6599;height:4px;border-radius:0 0 2px 2px;opacity:0.73;margin-bottom:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;height:90px;">
-<div style="background:#89b4d4;height:4px;border-radius:0 0 2px 2px;opacity:0.739;margin-top:45px;"></div>
+<div style="background:#3a6599;height:4px;border-radius:0 0 2px 2px;opacity:0.739;margin-top:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:90px;">
-<div style="background:#d45060;height:4px;border-radius:2px 2px 0 0;opacity:0.748;margin-bottom:45px;"></div>
+<div style="background:#b8402c;height:4px;border-radius:2px 2px 0 0;opacity:0.748;margin-bottom:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:90px;">
-<div style="background:#d45060;height:4px;border-radius:2px 2px 0 0;opacity:0.757;margin-bottom:45px;"></div>
+<div style="background:#b8402c;height:4px;border-radius:2px 2px 0 0;opacity:0.757;margin-bottom:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:90px;">
-<div style="background:#d45060;height:4px;border-radius:2px 2px 0 0;opacity:0.766;margin-bottom:45px;"></div>
+<div style="background:#b8402c;height:4px;border-radius:2px 2px 0 0;opacity:0.766;margin-bottom:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:90px;">
-<div style="background:#d45060;height:4px;border-radius:2px 2px 0 0;opacity:0.775;margin-bottom:45px;"></div>
+<div style="background:#b8402c;height:4px;border-radius:2px 2px 0 0;opacity:0.775;margin-bottom:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:90px;">
-<div style="background:#d45060;height:4px;border-radius:2px 2px 0 0;opacity:0.784;margin-bottom:45px;"></div>
+<div style="background:#b8402c;height:4px;border-radius:2px 2px 0 0;opacity:0.784;margin-bottom:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:90px;">
-<div style="background:#d45060;height:4.4px;border-radius:2px 2px 0 0;opacity:0.793;margin-bottom:45px;"></div>
+<div style="background:#b8402c;height:4.4px;border-radius:2px 2px 0 0;opacity:0.793;margin-bottom:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:90px;">
-<div style="background:#d45060;height:5.5px;border-radius:2px 2px 0 0;opacity:0.802;margin-bottom:45px;"></div>
+<div style="background:#b8402c;height:5.5px;border-radius:2px 2px 0 0;opacity:0.802;margin-bottom:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:90px;">
-<div style="background:#d45060;height:4.4px;border-radius:2px 2px 0 0;opacity:0.8109999999999999;margin-bottom:45px;"></div>
+<div style="background:#b8402c;height:4.4px;border-radius:2px 2px 0 0;opacity:0.8109999999999999;margin-bottom:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:90px;">
-<div style="background:#d45060;height:6.6px;border-radius:2px 2px 0 0;opacity:0.8200000000000001;margin-bottom:45px;"></div>
+<div style="background:#b8402c;height:6.6px;border-radius:2px 2px 0 0;opacity:0.8200000000000001;margin-bottom:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:90px;">
-<div style="background:#d45060;height:5.5px;border-radius:2px 2px 0 0;opacity:0.829;margin-bottom:45px;"></div>
+<div style="background:#b8402c;height:5.5px;border-radius:2px 2px 0 0;opacity:0.829;margin-bottom:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:90px;">
-<div style="background:#d45060;height:7.699999999999999px;border-radius:2px 2px 0 0;opacity:0.8380000000000001;margin-bottom:45px;"></div>
+<div style="background:#b8402c;height:7.699999999999999px;border-radius:2px 2px 0 0;opacity:0.8380000000000001;margin-bottom:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:90px;">
-<div style="background:#d45060;height:8.8px;border-radius:2px 2px 0 0;opacity:0.847;margin-bottom:45px;"></div>
+<div style="background:#b8402c;height:8.8px;border-radius:2px 2px 0 0;opacity:0.847;margin-bottom:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:90px;">
-<div style="background:#d45060;height:7.699999999999999px;border-radius:2px 2px 0 0;opacity:0.8560000000000001;margin-bottom:45px;"></div>
+<div style="background:#b8402c;height:7.699999999999999px;border-radius:2px 2px 0 0;opacity:0.8560000000000001;margin-bottom:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:90px;">
-<div style="background:#d45060;height:9.9px;border-radius:2px 2px 0 0;opacity:0.865;margin-bottom:45px;"></div>
+<div style="background:#b8402c;height:9.9px;border-radius:2px 2px 0 0;opacity:0.865;margin-bottom:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:90px;">
-<div style="background:#d45060;height:11.0px;border-radius:2px 2px 0 0;opacity:0.874;margin-bottom:45px;"></div>
+<div style="background:#b8402c;height:11.0px;border-radius:2px 2px 0 0;opacity:0.874;margin-bottom:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:90px;">
-<div style="background:#d45060;height:12.100000000000001px;border-radius:2px 2px 0 0;opacity:0.883;margin-bottom:45px;"></div>
+<div style="background:#b8402c;height:12.100000000000001px;border-radius:2px 2px 0 0;opacity:0.883;margin-bottom:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:90px;">
-<div style="background:#d45060;height:13.2px;border-radius:2px 2px 0 0;opacity:0.892;margin-bottom:45px;"></div>
+<div style="background:#b8402c;height:13.2px;border-radius:2px 2px 0 0;opacity:0.892;margin-bottom:45px;"></div>
 </div>
 
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:90px;">
-<div style="background:#d45060;height:16.5px;border-radius:2px 2px 0 0;opacity:0.901;margin-bottom:45px;"></div>
+<div style="background:#b8402c;height:16.5px;border-radius:2px 2px 0 0;opacity:0.901;margin-bottom:45px;"></div>
 </div>
 </div>
 
-<div style="display:flex;justify-content:space-between;font-size:.67rem;color:#888;margin-top:4px;"><span>1898年</span><span style="color:#c62828;font-weight:700;">← 上升趨勢 →</span><span>2020年</span></div>
+<div style="display:flex;justify-content:space-between;font-size:.67rem;color:#626059;margin-top:4px;"><span>1898年</span><span style="color:#b03020;font-weight:700;">← 上升趨勢 →</span><span>2020年</span></div>
 </div>
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px;">
-<div style="background:#fff;border:1.5px solid #c62828;border-radius:8px;padding:8px 10px;text-align:center;">
-<div style="font-size:1rem;font-weight:800;color:#c62828;">+0.178°C</div>
+<div style="background:#fffaf0;border:1.5px solid #b03020;border-radius:4px;padding:8px 10px;text-align:center;">
+<div style="font-size:1rem;font-weight:800;color:#b03020;">+0.178°C</div>
 
 <div style="font-size:.69rem;color:#555;margin-top:2px;">每10年升溫幅度</div>
 </div>
 
-<div style="background:#fff;border:1.5px solid #89b4d4;border-radius:8px;padding:8px 10px;text-align:center;">
-<div style="font-size:1rem;font-weight:800;color:#89b4d4;">122年</div>
+<div style="background:#fffaf0;border:1.5px solid #3a6599;border-radius:4px;padding:8px 10px;text-align:center;">
+<div style="font-size:1rem;font-weight:800;color:#3a6599;">122年</div>
 
 <div style="font-size:.69rem;color:#555;margin-top:2px;">觀測時距</div>
 </div>
 
-<div style="background:#fff;border:1.5px solid #c87848;border-radius:8px;padding:8px 10px;text-align:center;">
-<div style="font-size:1rem;font-weight:800;color:#c87848;">持續上升</div>
+<div style="background:#fffaf0;border:1.5px solid #a8502f;border-radius:4px;padding:8px 10px;text-align:center;">
+<div style="font-size:1rem;font-weight:800;color:#a8502f;">持續上升</div>
 
 <div style="font-size:.69rem;color:#555;margin-top:2px;">整體氣溫趨勢</div>
 </div>
@@ -470,16 +470,16 @@ _textbookCache[2] = `
 
 <p class="tx-p"><strong>定義</strong>：溫室氣體係指易吸收太陽輻射的氣體，將太陽熱能保留在地球中，GHG 濃度大幅增加會造成地球暖化現象。</p>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 台灣「氣候變遷因應法」管制溫室氣體（7種）</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 台灣「氣候變遷因應法」管制溫室氣體（7種）</div>
 
 <div style="padding:12px 14px;">
-<div style="display:flex;flex-wrap:wrap;gap:5px;"><span style="background:#c62828;color:#fff;border-radius:12px;padding:3px 10px;font-size:.71rem;font-weight:700;">CO₂ 二氧化碳</span><span style="background:#c87848;color:#fff;border-radius:12px;padding:3px 10px;font-size:.71rem;font-weight:700;">CH₄ 甲烷</span><span style="background:#c8906a;color:#fff;border-radius:12px;padding:3px 10px;font-size:.71rem;font-weight:700;">N₂O 氧化亞氮</span><span style="background:#89b4d4;color:#fff;border-radius:12px;padding:3px 10px;font-size:.71rem;font-weight:700;">HFCs 氫氟碳化物</span><span style="background:#1b5c42;color:#fff;border-radius:12px;padding:3px 10px;font-size:.71rem;font-weight:700;">PFCs 全氟碳化物</span><span style="background:#8872b8;color:#fff;border-radius:12px;padding:3px 10px;font-size:.71rem;font-weight:700;">SF₆ 六氟化硫</span><span style="background:#4a9480;color:#fff;border-radius:12px;padding:3px 10px;font-size:.71rem;font-weight:700;">NF₃ 三氟化氮</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:5px;"><span style="background:#b03020;color:#fff;border-radius:4px;padding:3px 10px;font-size:.71rem;font-weight:700;">CO₂ 二氧化碳</span><span style="background:#a8502f;color:#fff;border-radius:4px;padding:3px 10px;font-size:.71rem;font-weight:700;">CH₄ 甲烷</span><span style="background:#a8613a;color:#fff;border-radius:4px;padding:3px 10px;font-size:.71rem;font-weight:700;">N₂O 氧化亞氮</span><span style="background:#3a6599;color:#fff;border-radius:4px;padding:3px 10px;font-size:.71rem;font-weight:700;">HFCs 氫氟碳化物</span><span style="background:#3c592b;color:#fff;border-radius:4px;padding:3px 10px;font-size:.71rem;font-weight:700;">PFCs 全氟碳化物</span><span style="background:#4d5474;color:#fff;border-radius:4px;padding:3px 10px;font-size:.71rem;font-weight:700;">SF₆ 六氟化硫</span><span style="background:#4f6669;color:#fff;border-radius:4px;padding:3px 10px;font-size:.71rem;font-weight:700;">NF₃ 三氟化氮</span></div>
 
-<div style="background:#e2f5ec;border-left:4px solid #1b5c42;border-radius:0 8px 8px 0;padding:9px 14px;font-size:.75rem;color:#333;line-height:1.7;margin:8px 0;">CO₂最主要；GWP以CO₂=1為基準；SF₆的GWP=23,900；GHG Protocol也管制同7種</div>
+<div style="background:#e4ecd2;border-left:4px solid #3c592b;border-radius:0 4px 4px 0;padding:9px 14px;font-size:.75rem;color:#333;line-height:1.7;margin:8px 0;">CO₂最主要；GWP以CO₂=1為基準；SF₆的GWP=23,900；GHG Protocol也管制同7種</div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> GHG盤查三範疇：範疇一=直接排放，二=購入能源，三=其他間接（價值鏈）</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> GHG盤查三範疇：範疇一=直接排放，二=購入能源，三=其他間接（價值鏈）</div>
 </div>
 
 <p class="tx-p"><strong>主要溫室氣體</strong>：地球大氣中重要溫室氣體包括：水蒸氣(H2O)、臭氧(O3)、二氧化碳(CO2)、氧化亞氮(N2O)、甲烷(CH4)、氫氟氯碳化物類(CFCs，HFCs，HCFCs)、全氟碳化物(PFCs)及六氟化硫(SF6)等，這些溫室氣體有些是環境中自然生成，有些是人為活動所產生。</p>
@@ -489,35 +489,35 @@ _textbookCache[2] = `
 <p class="tx-p"><strong>簡介</strong>：關於氣候變遷的評估，主要由聯合國政府間氣候變遷專門委員會(IPCC)負責，該機構集結全球氣候變遷有關的科學成果，每 5 至 7 年發布一次評估報告，提供國際氣候變遷相關科學成果與進展，作為決策與學術研究之參考。每次的評估報告共有四冊，由三個工作小組分工與合作完成。第一工作小組(Working Group I，簡稱 WGI)負責氣候變遷的物理科學基礎；第二工作小組(Working Group II，簡稱 WGII)負責氣候變遷的衝擊、風險與調適；第三工作小組(Working Group III，簡稱 WGIII)，負責減緩變遷相關的技術可行性、決策工具、各項減緩措施的治理選擇與社會接受度。三個工作小組除了有各自的評估報告，並協力共同完成一本整合報告(Synthesis Report)，分析整合三個工作小組自前一次評估報告後的科學進展。</p>
 
 <div class="tx-fig-wrap">
-<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表3.1 FSB/TCFD 氣候相關風險分類</div>
+<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表3.1 FSB/TCFD 氣候相關風險分類</div>
 
 <div class="tx-fig-chart-body">
-<div style="border:1.5px solid #c8906a;border-radius:8px;overflow:hidden;margin-bottom:8px;">
-<div style="background:#c8906a;color:#fff;padding:6px 12px;font-weight:800;font-size:.76rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg> 轉型風險</div>
+<div style="border:1.5px solid #a8613a;border-radius:4px;overflow:hidden;margin-bottom:8px;">
+<div style="background:#a8613a;color:#fff;padding:6px 12px;font-weight:800;font-size:.76rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg> 轉型風險</div>
 
-<div style="background:#fdf0e0;padding:10px 12px;">
+<div style="background:#fbe9c8;padding:10px 12px;">
 <div style="overflow-x:auto;">
-<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">風險類別</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">說明</th></tr>
+<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">風險類別</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">說明</th></tr>
 </thead>
-<tbody><tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#c87848;">政策和法規</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">氣候政策限制助長氣候變遷之影響（如碳定價）及促進調適；氣候相關<strong>訴訟風險</strong>亦可能增加。</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#89b4d4;">技術</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">低碳、高效能技術改良影響組織競爭力與成本；新技術開發時機點為主要不確定因素。</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#8872b8;">市場</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">供需結構改變，越來越多氣候相關風險與機會將被納入考量。</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#37474f;">名譽</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">影響客戶或社群對組織低碳轉型形象之評斷，進而影響商品需求及取得資金能力。</td></tr>
+<tbody><tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#a8502f;">政策和法規</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">氣候政策限制助長氣候變遷之影響（如碳定價）及促進調適；氣候相關<strong>訴訟風險</strong>亦可能增加。</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#3a6599;">技術</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">低碳、高效能技術改良影響組織競爭力與成本；新技術開發時機點為主要不確定因素。</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#4d5474;">市場</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">供需結構改變，越來越多氣候相關風險與機會將被納入考量。</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#39465a;">名譽</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">影響客戶或社群對組織低碳轉型形象之評斷，進而影響商品需求及取得資金能力。</td></tr>
 </tbody>
 </table>
 </div>
 </div>
 </div>
 
-<div style="border:1.5px solid #89b4d4;border-radius:8px;overflow:hidden;margin-bottom:8px;">
-<div style="background:#89b4d4;color:#fff;padding:6px 12px;font-weight:800;font-size:.76rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg> 實體風險</div>
+<div style="border:1.5px solid #3a6599;border-radius:4px;overflow:hidden;margin-bottom:8px;">
+<div style="background:#3a6599;color:#fff;padding:6px 12px;font-weight:800;font-size:.76rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg> 實體風險</div>
 
-<div style="background:#e8f2f9;padding:10px 12px;">
+<div style="background:#dfe5e4;padding:10px 12px;">
 <div style="overflow-x:auto;">
-<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">類別</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">說明</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">典型事件</th></tr>
+<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">類別</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">說明</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">典型事件</th></tr>
 </thead>
-<tbody><tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#c62828;">立即性（Acute）</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">以<strong>單一極端事件</strong>為主，對資產或供應鏈造成即時損害。</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">颱風・洪水・乾旱・野火</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#89b4d4;">長期性（Chronic）</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>氣候模式的長期緩慢變化</strong>，導致持續損失累積。</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">海平面上升・持續高溫・永凍土融化</td></tr>
+<tbody><tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#b03020;">立即性（Acute）</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">以<strong>單一極端事件</strong>為主，對資產或供應鏈造成即時損害。</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">颱風・洪水・乾旱・野火</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#3a6599;">長期性（Chronic）</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>氣候模式的長期緩慢變化</strong>，導致持續損失累積。</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">海平面上升・持續高溫・永凍土融化</td></tr>
 </tbody>
 </table>
 </div>
@@ -532,7 +532,7 @@ _textbookCache[2] = `
 
 <div class="tx-acc-wrap">
 <div class="tx-acc-item" id="txac-ipccf-0">
-<div class="tx-acc-header" onclick="togTxAcc('txac-ipccf-0')"><span class="tx-acc-tag t-research"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>IPCC 科學發現</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">人類對大氣、海洋及陸地暖化的影響是無庸置疑的</b>　<span style="font-weight:400;color:#888">大氣、海洋、冰雪圈與生物圈已經發生廣泛且快速的變遷。例如自 1750 年左右以來觀察到的</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-ipccf-0')"><span class="tx-acc-tag t-research"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>IPCC 科學發現</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">人類對大氣、海洋及陸地暖化的影響是無庸置疑的</b>　<span style="font-weight:400;color:#626059">大氣、海洋、冰雪圈與生物圈已經發生廣泛且快速的變遷。例如自 1750 年左右以來觀察到的</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -542,7 +542,7 @@ _textbookCache[2] = `
 </div>
 
 <div class="tx-acc-item" id="txac-ipccf-1">
-<div class="tx-acc-header" onclick="togTxAcc('txac-ipccf-1')"><span class="tx-acc-tag t-research"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>IPCC 科學發現</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">從 1850-1900 年到 2010-2019 年</b>　<span style="font-weight:400;color:#888">全球地表溫度上升總量的可能範圍為 0.8°C 至 1.3°C，最佳估計值為 1.07°C…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-ipccf-1')"><span class="tx-acc-tag t-research"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>IPCC 科學發現</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">從 1850-1900 年到 2010-2019 年</b>　<span style="font-weight:400;color:#626059">全球地表溫度上升總量的可能範圍為 0.8°C 至 1.3°C，最佳估計值為 1.07°C…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -552,7 +552,7 @@ _textbookCache[2] = `
 </div>
 
 <div class="tx-acc-item" id="txac-ipccf-2">
-<div class="tx-acc-header" onclick="togTxAcc('txac-ipccf-2')"><span class="tx-acc-tag t-research"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>IPCC 科學發現</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">近期的地球氣候系統與其各面向的變遷程度</b>　<span style="font-weight:400;color:#888">是過去數世紀至數千年來前所未有的。例如自 1900 以來，全球平均海平面上升速度超過至少…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-ipccf-2')"><span class="tx-acc-tag t-research"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>IPCC 科學發現</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">近期的地球氣候系統與其各面向的變遷程度</b>　<span style="font-weight:400;color:#626059">是過去數世紀至數千年來前所未有的。例如自 1900 以來，全球平均海平面上升速度超過至少…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -562,7 +562,7 @@ _textbookCache[2] = `
 </div>
 
 <div class="tx-acc-item" id="txac-ipccf-3">
-<div class="tx-acc-header" onclick="togTxAcc('txac-ipccf-3')"><span class="tx-acc-tag t-research"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>IPCC 科學發現</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">人為氣候變遷已經影響世界各地許多極端天氣與氣候事件。自從第 …</b>　<span style="font-weight:400;color:#888">極端事件(如熱浪、豪雨、乾旱、熱帶氣旋)的觀測及其受人為影響的證據均已強化。例如幾乎可以…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-ipccf-3')"><span class="tx-acc-tag t-research"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>IPCC 科學發現</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">人為氣候變遷已經影響世界各地許多極端天氣與氣候事件。自從第 …</b>　<span style="font-weight:400;color:#626059">極端事件(如熱浪、豪雨、乾旱、熱帶氣旋)的觀測及其受人為影響的證據均已強化。例如幾乎可以…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -572,7 +572,7 @@ _textbookCache[2] = `
 </div>
 
 <div class="tx-acc-item" id="txac-ipccf-4">
-<div class="tx-acc-header" onclick="togTxAcc('txac-ipccf-4')"><span class="tx-acc-tag t-research"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>IPCC 科學發現</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">氣候系統的暖化藉由陸地上的冰消融和海洋變暖引起的熱膨脹</b>　<span style="font-weight:400;color:#888">導致全球平均海平面上升。熱膨脹解釋了 1971-2018 年間海平面上升的 50%，而冰…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-ipccf-4')"><span class="tx-acc-tag t-research"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>IPCC 科學發現</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">氣候系統的暖化藉由陸地上的冰消融和海洋變暖引起的熱膨脹</b>　<span style="font-weight:400;color:#626059">導致全球平均海平面上升。熱膨脹解釋了 1971-2018 年間海平面上升的 50%，而冰…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -597,17 +597,17 @@ _textbookCache[2] = `
 <p class="tx-p"><strong>說明</strong>：氣候變遷影響市場之方式錯綜複雜，主要方式之一為供需結構改變產品與服務機制，因此越來越多氣候相關風險與機會將被納入考量。</p>
 
 <div class="tx-fig-wrap">
-<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表3.2 FSB/TCFD 氣候相關機會</div>
+<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表3.2 FSB/TCFD 氣候相關機會</div>
 
 <div class="tx-fig-chart-body">
 <div style="overflow-x:auto;">
-<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">機會類別</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">說明</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">金融機構應對方向</th></tr>
+<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">機會類別</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">說明</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">金融機構應對方向</th></tr>
 </thead>
-<tbody><tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#1b5c42;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#2e7a52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="1" y="6" width="18" height="12" rx="2" ry="2"/><line x1="23" y1="13" x2="23" y2="11"/><line x1="5" y1="10" x2="5" y2="14"/><line x1="10" y1="10" x2="10" y2="14"/></svg> 資源使用效率</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">提高生產及能源使用效率，降低中長期營運成本並達到減碳目的。</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">投融資節能改善・綠色建築</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#89b4d4;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#d4a56a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 18a5 5 0 0 0-10 0"/><line x1="12" y1="2" x2="12" y2="9"/><line x1="4.22" y1="10.22" x2="5.64" y2="11.64"/><line x1="1" y1="18" x2="3" y2="18"/><line x1="21" y1="18" x2="23" y2="18"/><line x1="18.36" y1="11.64" x2="19.78" y2="10.22"/><line x1="23" y1="22" x2="1" y2="22"/><polyline points="8 6 12 2 16 6"/></svg>️ 能源來源</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">轉型使用低碳替代能源；過去五年全球再生能源投資已超越石化燃料。</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">再生能源融資・綠色債券</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#c87848;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>️ 產品和服務</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">開發創新低碳產品或服務，提升競爭地位，改變客戶與供應商偏好。</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">永續保險商品・ESG基金</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#8872b8;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> 市場</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">積極在新市場或新型資產尋求機會；透過綠色債券或基礎設施獲得新市場機會。</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">新興市場融資・永續連結債券</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#4a9480;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#2e7a52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M2 16s3-1 6-3c3.5-2.3 4.5-5 4.5-5S10 13 8 15c-2.1 2.1-6 3-6 3z"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg> 氣候韌性</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">培養因應氣候變遷之調適能力，特別適合長期固定資產密集的組織。</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">氣候韌性投資・天氣衍生性商品</td></tr>
+<tbody><tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#3c592b;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4d7038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="1" y="6" width="18" height="12" rx="2" ry="2"/><line x1="23" y1="13" x2="23" y2="11"/><line x1="5" y1="10" x2="5" y2="14"/><line x1="10" y1="10" x2="10" y2="14"/></svg> 資源使用效率</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">提高生產及能源使用效率，降低中長期營運成本並達到減碳目的。</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">投融資節能改善・綠色建築</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#3a6599;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#a8721a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 18a5 5 0 0 0-10 0"/><line x1="12" y1="2" x2="12" y2="9"/><line x1="4.22" y1="10.22" x2="5.64" y2="11.64"/><line x1="1" y1="18" x2="3" y2="18"/><line x1="21" y1="18" x2="23" y2="18"/><line x1="18.36" y1="11.64" x2="19.78" y2="10.22"/><line x1="23" y1="22" x2="1" y2="22"/><polyline points="8 6 12 2 16 6"/></svg>️ 能源來源</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">轉型使用低碳替代能源；過去五年全球再生能源投資已超越石化燃料。</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">再生能源融資・綠色債券</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#a8502f;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>️ 產品和服務</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">開發創新低碳產品或服務，提升競爭地位，改變客戶與供應商偏好。</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">永續保險商品・ESG基金</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#4d5474;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> 市場</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">積極在新市場或新型資產尋求機會；透過綠色債券或基礎設施獲得新市場機會。</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">新興市場融資・永續連結債券</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#4f6669;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4d7038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M2 16s3-1 6-3c3.5-2.3 4.5-5 4.5-5S10 13 8 15c-2.1 2.1-6 3-6 3z"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg> 氣候韌性</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">培養因應氣候變遷之調適能力，特別適合長期固定資產密集的組織。</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">氣候韌性投資・天氣衍生性商品</td></tr>
 </tbody>
 </table>
 </div>
@@ -649,35 +649,35 @@ _textbookCache[2] = `
 <p class="tx-p"><strong>說明</strong>：組織應培養因應氣候變遷之調適能力，以確實管理氣候變遷相關風險，並掌握機會。而具以下特質之組織更應該把握氣候韌性相關機會：擁有長期固定資產、密集生產或配銷網絡；價值鏈重度依賴基礎建設網路或自然資源；對於長期融資或投資有需求。</p>
 
 <div class="tx-fig-wrap">
-<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表3.3 臺銀人壽氣候相關風險財務影響</div>
+<div class="tx-fig-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 表3.3 臺銀人壽氣候相關風險財務影響</div>
 
 <div class="tx-fig-chart-body">
-<div style="border:1.5px solid #89b4d4;border-radius:8px;overflow:hidden;margin-bottom:8px;">
-<div style="background:#89b4d4;color:#fff;padding:6px 12px;font-weight:800;font-size:.76rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg> 實體風險</div>
+<div style="border:1.5px solid #3a6599;border-radius:4px;overflow:hidden;margin-bottom:8px;">
+<div style="background:#3a6599;color:#fff;padding:6px 12px;font-weight:800;font-size:.76rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg> 實體風險</div>
 
-<div style="background:#e8f2f9;padding:10px 12px;">
+<div style="background:#dfe5e4;padding:10px 12px;">
 <div style="overflow-x:auto;">
-<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">類別</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">與傳統風險相關性</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">對財務可能的影響</th></tr>
+<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">類別</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">與傳統風險相關性</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">對財務可能的影響</th></tr>
 </thead>
-<tbody><tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><span style="background:#d45060;color:#fff;border-radius:4px;padding:2px 7px;font-weight:700;">立即性</span></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">市場風險、信用風險</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">風災・水災・乾旱等極端氣候事件，造成<strong>投融資部位價值減損</strong>或自身營運成本提高。</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><span style="background:#89b4d4;color:#fff;border-radius:4px;padding:2px 7px;font-weight:700;">長期性</span></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">市場風險、信用風險<br>保險風險、作業風險</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">土壤劣化・長期高溫・海平面上升等長期變化，造成投融資部位<strong>價值減損</strong>。</td></tr>
+<tbody><tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><span style="background:#b8402c;color:#fff;border-radius:4px;padding:2px 7px;font-weight:700;">立即性</span></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">市場風險、信用風險</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">風災・水災・乾旱等極端氣候事件，造成<strong>投融資部位價值減損</strong>或自身營運成本提高。</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><span style="background:#3a6599;color:#fff;border-radius:4px;padding:2px 7px;font-weight:700;">長期性</span></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">市場風險、信用風險<br>保險風險、作業風險</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">土壤劣化・長期高溫・海平面上升等長期變化，造成投融資部位<strong>價值減損</strong>。</td></tr>
 </tbody>
 </table>
 </div>
 </div>
 </div>
 
-<div style="border:1.5px solid #c8906a;border-radius:8px;overflow:hidden;margin-bottom:8px;">
-<div style="background:#c8906a;color:#fff;padding:6px 12px;font-weight:800;font-size:.76rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg> 轉型風險</div>
+<div style="border:1.5px solid #a8613a;border-radius:4px;overflow:hidden;margin-bottom:8px;">
+<div style="background:#a8613a;color:#fff;padding:6px 12px;font-weight:800;font-size:.76rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg> 轉型風險</div>
 
-<div style="background:#fdf0e0;padding:10px 12px;">
+<div style="background:#fbe9c8;padding:10px 12px;">
 <div style="overflow-x:auto;">
-<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">類別</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">與傳統風險相關性</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">對財務可能的影響</th></tr>
+<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">類別</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">與傳統風險相關性</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">對財務可能的影響</th></tr>
 </thead>
-<tbody><tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><span style="background:#c8906a;color:#fff;border-radius:4px;padding:2px 7px;font-weight:700;">法規與政策</span></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">市場風險、信用風險</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">政府立法徵收<strong>碳稅或碳費</strong>增加營運及裁罰成本。</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><span style="background:#89b4d4;color:#fff;border-radius:4px;padding:2px 7px;font-weight:700;">技術</span></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">其他風險－策略風險</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>低碳技術轉型</strong>增加營運成本。</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><span style="background:#8872b8;color:#fff;border-radius:4px;padding:2px 7px;font-weight:700;">市場/消費者偏好</span></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">流動性風險</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">氣候議題導致<strong>消費者需求下降</strong>。</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><span style="background:#37474f;color:#fff;border-radius:4px;padding:2px 7px;font-weight:700;">名譽</span></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">其他風險－商譽風險</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">利害關係人對氣候行動觀感，影響<strong>商品需求</strong>及取得資金能力。</td></tr>
+<tbody><tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><span style="background:#a8613a;color:#fff;border-radius:4px;padding:2px 7px;font-weight:700;">法規與政策</span></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">市場風險、信用風險</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">政府立法徵收<strong>碳稅或碳費</strong>增加營運及裁罰成本。</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><span style="background:#3a6599;color:#fff;border-radius:4px;padding:2px 7px;font-weight:700;">技術</span></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">其他風險－策略風險</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong>低碳技術轉型</strong>增加營運成本。</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><span style="background:#4d5474;color:#fff;border-radius:4px;padding:2px 7px;font-weight:700;">市場/消費者偏好</span></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">流動性風險</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">氣候議題導致<strong>消費者需求下降</strong>。</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><span style="background:#39465a;color:#fff;border-radius:4px;padding:2px 7px;font-weight:700;">名譽</span></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">其他風險－商譽風險</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">利害關係人對氣候行動觀感，影響<strong>商品需求</strong>及取得資金能力。</td></tr>
 </tbody>
 </table>
 </div>
@@ -758,7 +758,7 @@ _textbookCache[2] = `
 
 <div class="tx-acc-wrap">
 <div class="tx-acc-item" id="txac-ipccs-0">
-<div class="tx-acc-header" onclick="togTxAcc('txac-ipccs-0')"><span class="tx-acc-tag t-scenario"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>升溫情境</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">無論哪種排放情境</b>　<span style="font-weight:400;color:#888">全球地表將持續增溫至少到本世紀中，除非在幾十年內大幅減少二氧化碳及其他溫室氣體排放，否則…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-ipccs-0')"><span class="tx-acc-tag t-scenario"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>升溫情境</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">無論哪種排放情境</b>　<span style="font-weight:400;color:#626059">全球地表將持續增溫至少到本世紀中，除非在幾十年內大幅減少二氧化碳及其他溫室氣體排放，否則…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -768,7 +768,7 @@ _textbookCache[2] = `
 </div>
 
 <div class="tx-acc-item" id="txac-ipccs-1">
-<div class="tx-acc-header" onclick="togTxAcc('txac-ipccs-1')"><span class="tx-acc-tag t-scenario"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>升溫情境</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">氣候系統的諸多變遷與全球暖化程度直接相關</b>　<span style="font-weight:400;color:#888">這些變遷包括極端高溫、海洋熱浪、豪雨、部分地區農業與生態乾旱的發生頻率與強度增加、強烈熱</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-ipccs-1')"><span class="tx-acc-tag t-scenario"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>升溫情境</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">氣候系統的諸多變遷與全球暖化程度直接相關</b>　<span style="font-weight:400;color:#626059">這些變遷包括極端高溫、海洋熱浪、豪雨、部分地區農業與生態乾旱的發生頻率與強度增加、強烈熱</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -778,7 +778,7 @@ _textbookCache[2] = `
 </div>
 
 <div class="tx-acc-item" id="txac-ipccs-2">
-<div class="tx-acc-header" onclick="togTxAcc('txac-ipccs-2')"><span class="tx-acc-tag t-scenario"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>升溫情境</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">根據推估</b>　<span style="font-weight:400;color:#888">在二氧化碳排放持續增加的情境下，海洋及陸地的碳匯作用對減緩大氣中二氧化碳的累積，效果較差…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-ipccs-2')"><span class="tx-acc-tag t-scenario"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>升溫情境</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">根據推估</b>　<span style="font-weight:400;color:#626059">在二氧化碳排放持續增加的情境下，海洋及陸地的碳匯作用對減緩大氣中二氧化碳的累積，效果較差…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -788,7 +788,7 @@ _textbookCache[2] = `
 </div>
 
 <div class="tx-acc-item" id="txac-ipccs-3">
-<div class="tx-acc-header" onclick="togTxAcc('txac-ipccs-3')"><span class="tx-acc-tag t-scenario"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>升溫情境</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">過去及未來的溫室氣體排放所造成的許多變遷</b>　<span style="font-weight:400;color:#888">尤其是海洋、冰層以及全球海平面等，在未來數世紀至數千年都是不可逆的。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-ipccs-3')"><span class="tx-acc-tag t-scenario"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>升溫情境</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">過去及未來的溫室氣體排放所造成的許多變遷</b>　<span style="font-weight:400;color:#626059">尤其是海洋、冰層以及全球海平面等，在未來數世紀至數千年都是不可逆的。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -810,7 +810,7 @@ _textbookCache[2] = `
 
 <div class="tx-acc-wrap">
 <div class="tx-acc-item" id="txac-twimp-0">
-<div class="tx-acc-header" onclick="togTxAcc('txac-twimp-0')"><span class="tx-acc-tag t-taiwan"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>台灣衝擊</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">依據 IPCC AR6 之升溫 2°C情境</b>　<span style="font-weight:400;color:#888">將導致臺灣周邊海域海平面上升 0.5 公尺，升溫 4°C情境，將導致海平面上升 1.2 …</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-twimp-0')"><span class="tx-acc-tag t-taiwan"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>台灣衝擊</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">依據 IPCC AR6 之升溫 2°C情境</b>　<span style="font-weight:400;color:#626059">將導致臺灣周邊海域海平面上升 0.5 公尺，升溫 4°C情境，將導致海平面上升 1.2 …</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -820,7 +820,7 @@ _textbookCache[2] = `
 </div>
 
 <div class="tx-acc-item" id="txac-twimp-1">
-<div class="tx-acc-header" onclick="togTxAcc('txac-twimp-1')"><span class="tx-acc-tag t-taiwan"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>台灣衝擊</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">大臺北地區因海平面上升造成的溢淹</b>　<span style="font-weight:400;color:#888">主要發生在淡水河出海口一帶。在現有堤防保護下，都市區域影響相對較小。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-twimp-1')"><span class="tx-acc-tag t-taiwan"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>台灣衝擊</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">大臺北地區因海平面上升造成的溢淹</b>　<span style="font-weight:400;color:#626059">主要發生在淡水河出海口一帶。在現有堤防保護下，都市區域影響相對較小。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -830,7 +830,7 @@ _textbookCache[2] = `
 </div>
 
 <div class="tx-acc-item" id="txac-twimp-2">
-<div class="tx-acc-header" onclick="togTxAcc('txac-twimp-2')"><span class="tx-acc-tag t-taiwan"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>台灣衝擊</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">西南沿海以臺南地區為例</b>　<span style="font-weight:400;color:#888">海平面上升可能導致地勢較低窪地區有溢淹情形(以現有地形資料模擬)。溢淹較深區域以沿海養殖…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-twimp-2')"><span class="tx-acc-tag t-taiwan"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>台灣衝擊</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">西南沿海以臺南地區為例</b>　<span style="font-weight:400;color:#626059">海平面上升可能導致地勢較低窪地區有溢淹情形(以現有地形資料模擬)。溢淹較深區域以沿海養殖…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -860,24 +860,24 @@ _textbookCache[2] = `
 
 <p class="tx-p"><strong>說明</strong>：接下來討論氣候變遷風險導致金融機構的財務曝險和損失，首先，金融機構應該由業務、作業及管理等各單位就其功能及業務範圍，在執行相關工作時，辨識可能遭遇的轉型風險和實體風險；其次，盤點各單位面臨上述風險的曝險狀況(比例或金額)；最後，加總各單位的曝險狀況即可得知整體金融機構的氣候風險曝險狀況。</p>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 氣候風險如何轉化為傳統金融風險</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 氣候風險如何轉化為傳統金融風險</div>
 
 <div style="padding:12px 14px;">
 <div style="overflow-x:auto;">
-<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">氣候風險</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">觸發因素</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">財務影響</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">對應傳統風險</th></tr>
+<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">氣候風險</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">觸發因素</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">財務影響</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">對應傳統風險</th></tr>
 </thead>
-<tbody><tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#546e7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M21 4H3"/><path d="M18 8H6"/><path d="M19 12H9"/><path d="M16 16h-6"/><path d="M11 20H9"/></svg>️ 極端氣候（立即實體）</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">颱風・洪水・野火</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">資產損毀・供應鏈中斷</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">市場風險・信用風險</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#2e7a52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg> 長期暖化（慢性實體）</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">海平面上升・持續高溫</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">房地產貶值・農業損失</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">信用風險・保險風險</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#546e7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> 碳費/碳稅（政策轉型）</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">碳定價法規</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">高碳排成本增加</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">市場風險・信用風險</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="2" y1="20" x2="22" y2="20"/></svg> 低碳技術（技術轉型）</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">新技術競爭</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">高碳資產擱淺</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">策略風險</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg> ESG消費意識（市場）</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">消費偏好轉變</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">高碳品牌需求下降</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">流動性・商譽風險</td></tr>
+<tbody><tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a5a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M21 4H3"/><path d="M18 8H6"/><path d="M19 12H9"/><path d="M16 16h-6"/><path d="M11 20H9"/></svg>️ 極端氣候（立即實體）</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">颱風・洪水・野火</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">資產損毀・供應鏈中斷</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">市場風險・信用風險</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4d7038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg> 長期暖化（慢性實體）</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">海平面上升・持續高溫</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">房地產貶值・農業損失</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">信用風險・保險風險</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a5a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> 碳費/碳稅（政策轉型）</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">碳定價法規</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">高碳排成本增加</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">市場風險・信用風險</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="2" y1="20" x2="22" y2="20"/></svg> 低碳技術（技術轉型）</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">新技術競爭</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">高碳資產擱淺</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">策略風險</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg> ESG消費意識（市場）</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">消費偏好轉變</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">高碳品牌需求下降</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">流動性・商譽風險</td></tr>
 </tbody>
 </table>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 金融機構需辨識各業務單位曝險，加總得出整體氣候風險</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 金融機構需辨識各業務單位曝險，加總得出整體氣候風險</div>
 </div>
 
 <p class="tx-p"><strong>中信金控案例</strong>：舉例而言，中國信託金控的《2021 氣候風險評估報告書》提到該金控轉型風險衡量案例之一是高碳排產業曝險，原因是各國政策和國際貿易規則針對碳排放和徵收碳稅等，高碳排產業首當其衝，因此在報告書中提到中信金控清楚定義面對轉型風險敏感之「高碳排產業清單」，並且一致適用在各子公司投資及授信流程；以利投前或貸前之評估與歸類。中信金控的高碳排產業清單包含：電力供應業、海洋/航空運輸業、鋼鐵業/冶煉業、水泥業、石化業、化石燃料開採業、國內其他高碳排企業(登錄於臺灣「環境部國家溫室氣體登錄平台」之企業)。</p>
@@ -891,24 +891,24 @@ _textbookCache[2] = `
 
 <h4 class="tx-h4">1. 氣候變遷風險情境分析</h4>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> IPCC AR6 五種 SSP 情境</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> IPCC AR6 五種 SSP 情境</div>
 
 <div style="padding:12px 14px;">
 <div style="overflow-x:auto;">
-<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">情境</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">路徑</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">升溫預估</th><th style="background:#37474f;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">說明</th></tr>
+<table style="width:100%;border-collapse:collapse;"><thead><tr><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">情境</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">路徑</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">升溫預估</th><th style="background:#39465a;color:#fff;padding:7px 10px;font-size:.73rem;text-align:left;white-space:nowrap;">說明</th></tr>
 </thead>
-<tbody><tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#1b5c42;">SSP1-1.9</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">永續發展・積極減排</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#1b5c42;">1.5°C以內<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#2e7a52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">最理想</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#2e7a52;">SSP1-2.6</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">永續發展・較低排放</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#2e7a52;">2°C以內<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#2e7a52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">目標情境</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#c8906a;">SSP2-4.5</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">中間路線・中等排放</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#c8906a;">2.7°C<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">當前趨勢</td></tr>
-<tr style="background:#f9f9f9;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#c87848;">SSP3-7.0</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">區域競爭・高排放</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#c87848;">3.6°C<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c62828" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">高風險</td></tr>
-<tr style="background:#fff;"><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#c62828;">SSP5-8.5</strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">化石燃料驅動</td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#c62828;">4.4°C<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c62828" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c62828" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></strong></td><td style="padding:7px 10px;border-bottom:1px solid #eee;font-size:.73rem;vertical-align:top;line-height:1.6;">最壞情境</td></tr>
+<tbody><tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#3c592b;">SSP1-1.9</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">永續發展・積極減排</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#3c592b;">1.5°C以內<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4d7038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">最理想</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#4d7038;">SSP1-2.6</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">永續發展・較低排放</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#4d7038;">2°C以內<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4d7038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">目標情境</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#a8613a;">SSP2-4.5</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">中間路線・中等排放</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#a8613a;">2.7°C<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">當前趨勢</td></tr>
+<tr style="background:#fdf5e4;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#a8502f;">SSP3-7.0</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">區域競爭・高排放</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#a8502f;">3.6°C<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#b03020" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">高風險</td></tr>
+<tr style="background:#fffaf0;"><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#b03020;">SSP5-8.5</strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">化石燃料驅動</td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;"><strong style="color:#b03020;">4.4°C<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#b03020" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#b03020" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></strong></td><td style="padding:7px 10px;border-bottom:1px solid #efdfbe;font-size:.73rem;vertical-align:top;line-height:1.6;">最壞情境</td></tr>
 </tbody>
 </table>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> SSPx-y：x=社會經濟路徑，y=2100年輻射強迫值；AR6基期1850~1900年</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> SSPx-y：x=社會經濟路徑，y=2100年輻射強迫值；AR6基期1850~1900年</div>
 </div>
 
 <p class="tx-p">已於上節說明。</p>
@@ -917,37 +917,37 @@ _textbookCache[2] = `
 
 <p class="tx-p">不論是估計氣候變遷模型或進行情境分析，都需要氣候風險相關的參數或氣候歷史資訊等，擁有越詳盡、越長久、越多種類的氣候資料，輔以未來共享社會經濟路徑的資訊，對於氣候變遷風險的衡量和預測就會越加精確。以下分別介紹實體風險與轉型風險的主要公開資訊來源。</p>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
 
-<div style="background:linear-gradient(135deg,#1b5c42,#2e7a52);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;">(1) 實體風險公開參數或資訊蒐研</div>
+<div style="background:#3c592b;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;">(1) 實體風險公開參數或資訊蒐研</div>
 
 <div style="padding:12px 14px;font-size:.82rem;line-height:1.8;">
 
-<p style="font-weight:700;color:#1b5c42;margin-bottom:4px;">▶ 世界資源研究所（World Resources Institute, WRI）</p>
+<p style="font-weight:700;color:#3c592b;margin-bottom:4px;">▶ 世界資源研究所（World Resources Institute, WRI）</p>
 
 <p>WRI 是一個全球性的非營利研究單位，研究領域包含食物、森林、水、能源、城市、氣候和海洋七大領域。在氣候金融領域，WRI 秉持著與《巴黎協定》保持一致的全球治理目標（限制在升溫 1.5°C）。WRI 長期以來與數十個合作夥伴合作，構建了一套數據產品，使用戶能夠使用衛星監測森林、追蹤氣候變遷的驅動因素、瞭解土著社區的土地權利、水資源短缺規劃等。</p>
 
-<p style="background:#e2f5ec;border-left:3px solid #2e7a52;padding:6px 10px;border-radius:0 6px 6px 0;margin-top:6px;font-size:.8rem;"><b>實務案例：</b>利用 WRI 的 <b>Aqueduct Floods</b> 系統分析洪水實體風險——對所有工廠以網格化進行洪水直接或間接誘發的實體風險估算，計算每年度的洪水營運損失（Estimated Generation Losses, EGL）。</p>
+<p style="background:#e4ecd2;border-left:3px solid #4d7038;padding:6px 10px;border-radius:0 4px 4px 0;margin-top:6px;font-size:.8rem;"><b>實務案例：</b>利用 WRI 的 <b>Aqueduct Floods</b> 系統分析洪水實體風險——對所有工廠以網格化進行洪水直接或間接誘發的實體風險估算，計算每年度的洪水營運損失（Estimated Generation Losses, EGL）。</p>
 
 </div>
 
 </div>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
 
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;">(2) 轉型風險公開參數或資訊蒐研</div>
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;">(2) 轉型風險公開參數或資訊蒐研</div>
 
 <div style="padding:12px 14px;font-size:.82rem;line-height:1.8;">
 
-<p style="font-weight:700;color:#37474f;margin-bottom:2px;">▶ 央行與監管機構綠色金融網路（NGFS）</p>
+<p style="font-weight:700;color:#39465a;margin-bottom:2px;">▶ 央行與監管機構綠色金融網路（NGFS）</p>
 
 <p>2017年，英格蘭銀行等八家中央銀行和監管機構共同成立 NGFS（Network for Greening the Financial System），主要成立目的係為了強化金融系統在環境永續發展背景下管理風險和為綠色和低碳投資籌集資金的作用。NGFS 平台亦提供在三大分類下細分出的六種氣候情境分析，各情境考量了不同的氣候政策、碳排放及溫度。</p>
 
-<p style="font-weight:700;color:#37474f;margin:8px 0 2px;">▶ 轉型風險架構（ClimateWise, Insurance Advisory Council）</p>
+<p style="font-weight:700;color:#39465a;margin:8px 0 2px;">▶ 轉型風險架構（ClimateWise, Insurance Advisory Council）</p>
 
 <p>ClimateWise 倡議的保險諮詢理事會（Insurance Advisory Council）創立於 2016 年，期能借助英國劍橋大學的專業能力，強化保險業面對氣候變遷的應對能力。ClimateWise 轉型風險架構分為三大步驟：①辨識投資組合風險與機會，有助未來資金分配與多元化投資；②辨識資產衝擊，提供資產管理人與資產擁有者提升資產韌性、辨識高曝險財務驅動因子；③進行財務模型分析量化，評估投資選項或評估是否需擬定退場策略。</p>
 
-<p style="font-weight:700;color:#37474f;margin:8px 0 2px;">▶ Carbon Pricing Dashboard</p>
+<p style="font-weight:700;color:#39465a;margin:8px 0 2px;">▶ Carbon Pricing Dashboard</p>
 
 <p>Carbon Pricing Dashboard 為世界銀行於 2017 年成立的線上平台，提供全球有關碳定價推動與趨勢的數據資料，其數據基礎建立於各年度碳定價相關報告（State and Trends of Carbon Pricing report）上，可供企業下載全球碳定價相關資料進行轉型風險分析。</p>
 
@@ -959,9 +959,9 @@ _textbookCache[2] = `
 
 <p class="tx-p">接下來討論氣候變遷風險導致金融機構的財務曝險和損失。首先，金融機構應該由業務、作業及管理等各單位就其功能及業務範圍，在執行相關工作時，辨識可能遭遇的轉型風險和實體風險；其次，盤點各單位面臨上述風險的曝險狀況（比例或金額）；最後，加總各單位的曝險狀況即可得知整體金融機構的氣候風險曝險狀況。</p>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
 
-<div style="background:linear-gradient(135deg,#5d4037,#795548);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;">實務案例：中信金控高碳排產業曝險衡量</div>
+<div style="background:#4a2f24;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;">實務案例：中信金控高碳排產業曝險衡量</div>
 
 <div style="padding:12px 14px;font-size:.82rem;line-height:1.8;">
 <p>中國信託金控的《2021 氣候風險評估報告書》提到轉型風險衡量案例之一是高碳排產業曝險。各國政策和國際貿易規則針對碳排放和徵收碳稅等，高碳排產業首當其衝。中信金控清楚定義面對轉型風險敏感之「高碳排產業清單」，並且一致適用在各子公司投資及授信流程，以利投前或貸前之評估與歸類。</p>
@@ -969,38 +969,38 @@ _textbookCache[2] = `
 <p style="font-weight:700;margin:6px 0 4px;">高碳排產業清單（7類）：</p>
 
 <div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px;">
-<span style="background:#ffebee;color:#c62828;padding:2px 8px;border-radius:10px;font-size:.75rem;">電力供應業</span>
-<span style="background:#ffebee;color:#c62828;padding:2px 8px;border-radius:10px;font-size:.75rem;">海洋／航空運輸業</span>
-<span style="background:#ffebee;color:#c62828;padding:2px 8px;border-radius:10px;font-size:.75rem;">鋼鐵業／冶煉業</span>
-<span style="background:#ffebee;color:#c62828;padding:2px 8px;border-radius:10px;font-size:.75rem;">水泥業</span>
-<span style="background:#ffebee;color:#c62828;padding:2px 8px;border-radius:10px;font-size:.75rem;">石化業</span>
-<span style="background:#ffebee;color:#c62828;padding:2px 8px;border-radius:10px;font-size:.75rem;">化石燃料開採業</span>
-<span style="background:#ffebee;color:#c62828;padding:2px 8px;border-radius:10px;font-size:.75rem;">國內其他高碳排企業</span>
+<span style="background:#fbe0d0;color:#b03020;padding:2px 8px;border-radius:4px;font-size:.75rem;">電力供應業</span>
+<span style="background:#fbe0d0;color:#b03020;padding:2px 8px;border-radius:4px;font-size:.75rem;">海洋／航空運輸業</span>
+<span style="background:#fbe0d0;color:#b03020;padding:2px 8px;border-radius:4px;font-size:.75rem;">鋼鐵業／冶煉業</span>
+<span style="background:#fbe0d0;color:#b03020;padding:2px 8px;border-radius:4px;font-size:.75rem;">水泥業</span>
+<span style="background:#fbe0d0;color:#b03020;padding:2px 8px;border-radius:4px;font-size:.75rem;">石化業</span>
+<span style="background:#fbe0d0;color:#b03020;padding:2px 8px;border-radius:4px;font-size:.75rem;">化石燃料開採業</span>
+<span style="background:#fbe0d0;color:#b03020;padding:2px 8px;border-radius:4px;font-size:.75rem;">國內其他高碳排企業</span>
 </div>
 
 <div style="display:flex;gap:10px;flex-wrap:wrap;">
 
-<div style="flex:1;min-width:150px;background:#e8f2f9;border-radius:10px;padding:10px 12px;text-align:center;">
+<div style="flex:1;min-width:150px;background:#dfe5e4;border-radius:4px;padding:10px 12px;text-align:center;">
 
-<div style="font-size:.7rem;color:#546e7a;font-weight:700;">集團投資組合（2021/6）</div>
+<div style="font-size:.7rem;color:#4a5a66;font-weight:700;">集團投資組合（2021/6）</div>
 
-<div style="font-size:1.5rem;font-weight:900;color:#1565c0;">13%</div>
+<div style="font-size:1.5rem;font-weight:900;color:#3a6599;">13%</div>
 
-<div style="font-size:.72rem;color:#2e7d32;">↓ 較2020/12月減少 2%</div>
+<div style="font-size:.72rem;color:#4d7038;">↓ 較2020/12月減少 2%</div>
 
-<div style="font-size:.7rem;color:#78909c;">主要曝險：電力供應業</div>
+<div style="font-size:.7rem;color:#566570;">主要曝險：電力供應業</div>
 
 </div>
 
-<div style="flex:1;min-width:150px;background:#f3e5f5;border-radius:10px;padding:10px 12px;text-align:center;">
+<div style="flex:1;min-width:150px;background:#e6e2e0;border-radius:4px;padding:10px 12px;text-align:center;">
 
-<div style="font-size:.7rem;color:#6a1b9a;font-weight:700;">銀行授信組合（2021/6）</div>
+<div style="font-size:.7rem;color:#3b4160;font-weight:700;">銀行授信組合（2021/6）</div>
 
-<div style="font-size:1.5rem;font-weight:900;color:#6a1b9a;">5%</div>
+<div style="font-size:1.5rem;font-weight:900;color:#3b4160;">5%</div>
 
-<div style="font-size:.72rem;color:#2e7d32;">↓ 較2020/12月減少 1%</div>
+<div style="font-size:.72rem;color:#4d7038;">↓ 較2020/12月減少 1%</div>
 
-<div style="font-size:.7rem;color:#78909c;">次要：非屬1~6類高碳排企業</div>
+<div style="font-size:.7rem;color:#566570;">次要：非屬1~6類高碳排企業</div>
 
 </div>
 
@@ -1014,68 +1014,68 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 
 <p class="tx-p">企業和金融機構在識別與評估氣候變遷風險後，須進一步建立有效的治理架構與因應策略，以管理氣候變遷對財務面的衝擊。氣候變遷財務風險之治理涵蓋兩大面向：首先是在組織結構上建立氣候變遷風險治理架構，明確劃分董事會、永續委員會、風險管理委員會及各專責工作小組的權責分工；其次是擬定氣候變遷風險的減緩與調適策略，透過減少溫室氣體排放(減緩)及調整自然或人類系統以因應氣候衝擊(調適)，降低氣候變遷風險對企業與金融機構的財務影響。</p>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 企業氣候風險治理架構（TCFD四大支柱實踐）</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 企業氣候風險治理架構（TCFD四大支柱實踐）</div>
 
 <div style="padding:12px 14px;"><div>
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#1b5c42;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3c592b;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">1</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#1b5c42;">董事會（最高治理層）</strong>：監督氣候議題・核准減碳目標・連結高管薪酬</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3c592b;">董事會（最高治理層）</strong>：監督氣候議題・核准減碳目標・連結高管薪酬</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#89b4d4;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#3a6599;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">2</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#89b4d4;">永續委員會（核心推動）</strong>：制訂永續策略・統籌跨部門ESG・對外揭露</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#3a6599;">永續委員會（核心推動）</strong>：制訂永續策略・統籌跨部門ESG・對外揭露</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#c87848;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#a8502f;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">3</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#c87848;">風險管理委員會（風控）</strong>：辨識・評估・監控氣候相關財務風險</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#a8502f;">風險管理委員會（風控）</strong>：辨識・評估・監控氣候相關財務風險</div>
 </div>
 
-<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f0f0f0;">
-<div style="background:#8872b8;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efdfbe;">
+<div style="background:#4d5474;color:#fff;border-radius:50%;width:26px;height:26px;min-width:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;">4</div>
 
-<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#8872b8;">各業務單位（執行層）</strong>：盤點轉型/實體風險曝險・執行減碳計畫</div>
+<div style="font-size:.76rem;line-height:1.6;color:#333;"><strong style="color:#4d5474;">各業務單位（執行層）</strong>：盤點轉型/實體風險曝險・執行減碳計畫</div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 中信金控案例：2021年高碳排產業曝險佔比13%，比2020年12月減少2%</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 中信金控案例：2021年高碳排產業曝險佔比13%，比2020年12月減少2%</div>
 </div>
 
 <h4 class="tx-h4">1. 氣候變遷風險治理架構</h4>
 
 <p class="tx-p">企業和金融機構為因應氣候變遷風險，在組織結構上需進行分工並設有專責單位進行治理，董事會通常是氣候議題最高治理單位，下轄的企業永續委員會為推動企業永續的核心單位，而風險管理委員會則是最高層級氣候風險管理單位。其他相關的組織架構可能包含：企業永續委員會工作小組、TCFD 工作小組、ORSA 專案小組（臺銀人壽）、ESG 執行工作小組（中信金控）、責任金融小組（富邦金控）等。</p>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
 
-<div style="background:linear-gradient(135deg,#1b5c42,#2e7a52);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;">氣候風險治理組織層級（TCFD四大支柱實踐）</div>
+<div style="background:#3c592b;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;">氣候風險治理組織層級（TCFD四大支柱實踐）</div>
 
 <div style="padding:12px 14px;font-size:.82rem;line-height:1.8;">
 
 <div style="display:flex;flex-direction:column;gap:6px;">
 
-<div style="background:#e2f5ec;border-left:4px solid #1b5c42;padding:8px 12px;border-radius:0 8px 8px 0;"><b>① 董事會（最高治理層）</b>：監督氣候議題・核准減碳目標・連結高管薪酬與永續績效</div>
+<div style="background:#e4ecd2;border-left:4px solid #3c592b;padding:8px 12px;border-radius:0 4px 4px 0;"><b>① 董事會（最高治理層）</b>：監督氣候議題・核准減碳目標・連結高管薪酬與永續績效</div>
 
-<div style="text-align:center;font-size:.78rem;color:#9e9e9e;">↓ 下轄</div>
+<div style="text-align:center;font-size:.78rem;color:#6a675f;">↓ 下轄</div>
 
-<div style="background:#e8f2f9;border-left:4px solid #89b4d4;padding:8px 12px;border-radius:0 8px 8px 0;"><b>② 企業永續委員會（核心推動）</b>：制訂永續策略・統籌跨部門ESG・對外揭露・推動各工作小組</div>
+<div style="background:#dfe5e4;border-left:4px solid #3a6599;padding:8px 12px;border-radius:0 4px 4px 0;"><b>② 企業永續委員會（核心推動）</b>：制訂永續策略・統籌跨部門ESG・對外揭露・推動各工作小組</div>
 
-<div style="text-align:center;font-size:.78rem;color:#9e9e9e;">↓ 平行設置</div>
+<div style="text-align:center;font-size:.78rem;color:#6a675f;">↓ 平行設置</div>
 
-<div style="background:#fff3e0;border-left:4px solid #c87848;padding:8px 12px;border-radius:0 8px 8px 0;"><b>③ 風險管理委員會（最高氣候風控）</b>：辨識・評估・監控氣候相關財務風險</div>
+<div style="background:#fbe9c8;border-left:4px solid #a8502f;padding:8px 12px;border-radius:0 4px 4px 0;"><b>③ 風險管理委員會（最高氣候風控）</b>：辨識・評估・監控氣候相關財務風險</div>
 
-<div style="text-align:center;font-size:.78rem;color:#9e9e9e;">↓ 各業務執行</div>
+<div style="text-align:center;font-size:.78rem;color:#6a675f;">↓ 各業務執行</div>
 
-<div style="background:#f5f5f5;border-left:4px solid #9e9e9e;padding:8px 12px;border-radius:0 8px 8px 0;"><b>④ 各業務單位（執行層）</b>：盤點轉型／實體風險曝險・執行減碳計畫</div>
+<div style="background:#f8ecd4;border-left:4px solid #6a675f;padding:8px 12px;border-radius:0 4px 4px 0;"><b>④ 各業務單位（執行層）</b>：盤點轉型／實體風險曝險・執行減碳計畫</div>
 
 </div>
 
-<div style="background:#f3faf3;border:1px solid #b8e4d0;border-radius:8px;padding:8px 12px;margin-top:10px;font-size:.78rem;">
+<div style="background:#eef2dc;border:1px solid #cfdcb4;border-radius:4px;padding:8px 12px;margin-top:10px;font-size:.78rem;">
 <b>國泰金控案例：</b>永續發展委員會中，與氣候相關之工作小組為：責任投資小組、責任商品小組、綠色營運小組
 </div>
 
@@ -1087,26 +1087,26 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 
 <p class="tx-p">個人、企業和國家在面對氣候變遷風險下，應該如何因應？常見的因應方式有兩種：減緩(Mitigation)和調適(Adaptation)。</p>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 氣候變遷因應兩大策略</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 氣候變遷因應兩大策略</div>
 
 <div style="padding:12px 14px;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #2e7a52;">
-<div style="background:#2e7a52;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> 減緩（Mitigation）</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d7038;">
+<div style="background:#4d7038;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> 減緩（Mitigation）</div>
 
-<div style="background:#e2f5ec;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>定義</strong>：減少GHG排放或增加碳匯<br><strong>目標</strong>：阻止氣候變遷惡化<br><strong>例子</strong>：再生能源・節能・電動車・植樹</div>
+<div style="background:#e4ecd2;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>定義</strong>：減少GHG排放或增加碳匯<br><strong>目標</strong>：阻止氣候變遷惡化<br><strong>例子</strong>：再生能源・節能・電動車・植樹</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #89b4d4;">
-<div style="background:#89b4d4;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c62828" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M9 4h6"/><path d="M12 4v2"/><path d="M8 6h8a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V10a4 4 0 0 1 4-4z"/></svg> 調適（Adaptation）</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #3a6599;">
+<div style="background:#3a6599;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#b03020" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M9 4h6"/><path d="M12 4v2"/><path d="M8 6h8a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V10a4 4 0 0 1 4-4z"/></svg> 調適（Adaptation）</div>
 
-<div style="background:#e8f2f9;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>定義</strong>：調整系統以因應氣候衝擊<br><strong>目標</strong>：與不可避免的氣候變遷共存<br><strong>例子</strong>：加高堤防・耐旱作物・洪水保險</div>
+<div style="background:#dfe5e4;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;"><strong>定義</strong>：調整系統以因應氣候衝擊<br><strong>目標</strong>：與不可避免的氣候變遷共存<br><strong>例子</strong>：加高堤防・耐旱作物・洪水保險</div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 減緩=治本（降低升溫幅度）；調適=治標（降低損害）；兩者需並行</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 減緩=治本（降低升溫幅度）；調適=治標（降低損害）；兩者需並行</div>
 </div>
 
 <p class="tx-p"><strong>減緩定義</strong>：以人為干預的方式，減少溫室氣體的排放量或增加溫室氣體的儲存量，以減緩氣候變遷問題的發生速度或規模。例如：降低燃煤發電、採用再生能源發電、汰換節能設備、減少私有運具等。</p>
@@ -1117,7 +1117,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 
 <div class="tx-acc-wrap">
 <div class="tx-acc-item" id="txac-enesy-0">
-<div class="tx-acc-header" onclick="togTxAcc('txac-enesy-0')"><span class="tx-acc-tag t-energy"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>能源系統</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">能源系統</b>　<span style="font-weight:400;color:#888">風能、太陽能、水力發電、地熱能、生物能源、核電、碳捕捉和利用。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-enesy-0')"><span class="tx-acc-tag t-energy"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>能源系統</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">能源系統</b>　<span style="font-weight:400;color:#626059">風能、太陽能、水力發電、地熱能、生物能源、核電、碳捕捉和利用。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1127,7 +1127,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-enesy-1">
-<div class="tx-acc-header" onclick="togTxAcc('txac-enesy-1')"><span class="tx-acc-tag t-energy"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>能源系統</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">農業、林業和其他土地利用</b>　<span style="font-weight:400;color:#888">農業中的碳固存、減少農業中的 CH4 和 N2O 排放、減少森林和其他生態系統的轉化…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-enesy-1')"><span class="tx-acc-tag t-energy"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>能源系統</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">農業、林業和其他土地利用</b>　<span style="font-weight:400;color:#626059">農業中的碳固存、減少農業中的 CH4 和 N2O 排放、減少森林和其他生態系統的轉化…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1137,7 +1137,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-enesy-2">
-<div class="tx-acc-header" onclick="togTxAcc('txac-enesy-2')"><span class="tx-acc-tag t-energy"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>能源系統</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">城市系統</b>　<span style="font-weight:400;color:#888">城市土地利用和空間規劃、城市能源系統的電氣化、區域供熱和供冷網絡、城市綠藍基礎設施(…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-enesy-2')"><span class="tx-acc-tag t-energy"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>能源系統</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">城市系統</b>　<span style="font-weight:400;color:#626059">城市土地利用和空間規劃、城市能源系統的電氣化、區域供熱和供冷網絡、城市綠藍基礎設施(…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1147,7 +1147,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-enesy-3">
-<div class="tx-acc-header" onclick="togTxAcc('txac-enesy-3')"><span class="tx-acc-tag t-energy"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>能源系統</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">建築物</b>　<span style="font-weight:400;color:#888">需求面管理、高能源效率建築維護結構、高效供暖，通風和空調、高效電器、建築設計和性能、…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-enesy-3')"><span class="tx-acc-tag t-energy"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>能源系統</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">建築物</b>　<span style="font-weight:400;color:#626059">需求面管理、高能源效率建築維護結構、高效供暖，通風和空調、高效電器、建築設計和性能、…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1157,7 +1157,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-enesy-4">
-<div class="tx-acc-header" onclick="togTxAcc('txac-enesy-4')"><span class="tx-acc-tag t-energy"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>能源系統</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">運輸</b>　<span style="font-weight:400;color:#888">燃油效率輕型車輛、電動輕型車輛、轉向公共交通、自行車(電動自行車)和非機動交通工具、…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-enesy-4')"><span class="tx-acc-tag t-energy"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>能源系統</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">運輸</b>　<span style="font-weight:400;color:#626059">燃油效率輕型車輛、電動輕型車輛、轉向公共交通、自行車(電動自行車)和非機動交通工具、…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1167,7 +1167,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-enesy-5">
-<div class="tx-acc-header" onclick="togTxAcc('txac-enesy-5')"><span class="tx-acc-tag t-energy"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>能源系統</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">工業</b>　<span style="font-weight:400;color:#888">能源效率、材料效率和減少需求、再生材料循環利用、電氣化、碳捕捉與封存(carbon …</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-enesy-5')"><span class="tx-acc-tag t-energy"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>能源系統</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">工業</b>　<span style="font-weight:400;color:#626059">能源效率、材料效率和減少需求、再生材料循環利用、電氣化、碳捕捉與封存(carbon …</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1183,7 +1183,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 
 <div class="tx-acc-wrap">
 <div class="tx-acc-item" id="txac-coast-0">
-<div class="tx-acc-header" onclick="togTxAcc('txac-coast-0')"><span class="tx-acc-tag t-coast"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2v2c-2.5 0-2.5 2-5 2-2.6 0-2.4-2-5-2C7 9 7 11 4.5 11 3.2 11 2.6 10.5 2 10"/></svg>沿海調適</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">沿海住宿</b>　<span style="font-weight:400;color:#888">加高住宅，抬高沿海道路，兩棟建築設計，改善排水等。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-coast-0')"><span class="tx-acc-tag t-coast"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2v2c-2.5 0-2.5 2-5 2-2.6 0-2.4-2-5-2C7 9 7 11 4.5 11 3.2 11 2.6 10.5 2 10"/></svg>沿海調適</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">沿海住宿</b>　<span style="font-weight:400;color:#626059">加高住宅，抬高沿海道路，兩棟建築設計，改善排水等。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1193,7 +1193,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-coast-1">
-<div class="tx-acc-header" onclick="togTxAcc('txac-coast-1')"><span class="tx-acc-tag t-coast"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2v2c-2.5 0-2.5 2-5 2-2.6 0-2.4-2-5-2C7 9 7 11 4.5 11 3.2 11 2.6 10.5 2 10"/></svg>沿海調適</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">沿海基礎設施</b>　<span style="font-weight:400;color:#888">海堤、海灘和海岸養護(Seawalls, beach and shore nouri…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-coast-1')"><span class="tx-acc-tag t-coast"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2v2c-2.5 0-2.5 2-5 2-2.6 0-2.4-2-5-2C7 9 7 11 4.5 11 3.2 11 2.6 10.5 2 10"/></svg>沿海調適</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">沿海基礎設施</b>　<span style="font-weight:400;color:#626059">海堤、海灘和海岸養護(Seawalls, beach and shore nouri…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1203,7 +1203,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-coast-2">
-<div class="tx-acc-header" onclick="togTxAcc('txac-coast-2')"><span class="tx-acc-tag t-coast"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2v2c-2.5 0-2.5 2-5 2-2.6 0-2.4-2-5-2C7 9 7 11 4.5 11 3.2 11 2.6 10.5 2 10"/></svg>沿海調適</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">沿海撤退策略</b>　<span style="font-weight:400;color:#888">從沿海地區撤退，搬遷/重新安置。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-coast-2')"><span class="tx-acc-tag t-coast"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2v2c-2.5 0-2.5 2-5 2-2.6 0-2.4-2-5-2C7 9 7 11 4.5 11 3.2 11 2.6 10.5 2 10"/></svg>沿海調適</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">沿海撤退策略</b>　<span style="font-weight:400;color:#626059">從沿海地區撤退，搬遷/重新安置。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1217,7 +1217,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 
 <div class="tx-acc-wrap">
 <div class="tx-acc-item" id="txac-natp-0">
-<div class="tx-acc-header" onclick="togTxAcc('txac-natp-0')"><span class="tx-acc-tag t-nature"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg>自然保護</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">恢復/​建立自然保護區域</b>　<span style="font-weight:400;color:#888">例如設立海洋保護區、珊瑚礁的積極復育、山脊到珊瑚礁的管理、沙丘復育、種植耐鹽樹、增加…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-natp-0')"><span class="tx-acc-tag t-nature"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg>自然保護</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">恢復/​建立自然保護區域</b>　<span style="font-weight:400;color:#626059">例如設立海洋保護區、珊瑚礁的積極復育、山脊到珊瑚礁的管理、沙丘復育、種植耐鹽樹、增加…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1227,7 +1227,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-natp-1">
-<div class="tx-acc-header" onclick="togTxAcc('txac-natp-1')"><span class="tx-acc-tag t-nature"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg>自然保護</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">減少生態系統壓力</b>　<span style="font-weight:400;color:#888">減少污染和優養化(eutrophication)、減少大堡礁的人為壓力、可持續的漁業…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-natp-1')"><span class="tx-acc-tag t-nature"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg>自然保護</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">減少生態系統壓力</b>　<span style="font-weight:400;color:#626059">減少污染和優養化(eutrophication)、減少大堡礁的人為壓力、可持續的漁業…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1237,7 +1237,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-natp-2">
-<div class="tx-acc-header" onclick="togTxAcc('txac-natp-2')"><span class="tx-acc-tag t-nature"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg>自然保護</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">以生態系統為基礎的調適</b>　<span style="font-weight:400;color:#888">防止風暴潮的海洋棲息地、農業生態、海岸與海洋植被及珊瑚礁、植被廊道、綠地、濕地、紅樹…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-natp-2')"><span class="tx-acc-tag t-nature"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg>自然保護</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">以生態系統為基礎的調適</b>　<span style="font-weight:400;color:#626059">防止風暴潮的海洋棲息地、農業生態、海岸與海洋植被及珊瑚礁、植被廊道、綠地、濕地、紅樹…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1251,7 +1251,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 
 <div class="tx-acc-wrap">
 <div class="tx-acc-item" id="txac-infra-0">
-<div class="tx-acc-header" onclick="togTxAcc('txac-infra-0')"><span class="tx-acc-tag t-infra"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="6" height="6" rx="1"/><rect x="16" y="3" width="6" height="6" rx="1"/><rect x="16" y="15" width="6" height="6" rx="1"/><rect x="2" y="15" width="6" height="6" rx="1"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="18" x2="16" y2="18"/><line x1="5" y1="9" x2="5" y2="15"/><line x1="19" y1="9" x2="19" y2="15"/></svg>基礎設施</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">基礎設施改裝翻新</b>　<span style="font-weight:400;color:#888">空調、使用熱能虹吸管進行永久凍土退化(degradation)、增加屋頂反照率（反射…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-infra-0')"><span class="tx-acc-tag t-infra"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="6" height="6" rx="1"/><rect x="16" y="3" width="6" height="6" rx="1"/><rect x="16" y="15" width="6" height="6" rx="1"/><rect x="2" y="15" width="6" height="6" rx="1"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="18" x2="16" y2="18"/><line x1="5" y1="9" x2="5" y2="15"/><line x1="19" y1="9" x2="19" y2="15"/></svg>基礎設施</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">基礎設施改裝翻新</b>　<span style="font-weight:400;color:#626059">空調、使用熱能虹吸管進行永久凍土退化(degradation)、增加屋頂反照率（反射…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1261,7 +1261,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-infra-1">
-<div class="tx-acc-header" onclick="togTxAcc('txac-infra-1')"><span class="tx-acc-tag t-infra"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="6" height="6" rx="1"/><rect x="16" y="3" width="6" height="6" rx="1"/><rect x="16" y="15" width="6" height="6" rx="1"/><rect x="2" y="15" width="6" height="6" rx="1"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="18" x2="16" y2="18"/><line x1="5" y1="9" x2="5" y2="15"/><line x1="19" y1="9" x2="19" y2="15"/></svg>基礎設施</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">建築規範</b>　<span style="font-weight:400;color:#888">排水系統、建築和城市設計規範、基礎設施標準倡議、致力可持續住房建設規範等。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-infra-1')"><span class="tx-acc-tag t-infra"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="6" height="6" rx="1"/><rect x="16" y="3" width="6" height="6" rx="1"/><rect x="16" y="15" width="6" height="6" rx="1"/><rect x="2" y="15" width="6" height="6" rx="1"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="18" x2="16" y2="18"/><line x1="5" y1="9" x2="5" y2="15"/><line x1="19" y1="9" x2="19" y2="15"/></svg>基礎設施</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">建築規範</b>　<span style="font-weight:400;color:#626059">排水系統、建築和城市設計規範、基礎設施標準倡議、致力可持續住房建設規範等。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1271,7 +1271,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-infra-2">
-<div class="tx-acc-header" onclick="togTxAcc('txac-infra-2')"><span class="tx-acc-tag t-infra"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="6" height="6" rx="1"/><rect x="16" y="3" width="6" height="6" rx="1"/><rect x="16" y="15" width="6" height="6" rx="1"/><rect x="2" y="15" width="6" height="6" rx="1"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="18" x2="16" y2="18"/><line x1="5" y1="9" x2="5" y2="15"/><line x1="19" y1="9" x2="19" y2="15"/></svg>基礎設施</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">空間重新定向發展</b>　<span style="font-weight:400;color:#888">分區/土地使用規劃、規範海岸開發的空間發展規劃等。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-infra-2')"><span class="tx-acc-tag t-infra"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="6" height="6" rx="1"/><rect x="16" y="3" width="6" height="6" rx="1"/><rect x="16" y="15" width="6" height="6" rx="1"/><rect x="2" y="15" width="6" height="6" rx="1"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="18" x2="16" y2="18"/><line x1="5" y1="9" x2="5" y2="15"/><line x1="19" y1="9" x2="19" y2="15"/></svg>基礎設施</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">空間重新定向發展</b>　<span style="font-weight:400;color:#626059">分區/土地使用規劃、規範海岸開發的空間發展規劃等。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1285,7 +1285,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 
 <div class="tx-acc-wrap">
 <div class="tx-acc-item" id="txac-insur-0">
-<div class="tx-acc-header" onclick="togTxAcc('txac-insur-0')"><span class="tx-acc-tag t-insure"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>保險機制</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">保險</b>　<span style="font-weight:400;color:#888">農業保險與微型貸款、以指數為基礎的保險、市場與價格保險、洪水保險、集體保險計劃等。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-insur-0')"><span class="tx-acc-tag t-insure"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>保險機制</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">保險</b>　<span style="font-weight:400;color:#626059">農業保險與微型貸款、以指數為基礎的保險、市場與價格保險、洪水保險、集體保險計劃等。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1295,7 +1295,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-insur-1">
-<div class="tx-acc-header" onclick="togTxAcc('txac-insur-1')"><span class="tx-acc-tag t-insure"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>保險機制</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">生計多樣化</b>　<span style="font-weight:400;color:#888">在漁業領域內結合創造收入活動、Pangnirtung 地區的因紐特人透過多樣化穩定收…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-insur-1')"><span class="tx-acc-tag t-insure"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>保險機制</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">生計多樣化</b>　<span style="font-weight:400;color:#626059">在漁業領域內結合創造收入活動、Pangnirtung 地區的因紐特人透過多樣化穩定收…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1305,7 +1305,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-insur-2">
-<div class="tx-acc-header" onclick="togTxAcc('txac-insur-2')"><span class="tx-acc-tag t-insure"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>保險機制</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">社會安全網</b>　<span style="font-weight:400;color:#888">以工代糧計畫、學校供餐計畫、社會保護計畫，例如失業補償等。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-insur-2')"><span class="tx-acc-tag t-insure"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>保險機制</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">社會安全網</b>　<span style="font-weight:400;color:#626059">以工代糧計畫、學校供餐計畫、社會保護計畫，例如失業補償等。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1319,7 +1319,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 
 <div class="tx-acc-wrap">
 <div class="tx-acc-item" id="txac-hlth-0">
-<div class="tx-acc-header" onclick="togTxAcc('txac-hlth-0')"><span class="tx-acc-tag t-health"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>健康照護</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">健康基礎設施的可及性</b>　<span style="font-weight:400;color:#888">安全飲用水基礎設施、溫控低收入住房、醫療保健診所、特定地方的心理健康基礎設施和「自然…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-hlth-0')"><span class="tx-acc-tag t-health"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>健康照護</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">健康基礎設施的可及性</b>　<span style="font-weight:400;color:#626059">安全飲用水基礎設施、溫控低收入住房、醫療保健診所、特定地方的心理健康基礎設施和「自然…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1329,7 +1329,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-hlth-1">
-<div class="tx-acc-header" onclick="togTxAcc('txac-hlth-1')"><span class="tx-acc-tag t-health"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>健康照護</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">獲得健康照護</b>　<span style="font-weight:400;color:#888">獲得健康照護服務、獲得健康、營養服務和健康環境、增強獲得文化上適當的心理健康資源；「…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-hlth-1')"><span class="tx-acc-tag t-health"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>健康照護</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">獲得健康照護</b>　<span style="font-weight:400;color:#626059">獲得健康照護服務、獲得健康、營養服務和健康環境、增強獲得文化上適當的心理健康資源；「…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1339,7 +1339,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-hlth-2">
-<div class="tx-acc-header" onclick="togTxAcc('txac-hlth-2')"><span class="tx-acc-tag t-health"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>健康照護</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">災害預警</b>　<span style="font-weight:400;color:#888">海洋熱浪的預警、害蟲的預警、熱浪行動計畫(Heat Action Plans)、透過…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-hlth-2')"><span class="tx-acc-tag t-health"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>健康照護</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">災害預警</b>　<span style="font-weight:400;color:#626059">海洋熱浪的預警、害蟲的預警、熱浪行動計畫(Heat Action Plans)、透過…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1353,7 +1353,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 
 <div class="tx-acc-wrap">
 <div class="tx-acc-item" id="txac-farm-0">
-<div class="tx-acc-header" onclick="togTxAcc('txac-farm-0')"><span class="tx-acc-tag t-farm"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 1 1.7 4.9c-1.3-.3-2.5-.9-3.5-1.7-.9-.7-1.7-1.9-2.3-3.9 2.3-.2 3.8.4 4.1.7z"/></svg>農漁業</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">農場/​漁場改良</b>　<span style="font-weight:400;color:#888">改變漁具或船舶動力、改變農作物品種或生產時機、縮小生產力差距、生物技術、灌溉計劃、綜…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-farm-0')"><span class="tx-acc-tag t-farm"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 1 1.7 4.9c-1.3-.3-2.5-.9-3.5-1.7-.9-.7-1.7-1.9-2.3-3.9 2.3-.2 3.8.4 4.1.7z"/></svg>農漁業</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">農場/​漁場改良</b>　<span style="font-weight:400;color:#626059">改變漁具或船舶動力、改變農作物品種或生產時機、縮小生產力差距、生物技術、灌溉計劃、綜…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1363,7 +1363,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-farm-1">
-<div class="tx-acc-header" onclick="togTxAcc('txac-farm-1')"><span class="tx-acc-tag t-farm"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 1 1.7 4.9c-1.3-.3-2.5-.9-3.5-1.7-.9-.7-1.7-1.9-2.3-3.9 2.3-.2 3.8.4 4.1.7z"/></svg>農漁業</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">改善糧食儲存/​配送</b>　<span style="font-weight:400;color:#888">改善運輸基礎設施與貿易網路、縮短供應鏈、改善食物儲存、當地食物生產/供應鏈。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-farm-1')"><span class="tx-acc-tag t-farm"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 1 1.7 4.9c-1.3-.3-2.5-.9-3.5-1.7-.9-.7-1.7-1.9-2.3-3.9 2.3-.2 3.8.4 4.1.7z"/></svg>農漁業</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">改善糧食儲存/​配送</b>　<span style="font-weight:400;color:#626059">改善運輸基礎設施與貿易網路、縮短供應鏈、改善食物儲存、當地食物生產/供應鏈。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1373,7 +1373,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-farm-2">
-<div class="tx-acc-header" onclick="togTxAcc('txac-farm-2')"><span class="tx-acc-tag t-farm"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 1 1.7 4.9c-1.3-.3-2.5-.9-3.5-1.7-.9-.7-1.7-1.9-2.3-3.9 2.3-.2 3.8.4 4.1.7z"/></svg>農漁業</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">飲食和食物浪費的行為改變</b>　<span style="font-weight:400;color:#888">減少糧食損失和浪費、轉為更多以植物為主的飲食、創造對有機食品的需求。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-farm-2')"><span class="tx-acc-tag t-farm"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 1 1.7 4.9c-1.3-.3-2.5-.9-3.5-1.7-.9-.7-1.7-1.9-2.3-3.9 2.3-.2 3.8.4 4.1.7z"/></svg>農漁業</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">飲食和食物浪費的行為改變</b>　<span style="font-weight:400;color:#626059">減少糧食損失和浪費、轉為更多以植物為主的飲食、創造對有機食品的需求。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1387,7 +1387,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 
 <div class="tx-acc-wrap">
 <div class="tx-acc-item" id="txac-water-0">
-<div class="tx-acc-header" onclick="togTxAcc('txac-water-0')"><span class="tx-acc-tag t-water"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>水資源</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">集水/​蓄水</b>　<span style="font-weight:400;color:#888">農場池塘和水體復育、雨水花園、生態截流系統或滯洪池、蓄水池、多用途蓄水池和水壩。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-water-0')"><span class="tx-acc-tag t-water"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>水資源</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">集水/​蓄水</b>　<span style="font-weight:400;color:#626059">農場池塘和水體復育、雨水花園、生態截流系統或滯洪池、蓄水池、多用途蓄水池和水壩。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1397,7 +1397,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-water-1">
-<div class="tx-acc-header" onclick="togTxAcc('txac-water-1')"><span class="tx-acc-tag t-water"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>水資源</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">效率用水/​需水</b>　<span style="font-weight:400;color:#888">精確/滴灌技術、含水土層管理補給、多部門合作政策、改變用水模式等。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-water-1')"><span class="tx-acc-tag t-water"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>水資源</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">效率用水/​需水</b>　<span style="font-weight:400;color:#626059">精確/滴灌技術、含水土層管理補給、多部門合作政策、改變用水模式等。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1407,7 +1407,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-water-2">
-<div class="tx-acc-header" onclick="togTxAcc('txac-water-2')"><span class="tx-acc-tag t-water"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>水資源</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">效率供水/​配水</b>　<span style="font-weight:400;color:#888">灌溉基礎設施建設、跨流域調水、水資源再利用、貧民區/水資源改造等。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-water-2')"><span class="tx-acc-tag t-water"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>水資源</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">效率供水/​配水</b>　<span style="font-weight:400;color:#626059">灌溉基礎設施建設、跨流域調水、水資源再利用、貧民區/水資源改造等。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1421,7 +1421,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 
 <div class="tx-acc-wrap">
 <div class="tx-acc-item" id="txac-mob-0">
-<div class="tx-acc-header" onclick="togTxAcc('txac-mob-0')"><span class="tx-acc-tag t-mobile"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 9 2 12 5 15"/><polyline points="9 5 12 2 15 5"/><line x1="2" y1="12" x2="22" y2="12"/><polyline points="19 9 22 12 19 15"/><polyline points="15 19 12 22 9 19"/></svg>季節流動</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">季節性/​臨時流動性</b>　<span style="font-weight:400;color:#888">捕撈船隊跟隨物種分佈的流動、季節性就業和匯款流動、合法/非法勞動力遷移、牧民季節性遷…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-mob-0')"><span class="tx-acc-tag t-mobile"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 9 2 12 5 15"/><polyline points="9 5 12 2 15 5"/><line x1="2" y1="12" x2="22" y2="12"/><polyline points="19 9 22 12 19 15"/><polyline points="15 19 12 22 9 19"/></svg>季節流動</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">季節性/​臨時流動性</b>　<span style="font-weight:400;color:#626059">捕撈船隊跟隨物種分佈的流動、季節性就業和匯款流動、合法/非法勞動力遷移、牧民季節性遷…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1431,7 +1431,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-mob-1">
-<div class="tx-acc-header" onclick="togTxAcc('txac-mob-1')"><span class="tx-acc-tag t-mobile"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 9 2 12 5 15"/><polyline points="9 5 12 2 15 5"/><line x1="2" y1="12" x2="22" y2="12"/><polyline points="19 9 22 12 19 15"/><polyline points="15 19 12 22 9 19"/></svg>季節流動</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">合作治理</b>　<span style="font-weight:400;color:#888">跨界捕撈協議、海洋治理、集體水管理、本土的水共用系統、落實土著居民的土地權利、北極漁…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-mob-1')"><span class="tx-acc-tag t-mobile"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 9 2 12 5 15"/><polyline points="9 5 12 2 15 5"/><line x1="2" y1="12" x2="22" y2="12"/><polyline points="19 9 22 12 19 15"/><polyline points="15 19 12 22 9 19"/></svg>季節流動</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">合作治理</b>　<span style="font-weight:400;color:#626059">跨界捕撈協議、海洋治理、集體水管理、本土的水共用系統、落實土著居民的土地權利、北極漁…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1441,7 +1441,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-mob-2">
-<div class="tx-acc-header" onclick="togTxAcc('txac-mob-2')"><span class="tx-acc-tag t-mobile"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 9 2 12 5 15"/><polyline points="9 5 12 2 15 5"/><line x1="2" y1="12" x2="22" y2="12"/><polyline points="19 9 22 12 19 15"/><polyline points="15 19 12 22 9 19"/></svg>季節流動</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">永久移民</b>　<span style="font-weight:400;color:#888">洪水易發社區的重新安置、農村到城市的移民、國內移民、國際移民和匯款。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-mob-2')"><span class="tx-acc-tag t-mobile"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 9 2 12 5 15"/><polyline points="9 5 12 2 15 5"/><line x1="2" y1="12" x2="22" y2="12"/><polyline points="19 9 22 12 19 15"/><polyline points="15 19 12 22 9 19"/></svg>季節流動</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">永久移民</b>　<span style="font-weight:400;color:#626059">洪水易發社區的重新安置、農村到城市的移民、國內移民、國際移民和匯款。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1451,23 +1451,23 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 </div>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 台灣「國家氣候變遷調適行動計畫（112-115年）」八大領域</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 台灣「國家氣候變遷調適行動計畫（112-115年）」八大領域</div>
 
 <div style="padding:12px 14px;">
-<div style="display:flex;flex-wrap:wrap;gap:5px;"><span style="background:#37474f;color:#fff;border-radius:12px;padding:3px 10px;font-size:.71rem;font-weight:700;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="2" y="6" width="20" height="8" rx="1"/><path d="M17 14v7"/><path d="M7 14v7"/><path d="M17 3h.01"/><path d="M7 3h.01"/></svg> 維生基礎設施</span><span style="background:#89b4d4;color:#fff;border-radius:12px;padding:3px 10px;font-size:.71rem;font-weight:700;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#89b4d4" stroke="#89b4d4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg> 水資源</span><span style="background:#c87848;color:#fff;border-radius:12px;padding:3px 10px;font-size:.71rem;font-weight:700;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="3" y1="22" x2="21" y2="22"/><rect x="4" y="9" width="4" height="13"/><rect x="10" y="5" width="4" height="17"/><rect x="16" y="13" width="4" height="9"/></svg>️ 土地利用</span><span style="background:#4a9480;color:#fff;border-radius:12px;padding:3px 10px;font-size:.71rem;font-weight:700;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg> 海岸管理</span><span style="background:#c62828;color:#fff;border-radius:12px;padding:3px 10px;font-size:.71rem;font-weight:700;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c62828" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="3" y="2" width="18" height="20" rx="1"/><path d="M9 22V12h6v10"/><path d="M9 7h1"/><path d="M14 7h1"/><path d="M12 7v3"/><path d="M12 4v3"/></svg> 人體健康</span><span style="background:#2e7a52;color:#fff;border-radius:12px;padding:3px 10px;font-size:.71rem;font-weight:700;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#2e7a52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M2 16s3-1 6-3c3.5-2.3 4.5-5 4.5-5S10 13 8 15c-2.1 2.1-6 3-6 3z"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg> 生態系統</span><span style="background:#c8906a;color:#fff;border-radius:12px;padding:3px 10px;font-size:.71rem;font-weight:700;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4e342e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg> 農業產業</span><span style="background:#8872b8;color:#fff;border-radius:12px;padding:3px 10px;font-size:.71rem;font-weight:700;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4e342e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/><path d="M22 20H2"/></svg> 災害防救</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:5px;"><span style="background:#39465a;color:#fff;border-radius:4px;padding:3px 10px;font-size:.71rem;font-weight:700;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="2" y="6" width="20" height="8" rx="1"/><path d="M17 14v7"/><path d="M7 14v7"/><path d="M17 3h.01"/><path d="M7 3h.01"/></svg> 維生基礎設施</span><span style="background:#3a6599;color:#fff;border-radius:4px;padding:3px 10px;font-size:.71rem;font-weight:700;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#3a6599" stroke="#3a6599" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg> 水資源</span><span style="background:#a8502f;color:#fff;border-radius:4px;padding:3px 10px;font-size:.71rem;font-weight:700;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="3" y1="22" x2="21" y2="22"/><rect x="4" y="9" width="4" height="13"/><rect x="10" y="5" width="4" height="17"/><rect x="16" y="13" width="4" height="9"/></svg>️ 土地利用</span><span style="background:#4f6669;color:#fff;border-radius:4px;padding:3px 10px;font-size:.71rem;font-weight:700;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg> 海岸管理</span><span style="background:#b03020;color:#fff;border-radius:4px;padding:3px 10px;font-size:.71rem;font-weight:700;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#b03020" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="3" y="2" width="18" height="20" rx="1"/><path d="M9 22V12h6v10"/><path d="M9 7h1"/><path d="M14 7h1"/><path d="M12 7v3"/><path d="M12 4v3"/></svg> 人體健康</span><span style="background:#4d7038;color:#fff;border-radius:4px;padding:3px 10px;font-size:.71rem;font-weight:700;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4d7038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M2 16s3-1 6-3c3.5-2.3 4.5-5 4.5-5S10 13 8 15c-2.1 2.1-6 3-6 3z"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg> 生態系統</span><span style="background:#a8613a;color:#fff;border-radius:4px;padding:3px 10px;font-size:.71rem;font-weight:700;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a2f24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg> 農業產業</span><span style="background:#4d5474;color:#fff;border-radius:4px;padding:3px 10px;font-size:.71rem;font-weight:700;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a2f24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/><path d="M22 20H2"/></svg> 災害防救</span></div>
 
-<div style="background:#e8f2f9;border-left:4px solid #89b4d4;border-radius:0 8px 8px 0;padding:9px 14px;font-size:.75rem;color:#333;line-height:1.7;margin:8px 0;">2023年起：颱風或洪水對住宅災害，正式納入現有住宅保險</div>
+<div style="background:#dfe5e4;border-left:4px solid #3a6599;border-radius:0 4px 4px 0;padding:9px 14px;font-size:.75rem;color:#333;line-height:1.7;margin:8px 0;">2023年起：颱風或洪水對住宅災害，正式納入現有住宅保險</div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 台灣調適計畫對應IPCC八種RKR（代表性關鍵風險）</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 台灣調適計畫對應IPCC八種RKR（代表性關鍵風險）</div>
 </div>
 
 <p class="tx-p"><strong>臺灣調適行動</strong>：相較於 IPCC 的 8 種代表性關鍵風險調適領域分類，臺灣政府的「國家氣候變遷調適行動計畫(112-115 年)」，將調適行動方案劃分成「維生基礎設施」、「水資源」、「土地利用」、「海岸及海洋」、「能源供給及產業」、「農業生產及生物多樣性」及「健康」等7大領域的調適行動與「能力建構」的調適行動。</p>
 
 <div class="tx-acc-wrap">
 <div class="tx-acc-item" id="txac-twcase-0">
-<div class="tx-acc-header" onclick="togTxAcc('txac-twcase-0')"><span class="tx-acc-tag t-twcase"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>台灣案例</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">自 109 年起將颱風或洪水對住宅帶來的災害</b>　<span style="font-weight:400;color:#888">納入現有住宅保險。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-twcase-0')"><span class="tx-acc-tag t-twcase"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>台灣案例</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">自 109 年起將颱風或洪水對住宅帶來的災害</b>　<span style="font-weight:400;color:#626059">納入現有住宅保險。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1477,7 +1477,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-twcase-1">
-<div class="tx-acc-header" onclick="togTxAcc('txac-twcase-1')"><span class="tx-acc-tag t-twcase"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>台灣案例</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">協助農民移轉氣候風險</b>　<span style="font-weight:400;color:#888">已鼓勵保險業者開發約 21 品項商業型農業保險，包含農產類、漁產類、家禽類、設施類，提供…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-twcase-1')"><span class="tx-acc-tag t-twcase"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>台灣案例</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">協助農民移轉氣候風險</b>　<span style="font-weight:400;color:#626059">已鼓勵保險業者開發約 21 品項商業型農業保險，包含農產類、漁產類、家禽類、設施類，提供…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1507,7 +1507,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-twcase-4">
-<div class="tx-acc-header" onclick="togTxAcc('txac-twcase-4')"><span class="tx-acc-tag t-twcase"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>台灣案例</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">推動永續發展債券市場</b>　<span style="font-weight:400;color:#888">櫃買中心在 106 年建立綠色債券櫃檯買賣制度，於 109 年和 110 年分別推出可持…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-twcase-4')"><span class="tx-acc-tag t-twcase"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>台灣案例</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">推動永續發展債券市場</b>　<span style="font-weight:400;color:#626059">櫃買中心在 106 年建立綠色債券櫃檯買賣制度，於 109 年和 110 年分別推出可持…</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1517,7 +1517,7 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 </div>
 
 <div class="tx-acc-item" id="txac-twcase-5">
-<div class="tx-acc-header" onclick="togTxAcc('txac-twcase-5')"><span class="tx-acc-tag t-twcase"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>台灣案例</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">新增將伊斯蘭固定收益證券納入綠色債券範圍</b>　<span style="font-weight:400;color:#888">提供多元籌資管道，引導資金投入對環境友善的用途。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+<div class="tx-acc-header" onclick="togTxAcc('txac-twcase-5')"><span class="tx-acc-tag t-twcase"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>台灣案例</span><span class="tx-acc-sum"><b style="font-weight:500;color:#333">新增將伊斯蘭固定收益證券納入綠色債券範圍</b>　<span style="font-weight:400;color:#626059">提供多元籌資管道，引導資金投入對環境友善的用途。</span></span><span class="tx-acc-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></div>
 
 <div class="tx-acc-body">
 <div class="tx-acc-inner">
@@ -1529,33 +1529,33 @@ id="ch3-s2-gov">(三) 氣候變遷財務風險之治理</h3>
 
 id="ch3-s2-other">(四) 其他環境風險</h3>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 其他重要環境風險（除氣候變遷外）</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 其他重要環境風險（除氣候變遷外）</div>
 
 <div style="padding:12px 14px;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #89b4d4;">
-<div style="background:#89b4d4;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#89b4d4" stroke="#89b4d4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg> 水資源危機</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #3a6599;">
+<div style="background:#3a6599;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="#3a6599" stroke="#3a6599" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg> 水資源危機</div>
 
-<div style="background:#e8f2f9;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">2020年損失3,010億美元（CDP）<br>2030年全球用水缺口達40%</div>
+<div style="background:#dfe5e4;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">2020年損失3,010億美元（CDP）<br>2030年全球用水缺口達40%</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #2e7a52;">
-<div style="background:#2e7a52;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4e342e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="7" cy="4" r="2"/><circle cx="17" cy="4" r="2"/><circle cx="4" cy="11" r="2"/><circle cx="20" cy="11" r="2"/><path d="M12 22c-3 0-8-2-8-7 0-2 1-4 3-5h10c2 1 3 3 3 5 0 5-5 7-8 7z"/></svg> 生物多樣性流失</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d7038;">
+<div style="background:#4d7038;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a2f24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="7" cy="4" r="2"/><circle cx="17" cy="4" r="2"/><circle cx="4" cy="11" r="2"/><circle cx="20" cy="11" r="2"/><path d="M12 22c-3 0-8-2-8-7 0-2 1-4 3-5h10c2 1 3 3 3 5 0 5-5 7-8 7z"/></svg> 生物多樣性流失</div>
 
-<div style="background:#e2f5ec;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">WEF《2023全球風險》第4大長期風險<br>野生動物族群1970年來減少69%</div>
+<div style="background:#e4ecd2;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">WEF《2023全球風險》第4大長期風險<br>野生動物族群1970年來減少69%</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #c8906a;">
-<div style="background:#c8906a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#546e7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg> 環境污染</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #a8613a;">
+<div style="background:#a8613a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a5a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg> 環境污染</div>
 
-<div style="background:#fdf0e0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">全球每年900萬人因污染提早死亡</div>
+<div style="background:#fbe9c8;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">全球每年900萬人因污染提早死亡</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #7a64a8;">
-<div style="background:#7a64a8;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#546e7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 4.27V19.7a.6.6 0 0 1-.933.5L12 16l-7.067 4.2A.6.6 0 0 1 4 19.7V4.27a.6.6 0 0 1 .308-.526l7.4-4.2a.6.6 0 0 1 .585 0l7.4 4.2a.6.6 0 0 1 .307.526Z"/></svg>️ 資源耗損</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d5474;">
+<div style="background:#4d5474;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a5a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 4.27V19.7a.6.6 0 0 1-.933.5L12 16l-7.067 4.2A.6.6 0 0 1 4 19.7V4.27a.6.6 0 0 1 .308-.526l7.4-4.2a.6.6 0 0 1 .585 0l7.4 4.2a.6.6 0 0 1 .307.526Z"/></svg>️ 資源耗損</div>
 
-<div style="background:#ede8f7;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">WEF《2023全球風險》第6大長期風險<br>土地・礦物・水・食物短缺</div>
+<div style="background:#e6e2e0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">WEF《2023全球風險》第6大長期風險<br>土地・礦物・水・食物短缺</div>
 </div>
 </div>
 </div>
@@ -1596,38 +1596,38 @@ id="ch3-s2-other">(四) 其他環境風險</h3>
 
 <h2 id="ch3-s3" class="tx-h2"><span class="tx-sec-num">三</span>社會風險</h2>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 金融機構社會風險因應策略</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 金融機構社會風險因應策略</div>
 
 <div style="padding:12px 14px;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #89b4d4;">
-<div style="background:#89b4d4;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#546e7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> 供應鏈盡職調查</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #3a6599;">
+<div style="background:#3a6599;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a5a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> 供應鏈盡職調查</div>
 
-<div style="background:#e8f2f9;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">辨識供應商人權・勞工・環境風險<br>聯合國《工商業與人權指導原則》<br>建立供應商ESG評估機制</div>
+<div style="background:#dfe5e4;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">辨識供應商人權・勞工・環境風險<br>聯合國《工商業與人權指導原則》<br>建立供應商ESG評估機制</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #2e7a52;">
-<div style="background:#2e7a52;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> 員工與多樣性</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d7038;">
+<div style="background:#4d7038;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> 員工與多樣性</div>
 
-<div style="background:#e2f5ec;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">性別薪資平等・員工培訓<br>身心障礙者就業・職業安全<br>工會協商・反歧視政策</div>
+<div style="background:#e4ecd2;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">性別薪資平等・員工培訓<br>身心障礙者就業・職業安全<br>工會協商・反歧視政策</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #c8906a;">
-<div style="background:#c8906a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a9480" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 7.65l.88.89 7.54 7.56 7.54-7.56.89-.89a5.4 5.4 0 0 0 0-7.65z"/></svg> 客戶與社區</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #a8613a;">
+<div style="background:#a8613a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4f6669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 7.65l.88.89 7.54 7.56 7.54-7.56.89-.89a5.4 5.4 0 0 0 0-7.65z"/></svg> 客戶與社區</div>
 
-<div style="background:#fdf0e0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">金融包容・普惠金融服務<br>消費者保護・資料隱私<br>社區投資・公益慈善</div>
+<div style="background:#fbe9c8;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">金融包容・普惠金融服務<br>消費者保護・資料隱私<br>社區投資・公益慈善</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #7a64a8;">
-<div style="background:#7a64a8;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 社會風險揭露</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d5474;">
+<div style="background:#4d5474;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 社會風險揭露</div>
 
-<div style="background:#ede8f7;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">永續報告書社會面向揭露<br>GRI 400 系列指標<br>SASB 社會面向產業指引</div>
+<div style="background:#e6e2e0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">永續報告書社會面向揭露<br>GRI 400 系列指標<br>SASB 社會面向產業指引</div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 台灣前20大永續風險中社會風險佔12項；金融機構S面向揭露已列入TCFD策略評估</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 台灣前20大永續風險中社會風險佔12項；金融機構S面向揭露已列入TCFD策略評估</div>
 </div>
 
 <p class="tx-p">本文簡介部分已經針對各種社會風險進行討論，金融機構本於社會責任、法律遵循、或利害關係人(上下游客戶、投資人、員工等)的要求，都需要針對各種社會風險進行回應，以協助整體社會和國家的永續發展。接下來針對上述的各種社會風險，分別概述金融機構可以協助或扮演的角色。</p>
@@ -1669,38 +1669,38 @@ id="ch3-s2-other">(四) 其他環境風險</h3>
 
 <h2 id="ch3-s4" class="tx-h2"><span class="tx-sec-num">四</span>治理風險</h2>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 金融機構治理風險因應策略</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 金融機構治理風險因應策略</div>
 
 <div style="padding:12px 14px;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #2e7a52;">
-<div style="background:#2e7a52;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#546e7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>️ 董事會強化</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d7038;">
+<div style="background:#4d7038;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a5a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>️ 董事會強化</div>
 
-<div style="background:#e2f5ec;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">增設獨立董事・審計委員會<br>永續委員會（2024年強制）<br>薪酬與ESG績效連結</div>
+<div style="background:#e4ecd2;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">增設獨立董事・審計委員會<br>永續委員會（2024年強制）<br>薪酬與ESG績效連結</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #89b4d4;">
-<div style="background:#89b4d4;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#546e7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg> 資訊透明</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #3a6599;">
+<div style="background:#3a6599;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4a5a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg> 資訊透明</div>
 
-<div style="background:#e8f2f9;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">永續報告書・TCFD揭露<br>碳排放量化・確信機制<br>防漂綠・資訊正確性</div>
+<div style="background:#dfe5e4;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">永續報告書・TCFD揭露<br>碳排放量化・確信機制<br>防漂綠・資訊正確性</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #c8906a;">
-<div style="background:#c8906a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><line x1="12" y1="3" x2="12" y2="21"/><path d="M3 6l9-3 9 3"/><path d="M3 18l9-3 9 3"/><line x1="3" y1="12" x2="21" y2="12"/></svg> 反貪腐與法遵</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #a8613a;">
+<div style="background:#a8613a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;" ><line x1="12" y1="3" x2="12" y2="21"/><path d="M3 6l9-3 9 3"/><path d="M3 18l9-3 9 3"/><line x1="3" y1="12" x2="21" y2="12"/></svg> 反貪腐與法遵</div>
 
-<div style="background:#fdf0e0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">UNGC原則十：反貪腐<br>吹哨者保護機制<br>合規風險管理（KYC/AML）</div>
+<div style="background:#fbe9c8;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">UNGC原則十：反貪腐<br>吹哨者保護機制<br>合規風險管理（KYC/AML）</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #7a64a8;">
-<div style="background:#7a64a8;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#2e7a52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg> 股東行動</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d5474;">
+<div style="background:#4d5474;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4d7038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg> 股東行動</div>
 
-<div style="background:#ede8f7;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">機構投資人議合（Engagement）<br>股東投票・ESG提案<br>盡職治理守則遵循</div>
+<div style="background:#e6e2e0;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">機構投資人議合（Engagement）<br>股東投票・ESG提案<br>盡職治理守則遵循</div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> G（治理）是ESG中最直接影響財務表現的面向，也是國際評比機構最重視的評分項目</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> G（治理）是ESG中最直接影響財務表現的面向，也是國際評比機構最重視的評分項目</div>
 </div>
 
 <p class="tx-p">本文在簡介部分討論了企業治理風險的各個面向，接下來概述在各種治理風險面向下，金融機構應有的作為和治理策略。</p>
@@ -1738,26 +1738,26 @@ id="ch3-s2-other">(四) 其他環境風險</h3>
 
 <h2 id="ch4-intro" class="tx-h2"><span class="tx-sec-num">導</span>論</h2>
 
-<div style="margin:14px 0 18px;background:#fff;border:1.5px solid #e0e0e0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-<div style="background:linear-gradient(135deg,#37474f,#546e7a);color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 傳統金融 → 永續金融 — 觀念演進</div>
+<div style="margin:14px 0 18px;background:#fffaf0;border:1.5px solid #dcc79e;border-radius:4px;overflow:hidden;box-shadow:none;">
+<div style="background:#39465a;color:#fff;padding:8px 14px;font-size:.78rem;font-weight:800;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 傳統金融 → 永續金融 — 觀念演進</div>
 
 <div style="padding:12px 14px;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #546e7a;">
-<div style="background:#546e7a;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#89b4d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 傳統金融</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4a5a66;">
+<div style="background:#4a5a66;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#3a6599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><rect x="18" y="3" width="4" height="18"/><rect x="10" y="8" width="4" height="13"/><rect x="2" y="13" width="4" height="8"/></svg> 傳統金融</div>
 
-<div style="background:#eceff1;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">目標：股東利潤最大化<br>決策：財務指標為主<br>外部性：忽視環境/社會成本<br>時間軸：短期導向</div>
+<div style="background:#efe6d4;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">目標：股東利潤最大化<br>決策：財務指標為主<br>外部性：忽視環境/社會成本<br>時間軸：短期導向</div>
 </div>
 
-<div style="border-radius:10px;overflow:hidden;border:1.5px solid #2e7a52;">
-<div style="background:#2e7a52;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#2e7a52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M2 16s3-1 6-3c3.5-2.3 4.5-5 4.5-5S10 13 8 15c-2.1 2.1-6 3-6 3z"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg> 永續金融</div>
+<div style="border-radius:4px;overflow:hidden;border:1.5px solid #4d7038;">
+<div style="background:#4d7038;color:#fff;padding:7px 12px;font-weight:800;font-size:.77rem;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#4d7038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M17 8C8 10 5.9 16.17 3.82 22"/><path d="M2 16s3-1 6-3c3.5-2.3 4.5-5 4.5-5S10 13 8 15c-2.1 2.1-6 3-6 3z"/><path d="M22 2s-5 2-8 7c-2.3 3.5-2 7-2 7s2-3.5 5-6c3.1-2.6 5-8 5-8z"/></svg> 永續金融</div>
 
-<div style="background:#e2f5ec;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">目標：財務報酬＋ESG<br>決策：納入環境・社會・治理<br>外部性：內化環境成本<br>時間軸：長期系統性</div>
+<div style="background:#e4ecd2;padding:10px 12px;font-size:.73rem;color:#333;line-height:1.6;">目標：財務報酬＋ESG<br>決策：納入環境・社會・治理<br>外部性：內化環境成本<br>時間軸：長期系統性</div>
 </div>
 </div>
 </div>
 
-<div style="padding:6px 14px;font-size:.71rem;color:#b71c1c;background:#fdf4e3;border-top:1px solid #f5d49a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#c88a50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 歐盟定義：金融部門做投融資決策時考慮ESG，使資金流向永續活動</div>
+<div style="padding:6px 14px;font-size:.71rem;color:#8f2417;background:#fbe9c8;border-top:1px solid #ecc77a;line-height:1.6;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#946005" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> 歐盟定義：金融部門做投融資決策時考慮ESG，使資金流向永續活動</div>
 </div>
 
 <p class="tx-p">傳統金融之觀念通常著重於企業的利潤最大化，為股東(Shareholders)獲取最大的報酬。然而傳統金融機構僅專注於財務指標，考慮自身經濟利益，卻未關注股東以外其他利害關係人(Stakeholders)的利益，這與現今因應極端氣候問題，日益重視的全球永續發展目標中顯得不足。隨著全球對永續議題的關注不斷增加，ESG實踐受到重視，永續金融(Sustainable Finance)的概念也隨之興起，期許金融業能引領兼顧各方利害關係人的利益與社會公益為期許，以金融的影響力，共同推動淨零及永續的國家目標。</p>
