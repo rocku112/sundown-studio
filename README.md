@@ -13,4 +13,6 @@ SunDown Studio 日落工作室 · 台灣在地專業工具品牌
 
 暮卜先知：https://rocku112.github.io/sundown-studio/tools/mubu/
 
+賴打諮詢委員會：https://rocku112.github.io/sundown-studio/tools/jingda/
+
 傷當有計（已從首頁拿掉，網址還能開）：https://rocku112.github.io/sundown-studio/sundown-calc/
