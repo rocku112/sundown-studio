@@ -45,8 +45,9 @@ body { font-family:var(--st-body); background:var(--st-paper); color:var(--st-te
 .hm-btn-ghost, .hm-btn-ghost:hover { background:#fff8e8; color:var(--st-c2); border:2px solid var(--st-c); }
 .hm-btn-ghost:hover { background:#fff; }
 /* 右邊那間書店：招牌、櫥窗裡的地球、外牆上的題數 */
-.hm-hero-art { position:relative; margin:104px 26px 0 0; padding:26px 20px 6px; border:0; background:linear-gradient(#ffe2a0,#f0a95a); box-shadow:inset 14px 0 0 var(--st-wall), inset -14px 0 0 var(--st-wall); }
+.hm-hero-art { position:relative; margin:104px 26px 0 0; padding:0 14px; border:0; background:linear-gradient(#ffe2a0,#f0a95a); box-shadow:inset 14px 0 0 var(--st-wall), inset -14px 0 0 var(--st-wall); }
 .hm-hero-art::before { content:''; position:absolute; left:-10px; right:-10px; bottom:calc(100% - 15px); aspect-ratio:720/166; background:var(--st-front) 50% 100% / 100% auto no-repeat; }
+.hm-hero-art svg { max-width:none; }
 .hm-hero-facts { margin-right:26px; border:0; background:var(--st-wall); padding:16px 28px; gap:11px; color:#fff6e4; }
 .hm-fact { display:grid; grid-template-columns:minmax(7.2em,auto) 1fr; align-items:baseline; gap:10px; }
 .hm-fact + .hm-fact { padding-top:11px; border-color:#ffffff40; }
@@ -73,6 +74,7 @@ body { font-family:var(--st-body); background:var(--st-paper); color:var(--st-te
   .hm-hero { --st-sun-w:0px; }
   .hm-hero-main { padding:26px 20px 30px; }
   .hm-hero-art { position:absolute; top:12px; right:10px; width:min(150px,31vw); margin:0; padding:0; background:none; box-shadow:none; z-index:0; } .hm-hero-art::before { display:none; }
+  .hm-hero-art .hm-art-wide { display:none; } .hm-hero-art .hm-art-mini { display:block !important; } .hm-hero .hm-hero-art { width:min(130px,25vw); }
   .hm-title { font-size:clamp(2.7rem,13vw,4rem); }
   .hm-hero-facts { position:relative; margin:86px 22px 0; }
   .hm-hero-facts::before { content:''; position:absolute; left:-10px; right:-10px; bottom:calc(100% - 15px); aspect-ratio:720/166; background:var(--st-front) 50% 100% / 100% auto no-repeat; }
