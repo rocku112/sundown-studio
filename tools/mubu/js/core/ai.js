@@ -134,6 +134,18 @@ const AI = (() => {
   // 相容單輪介面
   async function interpret(prompt) { return interpretStream([{ role: 'user', content: prompt }], () => {}); }
 
+  // AI 回的是 Markdown：先跳脫，再把標題、粗體、條列換成看得懂的樣子
+  function formatReply(txt) {
+    return txt.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
+      .split('\n').map(line => {
+        if (/^\s*([-*_])(\s*\1){2,}\s*$/.test(line)) return '';
+        const h = line.match(/^\s*#{1,6}(?:\s+(.*))?$/);
+        if (h) return `<b class="ai-h">${(h[1] || '').replace(/\*\*/g, '')}</b>`;
+        return line.replace(/^(\s*)[*+-]\s+/, '$1・')
+          .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*\*/g, '');
+      }).join('\n').replace(/(<b class="ai-h">.*<\/b>)\n+/g, '$1');
+  }
+
   // ---------- UI：AI 解讀區塊（串流＋追問） ----------
   // 在結果底部附掛「AI 深度解讀」。buildPrompt() 由各模組提供，回傳排盤摘要文字。
   function attach(container, buildPrompt) {
@@ -207,7 +219,7 @@ const AI = (() => {
       try {
         const full = await interpretStream(messages, (txt) => {
           out.className = 'ai-output';
-          out.textContent = txt;
+          out.innerHTML = formatReply(txt);
         });
         messages.push({ role: 'assistant', content: full });
         followRow.style.display = 'flex';

@@ -1,5 +1,5 @@
 /* 暮卜先知 · Service Worker（stale-while-revalidate：先回快取秒開，背景更新） */
-const CACHE = 'mubu-v73';
+const CACHE = 'mubu-v74';
 const PRECACHE = [
   './', 'index.html', 'css/style.css', 'icon.svg', 'manifest.webmanifest',
   '../../street/kit.css', '../../street/mubu.css', '../../street/sign.woff2', '../../street/sign-mubu.woff2', '../../street/sky.svg', '../../street/sun.svg', '../../street/ridge.svg', '../../street/ridge-plain.svg', '../../street/shop-mubu.svg', '../../street/front-mubu.svg', '../../street/awning-mubu.svg',
