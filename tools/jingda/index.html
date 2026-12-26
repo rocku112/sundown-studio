@@ -5872,5 +5872,22 @@ const empty = blankOnly();
 
         init();
     </script>
+<script id="clip-boot">/* 介紹短片的立牌：只有在日落工作室網站上（抓得到封面）才會出現；單一檔案離線、私人版都不會有 */
+(function(){
+  if(!/^https?:$/.test(location.protocol))return;
+  var i=new Image();
+  i.onload=function(){
+    var c=document.createElement('link');c.rel='stylesheet';c.href='../../street/clip.css';
+    c.onload=function(){
+      var b=document.createElement('button');b.type='button';b.className='st-clip';b.dataset.clip='media/intro.mp4';
+      b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-label','看 30 秒介紹短片，有聲音');
+      b.innerHTML='<span class="st-clip-face"><img src="media/intro-cover.webp" alt="" width="540" height="960"><span class="st-clip-play" aria-hidden="true"></span><span class="st-clip-label">30 秒<wbr>介紹</span></span>';
+      document.getElementById('page-head').appendChild(b);
+      var s=document.createElement('script');s.src='../../street/clip.js';document.body.appendChild(s);
+    };
+    document.head.appendChild(c);
+  };
+  i.src='media/intro-cover.webp';
+})();</script>
 </body>
 </html>

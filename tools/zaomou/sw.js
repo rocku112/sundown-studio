@@ -27,6 +27,7 @@ self.addEventListener('fetch', (e) => {
   const sameOrigin = url.origin === location.origin;
   const isFont = /fonts\.(googleapis|gstatic)\.com$/.test(url.hostname);
   if (!sameOrigin && !isFont) return;
+  if (url.pathname.endsWith('.mp4')) return; // 介紹短片不進離線快取，直接走網路
   e.respondWith(
     fetch(req).then((res) => {
       if (res.ok || res.type === 'opaque') {

@@ -27,6 +27,7 @@
 <link rel="preload" href="../../street/sign.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../street/kit.css">
 <link rel="stylesheet" href="../../street/zaomou.css">
+<link rel="stylesheet" href="../../street/clip.css">
 <script>/* 先套用使用者指定的主題，避免載入時閃一下 */try{var t=JSON.parse(localStorage.getItem('zaomou_ui')||'{}').theme;if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
 <body>
@@ -74,6 +75,7 @@
       </div>
 
       <form class="mini" id="mini" aria-labelledby="mini-title" onsubmit="return false">
+        <button type="button" class="st-clip" data-clip="media/intro.mp4" aria-haspopup="dialog" aria-label="看 30 秒介紹短片，有聲音"><span class="st-clip-face"><img src="media/intro-cover.webp" alt="" width="540" height="960" loading="lazy" decoding="async"><span class="st-clip-play" aria-hidden="true"></span><span class="st-clip-label">30 秒<wbr>介紹</span></span></button>
         <div class="mini-h">
           <h2 id="mini-title">三個數字，先算個大概</h2>
           <span class="tag">即時試算</span>
@@ -245,5 +247,6 @@
 </footer>
 
 <script type="module" src="js/landing.js"></script>
+<script src="../../street/clip.js"></script>
 </body>
 </html>
