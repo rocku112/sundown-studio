@@ -71,12 +71,14 @@ body { font-family:var(--st-body); background:var(--st-paper); color:var(--st-te
 
 @media (max-width:860px) {
   .hm-hero { grid-template-columns:minmax(0,1fr); grid-template-rows:auto auto 24px; grid-template-areas:"main" "facts" "."; }
-  .hm-hero { --st-sun-w:0px; }
+  .hm-hero { --st-sun-x:92%; --st-sun-y:14px; --st-sun-w:118px; }
   .hm-hero-main { padding:26px 20px 30px; }
   .hm-hero-art { position:absolute; top:12px; right:10px; width:min(150px,31vw); margin:0; padding:0; background:none; box-shadow:none; z-index:0; } .hm-hero-art::before { display:none; }
-  .hm-hero-art .hm-art-wide { display:none; } .hm-hero-art .hm-art-mini { display:block !important; } .hm-hero .hm-hero-art { width:min(130px,25vw); }
+  .hm-hero-art .hm-art-wide { display:none; } .hm-hero-art .hm-art-mini { display:block !important; }
+  /* 地球儀站在店面屋頂：屋頂線在 facts 上緣往上 12.2% 店面寬 */
+  .hm-hero .hm-hero-art { grid-area:facts; top:0; right:auto; left:44%; width:min(84px,19vw); margin-top:calc(78.5px - 1.22%); transform:translateY(-100%); }
   .hm-title { font-size:clamp(2.7rem,13vw,4rem); }
-  .hm-hero-facts { position:relative; margin:86px 22px 0; }
+  .hm-hero-facts { position:relative; margin:calc(60px + 11%) 22px 0; }
   .hm-hero-facts::before { content:''; position:absolute; left:-10px; right:-10px; bottom:calc(100% - 15px); aspect-ratio:720/166; background:var(--st-front) 50% 100% / 100% auto no-repeat; }
   .hm-hero-facts { padding-top:26px; }
   .hm-fact { display:block; } .hm-hero-facts { padding-inline:12px; } .hm-fact-label { margin-top:4px; } .hm-fact-num { font-size:1.15rem; white-space:nowrap; } .hm-fact-num small { font-size:.72rem; margin-right:2px; }
