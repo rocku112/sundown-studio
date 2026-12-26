@@ -139,6 +139,8 @@ body.tx2-mode .tx-progress-bar { margin-inline:0; }
 .tx-toc-home { position:sticky; top:0; z-index:2; flex:none; padding:11px 14px; border:0; border-bottom:1px solid var(--st-line); background:var(--st-tint); color:var(--st-c2); font:700 14px var(--st-body); text-align:left; cursor:pointer; }
 .tx-toc-home:hover { background:#fff; }
 @media (max-width:768px) { .tx-toc-home { display:none; } }
+/* 課文頁自己會捲，外面兩層不用再出現捲軸 */
+body.tx2-mode #content > #sd-brand-footer { display:none !important; } body.tx2-mode #content > .page.active { margin-bottom:0; }
 @media (min-width:1200px) { body.tx2-mode #topbar > div:first-child > div:first-child { display:flex !important; } body.tx2-mode #menu-btn { display:flex; } }
 /* 沒有自己樣式的開始鈕，不要露出瀏覽器預設的灰框 */
 :where(.tb-btn-start) { border:0; padding:9px 16px; font-family:inherit; cursor:pointer; }
