@@ -99,7 +99,7 @@
       // 紫微
       const lunar = Astro.toLunar(b.y, b.m, b.d);
       const hourIdx = Math.floor(((b.hh + 1) % 24) / 2) % 12;
-      const zw = ZiweiEngine.buildChart(lunar, hourIdx, p.year, b.gender);
+      const zw = ZiweiEngine.buildChart(lunar, hourIdx, ZiweiEngine.yearOf(b.y, b.m, b.d, b.hh, b.mi), b.gender);
       let mingStars = zw.palaces[0].main;
       let borrowed = false;
       if (!mingStars.length) { mingStars = zw.stars[(zw.mingIdx + 6) % 12].main; borrowed = true; }

@@ -186,7 +186,12 @@ const Astro = (() => {
     return jde + corr;
   }
   // 新月（本地時 JD）
-  function newMoonLocal(k) { return ttToLocal(newMoonTT(k)); }
+  // 這三次朔離半夜太近，當年實際頒行的曆書比推算早一天（對過香港天文台 T1914c、T1916c、T1920c）
+  const NEWMOON_FIX = new Set([[1914, 11, 18], [1916, 2, 4], [1920, 11, 11]].map(([y, m, d]) => localDayNum(toJD(y, m, d, 12))));
+  function newMoonLocal(k) {
+    const jd = ttToLocal(newMoonTT(k)), day = localDayNum(jd);
+    return NEWMOON_FIX.has(day) ? day - 0.51 : jd;
+  }
 
   // 找出「本地日序號 ≤ dayNum」的最後一個新月的 k 值
   function newMoonKBefore(jdLocal) {

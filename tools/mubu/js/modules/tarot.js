@@ -86,13 +86,49 @@
     return picked;
   }
 
+  // ── 牌面：1909 年韋特塔羅，img/tarot/s 是牌陣用的小圖、l 是點開看的大圖 ──
+  const imgSrc = (c, size) => `img/tarot/${size}/${c.id}.webp`;
+  function picHTML(p, size) {
+    const [w, h] = size === 'l' ? [480, 823] : [264, 452];
+    return `<img class="tc-img${p.reversed ? ' rev' : ''}" src="${imgSrc(p.card, size)}" width="${w}" height="${h}" decoding="async" alt="${p.card.name}${p.reversed ? '（逆位）' : ''}牌面" onerror="this.parentNode.classList.add('noimg');this.remove()">`;
+  }
+  function openCard(p) {
+    const c = p.card, back = document.activeElement;
+    const mask = document.createElement('div');
+    mask.className = 'modal-mask';
+    mask.innerHTML = `<div class="modal tc-modal" role="dialog" aria-modal="true" aria-label="${c.name}牌面">
+      <h3>${c.name}　<small class="muted">${p.reversed ? '逆位' : '正位'}</small></h3>
+      <div class="tc-big">${picHTML(p, 'l')}</div>
+      <div class="tc-act">${p.reversed ? '<button class="btn small ghost tc-turn">轉正來看</button>' : ''}<button class="btn small tc-close">關閉</button></div>
+    </div>`;
+    const close = () => { mask.remove(); document.removeEventListener('keydown', key); window.removeEventListener('hashchange', close); if (back && back.isConnected) back.focus(); };
+    const key = e => {
+      if (e.key === 'Escape') close();
+      if (e.key === 'Tab') { const b = [...mask.querySelectorAll('button')], i = b.indexOf(document.activeElement); e.preventDefault(); b[(i + (e.shiftKey ? -1 : 1) + b.length) % b.length].focus(); }
+    };
+    mask.addEventListener('click', e => { if (e.target === mask) close(); });
+    mask.querySelector('.tc-close').addEventListener('click', close);
+    const turn = mask.querySelector('.tc-turn');
+    if (turn) turn.addEventListener('click', () => { const im = mask.querySelector('.tc-img'); if (im) turn.textContent = im.classList.toggle('rev') ? '轉正來看' : '轉回逆位'; });
+    document.addEventListener('keydown', key); window.addEventListener('hashchange', close);
+    document.body.appendChild(mask); mask.querySelector('.tc-close').focus();
+  }
+  function readingHTML(p, slot) {
+    const c = p.card;
+    return `<h4>${App.esc(slot)} · ${c.name}（${p.reversed ? '逆位' : '正位'}）</h4>
+      <div class="tr-read"><button class="tr-thumb" data-card="${c.id}" data-rev="${p.reversed ? 1 : ''}" aria-label="放大看${c.name}">${picHTML(p, 's')}</button>
+      <div><p>${p.reversed ? c.meaningRev : c.meaningUp}</p>
+      <p class="muted">感情：${c.love}　事業：${c.career}<br>建議：${c.advice}</p></div></div>`;
+  }
+
   function cardMetaHTML(p) {
     const c = p.card;
     const kw = p.reversed ? c.keywordsRev : c.keywordsUp;
-    return `<span class="emoji">${Icons.tarotCardIcon(c)}${c.suit ? `<b class="rank-badge">${RANK_LABEL[c.rank] || ''}</b>` : ''}</span>
+    return `${picHTML(p, 's')}
+      <span class="emoji">${Icons.tarotCardIcon(c)}${c.suit ? `<b class="rank-badge">${RANK_LABEL[c.rank] || ''}</b>` : ''}</span>
       <span class="cname">${c.name}</span>
       <span class="pos-label ${p.reversed ? 'rev' : ''}">${p.reversed ? '逆位' : '正位'}</span>
-      <div class="muted" style="font-size:11px;margin-top:4px">${kw.slice(0, 3).join('・')}</div>`;
+      <span class="muted kw">${kw.slice(0, 3).join('・')}</span>`;
   }
 
   function dailyKey() {
@@ -113,9 +149,9 @@
     const p = { card, reversed: saved.reversed };
     const meaning = p.reversed ? card.meaningRev : card.meaningUp;
     el.innerHTML = `<div style="display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap">
-      <div class="tarot-card revealed ${p.reversed ? 'reversed-card' : ''}" style="cursor:default;flex-shrink:0">
-        <div class="face">${cardMetaHTML(p)}</div>
-      </div>
+      <button class="tarot-card revealed ${p.reversed ? 'reversed-card' : ''}" style="flex-shrink:0" data-card="${card.id}" data-rev="${p.reversed ? 1 : ''}" aria-label="放大看${card.name}">
+        <span class="face">${cardMetaHTML(p)}</span>
+      </button>
       <div style="flex:1;min-width:220px">
         <p>${meaning}</p>
         <p class="muted">建議：${card.advice}</p>
@@ -123,17 +159,76 @@
     </div>`;
   }
 
+  // ── 小劇場：抽三張（過去、現在、未來），翻開換成會動的場景 ──
+  let loading = null;
+  function loadTheater() {
+    if (window.TarotTheater) return Promise.resolve();
+    return loading || (loading = new Promise((ok, no) => {
+      const s = document.createElement('script');
+      s.src = 'js/modules/tarot-theater.js';
+      s.onload = ok; s.onerror = () => { loading = null; s.remove(); no(); };
+      document.head.appendChild(s);
+    }));
+  }
+  const ROMAN = n => { let s = ''; for (const [v, r] of [[10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']]) while (n >= v) { s += r; n -= v; } return s || '0'; };
+  function theater(btn, box) {
+    let shows = [];
+    btn.addEventListener('click', async () => {
+      btn.disabled = true;
+      try { await loadTheater(); } catch (e) { box.innerHTML = '<p class="muted" style="margin-top:12px">小劇場載不下來，檢查一下網路再按一次。</p>'; btn.disabled = false; return; }
+      btn.disabled = false; btn.textContent = '重抽三張';
+      shows.forEach(s => s.stop()); shows = [];
+      const pool = TAROT_DATA.filter(c => TarotTheater.ids.includes(c.id)), picked = [];
+      while (picked.length < 3) picked.push({ card: pool.splice(Math.floor(Math.random() * pool.length), 1)[0], reversed: Math.random() < 0.5 });
+      picked.forEach(p => { new Image().src = imgSrc(p.card, 's'); });
+      const slots = ['過去', '現在', '未來'];
+      box.innerHTML = `<div class="tt-row">${slots.map(s => `<div class="tt-slot"><b>${s}</b><button class="tt-back" aria-label="翻開${s}這張"><span class="back-mark">✦</span><span>點一下翻開</span></button></div>`).join('')}</div><div class="tt-read"></div>`;
+      let open = 0;
+      box.querySelectorAll('.tt-slot').forEach((slot, i) => {
+        const p = picked[i], c = p.card;
+        slot.querySelector('.tt-back').addEventListener('click', () => {
+          const card = document.createElement('div');
+          card.className = 'tt-card';
+          card.innerHTML = `<div class="tt-num">${ROMAN(c.id)}</div><div class="tt-stage"></div>
+            <div class="tt-name">${c.name}<small class="${p.reversed ? 'rev' : ''}">${p.reversed ? '逆位' : '正位'}</small></div>
+            <p class="tt-say" aria-live="polite"></p><button class="btn small ghost tt-again" tabindex="0">再演一次</button>`;
+          slot.querySelector('.tt-back').replaceWith(card);
+          const say = card.querySelector('.tt-say'), again = card.querySelector('.tt-again');
+          const show = TarotTheater.play(card.querySelector('.tt-stage'), c.id, p.reversed, t => { say.textContent = t; });
+          shows.push(show);
+          if (show.still) again.remove(); else { again.addEventListener('click', () => show.replay()); again.focus({ preventScroll: true }); }
+          if (++open === 3) read();
+        });
+      });
+      function read() {
+        const el = box.querySelector('.tt-read');
+        el.innerHTML = '<hr class="divider">' + picked.map((p, i) => readingHTML(p, slots[i])).join('');
+        AI.attach(el, () => `請為以下塔羅牌陣做深度解讀。
+所問的問題：（未說明，做整體指引）
+牌陣：時間之流（三張）
+${picked.map((p, i) => `${i + 1}. ${slots[i]}：${p.card.name}（${p.card.nameEn}）${p.reversed ? '逆位' : '正位'}`).join('\n')}
+請把三張牌串成一個完整的故事線來解讀，注意牌與牌之間的呼應與轉折，最後給出具體可行的建議。`);
+      }
+    });
+  }
+
   App.register({
     id: 'tarot',
     icon: Icons.svg('tarot'),
     title: '塔羅牌',
-    desc: '韋特七十八牌，單張／是非／愛情／二選一／時間之流／凱爾特十字牌陣，附每日指引卡。',
+    desc: '韋特七十八牌，單張／是非／愛情／二選一／時間之流／凱爾特十字牌陣，附每日指引卡和會動的小劇場。',
     render(el) {
       el.innerHTML = `
         <div class="panel" style="margin-bottom:12px">
           <h3>${Icons.svg('fortune')} 今日指引卡</h3>
           <p class="muted" style="margin-top:-4px;margin-bottom:10px">每天固定一張，明天會換新的一張。</p>
           <div id="tr-daily"></div>
+        </div>
+        <div class="panel" style="margin-bottom:12px">
+          <h3>${Icons.svg('tarot')} 小劇場</h3>
+          <p class="muted" style="margin-top:-4px;margin-bottom:10px">抽三張，翻開就演給你看。現在會演的有愚者、命運之輪、星星，正位和逆位演的不一樣。</p>
+          <button class="btn" id="tt-go">抽三張</button>
+          <div id="tt-result"></div>
         </div>
         <div class="panel">
           <h3>選擇牌陣</h3>
@@ -152,7 +247,15 @@
           </div>
           <button class="btn" id="tr-go" style="margin-top:12px">${Icons.svg('tarot')} 洗牌抽牌</button>
         </div>
-        <div id="tr-result"></div>`;
+        <div id="tr-result"></div>
+        <p class="muted tc-src">牌面：Pamela Colman Smith 繪，1909 年英國 Rider 版，公有領域。掃描圖來自 <a href="https://commons.wikimedia.org/wiki/Category:Rider-Waite-Smith_tarot_deck_(Geldard)" target="_blank" rel="noopener">Wikimedia Commons</a>。點牌面可以放大。</p>`;
+
+      // 點牌面放大
+      el.addEventListener('click', e => {
+        const b = e.target.closest('[data-card]');
+        if (b) openCard({ card: TAROT_DATA.find(c => c.id === +b.dataset.card), reversed: !!b.dataset.rev });
+      });
+      theater(el.querySelector('#tt-go'), el.querySelector('#tt-result'));
 
       renderDaily(el.querySelector('#tr-daily'));
 
@@ -172,11 +275,12 @@
         const optB = (el.querySelector('.tr-opt-b')?.value || 'B方案').trim() || 'B方案';
         const slots = spread.slots(optA, optB);
         const picked = draw(spread.n);
+        picked.forEach(p => { new Image().src = imgSrc(p.card, 's'); }); // 先載好，翻牌才不會等
 
         const panel = document.createElement('div');
         panel.className = 'panel result';
         panel.innerHTML = `<h3>${spread.name}</h3>
-          <p class="muted">${question ? `所問：${question} · ` : ''}點擊牌背翻牌，全部翻開後顯示解讀。</p>
+          <p class="muted">${question ? `所問：${App.esc(question)} · ` : ''}點擊牌背翻牌，全部翻開後顯示解讀。</p>
           <div class="tarot-spread"></div>
           <div class="tr-readings"></div>`;
         resEl.appendChild(panel);
@@ -188,12 +292,12 @@
         picked.forEach((p, i) => {
           const cardEl = document.createElement('button');
           cardEl.className = 'tarot-card';
-          cardEl.innerHTML = `<span class="slot-label">${slots[i]}</span><span class="back-mark">✦</span>`;
+          cardEl.innerHTML = `<span class="slot-label">${App.esc(slots[i])}</span><span class="back-mark">✦</span>`;
           cardEl.addEventListener('click', () => {
-            if (cardEl.classList.contains('revealed')) return;
+            if (cardEl.classList.contains('revealed')) { openCard(p); return; }
             cardEl.classList.add('revealed');
             if (p.reversed) cardEl.classList.add('reversed-card');
-            cardEl.innerHTML = `<span class="slot-label">${slots[i]}</span><div class="face">${cardMetaHTML(p)}</div>`;
+            cardEl.innerHTML = `<span class="slot-label">${App.esc(slots[i])}</span><div class="face">${cardMetaHTML(p)}</div>`;
             if (++revealed === picked.length) showReadings();
           }, { once: false });
           spreadEl.appendChild(cardEl);
@@ -218,11 +322,7 @@
               <hr class="divider">`;
           }
           picked.forEach((p, i) => {
-            const c = p.card;
-            const meaning = p.reversed ? c.meaningRev : c.meaningUp;
-            html += `<h4>${slots[i]} · ${c.name}（${p.reversed ? '逆位' : '正位'}）</h4>
-              <p>${meaning}</p>
-              <p class="muted">感情：${c.love}　事業：${c.career}<br>建議：${c.advice}</p>`;
+            html += readingHTML(p, slots[i]);
           });
           readEl.innerHTML = html;
           AI.attach(panel, () =>

@@ -119,6 +119,9 @@ const App = (() => {
     };
   }
 
+  // 使用者打的字放進畫面前先跳脫
+  function esc(t) { return String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+
   function aspectGrid(pairs) {
     return `<div class="aspect-grid">${pairs.map(([k, v]) => `<div class="aspect"><b>${k}</b>${v}</div>`).join('')}</div>`;
   }
@@ -147,7 +150,7 @@ const App = (() => {
     }
   }
 
-  return { register, init, birthForm, aspectGrid, fortuneClass, currentTitle };
+  return { register, init, birthForm, esc, aspectGrid, fortuneClass, currentTitle };
 })();
 window.App = App;
 

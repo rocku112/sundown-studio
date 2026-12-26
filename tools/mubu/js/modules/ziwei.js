@@ -94,6 +94,20 @@
     return [9, 10];                                     // 亥卯未：火起酉、鈴起戌
   }
 
+  // 換年的日子：'立春' 或 '初一'（兩派都有人用）。生年干支和流年都看這裡
+  const YEAR_FROM = '立春';
+  function yearOf(y, m, d, hh = 12, mi = 0) {
+    if (YEAR_FROM === '立春') return Ganzhi.yearPillar(y, m, d, hh, mi);
+    const ly = Astro.toLunar(y, m, d).lunarYear;
+    const p = Ganzhi.pillar(((ly - 4) % 60 + 60) % 60);
+    p.year = ly;
+    return p;
+  }
+  // 虛歲：出生算一歲，過農曆年加一歲
+  function xuAgeOf(lunar, now) {
+    return Astro.toLunar(now.getFullYear(), now.getMonth() + 1, now.getDate()).lunarYear - lunar.lunarYear + 1;
+  }
+
   function buildChart(lunar, hourIdx, yearPillar, gender) {
     // 中州派閏月法：閏月上半月（初一～十五）歸本月安星、下半月（十六起）歸下月安星
     let month = lunar.month;
@@ -181,7 +195,8 @@
     }
 
     // 流年：今年太歲所在宮＋流年四化（依流年天干飛入本命盤）
-    const nowYear = new Date().getFullYear();
+    const today = new Date();
+    const nowYear = yearOf(today.getFullYear(), today.getMonth() + 1, today.getDate(), today.getHours(), today.getMinutes()).year;
     const liunianZhi = ((nowYear - 4) % 12 + 12) % 12;
     const liunianGan = Ganzhi.GAN[((nowYear - 4) % 10 + 10) % 10];
     const liuHua = {};
@@ -274,7 +289,7 @@
         <h3>輸入出生資料</h3>
         ${bf.html}
         <button class="btn" id="zw-go" style="margin-top:14px">${Icons.svg('ziwei')} 排 盤</button>
-        <p class="muted" style="margin-top:8px">請填國曆生日，系統自動換算農曆。安星依中州派通行規則；閏月依中州派法——上半月（初一～十五）歸本月、下半月（十六起）歸下月安星。</p>
+        <p class="muted" style="margin-top:8px">請填國曆生日，系統自動換算農曆。安星依中州派通行規則；閏月依中州派法——上半月（初一～十五）歸本月、下半月（十六起）歸下月安星。生年以${YEAR_FROM === '立春' ? '立春' : '正月初一'}換年，晚上 11 點後算當天的子時。</p>
       </div>
       <div id="zw-result"></div>`;
 
@@ -283,7 +298,7 @@
       const resEl = el.querySelector('#zw-result');
       resEl.innerHTML = '';
       const lunar = Astro.toLunar(b.y, b.m, b.d);
-      const yp = Ganzhi.yearPillar(b.y, b.m, b.d, b.hh, b.mi);
+      const yp = yearOf(b.y, b.m, b.d, b.hh, b.mi);
       const hourIdx = Math.floor(((b.hh + 1) % 24) / 2) % 12;
       const c = buildChart(lunar, hourIdx, yp, b.gender);
       const now = new Date();
@@ -338,7 +353,7 @@
       const huaList = Object.entries(c.hua).map(([s, h]) => `${s}化${h}`).join('、');
 
       // 現行大限（紫微用虛歲）
-      const xuAge = now.getFullYear() - b.y + 1;
+      const xuAge = xuAgeOf(lunar, now);
       const dx = daxianInfo(c, xuAge);
 
       // 命盤格局判定
@@ -433,7 +448,7 @@ ${dx ? `現行大限：虛歲${xuAge}歲，行${dx.palace.daxian[0]}-${dx.palace
   }
 
   // 供三合一綜合命盤共用
-  window.ZiweiEngine = { buildChart, ziweiGeju, daxianInfo, STAR_DESC, PALACE_NAMES };
+  window.ZiweiEngine = { yearOf, xuAgeOf, buildChart, ziweiGeju, daxianInfo, STAR_DESC, PALACE_NAMES };
 
   App.register({
     id: 'ziwei',
