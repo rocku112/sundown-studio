@@ -53,7 +53,7 @@ function gen(tool,lang){
   if(lang==='en')h=h.replace(lpOf(h),()=>enLanding);
   const zhUrl=urlFor(tool,'zh'),enUrl=urlFor(tool,'en'),canon=urlFor(tool,lang);
   // 1. lang + title + metas
-  h=h.replace('<html lang="zh-TW">',`<html lang="${L.code}">`);
+  h=h.replace('<html lang="zh-TW"',`<html lang="${L.code}"`);
   h=h.replace('<title>落霞千頁 · SunDown Studio</title>',`<title>${esc(c.title)}</title>`);
   h=h.replace(/<meta name="description" content="[^"]*">/,`<meta name="description" content="${esc(c.desc)}">`);
   h=h.replace(/<meta property="og:title" content="[^"]*">/,`<meta property="og:title" content="${esc(c.title)}">`);
@@ -85,6 +85,7 @@ function gen(tool,lang){
   if(lang==='en'){
     h=h.replace(/href="favicon\.svg"/g,'href="../favicon.svg"');
     h=h.replace(/href="css\//g,'href="../css/');
+    h=h.replace(/"\.\.\/\.\.\/street\//g,'"../../../street/');
     h=h.replace(/src="js\//g,'src="../js/');
     h=h.replace(/src="vendor\//g,'src="../vendor/');
     h=h.replace(/"\.\.\/\.\.\/brand\.js"/g,'"../../../brand.js"');

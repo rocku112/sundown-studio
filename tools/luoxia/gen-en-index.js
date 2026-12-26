@@ -31,7 +31,7 @@ h=h.slice(0,a)+L+h.slice(b);
 
 // ── head ──
 const enUrl=BASE+'en/', zhUrl=BASE;
-h=h.replace('<html lang="zh-TW">','<html lang="en">');
+h=h.replace('<html lang="zh-TW"','<html lang="en"');
 h=h.replace('<title>落霞千頁 · SunDown Studio</title>','<title>Free Local File Tools — PDF, Image & HEIC | SunDown Studio</title>');
 h=h.replace(/<meta name="description" content="[^"]*">/,'<meta name="description" content="Free online file tools that run entirely in your browser — PDF to JPG, HEIC to JPG, image compression, resize, merge/split/compress PDF, watermark and annotate. No upload, no account.">');
 h=h.replace(/<meta property="og:title" content="[^"]*">/,'<meta property="og:title" content="SunDown Studio — Free Local File Tools">');
@@ -46,6 +46,7 @@ h=h.replace('<meta charset="UTF-8">','<meta charset="UTF-8">\n<script>window.SD_
 // ── path rewrites for /en/ ──
 h=h.replace(/href="favicon\.svg"/g,'href="../favicon.svg"');
 h=h.replace(/href="css\//g,'href="../css/');
+h=h.replace(/"\.\.\/\.\.\/street\//g,'"../../../street/');
 h=h.replace(/src="js\//g,'src="../js/');
 h=h.replace(/src="vendor\//g,'src="../vendor/');
 h=h.replace(/"\.\.\/\.\.\/brand\.js"/g,'"../../../brand.js"');
